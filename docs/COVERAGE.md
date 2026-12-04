@@ -3,6 +3,8 @@
 > 目标：以厂商官网/官方 Wiki 为准，盘点 **ESP32 / ESP32-S3 板卡** 与 **ESP32 兼容扩展模组/显示配件**。  
 > 不含 nRF52、RP2040、Raspberry Pi HAT 等非 ESP32 产品；同系列的非 ESP32 型号只记录、不入库。  
 > 数据日期：2026-12-05
+>
+> **未完成全量盘点。** 当前缺口与下一轮优先级见 [COVERAGE-GAPS.md](COVERAGE-GAPS.md)。
 
 ## 当前规模
 
