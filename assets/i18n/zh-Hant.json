@@ -211,7 +211,7 @@
       "desc": "電容式指紋模組，可註冊、比對、儲存指紋。"
     },
     "cellular": {
-      "name": "蜂窩網路（4G/NB-IoT）",
+      "name": "蜂窩網路（Cat-M/NB-IoT）",
       "desc": "Cat-M / NB-IoT 模組，適合遠端回報；不等於 5G。"
     },
     "poe": {

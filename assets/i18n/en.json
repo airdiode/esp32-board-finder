@@ -211,7 +211,7 @@
       "desc": "Capacitive fingerprint module for enrolment, matching and storage."
     },
     "cellular": {
-      "name": "Cellular (4G/NB-IoT)",
+      "name": "Cellular (Cat-M/NB-IoT)",
       "desc": "Cat-M / NB-IoT modules for remote uplink; not 5G."
     },
     "poe": {

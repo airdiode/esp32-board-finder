@@ -211,7 +211,7 @@
       "desc": "电容式指纹模块，可注册、比对、存储指纹。"
     },
     "cellular": {
-      "name": "蜂窝网络（4G/NB-IoT）",
+      "name": "蜂窝网络（Cat-M/NB-IoT）",
       "desc": "Cat-M / NB-IoT 模组，适合远程上报；不等于 5G。"
     },
     "poe": {
