@@ -772,6 +772,18 @@ table { border-collapse: collapse; width: 100%; }
 .compare-page { padding-bottom: 4rem; }
 .compare-head { padding-block: 2.5rem 1rem; }
 .compare-head h1 { font-size: clamp(2.4rem, 5vw, 4rem); margin-block: 0.5rem 0.8rem; }
+.compare-pool { margin-top: 1.2rem; border: 1px solid var(--line); background: var(--surface); padding: 0.9rem 1rem; }
+.pool-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.pool-head h2 { font-family: var(--font-display); font-weight: 500; font-size: 1.2rem; line-height: 1.1; }
+.pool-head p { color: var(--muted); font-size: 0.76rem; margin-top: 0.2rem; }
+.pool-summary { font-size: 0.66rem; color: var(--muted); white-space: nowrap; }
+.pool-items { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; max-height: 14rem; overflow: auto; align-content: flex-start; }
+.pool-chip { display: inline-flex; align-items: stretch; border: 1px solid var(--line-strong); background: var(--surface-2); }
+.pool-chip.is-selected { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.pool-pick { border: 0; background: transparent; color: inherit; font: inherit; font-size: 0.74rem; padding: 0.3rem 0.5rem; cursor: pointer; max-width: 16rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pool-chip.is-selected .pool-pick::before { content: "✓ "; }
+.pool-remove { border: 0; border-left: 1px solid color-mix(in srgb, currentColor 30%, transparent); background: transparent; color: inherit; padding: 0 0.45rem; cursor: pointer; }
+.pool-remove:hover { color: var(--accent); }
 .compare-tools { border-block: 1px solid var(--line); padding-block: 0.7rem; margin-top: 1rem; }
 .tool-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.2rem; }
 .tool-row .check { font-size: 0.78rem; }
@@ -868,10 +880,16 @@ table { border-collapse: collapse; width: 100%; }
 }
 .compare-dock-inner { display: flex; align-items: center; gap: 0.8rem; padding-block: 0.55rem; min-height: 3.4rem; }
 .dock-label { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: color-mix(in srgb, var(--bg) 65%, transparent); white-space: nowrap; }
-.dock-items { display: flex; gap: 0.35rem; flex-wrap: wrap; flex: 1; min-width: 0; }
-.dock-item { font-size: 0.7rem; border: 1px solid color-mix(in srgb, var(--bg) 30%, transparent); padding: 0.12rem 0.4rem; white-space: nowrap; max-width: 12rem; overflow: hidden; text-overflow: ellipsis; }
+.dock-items { display: flex; gap: 0.35rem; flex-wrap: wrap; flex: 1; min-width: 0; max-height: 5.2rem; overflow-y: auto; align-content: flex-start; }
+.dock-item { display: inline-flex; align-items: stretch; font-size: 0.7rem; border: 1px solid color-mix(in srgb, var(--bg) 30%, transparent); background: transparent; white-space: nowrap; max-width: 14rem; overflow: hidden; }
+.dock-item.is-selected { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+.dock-pick { border: 0; background: transparent; color: inherit; font: inherit; padding: 0.12rem 0.4rem; cursor: pointer; max-width: 11rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dock-remove { border: 0; background: transparent; color: inherit; padding: 0 0.3rem; cursor: pointer; opacity: 0.7; }
+.dock-remove:hover { opacity: 1; color: var(--accent); }
 .dock-count { font-family: var(--font-mono); font-size: 0.66rem; color: color-mix(in srgb, var(--bg) 65%, transparent); white-space: nowrap; }
 .compare-dock .btn-primary { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+.compare-dock .btn-primary.is-disabled { opacity: 0.45; }
+body[data-page="compare"] .compare-dock { display: none; }
 .compare-dock .btn-ghost { color: color-mix(in srgb, var(--bg) 70%, transparent); }
 .compare-dock .btn-ghost:hover { color: var(--accent); }
 .toast {
@@ -945,7 +963,9 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.05em; }
   .function-grid, .module-grid { grid-template-columns: 1fr; }
   .footer-cols { grid-template-columns: 1fr 1fr; }
   .compare-dock-inner { flex-wrap: wrap; gap: 0.4rem; }
-  .dock-items { order: 3; width: 100%; flex: none; }
+  .dock-items { order: 3; width: 100%; flex: none; max-height: 4.6rem; }
+  .pool-head { flex-direction: column; gap: 0.3rem; }
+  .pool-summary { white-space: normal; }
   .dock-label { display: none; }
   .wizard-feature-grid { grid-template-columns: 1fr 1fr; }
   .wizard-scenarios { grid-template-columns: 1fr; }

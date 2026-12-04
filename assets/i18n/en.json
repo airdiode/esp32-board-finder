@@ -47,8 +47,8 @@
     "compare_added": "Added",
     "compare_remove": "Remove from compare",
     "detail": "Details",
-    "compare_bar": "Compare tray",
-    "compare_clear": "Clear",
+    "compare_bar": "CANDIDATE POOL",
+    "compare_clear": "Clear pool",
     "compare_go": "Compare now",
     "compare_count": "{count} / 4",
     "wizard_title": "Not sure which board?",
@@ -65,7 +65,9 @@
     "stat_boards": "Boards",
     "stat_brands": "Brands",
     "stat_modules": "Expansion modules",
-    "stat_dev": "Dev boards"
+    "stat_dev": "Dev boards",
+    "compare_pooled": "In pool",
+    "compare_pool_remove": "Remove from pool"
   },
   "groups": {
     "display": "Display & interaction",
@@ -277,7 +279,8 @@
     "psram_unknown": "PSRAM not stated",
     "module_tag": "Module",
     "unknown_tag": "Incomplete data",
-    "added": "Added to comparison"
+    "added": "Added to comparison",
+    "compare_full": "Four boards are already selected"
   },
   "board": {
     "breadcrumb_home": "Home",
@@ -407,13 +410,13 @@
     "partial": "Partial"
   },
   "compare": {
-    "title": "Side by side",
-    "lede": "Up to four. The first block is the feature matrix: filled means on-board, half-filled means an expansion module can add it, a slash means the manufacturer does not say.",
-    "empty": "The comparison tray is empty.",
-    "empty_hint": "Tap “Compare” on the home page, a detail page or a wizard result. Two boards minimum, four maximum.",
+    "title": "Compare side by side",
+    "lede": "The candidate pool is unlimited; compare up to four at a time. The first block is the feature matrix: solid = onboard, half = needs a module, slash = not stated.",
+    "empty": "Not enough boards selected yet.",
+    "empty_hint": "Add boards from the home page, a detail page or the wizard, then tick 2–4 in the pool.",
     "pick": "Pick boards",
-    "limit_title": "Four boards maximum",
-    "limit_body": "Remove one before adding another.",
+    "limit_title": "Compare up to four at a time",
+    "limit_body": "The pool can keep growing; deselect one board before picking another.",
     "matrix": "Feature matrix",
     "matrix_hint": "Filled = on-board; half-filled + “module” = sold separately; empty = none; slash = not stated.",
     "specs": "Specifications",
@@ -428,10 +431,23 @@
     "module_none": "No module needed",
     "unknown": "Not stated",
     "share": "Copy comparison link",
-    "clear": "Clear comparison",
-    "remove": "Remove",
+    "clear": "Clear selected",
+    "remove": "Remove from compare",
     "add": "Add",
-    "no_js": "Comparison needs JavaScript to load the full data."
+    "no_js": "Comparison needs JavaScript to load the full data.",
+    "pool_title": "Candidate pool",
+    "pool_hint": "Add as many as you like; tick 2–4 to compare.",
+    "pool_count": "{total} candidates · {selected} / 4 selected",
+    "pool_select": "Select",
+    "pool_deselect": "Deselect",
+    "pool_remove": "Remove from pool",
+    "pool_empty": "The candidate pool is empty.",
+    "pool_added": "Added to candidate pool",
+    "pool_added_full": "Added to the pool; four are already selected. Deselect one first.",
+    "need_two": "Select at least two boards to compare",
+    "deselected": "Removed from compare",
+    "selected_toast": "Selected",
+    "pool_removed_toast": "Removed from candidate pool"
   },
   "wizard": {
     "title": "Board wizard",
@@ -563,7 +579,7 @@
     "license_title": "Licence and reuse",
     "license": "Code is MIT; data and site copy are CC BY 4.0, credited to “ESP32 Board Finder contributors”. Download the full JSON / CSV and reuse it for any purpose with attribution.",
     "privacy_title": "Local preferences",
-    "privacy": "No visitor data is collected: no analytics, cookies or third-party requests. The browser stores only three things: theme, language preference and the comparison tray. You can clear them in one click.",
+    "privacy": "No visitor data is collected: no analytics, cookies or third-party requests. The browser stores four things: theme, language preference, candidate pool and current comparison selection. You can clear them in one click.",
     "clear_local": "Clear local preferences",
     "cleared": "Local preferences cleared.",
     "correction_title": "Found an error",

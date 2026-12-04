@@ -4,6 +4,16 @@
     <h1 class="display">{{t.compare.title}}</h1>
     <p class="lede">{{t.compare.lede}}</p>
   </header>
+  <section class="compare-pool" data-compare-pool hidden aria-labelledby="pool-title">
+    <div class="pool-head">
+      <div>
+        <h2 id="pool-title">{{t.compare.pool_title}}</h2>
+        <p>{{t.compare.pool_hint}}</p>
+      </div>
+      <p class="pool-summary mono" data-pool-summary aria-live="polite"></p>
+    </div>
+    <div class="pool-items" data-pool-items></div>
+  </section>
   <div class="compare-tools" data-compare-tools hidden>
     <div class="tool-row">
       <label class="check"><input type="checkbox" data-diff-only> {{t.compare.diff_only}}</label>

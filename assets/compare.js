@@ -1,11 +1,11 @@
 import { loadI18n, t } from './i18n.js';
-import { $, $$, setBoardNames, readCompare, writeCompare, clearCompare, showToast, copyText, escapeHtml, icon } from './ui.js';
+import { $, $$, setBoardNames, readCompare, readPool, writeCompare, clearCompare, removeCompare, showToast, copyText, escapeHtml, icon } from './ui.js';
 import { stateWithModules, modulesFor, moduleForFeature, provideOnboard } from './modules.js';
 
 const ROOT = document.documentElement.dataset.root || './';
 const GROUPS = [
-  ['display', ['display', 'touch', 'camera', 'buttons2']],
-  ['wireless', ['wifi', 'ble', 'thread', 'lora', 'ethernet']],
+  ['display', ['display', 'touch', 'camera', 'buttons2', 'haptic']],
+  ['wireless', ['wifi', 'ble', 'thread', 'lora', 'ethernet', 'gps', 'nfc', 'ir']],
   ['sensing', ['imu', 'rtc', 'env', 'light']],
   ['audio', ['mic', 'speaker']],
   ['storage', ['sd', 'psram', 'can', 'rs485', 'usb_native', 'grove', 'headers']],
@@ -46,9 +46,8 @@ export async function init() {
   setBoardNames(new Map(DATA.boards.map((b) => [b.id, b.name])));
   let ids = idsFromURL();
   if (ids.length) writeCompare(ids);
-  else ids = readCompare();
-  window.addEventListener('ebf:compare', () => render(idsFromURL().length ? idsFromURL() : readCompare()));
-  render(ids);
+  window.addEventListener('ebf:compare', () => render(readCompare()));
+  render(readCompare());
 }
 
 function idsFromURL() {
@@ -65,6 +64,7 @@ function setURL(ids) {
 function render(ids) {
   ids = ids.filter((id) => DATA.byId.has(id)).slice(0, 4);
   setURL(ids);
+  renderPool();
   const empty = $('[data-compare-empty]');
   const tools = $('[data-compare-tools]');
   const content = $('[data-compare-content]');
@@ -87,6 +87,28 @@ function render(ids) {
   applyStack();
 }
 
+function renderPool() {
+  const box = $('[data-compare-pool]');
+  if (!box) return;
+  const pool = readPool();
+  const selected = new Set(readCompare());
+  box.hidden = pool.length === 0;
+  if (!pool.length) return;
+  const summary = $('[data-pool-summary]', box);
+  if (summary) summary.textContent = t('compare.pool_count', { total: pool.length, selected: selected.size });
+  const items = $('[data-pool-items]', box);
+  if (!items) return;
+  items.innerHTML = pool.map((id) => {
+    const b = DATA.byId.get(id);
+    const name = b ? b.name : id;
+    const on = selected.has(id);
+    return `<span class="pool-chip${on ? ' is-selected' : ''}">` +
+      `<button type="button" class="pool-pick" data-pool-toggle="${escapeHtml(id)}" aria-pressed="${on}" title="${escapeHtml(name)}">${escapeHtml(name)}</button>` +
+      `<button type="button" class="pool-remove" data-pool-remove="${escapeHtml(id)}" aria-label="${escapeHtml(t('compare.pool_remove'))}">×</button>` +
+      `</span>`;
+  }).join('');
+}
+
 function brandName(b) {
   const br = DATA.brandById.get(b.brand_id);
   return br ? (document.documentElement.lang === 'en' ? br.name : (br.name_zh || br.name)) : b.brand_id;
@@ -107,9 +129,7 @@ function renderCards(boards) {
     <p class="meta">${escapeHtml(t('enum.' + b.soc))} · ${escapeHtml(price(b))}</p>
   </article>`).join('');
   $$('[data-remove-id]', box).forEach((btn) => btn.addEventListener('click', () => {
-    const ids = boards.map((b) => b.id).filter((id) => id !== btn.dataset.removeId);
-    writeCompare(ids);
-    render(ids);
+    removeCompare(btn.dataset.removeId);
   }));
 }
 
@@ -286,7 +306,6 @@ function bindToolbar() {
   });
   $('[data-clear-compare]')?.addEventListener('click', () => {
     clearCompare();
-    render([]);
   });
 }
 

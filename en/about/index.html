@@ -131,7 +131,7 @@
       <section id="s7"><h2>07 · How sorting and recommendation work</h2><p>Recommended order compares four rules in sequence: on sale first → complete official docs → most fields filled → lowest price. There is no score, no ranking and no “best buy”. The wizard&#x27;s scenario only changes ranking weights; the hard filters are features and budget.</p></section>
       <section id="s8"><h2>08 · What this site does not do</h2><p>No shop, no affiliate links, no ads, no visitor analytics, no accounts, no live prices, no AI chat, no leaderboards. The footer disclaimer applies everywhere: this site is not affiliated with or endorsed by Espressif or any board vendor; brands and trademarks belong to their owners.</p></section>
       <section id="license"><h2>Licence and reuse</h2><p>Code is MIT; data and site copy are CC BY 4.0, credited to “ESP32 Board Finder contributors”. Download the full JSON / CSV and reuse it for any purpose with attribution.</p></section>
-      <section id="privacy"><h2>Local preferences</h2><p>No visitor data is collected: no analytics, cookies or third-party requests. The browser stores only three things: theme, language preference and the comparison tray. You can clear them in one click.</p>
+      <section id="privacy"><h2>Local preferences</h2><p>No visitor data is collected: no analytics, cookies or third-party requests. The browser stores four things: theme, language preference, candidate pool and current comparison selection. You can clear them in one click.</p>
         <button class="btn btn-quiet" type="button" data-clear-local>Clear local preferences</button>
       </section>
       <section id="correction"><h2>Found an error</h2><p>The data is compiled by hand and will contain mistakes. Open a GitHub issue with the manufacturer page and the field to change, or email contact@airdiode.com.</p></section>
@@ -181,11 +181,11 @@
 </footer>
 <div class="compare-dock" id="compare-dock" hidden aria-live="polite">
   <div class="wrap compare-dock-inner">
-    <span class="dock-label">Compare tray</span>
+    <span class="dock-label">CANDIDATE POOL</span>
     <div class="dock-items" data-compare-items></div>
     <span class="dock-count" data-compare-count-text>0 / 4</span>
     <a class="btn btn-primary" href="../../compare/" data-compare-go>Compare now</a>
-    <button class="btn btn-ghost" type="button" data-compare-clear>Clear</button>
+    <button class="btn btn-ghost" type="button" data-compare-clear>Clear pool</button>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

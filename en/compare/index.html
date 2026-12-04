@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Side by side — ESP32 Board Finder</title>
-<meta name="description" content="Up to four. The first block is the feature matrix: filled means on-board, half-filled means an expansion module can add it, a slash means the manufacturer does not say.">
+<title>Compare side by side — ESP32 Board Finder</title>
+<meta name="description" content="The candidate pool is unlimited; compare up to four at a time. The first block is the feature matrix: solid = onboard, half = needs a module, slash = not stated.">
 <link rel="canonical" href="https://airdiode.github.io/esp32-board-finder/en/compare/">
 <link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/compare/">
 <link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/compare/">
@@ -14,13 +14,13 @@
 <meta name="theme-color" content="#101411" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ESP32 Board Finder">
-<meta property="og:title" content="Side by side — ESP32 Board Finder">
-<meta property="og:description" content="Up to four. The first block is the feature matrix: filled means on-board, half-filled means an expansion module can add it, a slash means the manufacturer does not say.">
+<meta property="og:title" content="Compare side by side — ESP32 Board Finder">
+<meta property="og:description" content="The candidate pool is unlimited; compare up to four at a time. The first block is the feature matrix: solid = onboard, half = needs a module, slash = not stated.">
 <meta property="og:url" content="https://airdiode.github.io/esp32-board-finder/en/compare/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Side by side — ESP32 Board Finder">
-<meta name="twitter:description" content="Up to four. The first block is the feature matrix: filled means on-board, half-filled means an expansion module can add it, a slash means the manufacturer does not say.">
+<meta name="twitter:title" content="Compare side by side — ESP32 Board Finder">
+<meta name="twitter:description" content="The candidate pool is unlimited; compare up to four at a time. The first block is the feature matrix: solid = onboard, half = needs a module, slash = not stated.">
 
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
@@ -95,9 +95,19 @@
 <section class="compare-page wrap" data-compare-page>
   <header class="compare-head">
     <p class="section-kicker">COMPARE</p>
-    <h1 class="display">Side by side</h1>
-    <p class="lede">Up to four. The first block is the feature matrix: filled means on-board, half-filled means an expansion module can add it, a slash means the manufacturer does not say.</p>
+    <h1 class="display">Compare side by side</h1>
+    <p class="lede">The candidate pool is unlimited; compare up to four at a time. The first block is the feature matrix: solid = onboard, half = needs a module, slash = not stated.</p>
   </header>
+  <section class="compare-pool" data-compare-pool hidden aria-labelledby="pool-title">
+    <div class="pool-head">
+      <div>
+        <h2 id="pool-title">Candidate pool</h2>
+        <p>Add as many as you like; tick 2–4 to compare.</p>
+      </div>
+      <p class="pool-summary mono" data-pool-summary aria-live="polite"></p>
+    </div>
+    <div class="pool-items" data-pool-items></div>
+  </section>
   <div class="compare-tools" data-compare-tools hidden>
     <div class="tool-row">
       <label class="check"><input type="checkbox" data-diff-only> Differences only</label>
@@ -105,13 +115,13 @@
       <label class="check"><input type="checkbox" data-stack-toggle> Switch to stacked cards</label>
       <button class="btn btn-quiet" type="button" data-copy-md>Copy as Markdown</button>
       <button class="btn btn-quiet" type="button" data-share-compare>Copy comparison link</button>
-      <button class="btn btn-quiet" type="button" data-clear-compare>Clear comparison</button>
+      <button class="btn btn-quiet" type="button" data-clear-compare>Clear selected</button>
     </div>
   </div>
   <div class="compare-empty" data-compare-empty>
     <p class="empty-mark" aria-hidden="true">⇄</p>
-    <h2>The comparison tray is empty.</h2>
-    <p>Tap “Compare” on the home page, a detail page or a wizard result. Two boards minimum, four maximum.</p>
+    <h2>Not enough boards selected yet.</h2>
+    <p>Add boards from the home page, a detail page or the wizard, then tick 2–4 in the pool.</p>
     <a class="btn btn-primary" href="../../">Pick boards</a>
   </div>
   <div class="compare-content" data-compare-content hidden>
@@ -124,7 +134,7 @@
     </div>
     <div class="compare-stack" data-stack-view hidden></div>
   </div>
-  <p class="footnote">Up to four. The first block is the feature matrix: filled means on-board, half-filled means an expansion module can add it, a slash means the manufacturer does not say.</p>
+  <p class="footnote">The candidate pool is unlimited; compare up to four at a time. The first block is the feature matrix: solid = onboard, half = needs a module, slash = not stated.</p>
   <noscript><p class="notice">Comparison needs JavaScript to load the full data.</p></noscript>
 </section>
 
@@ -162,11 +172,11 @@
 </footer>
 <div class="compare-dock" id="compare-dock" hidden aria-live="polite">
   <div class="wrap compare-dock-inner">
-    <span class="dock-label">Compare tray</span>
+    <span class="dock-label">CANDIDATE POOL</span>
     <div class="dock-items" data-compare-items></div>
     <span class="dock-count" data-compare-count-text>0 / 4</span>
     <a class="btn btn-primary" href="../../compare/" data-compare-go>Compare now</a>
-    <button class="btn btn-ghost" type="button" data-compare-clear>Clear</button>
+    <button class="btn btn-ghost" type="button" data-compare-clear>Clear pool</button>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>

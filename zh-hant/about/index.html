@@ -131,7 +131,7 @@
       <section id="s7"><h2>07 · 排序與推薦怎麼算</h2><p>推薦順序是四條規則的依次比較：販售中優先 → 官方文件齊全優先 → 欄位完整度優先 → 價格升冪。沒有綜合評分，沒有排名，沒有「最值得買」。情境精靈的情境只改變排序權重，硬條件只有功能和預算。</p></section>
       <section id="s8"><h2>08 · 本站不做什麼</h2><p>不賣板，不做聯盟連結，不接廣告，不收集訪客資料，不做使用者系統，不做即時價格，不做 AI 問答，不做排行榜。頁尾的非官方聲明適用於全站：本站與 Espressif 及各板卡廠商沒有隸屬或合作關係，品牌與商標歸各自所有者。</p></section>
       <section id="license"><h2>授權與重用</h2><p>程式碼以 MIT 授權發布，資料與網站文案以 CC BY 4.0 發布，署名「ESP32 選板器 contributors」。你可以下載全量 JSON / CSV，按自己的用途重用，標註來源即可。</p></section>
-      <section id="privacy"><h2>本機偏好</h2><p>本站不收集訪客資料，沒有統計腳本、cookie 或第三方請求。瀏覽器裡只存三項：主題、語言偏好、比較欄內容。你可以一鍵清除。</p>
+      <section id="privacy"><h2>本機偏好</h2><p>本站不收集訪客資料，沒有統計腳本、cookie 或第三方請求。瀏覽器裡只存四項：主題、語言偏好、候選池與目前比較選擇。你可以一鍵清除。</p>
         <button class="btn btn-quiet" type="button" data-clear-local>清除本機偏好</button>
       </section>
       <section id="correction"><h2>發現錯誤</h2><p>資料由人工整理，難免有錯。發現型號、參數或來源問題時，請在 GitHub 提交 issue，附上廠商頁面連結與要改的欄位。也可以寄信到 contact@airdiode.com。</p></section>
@@ -181,11 +181,11 @@
 </footer>
 <div class="compare-dock" id="compare-dock" hidden aria-live="polite">
   <div class="wrap compare-dock-inner">
-    <span class="dock-label">比較欄</span>
+    <span class="dock-label">候選池</span>
     <div class="dock-items" data-compare-items></div>
     <span class="dock-count" data-compare-count-text>0 / 4</span>
     <a class="btn btn-primary" href="../../compare/" data-compare-go>開始比較</a>
-    <button class="btn btn-ghost" type="button" data-compare-clear>清除</button>
+    <button class="btn btn-ghost" type="button" data-compare-clear>清空候選池</button>
   </div>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
