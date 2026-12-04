@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 96,
+  "count": 97,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -14342,6 +14342,158 @@
       "sources": [
         {
           "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitm-1/user_guide.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-47",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-Touch-LCD-1.47",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.47",
+      "url_docs": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.47",
+      "price": {
+        "min": 199,
+        "max": 229,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 1.47,
+        "resolution": "172x320",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 1.47 英寸 172×320 触摸小面板、LVGL 界面或桌面状态屏。",
+          "bad": "需要电池、摄像头或音频的项目。",
+          "note": "16/8、JD9853 + AXS5106L 触摸、TF；无电池接口，需外部 5V。"
+        },
+        "zh-Hant": {
+          "good": "做 1.47 吋 172×320 觸控小面板、LVGL 介面或桌面狀態屏。",
+          "bad": "需要電池、攝影機或音訊的專案。",
+          "note": "16/8、JD9853 + AXS5106L 觸控、TF；無電池介面，需外部 5V。"
+        },
+        "en": {
+          "good": "1.47-inch 172×320 touch panels, LVGL UIs or desktop status screens.",
+          "bad": "Projects needing a battery, camera or audio.",
+          "note": "16/8, JD9853 + AXS5106L touch, TF; no battery connector, external 5 V required."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.47",
           "type": "official-doc",
           "checked_at": "2026-12-05",
           "covers": [
