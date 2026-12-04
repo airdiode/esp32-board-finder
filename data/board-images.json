@@ -1020,6 +1020,16 @@
       "notes": "Zephyr board documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "unexpected-maker-squixl",
+      "file": "assets/img/boards/unexpected-maker-squixl.webp",
+      "source_page": "https://www.unexpectedmaker.com/product/squixl",
+      "image_url": "https://www.unexpectedmaker.com/images/products/squixl.jpg",
+      "kind": "photo",
+      "notes": "Unexpected Maker official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

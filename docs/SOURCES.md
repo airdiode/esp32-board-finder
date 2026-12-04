@@ -37,9 +37,10 @@
 | 20 | 2026-12-05 | Waveshare ESP32-S3-Touch-LCD-2.8 | 1 | 0 | 0 error |
 | 21 | 2026-12-05 | Elecrow CrowPanel 7.0 | 1 | 0 | 0 error |
 | 22 | 2026-12-05 | WeAct ESP32-S3-B | 1 | 0 | 0 error |
+| 23 | 2026-12-05 | Unexpected Maker SQUiXL | 1 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：94 款开发板 + 8 款裸模组 + 57 件扩展模组。
+合计：95 款开发板 + 8 款裸模组 + 57 件扩展模组。
 
 ## 3. 链接核对
 

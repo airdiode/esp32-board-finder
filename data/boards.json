@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 102,
+  "count": 103,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -15496,6 +15496,172 @@
             "psram_mb",
             "gpio",
             "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "unexpected-maker-squixl",
+      "brand_id": "elecrow",
+      "name": "Unexpected Maker SQUiXL",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.unexpectedmaker.com/product/squixl",
+      "url_docs": "https://help.unexpectedmaker.com/docs/products/squixl/",
+      "price": {
+        "min": 699,
+        "max": 799,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH340",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 4.0,
+        "resolution": "480x480",
+        "touch": true,
+        "interface": "rgb"
+      },
+      "mic": false,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "stemma"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 4 英寸 480×480 触摸中控、桌面仪表或带音频的 HMI。",
+          "bad": "需要摄像头或低成本的量产项目。",
+          "note": "1500mAh 内置电池；microSD 与音频功放复用，二者不能同时用。"
+        },
+        "zh-Hant": {
+          "good": "做 4 吋 480×480 觸控中控、桌面儀表或帶音訊的 HMI。",
+          "bad": "需要攝影機或低成本量產的專案。",
+          "note": "1500mAh 內建電池；microSD 與音訊功放複用，兩者不能同時使用。"
+        },
+        "en": {
+          "good": "4-inch 480×480 touch dashboards, desktop instruments or audio HMIs.",
+          "bad": "Projects needing a camera or low-cost production.",
+          "note": "1500 mAh internal battery; microSD and audio amp are multiplexed and cannot be used together."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/product/squixl",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        },
+        {
+          "url": "https://help.unexpectedmaker.com/docs/products/squixl/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "mic",
+            "rtc",
+            "sd_card",
+            "speaker"
           ]
         }
       ],
