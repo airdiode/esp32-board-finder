@@ -26,12 +26,12 @@ IMU_VALUES = ["none", "6-axis", "9-axis"]
 CONNECTORS = ["m5bus", "grove", "qwiic", "stemma", "xiao", "featherwing", "crowtail", "gravity"]
 PROVIDES = ["display", "touch", "camera", "mic", "speaker", "sd_card", "imu", "rtc",
             "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "lora",
-            "ethernet", "can", "rs485", "psram"]
+            "ethernet", "can", "rs485", "psram", "laser", "radar", "fingerprint"]
 
 FEATURE_GROUPS = [
     ("display", ["display", "touch", "camera", "buttons2", "haptic"]),
     ("wireless", ["wifi", "ble", "thread", "lora", "ethernet", "gps", "nfc", "ir"]),
-    ("sensing", ["imu", "rtc", "env", "light"]),
+    ("sensing", ["imu", "rtc", "env", "light", "laser", "radar", "fingerprint"]),
     ("audio", ["mic", "speaker"]),
     ("storage", ["sd", "psram", "can", "rs485", "usb_native", "grove", "headers"]),
     ("power", ["battery", "charger", "usbc", "widevin"]),
@@ -45,7 +45,8 @@ PROVIDE_TO_FEATURE = {
     "display": "display", "touch": "touch", "camera": "camera", "mic": "mic", "speaker": "speaker",
     "sd_card": "sd", "imu": "imu", "rtc": "rtc", "environment_sensor": "env", "light_sensor": "light",
     "gps": "gps", "nfc": "nfc", "ir": "ir", "haptic": "haptic", "lora": "lora", "ethernet": "ethernet",
-    "can": "can", "rs485": "rs485", "psram": "psram",
+    "can": "can", "rs485": "rs485", "psram": "psram", "laser": "laser", "radar": "radar",
+    "fingerprint": "fingerprint",
 }
 
 
@@ -72,6 +73,8 @@ def board_feature_onboard(b, key):
         return b.get("camera")
     if key in ("gps", "nfc", "ir", "haptic"):
         return b.get(key)
+    if key in ("laser", "radar", "fingerprint"):
+        return b.get(key, False)
     if key == "buttons2":
         n = b.get("buttons")
         return None if n is None else n >= 2

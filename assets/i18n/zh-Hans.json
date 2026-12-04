@@ -116,7 +116,7 @@
     },
     "imu": {
       "name": "IMU",
-      "desc": "板载加速度计/陀螺仪"
+      "desc": "6 轴 = 3 轴加速度计 + 3 轴陀螺仪；9 轴再加 3 轴磁力计。"
     },
     "rtc": {
       "name": "RTC",
@@ -197,6 +197,18 @@
     "haptic": {
       "name": "振动马达",
       "desc": "板载振动反馈"
+    },
+    "laser": {
+      "name": "激光测距",
+      "desc": "激光 ToF / LiDAR 测距，适合避障、液位、接近检测。"
+    },
+    "radar": {
+      "name": "毫米波雷达",
+      "desc": "24 GHz 毫米波，可做存在检测、呼吸/微动检测。"
+    },
+    "fingerprint": {
+      "name": "指纹识别",
+      "desc": "电容式指纹模块，可注册、比对、存储指纹。"
     }
   },
   "more": {
@@ -389,7 +401,7 @@
       "mic": "麦克风",
       "speaker": "喇叭",
       "audio_codec": "音频编解码",
-      "imu": "IMU",
+      "imu": "IMU（加速度/陀螺仪）",
       "rtc": "RTC",
       "environment_sensor": "温湿度气压",
       "light_sensor": "光照",
@@ -687,8 +699,8 @@
     "gravity": "Gravity",
     "headers-soldered": "排针已焊",
     "breadboard": "面包板",
-    "6-axis": "6 轴",
-    "9-axis": "9 轴",
+    "6-axis": "6 轴（加速度计 + 3 轴陀螺仪）",
+    "9-axis": "9 轴（加速度计 + 3 轴陀螺仪 + 磁力计）",
     "esp32": "ESP32",
     "esp32-s2": "ESP32-S2",
     "esp32-s3": "ESP32-S3",

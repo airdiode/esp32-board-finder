@@ -116,7 +116,7 @@
       <a href="#design">设计与实现</a>
     </nav>
     <div class="about-body">
-      <section id="s1"><h2>01 · 这是什么东西</h2><p>ESP32 选板器是一个非官方的开发板筛选工具。它把「板载功能」放在第一层：你勾选这次要验证的能力，它给出已经带这些能力、或能用同生态即插即用模组补齐的板子。芯片、价格、外观是第二层。</p><p class="mono counts">当前收录 76 款板卡（其中 8 款裸模组）与 37 件扩展模组。</p></section>
+      <section id="s1"><h2>01 · 这是什么东西</h2><p>ESP32 选板器是一个非官方的开发板筛选工具。它把「板载功能」放在第一层：你勾选这次要验证的能力，它给出已经带这些能力、或能用同生态即插即用模组补齐的板子。芯片、价格、外观是第二层。</p><p class="mono counts">当前收录 76 款板卡（其中 8 款裸模组）与 40 件扩展模组。</p></section>
       <section id="s2"><h2>02 · 三档功能，不混为一谈</h2><p>本站把「板上有什么」分成三档，只有前两档会计入筛选：</p>
         <div class="tier-grid">
           <div class="tier tier-on"><span class="tier-mark" aria-hidden="true">●</span><h3>板载</h3><p>板上有器件或接口，开箱即用。例如焊在板上的屏幕、IMU、SD 卡槽。</p></div>
@@ -138,8 +138,8 @@
       <section id="export"><h2>数据导出</h2><p>导出与站点同源、同版本，未做删减。CSV 使用 UTF-8 BOM，Excel 可直接打开；功能列用 0/1/2 表示无 / 板载 / 仅扩展模组可通。</p>
         <ul class="export-list">
           <li><a href="../data/boards.json" download>boards.json</a><span class="mono">288 KB</span></li>
-          <li><a href="../data/modules.json" download>modules.json</a><span class="mono">35 KB</span></li>
-          <li><a href="../data/boards.csv" download>boards.csv</a><span class="mono">46 KB</span></li>
+          <li><a href="../data/modules.json" download>modules.json</a><span class="mono">38 KB</span></li>
+          <li><a href="../data/boards.csv" download>boards.csv</a><span class="mono">47 KB</span></li>
         </ul>
       </section>
       <section id="design"><h2>设计与实现</h2><p>站点是纯静态 HTML/CSS/原生 JavaScript，没有框架、没有打包器、没有外部请求。所有页面由 Python 标准库脚本从 data/ 生成，构建可复现。</p></section>

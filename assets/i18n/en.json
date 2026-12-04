@@ -116,7 +116,7 @@
     },
     "imu": {
       "name": "IMU",
-      "desc": "On-board accelerometer/gyro"
+      "desc": "6-axis = 3-axis accelerometer + 3-axis gyro; 9-axis adds a magnetometer."
     },
     "rtc": {
       "name": "RTC",
@@ -197,6 +197,18 @@
     "haptic": {
       "name": "Haptic",
       "desc": "On-board vibration motor"
+    },
+    "laser": {
+      "name": "Laser ranging",
+      "desc": "Laser ToF / LiDAR distance sensing for obstacle, level or proximity detection."
+    },
+    "radar": {
+      "name": "mmWave radar",
+      "desc": "24 GHz mmWave for presence, breathing and micro-motion detection."
+    },
+    "fingerprint": {
+      "name": "Fingerprint",
+      "desc": "Capacitive fingerprint module for enrolment, matching and storage."
     }
   },
   "more": {
@@ -389,7 +401,7 @@
       "mic": "Microphone",
       "speaker": "Speaker",
       "audio_codec": "Audio codec",
-      "imu": "IMU",
+      "imu": "IMU (accel/gyro)",
       "rtc": "RTC",
       "environment_sensor": "Temp/humidity/pressure",
       "light_sensor": "Light sensor",
@@ -687,8 +699,8 @@
     "gravity": "Gravity",
     "headers-soldered": "Headers soldered",
     "breadboard": "Breadboard",
-    "6-axis": "6-axis",
-    "9-axis": "9-axis",
+    "6-axis": "6-axis (accelerometer + 3-axis gyro)",
+    "9-axis": "9-axis (accelerometer + 3-axis gyro + magnetometer)",
     "esp32": "ESP32",
     "esp32-s2": "ESP32-S2",
     "esp32-s3": "ESP32-S3",

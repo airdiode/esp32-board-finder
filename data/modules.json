@@ -1257,6 +1257,90 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m5stack-unit-tof",
+      "brand_id": "m5stack",
+      "name": "Unit ToF",
+      "provides": [
+        "laser"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/Unit_ToF",
+      "price": null,
+      "note_zh": "VL53L0X 激光 ToF 测距，I2C，适合避障和接近检测。",
+      "note_hant": "VL53L0X 雷射 ToF 測距，I2C，適合避障和接近偵測。",
+      "note_en": "VL53L0X laser ToF ranging over I2C for obstacle and proximity sensing.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/Unit_ToF",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "laser"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-finger",
+      "brand_id": "m5stack",
+      "name": "Unit Finger",
+      "provides": [
+        "fingerprint"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/Unit_Finger",
+      "price": null,
+      "note_zh": "FPC1020A 电容式指纹识别，UART，可注册与比对。",
+      "note_hant": "FPC1020A 電容式指紋辨識，UART，可註冊與比對。",
+      "note_en": "FPC1020A capacitive fingerprint sensor over UART for enrolment and matching.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/Unit_Finger",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "fingerprint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfrobot-gravity-c4001",
+      "brand_id": "dfrobot",
+      "name": "Gravity: mmWave C4001 24GHz Human Presence Sensor",
+      "provides": [
+        "radar"
+      ],
+      "connector": "gravity",
+      "compatible_brands": [
+        "dfrobot"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.dfrobot.com/product-2795.html",
+      "price": null,
+      "note_zh": "24 GHz 毫米波存在检测，I2C/UART，可测呼吸级微动。",
+      "note_hant": "24 GHz 毫米波存在偵測，I2C/UART，可測呼吸級微動。",
+      "note_en": "24 GHz mmWave presence sensor over I2C/UART, sensitive to breathing-level motion.",
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-2795.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "radar"
+          ]
+        }
+      ]
     }
   ]
 }

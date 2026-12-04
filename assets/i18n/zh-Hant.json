@@ -116,7 +116,7 @@
     },
     "imu": {
       "name": "IMU",
-      "desc": "板載加速度計/陀螺儀"
+      "desc": "6 軸 = 3 軸加速度計 + 3 軸陀螺儀；9 軸再加 3 軸磁力計。"
     },
     "rtc": {
       "name": "RTC",
@@ -197,6 +197,18 @@
     "haptic": {
       "name": "震動馬達",
       "desc": "板載震動回饋"
+    },
+    "laser": {
+      "name": "雷射測距",
+      "desc": "雷射 ToF / LiDAR 測距，適合避障、液位、接近檢測。"
+    },
+    "radar": {
+      "name": "毫米波雷達",
+      "desc": "24 GHz 毫米波，可做存在偵測、呼吸/微動偵測。"
+    },
+    "fingerprint": {
+      "name": "指紋辨識",
+      "desc": "電容式指紋模組，可註冊、比對、儲存指紋。"
     }
   },
   "more": {
@@ -389,7 +401,7 @@
       "mic": "麥克風",
       "speaker": "喇叭",
       "audio_codec": "音訊編解碼",
-      "imu": "IMU",
+      "imu": "IMU（加速度/陀螺儀）",
       "rtc": "RTC",
       "environment_sensor": "溫濕度氣壓",
       "light_sensor": "光照",
@@ -687,8 +699,8 @@
     "gravity": "Gravity",
     "headers-soldered": "排針已焊",
     "breadboard": "麵包板",
-    "6-axis": "6 軸",
-    "9-axis": "9 軸",
+    "6-axis": "6 軸（加速度計 + 3 軸陀螺儀）",
+    "9-axis": "9 軸（加速度計 + 3 軸陀螺儀 + 磁力計）",
     "esp32": "ESP32",
     "esp32-s2": "ESP32-S2",
     "esp32-s3": "ESP32-S3",

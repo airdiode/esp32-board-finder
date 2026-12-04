@@ -141,7 +141,7 @@
 | `note_zh` / `note_hant` / `note_en` | str | ✓ | 一句说明 |
 | `sources` | array | ✓ | `covers` 取 `provides` + `price` |
 
-`provides` 只能取：`display`、`touch`、`camera`、`mic`、`speaker`、`sd_card`、`imu`、`rtc`、`environment_sensor`、`light_sensor`、`gps`、`nfc`、`ir`、`haptic`、`lora`、`ethernet`、`can`、`rs485`、`psram`。
+`provides` 只能取：`display`、`touch`、`camera`、`mic`、`speaker`、`sd_card`、`imu`、`rtc`、`environment_sensor`、`light_sensor`、`gps`、`nfc`、`ir`、`haptic`、`lora`、`ethernet`、`can`、`rs485`、`psram`、`laser`、`radar`、`fingerprint`。
 
 **兼容判定**（三条同时满足）：
 1. `module.connector ∈ board.ecosystem`；
