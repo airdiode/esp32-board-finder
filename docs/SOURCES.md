@@ -60,7 +60,7 @@
 
 ## 4.1 2026-12-04 复核修正
 
-在 27 块关键字段复核中，按官方数据手册/产品页修正了以下记录：
+在 30 块关键字段复核中，按官方数据手册/产品页修正了以下记录：
 
 | 板卡 | 原值 | 修正 |
 |---|---|---|
@@ -74,6 +74,8 @@
 | M5Stack Dial | 8 MB / 0 MB | **8 MB / 8 MB** |
 | M5Stack Cardputer | 8 MB / 2 MB | **8 MB / 0 MB**（官方 FAQ：无 PSRAM） |
 | M5Stack Fire | 16 MB / 4 MB | **16 MB / 8 MB**（2020.4 起 8 MB Quad） |
+| Unexpected Maker NanoS3 / TinyS3 | 4 MB / 2 MB | **8 MB / 8 MB** |
+| Unexpected Maker ProS3 | 8 MB / 8 MB | **16 MB / 8 MB** |
 | LilyGO T-Dongle S3 | 16 MB / 8 MB | **16 MB / 0 MB**（官方 FAQ：无 PSRAM） |
 | Heltec Wireless Tracker | 8 MB / 8 MB | **8 MB / 0 MB**（ESP32-S3FN8，无 PSRAM） |
 | Waveshare 1.28 / AMOLED 1.8 电池接口 | JST-SH1.0 | **MX1.25** |
@@ -82,7 +84,7 @@
 
 ## 5. 抽检与未完成项
 
-- 已做 **27 块关键字段复核**（SoC / Flash / PSRAM / 显示 / 电池 / 价格）：Espressif DevKitC V4、S3-DevKitC-1、C6-DevKitC-1；M5Stack Core2 / CoreS3 / M5Paper；Seeed XIAO C3 / S3 / S3 Sense；LilyGO T-Display S3 / T-Beam Supreme / T-Watch S3；DFRobot FireBeetle 2 S3；Adafruit Feather S3 / Metro S3；Waveshare Touch-LCD-1.28；SparkFun Thing Plus S3；WeAct C3 Mini；Heltec WiFi LoRa 32 V3；Unexpected Maker FeatherS3；Elecrow CrowPanel Advance 2.8；M5Stack AtomS3 / Dial / Cardputer / Fire；LilyGO T-Dongle S3；Heltec Wireless Tracker。
+- 已做 **30 块关键字段复核**（SoC / Flash / PSRAM / 显示 / 电池 / 价格）：Espressif DevKitC V4、S3-DevKitC-1、C6-DevKitC-1；M5Stack Core2 / CoreS3 / M5Paper；Seeed XIAO C3 / S3 / S3 Sense；LilyGO T-Display S3 / T-Beam Supreme / T-Watch S3；DFRobot FireBeetle 2 S3；Adafruit Feather S3 / Metro S3；Waveshare Touch-LCD-1.28；SparkFun Thing Plus S3；WeAct C3 Mini；Heltec WiFi LoRa 32 V3；Unexpected Maker FeatherS3；Elecrow CrowPanel Advance 2.8；M5Stack AtomS3 / Dial / Cardputer / Fire；LilyGO T-Dongle S3；Heltec Wireless Tracker；Unexpected Maker NanoS3 / TinyS3 / ProS3。
 - 这次复核发现并修正了 6 类、11 条记录（见 §4.1）；**仍未做 20 块全字段逐项复核**，剩余字段以官方页与文档为准，缺失处留空。
 - 未做厂商页面的批量爬取；所有 URL 为人工整理后逐条检查可访问性。
 - 扩展模组的兼容性按连接器 + 品牌 + 板卡三条判定；没有对每个模组做电气/协议实测。

@@ -9410,8 +9410,8 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 4,
-      "psram_mb": 2,
+      "flash_mb": 8,
+      "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -9552,7 +9552,7 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
+      "flash_mb": 16,
       "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
@@ -9695,8 +9695,8 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 4,
-      "psram_mb": 2,
+      "flash_mb": 8,
+      "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
       ],
