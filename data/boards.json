@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 86,
+  "count": 87,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -12690,6 +12690,165 @@
             "usb_types",
             "vin_range",
             "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-coreink",
+      "brand_id": "m5stack",
+      "name": "M5Stack CoreInk",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2021,
+      "url_official": "https://docs.m5stack.com/en/core/CoreInk",
+      "url_docs": "https://docs.m5stack.com/en/core/CoreInk",
+      "price": {
+        "min": 219,
+        "max": 249,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2104",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 10,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "eink",
+        "shape": "square",
+        "size_in": 1.54,
+        "resolution": "200x200",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 4,
+      "dimensions_mm": {
+        "l": 56,
+        "w": 40,
+        "h": 16
+      },
+      "antenna": "pcb",
+      "operating_temp_c": {
+        "min": 0,
+        "max": 60
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove",
+        "m5bus"
+      ],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做电子标签、低功耗信息牌或墨水屏阅读器。",
+          "bad": "需要视频、触摸或高频刷新的项目。",
+          "note": "1.54 英寸 200×200 单色墨水屏；内置 390mAh 电池和 BM8563 RTC。"
+        },
+        "zh-Hant": {
+          "good": "做電子標籤、低功耗資訊牌或墨水屏閱讀器。",
+          "bad": "需要影片、觸控或高頻刷新的專案。",
+          "note": "1.54 吋 200×200 單色墨水屏；內建 390mAh 電池和 BM8563 RTC。"
+        },
+        "en": {
+          "good": "Electronic labels, low-power info panels and e-ink readers.",
+          "bad": "Video, touch or high-refresh projects.",
+          "note": "1.54-inch 200×200 monochrome e-ink; 390 mAh battery and BM8563 RTC built in."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/CoreInk",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "operating_temp_c",
             "mounting_holes",
             "price"
           ]

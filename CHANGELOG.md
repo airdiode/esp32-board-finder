@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.24（本地）
+
+### M5Stack CoreInk
+
+- 新增 CoreInk：ESP32-PICO-D4、4 MB Flash、1.54" 200×200 电子墨水屏、BM8563 RTC、390 mAh 电池、Grove/M5-Bus/HAT。
+- 板卡 86 → **87**（79 开发板 + 8 裸模组）；构建 309 → **312**。
+- 电子墨水屏筛选 `dtype=eink` 现在 2 款（M5Paper、CoreInk）。
+
 ## 2026-12-05 · v1.0.23（本地）
 
 ### M5Stack Tough
