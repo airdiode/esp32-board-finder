@@ -1,0 +1,71 @@
+{
+  "version": "1.1",
+  "budget_steps": [50, 150, 400],
+  "environment_options": ["usb-power", "battery", "always-on", "outdoor"],
+  "scenarios": [
+    {
+      "id": "learning",
+      "title_i18n": "scenario.learning.title",
+      "description_i18n": "scenario.learning.desc",
+      "hint_i18n": "scenario.learning.hint",
+      "why_i18n": "scenario.learning.why",
+      "prefer": ["tag:beginner-friendly", "tag:docs-complete", "feature:usbc", "max-price:100", "min-gpio:15"]
+    },
+    {
+      "id": "sensor-node",
+      "title_i18n": "scenario.sensor-node.title",
+      "description_i18n": "scenario.sensor-node.desc",
+      "hint_i18n": "scenario.sensor-node.hint",
+      "why_i18n": "scenario.sensor-node.why",
+      "prefer": ["feature:battery", "tag:compact", "min-adc:6", "max-price:120", "feature:charger"]
+    },
+    {
+      "id": "display",
+      "title_i18n": "scenario.display.title",
+      "description_i18n": "scenario.display.desc",
+      "hint_i18n": "scenario.display.hint",
+      "why_i18n": "scenario.display.why",
+      "prefer": ["feature:display", "feature:touch", "min-psram:2", "feature:usbc", "feature:headers"]
+    },
+    {
+      "id": "audio",
+      "title_i18n": "scenario.audio.title",
+      "description_i18n": "scenario.audio.desc",
+      "hint_i18n": "scenario.audio.hint",
+      "why_i18n": "scenario.audio.why",
+      "prefer": ["min-psram:8", "feature:mic", "feature:speaker", "soc:esp32-s3", "tag:audio-ready"]
+    },
+    {
+      "id": "motion",
+      "title_i18n": "scenario.motion.title",
+      "description_i18n": "scenario.motion.desc",
+      "hint_i18n": "scenario.motion.hint",
+      "why_i18n": "scenario.motion.why",
+      "prefer": ["feature:can", "feature:widevin", "feature:headers", "min-gpio:12", "tag:interface-rich"]
+    },
+    {
+      "id": "industrial",
+      "title_i18n": "scenario.industrial.title",
+      "description_i18n": "scenario.industrial.desc",
+      "hint_i18n": "scenario.industrial.hint",
+      "why_i18n": "scenario.industrial.why",
+      "prefer": ["tag:industrial", "feature:widevin", "feature:mounting", "feature:can", "feature:rs485"]
+    },
+    {
+      "id": "low-power",
+      "title_i18n": "scenario.low-power.title",
+      "description_i18n": "scenario.low-power.desc",
+      "hint_i18n": "scenario.low-power.hint",
+      "why_i18n": "scenario.low-power.why",
+      "prefer": ["not:display", "tag:compact", "feature:battery", "soc:esp32-c6", "feature:thread"]
+    },
+    {
+      "id": "gateway",
+      "title_i18n": "scenario.gateway.title",
+      "description_i18n": "scenario.gateway.desc",
+      "hint_i18n": "scenario.gateway.hint",
+      "why_i18n": "scenario.gateway.why",
+      "prefer": ["feature:ethernet", "min-psram:4", "feature:wifi", "feature:thread", "antenna:ipex"]
+    }
+  ]
+}

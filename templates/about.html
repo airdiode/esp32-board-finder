@@ -1,0 +1,54 @@
+<article class="about-page wrap">
+  <header class="about-hero">
+    <p class="section-kicker">ABOUT</p>
+    <h1 class="display">{{t.about.title}}</h1>
+    <p class="lede">{{t.about.lede}}</p>
+    <p class="mono">{{about_updated}}</p>
+  </header>
+  <div class="about-layout">
+    <nav class="about-toc" aria-label="{{t.about.title}}">
+      <a href="#s1">01 {{t.about.s1_title}}</a>
+      <a href="#s2">02 {{t.about.s2_title}}</a>
+      <a href="#s3">03 {{t.about.s3_title}}</a>
+      <a href="#s4">04 {{t.about.s4_title}}</a>
+      <a href="#s5">05 {{t.about.s5_title}}</a>
+      <a href="#s6">06 {{t.about.s6_title}}</a>
+      <a href="#s7">07 {{t.about.s7_title}}</a>
+      <a href="#s8">08 {{t.about.s8_title}}</a>
+      <a href="#license">{{t.about.license_title}}</a>
+      <a href="#privacy">{{t.about.privacy_title}}</a>
+      <a href="#correction">{{t.about.correction_title}}</a>
+      <a href="#export">{{t.about.export_title}}</a>
+      <a href="#design">{{t.about.design_title}}</a>
+    </nav>
+    <div class="about-body">
+      <section id="s1"><h2>01 · {{t.about.s1_title}}</h2><p>{{t.about.s1}}</p><p class="mono counts">{{about_counts}}</p></section>
+      <section id="s2"><h2>02 · {{t.about.s2_title}}</h2><p>{{t.about.s2}}</p>
+        <div class="tier-grid">
+          <div class="tier tier-on"><span class="tier-mark" aria-hidden="true">●</span><h3>{{t.about.tier_onboard}}</h3><p>{{t.about.tier_onboard_desc}}</p></div>
+          <div class="tier tier-mod"><span class="tier-mark" aria-hidden="true">◐</span><h3>{{t.about.tier_module}}</h3><p>{{t.about.tier_module_desc}}</p></div>
+          <div class="tier tier-off"><span class="tier-mark" aria-hidden="true">○</span><h3>{{t.about.tier_pins}}</h3><p>{{t.about.tier_pins_desc}}</p></div>
+        </div>
+      </section>
+      <section id="s3"><h2>03 · {{t.about.s3_title}}</h2><p>{{t.about.s3}}</p></section>
+      <section id="s4"><h2>04 · {{t.about.s4_title}}</h2><p>{{t.about.s4}}</p></section>
+      <section id="s5"><h2>05 · {{t.about.s5_title}}</h2><p>{{t.about.s5}}</p></section>
+      <section id="s6"><h2>06 · {{t.about.s6_title}}</h2><p>{{t.about.s6}}</p></section>
+      <section id="s7"><h2>07 · {{t.about.s7_title}}</h2><p>{{t.about.s7}}</p></section>
+      <section id="s8"><h2>08 · {{t.about.s8_title}}</h2><p>{{t.about.s8}}</p></section>
+      <section id="license"><h2>{{t.about.license_title}}</h2><p>{{t.about.license}}</p></section>
+      <section id="privacy"><h2>{{t.about.privacy_title}}</h2><p>{{t.about.privacy}}</p>
+        <button class="btn btn-quiet" type="button" data-clear-local>{{t.about.clear_local}}</button>
+      </section>
+      <section id="correction"><h2>{{t.about.correction_title}}</h2><p>{{about_correction}}</p></section>
+      <section id="export"><h2>{{t.about.export_title}}</h2><p>{{t.about.export}}</p>
+        <ul class="export-list">
+          <li><a href="{{root}}data/boards.json" download>boards.json</a><span class="mono">{{boards_size}}</span></li>
+          <li><a href="{{root}}data/modules.json" download>modules.json</a><span class="mono">{{modules_size}}</span></li>
+          <li><a href="{{root}}data/boards.csv" download>boards.csv</a><span class="mono">{{csv_size}}</span></li>
+        </ul>
+      </section>
+      <section id="design"><h2>{{t.about.design_title}}</h2><p>{{t.about.design}}</p></section>
+    </div>
+  </div>
+</article>

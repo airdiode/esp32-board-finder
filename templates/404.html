@@ -1,0 +1,16 @@
+<section class="error-page wrap">
+  <p class="error-code" aria-hidden="true">404</p>
+  <h1 class="display">{{t.four04.title}}</h1>
+  <p class="lede">{{t.four04.lede}}</p>
+  <form class="search-form" role="search" action="{{root}}" method="get">
+    <label class="sr-only" for="q404">{{t.four04.search}}</label>
+    <span class="search-icon" aria-hidden="true">{{icon_search}}</span>
+    <input id="q404" name="q" type="search" placeholder="{{t.four04.search}}">
+  </form>
+  <div class="error-actions">
+    <a class="btn btn-primary" href="{{root}}">{{t.four04.home}}</a>
+    <a class="btn btn-quiet" href="{{root}}?f=display">{{t.four04.display}}</a>
+    <a class="btn btn-quiet" href="{{root}}?f=battery">{{t.four04.battery}}</a>
+    <a class="btn btn-quiet" href="{{root}}?f=imu">{{t.four04.imu}}</a>
+  </div>
+</section>

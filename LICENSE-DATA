@@ -1,0 +1,9 @@
+# 数据与站点文案许可
+
+除代码（MIT，见 `LICENSE`）外，本仓库的 `data/` 数据集、`assets/i18n/` 文案与页面文案
+以 **Creative Commons Attribution 4.0 International（CC BY 4.0）** 许可发布。
+
+- 许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+- 署名：**ESP32 选板器 contributors**
+- 你可以复制、分发、修改、商用，只需保留署名与许可说明。
+- 厂商名称、型号与商标归各自所有者；本站不主张任何厂商权利。

@@ -1,0 +1,185 @@
+{
+  "version": "1.0",
+  "brands": [
+    {
+      "id": "espressif",
+      "name": "Espressif",
+      "name_zh": "乐鑫",
+      "name_hant": "樂鑫",
+      "founded": 2008,
+      "hq": {"zh-Hans": "中国上海", "zh-Hant": "中國上海", "en": "Shanghai, China"},
+      "url": "https://www.espressif.com/",
+      "color": "#E64A3B",
+      "intro": {
+        "zh-Hans": "ESP32 系列芯片的设计者，2008 年成立于上海。官方 DevKit 以最小可用为目标：一块 SoC 模组、USB 转串口、排针与电源电路，资料和参考设计公开。生态连接器不是它的重点，排针与面包板是默认接法。",
+        "zh-Hant": "ESP32 系列晶片的設計者，2008 年成立於上海。官方 DevKit 以最小可用為目標：一塊 SoC 模組、USB 轉序列埠、排針與電源電路，資料與參考設計公開。生態連接器不是它的重點，排針與麵包板是預設接法。",
+        "en": "The company behind the ESP32 family, founded in Shanghai in 2008. Official DevKits aim at the minimum usable board: a SoC module, USB-to-serial, headers and power circuitry, with open documentation and reference designs. Ecosystem connectors are not the focus; headers and breadboards are the default."
+      }
+    },
+    {
+      "id": "m5stack",
+      "name": "M5Stack",
+      "name_zh": "明栈 M5Stack",
+      "name_hant": "明棧 M5Stack",
+      "founded": 2017,
+      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "url": "https://m5stack.com/",
+      "color": "#1B4D8F",
+      "intro": {
+        "zh-Hans": "2017 年成立于深圳，以模块化、带外壳的整机形态见长。Core 系列用 30 针 M-Bus 总线，Stick / Atom 系列用 Grove 口，Unit 配件即插即用。屏幕、电池与外壳通常已经装好，适合快速做原型。",
+        "zh-Hant": "2017 年成立於深圳，以模組化、帶外殼的整機形態見長。Core 系列用 30 針 M-Bus 匯流排，Stick / Atom 系列用 Grove 埠，Unit 配件隨插即用。螢幕、電池與外殼通常已經裝好，適合快速做原型。",
+        "en": "Founded in Shenzhen in 2017, known for modular, enclosed products. Core uses a 30-pin M-Bus, while Stick and Atom use Grove ports; Unit accessories are plug-and-play. Screen, battery and enclosure usually come pre-assembled, which suits rapid prototyping."
+      }
+    },
+    {
+      "id": "seeed",
+      "name": "Seeed Studio",
+      "name_zh": "矽递 Seeed",
+      "name_hant": "矽遞 Seeed",
+      "founded": 2008,
+      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "url": "https://www.seeedstudio.com/",
+      "color": "#0B7A5A",
+      "intro": {
+        "zh-Hans": "2008 年成立于深圳，Grove 连接器与 XIAO 小型板是其两条主线。XIAO 把 ESP32 做进邮票孔小板，靠 7 针排针和 XIAO 扩展板补功能；Grove 则是四针即插即用生态，传感器种类多。",
+        "zh-Hant": "2008 年成立於深圳，Grove 連接器與 XIAO 小型板是其兩條主線。XIAO 把 ESP32 做進郵票孔小板，靠 7 針排針和 XIAO 擴充板補功能；Grove 則是四針隨插即用生態，感測器種類多。",
+        "en": "Founded in Shenzhen in 2008, with two main lines: Grove connectors and the small XIAO boards. XIAO packs an ESP32 into a stamp-hole board and adds features through 7-pin headers and XIAO expansion boards; Grove is a four-pin plug-and-play ecosystem with a wide sensor range."
+      }
+    },
+    {
+      "id": "lilygo",
+      "name": "LilyGO",
+      "name_zh": "LilyGO",
+      "name_hant": "LilyGO",
+      "founded": 2017,
+      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "url": "https://lilygo.cc/",
+      "color": "#7A3A8F",
+      "intro": {
+        "zh-Hans": "2017 年成立于深圳，旧称 TTGO。产品把屏、LoRa、GPS、键盘等整进一块板，T-Display、T-Beam、T-Deck、T-Watch 是四条代表线。开源示例多，但不同批次的元件与引脚偶有差异，买前要看对应版本的仓库。",
+        "zh-Hant": "2017 年成立於深圳，舊稱 TTGO。產品把螢幕、LoRa、GPS、鍵盤等整進一塊板，T-Display、T-Beam、T-Deck、T-Watch 是四條代表線。開源範例多，但不同批次的元件與腳位偶有差異，買前要看對應版本的儲存庫。",
+        "en": "Founded in Shenzhen in 2017, formerly TTGO. Its boards integrate screens, LoRa, GPS or keyboards; T-Display, T-Beam, T-Deck and T-Watch are the main lines. There are many open examples, but components and pinouts vary between batches, so check the repository for your revision."
+      }
+    },
+    {
+      "id": "dfrobot",
+      "name": "DFRobot",
+      "name_zh": "达尔闻 DFRobot",
+      "name_hant": "達爾聞 DFRobot",
+      "founded": 2010,
+      "hq": {"zh-Hans": "中国上海", "zh-Hant": "中國上海", "en": "Shanghai, China"},
+      "url": "https://www.dfrobot.com/",
+      "color": "#C25A1F",
+      "intro": {
+        "zh-Hans": "2010 年成立于上海，Gravity 四针接口与 FireBeetle、Beetle 系列是它的 ESP32 主线。FireBeetle 2 强调低功耗与电池管理，Beetle 则把板子压到很小。中文文档与例程比较完整。",
+        "zh-Hant": "2010 年成立於上海，Gravity 四針介面與 FireBeetle、Beetle 系列是它的 ESP32 主線。FireBeetle 2 強調低功耗與電池管理，Beetle 則把板子壓到很小。中文文件與範例比較完整。",
+        "en": "Founded in Shanghai in 2010. Gravity four-pin connectors plus FireBeetle and Beetle are its ESP32 main lines. FireBeetle 2 emphasizes low power and battery management, while Beetle is very small. Chinese documentation and examples are relatively complete."
+      }
+    },
+    {
+      "id": "adafruit",
+      "name": "Adafruit",
+      "name_zh": "Adafruit",
+      "name_hant": "Adafruit",
+      "founded": 2005,
+      "hq": {"zh-Hans": "美国纽约", "zh-Hant": "美國紐約", "en": "New York, USA"},
+      "url": "https://www.adafruit.com/",
+      "color": "#8A1C1C",
+      "intro": {
+        "zh-Hans": "2005 年成立于纽约，Feather 与 QT Py 两条板型都有 ESP32 版本。STEMMA QT 是它的即插即用 I2C 接口，FeatherWing 则叠在 Feather 排针上。教程与 CircuitPython 支持是它的长项，价格通常高于深圳品牌。",
+        "zh-Hant": "2005 年成立於紐約，Feather 與 QT Py 兩條板型都有 ESP32 版本。STEMMA QT 是它的隨插即用 I2C 介面，FeatherWing 則疊在 Feather 排針上。教學與 CircuitPython 支援是它的長項，價格通常高於深圳品牌。",
+        "en": "Founded in New York in 2005. Both Feather and QT Py form factors have ESP32 versions. STEMMA QT is its plug-and-play I2C connector, and FeatherWings stack on Feather headers. Tutorials and CircuitPython support are strengths; prices usually run above Shenzhen brands."
+      }
+    },
+    {
+      "id": "waveshare",
+      "name": "Waveshare",
+      "name_zh": "微雪 Waveshare",
+      "name_hant": "微雪 Waveshare",
+      "founded": 2006,
+      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "url": "https://www.waveshare.com/",
+      "color": "#1F5FA8",
+      "intro": {
+        "zh-Hans": "2006 年成立于深圳，产品线覆盖开发板、屏幕与工业模块。ESP32 方向既有接近官方布局的 DevKit，也有把触摸屏、外壳、电池做成一体的面板机。资料以 wiki 为主，型号多、迭代快，选型时要对准具体版本。",
+        "zh-Hant": "2006 年成立於深圳，產品線涵蓋開發板、螢幕與工業模組。ESP32 方向既有接近官方佈局的 DevKit，也有把觸控螢幕、外殼、電池做成一體的面板機。資料以 wiki 為主，型號多、迭代快，選型時要對準具體版本。",
+        "en": "Founded in Shenzhen in 2006, covering development boards, displays and industrial modules. Its ESP32 range includes DevKits close to the official layout and all-in-one panel units with touchscreen, enclosure and battery. Documentation lives mostly in a wiki; models iterate quickly, so match the exact revision."
+      }
+    },
+    {
+      "id": "sparkfun",
+      "name": "SparkFun",
+      "name_zh": "SparkFun",
+      "name_hant": "SparkFun",
+      "founded": 2003,
+      "hq": {"zh-Hans": "美国科罗拉多州博尔德", "zh-Hant": "美國科羅拉多州博爾德", "en": "Boulder, Colorado, USA"},
+      "url": "https://www.sparkfun.com/",
+      "color": "#B02020",
+      "intro": {
+        "zh-Hans": "2003 年成立于科罗拉多州博尔德，Qwiic 四针 I2C 连接器是它的生态核心。Thing Plus 系列把 ESP32 做成 Feather 尺寸，带 Qwiic、电池接口与 LiPo 充电。文档与原理图公开，适合教学与二次开发。",
+        "zh-Hant": "2003 年成立於科羅拉多州博爾德，Qwiic 四針 I2C 連接器是它的生態核心。Thing Plus 系列把 ESP32 做成 Feather 尺寸，帶 Qwiic、電池介面與 LiPo 充電。文件與電路圖公開，適合教學與二次開發。",
+        "en": "Founded in Boulder, Colorado in 2003; the four-pin Qwiic I2C connector is the core of its ecosystem. Thing Plus puts an ESP32 in a Feather footprint with Qwiic, a battery connector and LiPo charging. Documentation and schematics are open, which suits teaching and further development."
+      }
+    },
+    {
+      "id": "weact",
+      "name": "WeAct Studio",
+      "name_zh": "微行 WeAct",
+      "name_hant": "微行 WeAct",
+      "founded": 2019,
+      "hq": {"zh-Hans": "中国广东", "zh-Hant": "中國廣東", "en": "Guangdong, China"},
+      "url": "https://www.weactstudio.com/",
+      "color": "#3B5B8C",
+      "intro": {
+        "zh-Hans": "2019 年起在广东做嵌入式硬件的团队，设计文件公开在 GitHub 与 Gitee。ESP32 产品以 C3 Mini、S3 DevKit、H2/C6 核心板为主，价格低、尺寸小，资料与引脚图以仓库为准。",
+        "zh-Hant": "2019 年起在廣東做嵌入式硬體的團隊，設計檔案公開在 GitHub 與 Gitee。ESP32 產品以 C3 Mini、S3 DevKit、H2/C6 核心板為主，價格低、尺寸小，資料與腳位圖以儲存庫為準。",
+        "en": "A Guangdong-based embedded hardware team active since 2019, publishing design files on GitHub and Gitee. Its ESP32 line centers on the C3 Mini, S3 DevKit and H2/C6 core boards: low price, small size, with pinouts documented in the repositories."
+      }
+    },
+    {
+      "id": "heltec",
+      "name": "Heltec",
+      "name_zh": "海特 Heltec",
+      "name_hant": "海特 Heltec",
+      "founded": 2014,
+      "hq": {"zh-Hans": "中国成都", "zh-Hant": "中國成都", "en": "Chengdu, China"},
+      "url": "https://heltec.org/",
+      "color": "#0E6E6E",
+      "intro": {
+        "zh-Hans": "2014 年成立于成都，LoRa 与无线通信是主线。Wi-Fi LoRa 32 系列把 ESP32、SX1262 与 OLED 放在一块板上，Wireless Tracker 再加 GPS。官方 wiki 有引脚图与示例，适合 LoRaWAN 原型。",
+        "zh-Hant": "2014 年成立於成都，LoRa 與無線通訊是主線。Wi-Fi LoRa 32 系列把 ESP32、SX1262 與 OLED 放在一塊板上，Wireless Tracker 再加 GPS。官方 wiki 有腳位圖與範例，適合 LoRaWAN 原型。",
+        "en": "Founded in Chengdu in 2014, focused on LoRa and wireless communication. The Wi-Fi LoRa 32 series puts an ESP32, SX1262 and OLED on one board, and Wireless Tracker adds GPS. The official wiki has pinouts and examples, aimed at LoRaWAN prototypes."
+      }
+    },
+    {
+      "id": "unexpected-maker",
+      "name": "Unexpected Maker",
+      "name_zh": "Unexpected Maker",
+      "name_hant": "Unexpected Maker",
+      "founded": 2019,
+      "hq": {"zh-Hans": "澳大利亚", "zh-Hant": "澳洲", "en": "Australia"},
+      "url": "https://unexpectedmaker.com/",
+      "color": "#5A5A1F",
+      "intro": {
+        "zh-Hans": "2019 年起在澳大利亚做小型 ESP32-S3 板的独立品牌，TinyS3、FeatherS3、ProS3、NanoS3 四条线。特点是板子小、引脚全出、带电池接口，固件与引脚图在官网和 GitHub 公开。",
+        "zh-Hant": "2019 年起在澳洲做小型 ESP32-S3 板的獨立品牌，TinyS3、FeatherS3、ProS3、NanoS3 四條線。特點是板子小、腳位全出、帶電池介面，韌體與腳位圖在官網和 GitHub 公開。",
+        "en": "An independent Australian brand making small ESP32-S3 boards since 2019, with TinyS3, FeatherS3, ProS3 and NanoS3 lines. The boards are small, break out all pins and include a battery connector; firmware and pinouts are published on the website and GitHub."
+      }
+    },
+    {
+      "id": "elecrow",
+      "name": "Elecrow",
+      "name_zh": "Elecrow",
+      "name_hant": "Elecrow",
+      "founded": 2014,
+      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "url": "https://www.elecrow.com/",
+      "color": "#A85A00",
+      "intro": {
+        "zh-Hans": "2014 年成立于深圳，CrowPanel 系列把 ESP32-S3 与 2.8–7 英寸触摸屏、外壳、电池做成整机，Crowtail 是它的四针扩展接口。适合做面板式交互原型，屏幕尺寸选择多。",
+        "zh-Hant": "2014 年成立於深圳，CrowPanel 系列把 ESP32-S3 與 2.8–7 吋觸控螢幕、外殼、電池做成整機，Crowtail 是它的四針擴充介面。適合做面板式互動原型，螢幕尺寸選擇多。",
+        "en": "Founded in Shenzhen in 2014. CrowPanel turns an ESP32-S3 into a finished unit with a 2.8–7 inch touchscreen, enclosure and battery; Crowtail is its four-pin expansion interface. It suits panel-style interaction prototypes, with several screen sizes."
+      }
+    }
+  ]
+}

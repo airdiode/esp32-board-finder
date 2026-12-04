@@ -1,0 +1,137 @@
+<section class="hero wrap">
+  <div class="hero-copy">
+    <p class="kicker"><span class="kicker-dot"></span>{{t.home.kicker}}</p>
+    <h1 class="display">{{t.home.title}}</h1>
+    <p class="lede">{{t.home.lede}}</p>
+    <form class="search-form" role="search" data-search-form>
+      <label class="sr-only" for="q">{{t.home.search_label}}</label>
+      <span class="search-icon" aria-hidden="true">{{icon_search}}</span>
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="{{t.home.search_ph}}" data-search-input>
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#wizard" data-wizard-open>{{t.home.wizard_cta}}</a>
+      <a class="btn btn-quiet" href="{{root}}about/#export">{{t.home.export}}</a>
+    </div>
+  </div>
+  <aside class="hero-aside" aria-label="{{t.home.kicker}}">
+    <div class="stat-grid">
+      <div class="stat"><span class="stat-num">{{board_count}}</span><span class="stat-label">{{t.home.stat_boards}}</span></div>
+      <div class="stat"><span class="stat-num">{{brand_count}}</span><span class="stat-label">{{t.home.stat_brands}}</span></div>
+      <div class="stat"><span class="stat-num">{{module_count}}</span><span class="stat-label">{{t.home.stat_modules}}</span></div>
+      <div class="stat"><span class="stat-num">{{dev_count}}</span><span class="stat-label">{{t.home.stat_dev}}</span></div>
+    </div>
+    <div class="aside-note">
+      <p class="mono">{{updated_line}}</p>
+      <p>{{t.home.sort_hint}}</p>
+    </div>
+  </aside>
+</section>
+
+<section class="filter-shell wrap" id="filter" aria-labelledby="filter-title">
+  <div class="filter-panel">
+    <div class="filter-head">
+      <div>
+        <p class="section-kicker">01 · FILTER</p>
+        <h2 id="filter-title" class="section-title">{{t.home.filter_title}}</h2>
+      </div>
+      <label class="switch">
+        <input type="checkbox" data-mods-toggle>
+        <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+        <span class="switch-text"><strong>{{t.home.mods}}</strong><small>{{t.home.mods_hint}}</small></span>
+      </label>
+    </div>
+    <p class="filter-lede">{{t.home.filter_lede}}</p>
+    <p class="no-js-note" data-nojs>{{t.home.no_js}}</p>
+    <div class="feature-groups" data-feature-groups>
+      {{groups}}
+    </div>
+    <div class="filter-foot">
+      <details class="more-filters" data-more>
+        <summary class="btn btn-quiet">{{t.home.more}} <span class="chev" aria-hidden="true">⌄</span></summary>
+        <div class="more-panel">
+          {{more_panel}}
+        </div>
+      </details>
+      <div class="filter-actions">
+        <button class="btn btn-quiet" type="button" data-reset>{{t.home.reset}}</button>
+        <button class="btn btn-ghost" type="button" data-share>{{t.home.share}}</button>
+      </div>
+    </div>
+    <noscript><p class="notice">{{t.home.no_js}}</p></noscript>
+  </div>
+</section>
+
+<section class="results-shell wrap" aria-labelledby="results-title">
+  <div class="results-head">
+    <div>
+      <p class="section-kicker">02 · BOARD LIST</p>
+      <h2 id="results-title" class="section-title"><span data-result-count>{{board_count}}</span> <span>{{t.home.results}}</span></h2>
+      <p class="results-sub" data-result-sub aria-live="polite">{{count_line}}</p>
+    </div>
+    <div class="results-tools">
+      <label class="select-wrap">
+        <span>{{t.home.sort_label}}</span>
+        <select data-sort>
+          {{sort_options}}
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="active-filters" data-active-filters hidden></div>
+  <p class="mods-hint" data-mods-hint hidden></p>
+  <div class="card-grid" data-card-grid>
+    {{cards}}
+  </div>
+  <section class="unknown-group" data-unknown-group hidden aria-labelledby="unknown-title">
+    <button class="unknown-head" type="button" data-unknown-toggle aria-expanded="false">
+      <span class="unknown-mark" aria-hidden="true">?</span>
+      <span><strong id="unknown-title">{{t.home.unknown_title}}</strong> <span class="mono" data-unknown-count>0</span></span>
+      <span class="unknown-hint">{{t.home.unknown_hint}}</span>
+      <span class="chev" aria-hidden="true">⌄</span>
+    </button>
+    <div class="card-grid unknown-list" data-unknown-list></div>
+  </section>
+  <div class="empty-state" data-empty hidden>
+    <p class="empty-mark" aria-hidden="true">∅</p>
+    <h3>{{t.home.empty}}</h3>
+    <p>{{t.home.empty_hint}}</p>
+    <p class="mono" data-empty-suggestion></p>
+    <button class="btn btn-primary" type="button" data-empty-remove hidden></button>
+  </div>
+</section>
+
+<section class="wizard-teaser wrap">
+  <div class="teaser-inner">
+    <div>
+      <p class="section-kicker">03 · WIZARD</p>
+      <h2 class="section-title">{{t.home.wizard_title}}</h2>
+      <p>{{t.home.wizard_lede}}</p>
+    </div>
+    <div class="teaser-actions">
+      <span class="mono">{{t.home.wizard_meta}}</span>
+      <a class="btn btn-primary" href="#wizard" data-wizard-open>{{t.home.wizard_cta}}</a>
+    </div>
+  </div>
+</section>
+
+<dialog class="wizard-dialog" id="wizard" aria-labelledby="wizard-title">
+  <div class="wizard-shell">
+    <header class="wizard-head">
+      <div>
+        <p class="section-kicker">{{t.wizard.title}}</p>
+        <h2 id="wizard-title">{{t.wizard.q1}}</h2>
+      </div>
+      <button class="icon-btn" type="button" data-wizard-close aria-label="{{t.common.close}}">✕</button>
+    </header>
+    <div class="wizard-progress" aria-hidden="true"><span data-wizard-bar></span></div>
+    <p class="wizard-step mono" data-wizard-step>{{wizard_step}} · 1 / 5</p>
+    <div class="wizard-body" data-wizard-body></div>
+    <footer class="wizard-foot">
+      <button class="btn btn-quiet" type="button" data-wizard-back>{{t.wizard.back}}</button>
+      <button class="btn btn-quiet" type="button" data-wizard-skip>{{t.wizard.skip}}</button>
+      <button class="btn btn-primary" type="button" data-wizard-next>{{t.wizard.next}}</button>
+    </footer>
+  </div>
+</dialog>
+<script type="application/json" id="app-index">{{index_json}}</script>

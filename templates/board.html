@@ -1,0 +1,99 @@
+<article class="board-page wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">{{breadcrumb}}</nav>
+  <header class="board-hero">
+    <div class="board-hero-main">
+      <p class="board-brand"><a href="{{brand_url}}">{{brand_name}}</a><span class="sep">/</span><span>{{type_label}}</span><span class="sep">/</span><span class="mono">{{soc_label}}</span></p>
+      <h1 class="display board-title">{{name}}</h1>
+      <p class="board-lede">{{editorial_good}}</p>
+      <div class="board-pills">
+        <span class="pill status-{{status}}">{{status_label}}</span>
+        <span class="pill">{{price_text}}</span>
+        <span class="pill mono">{{dataset_updated}}</span>
+      </div>
+      <div class="board-actions">
+        <button class="btn btn-primary" type="button" data-compare-id="{{id}}">{{t.board.compare}}</button>
+        <a class="btn btn-quiet" href="{{url_official}}" rel="noopener">{{t.board.official}} ↗</a>
+        {{docs_link}}
+      </div>
+    </div>
+    <aside class="board-key" aria-label="{{t.board.specs}}">
+      <dl>
+        {{key_facts}}
+      </dl>
+    </aside>
+  </header>
+
+  <section class="section functions" aria-labelledby="features-title">
+    <div class="section-head">
+      <p class="section-kicker">01 · ON BOARD</p>
+      <h2 id="features-title" class="section-title">{{t.board.features}}</h2>
+      <p class="section-desc">{{t.board.features_lede}}</p>
+    </div>
+    <div class="function-grid">
+      {{feature_cards}}
+    </div>
+    <p class="footnote">{{t.board.pin_only}}</p>
+  </section>
+
+  <section class="section modules-section" aria-labelledby="modules-title">
+    <div class="section-head">
+      <p class="section-kicker">02 · PLUG-IN</p>
+      <h2 id="modules-title" class="section-title">{{t.board.modules}}</h2>
+      <p class="section-desc">{{t.board.modules_lede}}</p>
+    </div>
+    <div class="module-grid">
+      {{module_cards}}
+    </div>
+  </section>
+
+  <section class="section specs-section" aria-labelledby="specs-title">
+    <div class="section-head">
+      <p class="section-kicker">03 · DATA</p>
+      <h2 id="specs-title" class="section-title">{{t.board.specs}}</h2>
+      <p class="section-desc">{{t.board.specs_lede}}</p>
+      {{partial_note}}
+    </div>
+    <div class="spec-groups">
+      {{spec_groups}}
+    </div>
+  </section>
+
+  <section class="section editorial-section" aria-labelledby="editorial-title">
+    <div class="section-head">
+      <p class="section-kicker">04 · OPINION</p>
+      <h2 id="editorial-title" class="section-title">{{t.board.editorial}} <span class="tag-inline">{{t.board.editorial_label}}</span></h2>
+    </div>
+    <div class="editorial-grid">
+      <div class="editorial-block good"><span class="ed-label">{{t.board.good}}</span><p>{{editorial_good}}</p></div>
+      <div class="editorial-block bad"><span class="ed-label">{{t.board.bad}}</span><p>{{editorial_bad}}</p></div>
+      <div class="editorial-block note"><span class="ed-label">{{t.board.note}}</span><p>{{editorial_note}}</p></div>
+    </div>
+  </section>
+
+  <section class="section sources-section" aria-labelledby="sources-title">
+    <div class="section-head">
+      <p class="section-kicker">05 · PROVENANCE</p>
+      <h2 id="sources-title" class="section-title">{{t.board.sources}}</h2>
+      <p class="section-desc">{{t.board.sources_lede}}</p>
+    </div>
+    <ul class="source-list">
+      {{source_items}}
+    </ul>
+    <div class="correction">
+      <div>
+        <h3>{{t.board.correction}}</h3>
+        <p>{{t.board.correction_hint}}</p>
+      </div>
+      <a class="btn btn-quiet" href="{{correction_url}}" rel="noopener">{{t.board.correction_cta}} ↗</a>
+    </div>
+  </section>
+
+  <section class="section related-section" aria-labelledby="related-title">
+    <div class="section-head">
+      <p class="section-kicker">06 · NEARBY</p>
+      <h2 id="related-title" class="section-title">{{t.board.same_soc}}</h2>
+    </div>
+    <div class="card-grid">{{related_cards}}</div>
+  </section>
+  <p class="page-end"><a href="{{root}}">{{t.board.back_home}} ↑</a></p>
+</article>

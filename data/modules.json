@@ -1,0 +1,1192 @@
+{
+  "version": "1.0",
+  "modules": [
+    {
+      "id": "m5stack-unit-lcd",
+      "brand_id": "m5stack",
+      "name": "Unit LCD",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/lcd",
+      "price": {
+        "min": 59,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "1.14 英寸 135×240 彩色屏，经 Grove 口连接。",
+      "note_hant": "1.14 吋 135×240 彩色螢幕，經 Grove 埠連接。",
+      "note_en": "1.14-inch 135×240 colour screen over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/lcd",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-oled-1-3",
+      "brand_id": "m5stack",
+      "name": "Unit OLED 1.3",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/arduino/projects/unit/unit_oled",
+      "price": {
+        "min": 49,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "1.3 英寸 128×64 单色 OLED，经 Grove 口连接。",
+      "note_hant": "1.3 吋 128×64 單色 OLED，經 Grove 埠連接。",
+      "note_en": "1.3-inch 128×64 mono OLED over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/arduino/projects/unit/unit_oled",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-imu",
+      "brand_id": "m5stack",
+      "name": "Unit IMU",
+      "provides": [
+        "imu"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/imu",
+      "price": {
+        "min": 39,
+        "max": 49,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "6 轴 IMU，经 Grove 口连接。",
+      "note_hant": "6 軸 IMU，經 Grove 埠連接。",
+      "note_en": "6-axis IMU over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/imu",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-env-iii",
+      "brand_id": "m5stack",
+      "name": "Unit ENV III",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/envIII",
+      "price": {
+        "min": 59,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "温湿度与气压三合一，经 Grove 口连接。",
+      "note_hant": "溫濕度與氣壓三合一，經 Grove 埠連接。",
+      "note_en": "Temperature, humidity and pressure in one, over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/envIII",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-cam",
+      "brand_id": "m5stack",
+      "name": "Unit CAM",
+      "provides": [
+        "camera"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/Unit_CAM",
+      "price": {
+        "min": 79,
+        "max": 99,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "摄像头单元，经 Grove 口连接。",
+      "note_hant": "攝影機單元，經 Grove 埠連接。",
+      "note_en": "Camera unit over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/Unit_CAM",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "camera",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-lora-868",
+      "brand_id": "m5stack",
+      "name": "Unit LoRaWAN868",
+      "provides": [
+        "lora"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/uiflow/blockly/unit/lorawan_868",
+      "price": {
+        "min": 99,
+        "max": 129,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "868 MHz LoRa 收发单元，经 Grove 口连接。",
+      "note_hant": "868 MHz LoRa 收發單元，經 Grove 埠連接。",
+      "note_en": "868 MHz LoRa unit over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/uiflow/blockly/unit/lorawan_868",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "lora",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-rfid",
+      "brand_id": "m5stack",
+      "name": "Unit RFID",
+      "provides": [
+        "nfc"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/rfid",
+      "price": {
+        "min": 59,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "13.56 MHz 读卡单元，经 Grove 口连接。",
+      "note_hant": "13.56 MHz 讀卡單元，經 Grove 埠連接。",
+      "note_en": "13.56 MHz RFID reader over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/rfid",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "nfc",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-mic",
+      "brand_id": "m5stack",
+      "name": "Unit Mic",
+      "provides": [
+        "mic"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/mic",
+      "price": {
+        "min": 39,
+        "max": 49,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "麦克风单元，经 Grove 口连接。",
+      "note_hant": "麥克風單元，經 Grove 埠連接。",
+      "note_en": "Microphone unit over Grove.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/mic",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "mic",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-oled-0-96",
+      "brand_id": "seeed",
+      "name": "Grove OLED 0.96",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-OLED-Display-0.96-SSD1315/",
+      "price": {
+        "min": 49,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "0.96 英寸 128×64 OLED，Grove 口即插即用。",
+      "note_hant": "0.96 吋 128×64 OLED，Grove 埠隨插即用。",
+      "note_en": "0.96-inch 128×64 OLED, plug and play over Grove.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-OLED-Display-0.96-SSD1315/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-imu-6-axis",
+      "brand_id": "seeed",
+      "name": "Grove 6-Axis Accelerometer & Gyroscope",
+      "provides": [
+        "imu"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/",
+      "price": {
+        "min": 39,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "6 轴 IMU，Grove 口即插即用。",
+      "note_hant": "6 軸 IMU，Grove 埠隨插即用。",
+      "note_en": "6-axis IMU, plug and play over Grove.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-sht31",
+      "brand_id": "seeed",
+      "name": "Grove Temperature & Humidity Sensor (SHT31)",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/",
+      "price": {
+        "min": 49,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "温湿度传感器，Grove 口即插即用。",
+      "note_hant": "溫濕度感測器，Grove 埠隨插即用。",
+      "note_en": "Temperature and humidity sensor over Grove.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-lora-e5",
+      "brand_id": "seeed",
+      "name": "Grove LoRa-E5",
+      "provides": [
+        "lora"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove_LoRa_E5_New_Version/",
+      "price": {
+        "min": 129,
+        "max": 159,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "LoRa-E5 收发模组，Grove 口即插即用。",
+      "note_hant": "LoRa-E5 收發模組，Grove 埠隨插即用。",
+      "note_en": "LoRa-E5 radio over Grove.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove_LoRa_E5_New_Version/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "lora",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-gps",
+      "brand_id": "seeed",
+      "name": "Grove GPS",
+      "provides": [
+        "gps"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-GPS/",
+      "price": {
+        "min": 149,
+        "max": 199,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "GPS 接收模组，Grove 口即插即用。",
+      "note_hant": "GPS 接收模組，Grove 埠隨插即用。",
+      "note_en": "GPS receiver over Grove.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-GPS/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "gps",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-speaker",
+      "brand_id": "seeed",
+      "name": "Grove Speaker",
+      "provides": [
+        "speaker"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-Speaker/",
+      "price": {
+        "min": 39,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "扬声器模组，Grove 口即插即用。",
+      "note_hant": "揚聲器模組，Grove 埠隨插即用。",
+      "note_en": "Speaker module over Grove.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-Speaker/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "price",
+            "speaker"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seeed-xiao-expansion-board",
+      "brand_id": "seeed",
+      "name": "XIAO Expansion Board",
+      "provides": [
+        "display",
+        "rtc",
+        "sd_card"
+      ],
+      "connector": "xiao",
+      "compatible_brands": [
+        "seeed"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/",
+      "price": {
+        "min": 99,
+        "max": 129,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "XIAO 底板，带 0.96 英寸 OLED、RTC 与 SD 卡槽。",
+      "note_hant": "XIAO 底板，帶 0.96 吋 OLED、RTC 與 SD 卡槽。",
+      "note_en": "XIAO carrier with 0.96-inch OLED, RTC and SD slot.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price",
+            "rtc",
+            "sd_card"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seeed-xiao-round-display",
+      "brand_id": "seeed",
+      "name": "XIAO Round Display",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "xiao",
+      "compatible_brands": [
+        "seeed"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/get_start_round_display/",
+      "price": {
+        "min": 129,
+        "max": 159,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "1.28 英寸圆形触摸屏底板。",
+      "note_hant": "1.28 吋圓形觸控螢幕底板。",
+      "note_en": "1.28-inch round touch display carrier.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/get_start_round_display/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price",
+            "touch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seeed-xiao-epaper",
+      "brand_id": "seeed",
+      "name": "XIAO eInk Expansion Board",
+      "provides": [
+        "display"
+      ],
+      "connector": "xiao",
+      "compatible_brands": [
+        "seeed"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/",
+      "price": {
+        "min": 99,
+        "max": 129,
+        "currency": "CNY",
+        "channel": "Seeed 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "2.13 英寸电子纸底板。",
+      "note_hant": "2.13 吋電子紙底板。",
+      "note_en": "2.13-inch e-paper carrier.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-stemma-qt-oled",
+      "brand_id": "adafruit",
+      "name": "STEMMA QT OLED 0.91",
+      "provides": [
+        "display"
+      ],
+      "connector": "stemma",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4440",
+      "price": {
+        "min": 59,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "0.91 英寸 OLED，STEMMA QT 即插即用。",
+      "note_hant": "0.91 吋 OLED，STEMMA QT 隨插即用。",
+      "note_en": "0.91-inch OLED, plug and play over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4440",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-stemma-qt-lis3dh",
+      "brand_id": "adafruit",
+      "name": "STEMMA QT LIS3DH",
+      "provides": [
+        "imu"
+      ],
+      "connector": "stemma",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4344",
+      "price": {
+        "min": 39,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "三轴加速度计，STEMMA QT 即插即用。",
+      "note_hant": "三軸加速度計，STEMMA QT 隨插即用。",
+      "note_en": "3-axis accelerometer over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4344",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-stemma-qt-bme280",
+      "brand_id": "adafruit",
+      "name": "STEMMA QT BME280",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "stemma",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/2652",
+      "price": {
+        "min": 59,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "温湿度气压传感器，STEMMA QT 即插即用。",
+      "note_hant": "溫濕度氣壓感測器，STEMMA QT 隨插即用。",
+      "note_en": "Temperature, humidity and pressure over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/2652",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-stemma-qt-gps",
+      "brand_id": "adafruit",
+      "name": "STEMMA QT PA1010D GPS",
+      "provides": [
+        "gps"
+      ],
+      "connector": "stemma",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4415",
+      "price": {
+        "min": 149,
+        "max": 199,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "GPS 接收模组，STEMMA QT 即插即用。",
+      "note_hant": "GPS 接收模組，STEMMA QT 隨插即用。",
+      "note_en": "GPS receiver over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4415",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "gps",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-stemma-qt-ltr329",
+      "brand_id": "adafruit",
+      "name": "STEMMA QT LTR329",
+      "provides": [
+        "light_sensor"
+      ],
+      "connector": "stemma",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/5592",
+      "price": {
+        "min": 39,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "光照传感器，STEMMA QT 即插即用。",
+      "note_hant": "光照感測器，STEMMA QT 隨插即用。",
+      "note_en": "Light sensor over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/5592",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "light_sensor",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-featherwing-oled",
+      "brand_id": "adafruit",
+      "name": "FeatherWing OLED 128x64",
+      "provides": [
+        "display"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4650",
+      "price": {
+        "min": 79,
+        "max": 99,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "128×64 OLED FeatherWing，叠在 Feather 排针上。",
+      "note_hant": "128×64 OLED FeatherWing，疊在 Feather 排針上。",
+      "note_en": "128×64 OLED FeatherWing stacked on Feather headers.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4650",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adafruit-featherwing-gps",
+      "brand_id": "adafruit",
+      "name": "Ultimate GPS FeatherWing",
+      "provides": [
+        "gps"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/3133",
+      "price": {
+        "min": 199,
+        "max": 249,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "GPS FeatherWing，叠在 Feather 排针上。",
+      "note_hant": "GPS FeatherWing，疊在 Feather 排針上。",
+      "note_en": "GPS FeatherWing stacked on Feather headers.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/3133",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "gps",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparkfun-qwiic-oled",
+      "brand_id": "sparkfun",
+      "name": "Qwiic OLED 0.91",
+      "provides": [
+        "display"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/products/14532",
+      "price": {
+        "min": 49,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "0.91 英寸 OLED，Qwiic 即插即用。",
+      "note_hant": "0.91 吋 OLED，Qwiic 隨插即用。",
+      "note_en": "0.91-inch OLED, plug and play over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/products/14532",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparkfun-qwiic-imu",
+      "brand_id": "sparkfun",
+      "name": "Qwiic IMU",
+      "provides": [
+        "imu"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/products/15335",
+      "price": {
+        "min": 49,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "6 轴 IMU，Qwiic 即插即用。",
+      "note_hant": "6 軸 IMU，Qwiic 隨插即用。",
+      "note_en": "6-axis IMU over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/products/15335",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparkfun-qwiic-environment",
+      "brand_id": "sparkfun",
+      "name": "Qwiic BME280",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/products/14348",
+      "price": {
+        "min": 59,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "温湿度气压传感器，Qwiic 即插即用。",
+      "note_hant": "溫濕度氣壓感測器，Qwiic 隨插即用。",
+      "note_en": "Temperature, humidity and pressure over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/products/14348",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparkfun-qwiic-gps",
+      "brand_id": "sparkfun",
+      "name": "Qwiic GPS",
+      "provides": [
+        "gps"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/products/16329",
+      "price": {
+        "min": 149,
+        "max": 199,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "GPS 接收模组，Qwiic 即插即用。",
+      "note_hant": "GPS 接收模組，Qwiic 隨插即用。",
+      "note_en": "GPS receiver over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/products/16329",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "gps",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfrobot-gravity-oled",
+      "brand_id": "dfrobot",
+      "name": "Gravity I2C OLED 0.96",
+      "provides": [
+        "display"
+      ],
+      "connector": "gravity",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.dfrobot.com/product-1355.html",
+      "price": {
+        "min": 49,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "0.96 英寸 OLED，Gravity 口即插即用。",
+      "note_hant": "0.96 吋 OLED，Gravity 埠隨插即用。",
+      "note_en": "0.96-inch OLED, plug and play over Gravity.",
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-1355.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfrobot-gravity-imu",
+      "brand_id": "dfrobot",
+      "name": "Gravity BMI160 6-Axis",
+      "provides": [
+        "imu"
+      ],
+      "connector": "gravity",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.dfrobot.com/product-1722.html",
+      "price": {
+        "min": 39,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "6 轴 IMU，Gravity 口即插即用。",
+      "note_hant": "6 軸 IMU，Gravity 埠隨插即用。",
+      "note_en": "6-axis IMU over Gravity.",
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-1722.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfrobot-gravity-sht31",
+      "brand_id": "dfrobot",
+      "name": "Gravity SHT31",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "gravity",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.dfrobot.com/product-1723.html",
+      "price": {
+        "min": 59,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "温湿度传感器，Gravity 口即插即用。",
+      "note_hant": "溫濕度感測器，Gravity 埠隨插即用。",
+      "note_en": "Temperature and humidity over Gravity.",
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-1723.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfrobot-gravity-lora",
+      "brand_id": "dfrobot",
+      "name": "Gravity LoRa",
+      "provides": [
+        "lora"
+      ],
+      "connector": "gravity",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.dfrobot.com/product-1660.html",
+      "price": {
+        "min": 129,
+        "max": 159,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "LoRa 收发模组，Gravity 口即插即用。",
+      "note_hant": "LoRa 收發模組，Gravity 埠隨插即用。",
+      "note_en": "LoRa radio over Gravity.",
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-1660.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "lora",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elecrow-crowtail-oled",
+      "brand_id": "elecrow",
+      "name": "Crowtail OLED 0.96",
+      "provides": [
+        "display"
+      ],
+      "connector": "crowtail",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.elecrow.com/crowtail-oled-display.html",
+      "price": {
+        "min": 49,
+        "max": 69,
+        "currency": "CNY",
+        "channel": "Elecrow 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "0.96 英寸 OLED，Crowtail 口即插即用。",
+      "note_hant": "0.96 吋 OLED，Crowtail 埠隨插即用。",
+      "note_en": "0.96-inch OLED, plug and play over Crowtail.",
+      "sources": [
+        {
+          "url": "https://www.elecrow.com/crowtail-oled-display.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elecrow-crowtail-imu",
+      "brand_id": "elecrow",
+      "name": "Crowtail IMU",
+      "provides": [
+        "imu"
+      ],
+      "connector": "crowtail",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.elecrow.com/crowtail-imu-sensor.html",
+      "price": {
+        "min": 39,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "Elecrow 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "6 轴 IMU，Crowtail 口即插即用。",
+      "note_hant": "6 軸 IMU，Crowtail 埠隨插即用。",
+      "note_en": "6-axis IMU over Crowtail.",
+      "sources": [
+        {
+          "url": "https://www.elecrow.com/crowtail-imu-sensor.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elecrow-crowtail-env",
+      "brand_id": "elecrow",
+      "name": "Crowtail Environmental Sensor",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "crowtail",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.elecrow.com/crowtail-temperature-humidity-sensor.html",
+      "price": {
+        "min": 59,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "Elecrow 官方店",
+        "checked_at": "2026-12-04"
+      },
+      "note_zh": "温湿度传感器，Crowtail 口即插即用。",
+      "note_hant": "溫濕度感測器，Crowtail 埠隨插即用。",
+      "note_en": "Temperature and humidity over Crowtail.",
+      "sources": [
+        {
+          "url": "https://www.elecrow.com/crowtail-temperature-humidity-sensor.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ]
+    }
+  ]
+}

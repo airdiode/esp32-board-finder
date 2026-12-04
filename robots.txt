@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://airdiode.github.io/esp32-board-finder/sitemap.xml

@@ -1,0 +1,34 @@
+# CHANGELOG
+
+## 2026-12-04 · v1.0.0（本地首版）
+
+### 数据
+
+- 新建 `data/boards.json`：64 款开发板 + 8 款裸模组，覆盖 12 个品牌。
+- 新建 `data/modules.json`：35 件扩展模组，覆盖 M5Stack Unit、Seeed Grove/XIAO、Adafruit STEMMA QT/FeatherWing、SparkFun Qwiic、DFRobot Gravity、Elecrow Crowtail。
+- 新建 `data/brands.json`、`data/scenarios.json`、`data/site.json`。
+- 每块板带三语编辑短评、来源与核对日期；`docs/SOURCES.md` 记录来源优先级与批次。
+- 已知取舍：海外品牌价格按官方美元价折算人民币并在渠道中注明；部分厂商未公开字段留 `null`。
+
+### 功能
+
+- 六组 26 个功能 chip（AND）、扩展模组开关、facet 计数、三态 + 未知态图标。
+- 搜索（忽略大小写/空格/连字符、200ms 防抖、建议）、8 种排序。
+- 四态对比矩阵（板载 / 需模组 / 无 / 未标注）、差异高亮、相同行折叠、堆叠视图、Markdown 导出、最多 4 块。
+- 五步向导：功能、场景、供电、预算、结果；场景只加权，功能与预算为硬条件。
+- URL 状态、`replaceState`、分享链接、对比栏 localStorage。
+- 三语静态页树、`hreflang`、canonical、Open Graph、JSON-LD、sitemap、robots、404。
+- 亮/暗/跟随系统三态主题，首屏内联脚本防闪白；本地偏好一键清除。
+
+### 工程
+
+- `tools/validate.py`：schema、枚举、日期、来源覆盖、功能一致性、模组兼容、文案长度与禁用词；`--report` 生成 `docs/DATA-QUALITY.md`。
+- `tools/build.py`：静态页、sitemap、CSV（UTF-8 BOM）、可复现 `--check`。
+- `tools/serve.py`：本地预览，默认 8000 端口。
+- 首页 267 KB / gzip 21 KB；facet 索引 32 KB。
+
+### 修正
+
+- 修正 Espressif / M5Stack / Seeed / SparkFun / LilyGO 等若干失效或过时的官方链接。
+- 修正 T-Beam S3 Supreme 的 Flash 容量为 8 MB；XIAO ESP32S3 Plus 为 16 MB。
+- 补 `gravity` 连接器到数据枚举：提示词附录 B 要求覆盖 DFRobot Gravity，但附录 A7 的连接器枚举漏了它，按附录 B 补齐并在 `docs/DATA.md` 记录。

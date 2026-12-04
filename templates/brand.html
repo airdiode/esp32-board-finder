@@ -1,0 +1,23 @@
+<section class="brand-page wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">{{breadcrumb}}</nav>
+  <header class="brand-hero">
+    <div class="brand-badge" style="--brand-color:{{color}}" aria-hidden="true">{{initial}}</div>
+    <div>
+      <p class="section-kicker">BRAND</p>
+      <h1 class="display">{{brand_name}}</h1>
+      <p class="brand-meta mono">{{founded}} · {{hq}}</p>
+      <p class="lede">{{intro}}</p>
+      <div class="brand-actions">
+        <a class="btn btn-quiet" href="{{url}}" rel="noopener">{{t.board.official}} ↗</a>
+        <span class="pill">{{count}} {{t.home.results}}</span>
+      </div>
+    </div>
+  </header>
+  <section class="section" aria-labelledby="brand-boards">
+    <div class="section-head">
+      <p class="section-kicker">BOARDS</p>
+      <h2 id="brand-boards" class="section-title">{{t.board.same_brand}}</h2>
+    </div>
+    <div class="card-grid">{{cards}}</div>
+  </section>
+</section>

@@ -1,0 +1,35 @@
+<section class="compare-page wrap" data-compare-page>
+  <header class="compare-head">
+    <p class="section-kicker">COMPARE</p>
+    <h1 class="display">{{t.compare.title}}</h1>
+    <p class="lede">{{t.compare.lede}}</p>
+  </header>
+  <div class="compare-tools" data-compare-tools hidden>
+    <div class="tool-row">
+      <label class="check"><input type="checkbox" data-diff-only> {{t.compare.diff_only}}</label>
+      <label class="check"><input type="checkbox" data-same-toggle checked> {{t.compare.show_same}}</label>
+      <label class="check"><input type="checkbox" data-stack-toggle> {{t.compare.stack}}</label>
+      <button class="btn btn-quiet" type="button" data-copy-md>{{t.compare.copy_md}}</button>
+      <button class="btn btn-quiet" type="button" data-share-compare>{{t.compare.share}}</button>
+      <button class="btn btn-quiet" type="button" data-clear-compare>{{t.compare.clear}}</button>
+    </div>
+  </div>
+  <div class="compare-empty" data-compare-empty>
+    <p class="empty-mark" aria-hidden="true">⇄</p>
+    <h2>{{t.compare.empty}}</h2>
+    <p>{{t.compare.empty_hint}}</p>
+    <a class="btn btn-primary" href="{{root}}">{{t.compare.pick}}</a>
+  </div>
+  <div class="compare-content" data-compare-content hidden>
+    <div class="compare-cards" data-compare-cards></div>
+    <div class="compare-table-wrap" data-table-view>
+      <table class="compare-table" data-compare-table>
+        <thead data-compare-thead></thead>
+        <tbody data-compare-tbody></tbody>
+      </table>
+    </div>
+    <div class="compare-stack" data-stack-view hidden></div>
+  </div>
+  <p class="footnote">{{t.compare.lede}}</p>
+  <noscript><p class="notice">{{t.compare.no_js}}</p></noscript>
+</section>
