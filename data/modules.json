@@ -1507,6 +1507,110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "grove-4-digit-display",
+      "brand_id": "seeed",
+      "name": "Grove - 4-Digit Display",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-4-Digit_Display/",
+      "price": null,
+      "note_zh": "TM1637 四位七段数码管，2 根控制线，8 级亮度。",
+      "note_hant": "TM1637 四位七段數碼管，2 根控制線，8 級亮度。",
+      "note_en": "TM1637 four-digit 7-segment display, 2 control pins, 8 brightness levels.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-4-Digit_Display/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-lcd-rgb-backlight",
+      "brand_id": "seeed",
+      "name": "Grove - LCD RGB Backlight",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/",
+      "price": null,
+      "note_zh": "16×2 字符 LCD，RGB 背光，Grove I2C 控制。",
+      "note_hant": "16×2 字元 LCD，RGB 背光，Grove I2C 控制。",
+      "note_en": "16×2 character LCD with RGB backlight over Grove I2C.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-0-54-red-dual-alphanumeric",
+      "brand_id": "seeed",
+      "name": "Grove - 0.54\" Red Dual Alphanumeric Display",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/",
+      "price": null,
+      "note_zh": "0.54 英寸双位 14 段红色字母数字显示，HT16K33，I2C。",
+      "note_hant": "0.54 吋雙位 14 段紅色字母數字顯示，HT16K33，I2C。",
+      "note_en": "0.54-inch dual 14-segment red alphanumeric display, HT16K33 over I2C.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-oled-1-12",
+      "brand_id": "seeed",
+      "name": "Grove - OLED Display 1.12\"",
+      "provides": [
+        "display"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/",
+      "price": null,
+      "note_zh": "1.12 英寸 OLED，96×96（V1.0）或 128×128（V2.1），Grove I2C。",
+      "note_hant": "1.12 吋 OLED，96×96（V1.0）或 128×128（V2.1），Grove I2C。",
+      "note_en": "1.12-inch OLED, 96×96 (V1.0) or 128×128 (V2.1), Grove I2C.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.17（本地）
+
+### Seeed Grove 显示模组
+
+- 新增 Grove 4-Digit Display、LCD RGB Backlight、0.54" Red Dual Alphanumeric、OLED 1.12" 四件显示模组。
+- 扩展模组 46 → **50 件**；模组目录「显示」分类可直接筛选。
+- 这些是 Grove 通用连接器，兼容所有带 Grove 口的板卡；不是 Seeed 专用。
+
 ## 2026-12-05 · v1.0.16（本地）
 
 ### Seeed Display Gadgets 补齐
