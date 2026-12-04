@@ -4403,8 +4403,8 @@
       ],
       "usb_native": false,
       "usb_bridge": "CH9102F",
-      "battery_connector": "jst-sh1.0",
-      "battery_charger": false,
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": true,
       "vin_range": "5V",
       "usb_pd": false,
       "solar": false,
@@ -4457,18 +4457,18 @@
       "editorial": {
         "zh-Hans": {
           "good": "要一块现成 1.9 英寸屏、能塞进口袋的原型。",
-          "bad": "需要触摸或电池充电管理的项目。",
-          "note": "屏幕不是触摸，电池接口要按具体版本确认。"
+          "bad": "需要触摸或大尺寸屏幕的项目。",
+          "note": "屏幕不是触摸；板载 1.25 mm 2-pin 电池接口与充电。"
         },
         "zh-Hant": {
           "good": "要一塊現成 1.9 吋螢幕、能塞進口袋的原型。",
-          "bad": "需要觸控或電池充電管理的專案。",
-          "note": "螢幕不是觸控，電池介面要按具體版本確認。"
+          "bad": "需要觸控或大尺寸螢幕的專案。",
+          "note": "螢幕不是觸控；板載 1.25 mm 2-pin 電池介面與充電。"
         },
         "en": {
           "good": "A pocketable prototype with a ready 1.9-inch screen.",
-          "bad": "Projects needing touch or on-board charging.",
-          "note": "The screen is not touch, and the battery connector varies by revision."
+          "bad": "Touch or a larger display.",
+          "note": "The screen is not touch; a 1.25 mm 2-pin battery port and charger are onboard."
         }
       },
       "sources": [
@@ -4502,7 +4502,8 @@
             "usb_ports",
             "usb_types",
             "vin_range",
-            "wifi"
+            "wifi",
+            "battery_charger"
           ]
         }
       ],
@@ -4545,8 +4546,8 @@
       ],
       "usb_native": false,
       "usb_bridge": "CH9102F",
-      "battery_connector": "jst-sh1.0",
-      "battery_charger": false,
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": true,
       "vin_range": "5V",
       "usb_pd": false,
       "solar": false,
@@ -4644,7 +4645,8 @@
             "usb_ports",
             "usb_types",
             "vin_range",
-            "wifi"
+            "wifi",
+            "battery_charger"
           ]
         }
       ],
@@ -6128,8 +6130,8 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
-      "psram_mb": 4,
+      "flash_mb": 16,
+      "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -6145,13 +6147,13 @@
       ],
       "usb_native": true,
       "usb_bridge": null,
-      "battery_connector": "none",
-      "battery_charger": false,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
       "vin_range": "5V",
       "usb_pd": false,
       "solar": false,
       "gpio": null,
-      "adc_channels": null,
+      "adc_channels": 6,
       "dac": false,
       "touch_pads": null,
       "i2c": null,
@@ -6159,7 +6161,7 @@
       "uart": null,
       "can": false,
       "rs485": false,
-      "sd_card": false,
+      "sd_card": true,
       "camera": false,
       "i2s": false,
       "display": {
@@ -6180,7 +6182,7 @@
       "nfc": false,
       "ir": false,
       "haptic": false,
-      "buttons": 1,
+      "buttons": 0,
       "dimensions_mm": {
         "l": 72,
         "w": 53,
@@ -6201,19 +6203,19 @@
       ],
       "editorial": {
         "zh-Hans": {
-          "good": "Arduino 形状、要 5V 兼容与 STEMMA QT 的教学项目。",
-          "bad": "需要电池供电或小体积的项目。",
-          "note": "Metro 没有电池接口，移动使用要另配。"
+          "good": "Arduino 形状、5V 兼容、STEMMA QT 和 16 MB Flash 的教学项目。",
+          "bad": "需要小体积或内置屏幕的项目。",
+          "note": "板载 JST-PH2.0 电池接口与 MAX17048 电量计，带 MicroSD。"
         },
         "zh-Hant": {
-          "good": "Arduino 形狀、要 5V 相容與 STEMMA QT 的教學專案。",
-          "bad": "需要電池供電或小體積的專案。",
-          "note": "Metro 沒有電池介面，行動使用要另配。"
+          "good": "Arduino 外形、5V 相容、STEMMA QT 和 16 MB Flash 的教學專案。",
+          "bad": "需要小體積或內建螢幕的專案。",
+          "note": "板載 JST-PH2.0 電池介面與 MAX17048 電量計，帶 MicroSD。"
         },
         "en": {
-          "good": "Arduino-shaped teaching projects with 5 V tolerance and STEMMA QT.",
-          "bad": "Battery power or a small footprint.",
-          "note": "The Metro has no battery connector; mobile use needs extra hardware."
+          "good": "Arduino-shaped teaching projects with 5 V shields, STEMMA QT and 16 MB flash.",
+          "bad": "Projects that need a tiny board or a built-in display.",
+          "note": "JST-PH 2.0 battery port, MAX17048 gauge and a microSD slot."
         }
       },
       "sources": [
@@ -6245,7 +6247,11 @@
             "usb_ports",
             "usb_types",
             "vin_range",
-            "wifi"
+            "wifi",
+            "sd_card",
+            "battery_connector",
+            "battery_charger",
+            "adc_channels"
           ]
         }
       ],
@@ -7001,7 +7007,7 @@
       ],
       "usb_native": false,
       "usb_bridge": "CH343",
-      "battery_connector": "jst-sh1.0",
+      "battery_connector": "mx1.25",
       "battery_charger": true,
       "vin_range": "5V",
       "usb_pd": false,
@@ -7128,8 +7134,8 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
-      "psram_mb": 8,
+      "flash_mb": 16,
+      "psram_mb": 2,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -7145,7 +7151,7 @@
       ],
       "usb_native": false,
       "usb_bridge": "CH343",
-      "battery_connector": "jst-sh1.0",
+      "battery_connector": "mx1.25",
       "battery_charger": true,
       "vin_range": "5V",
       "usb_pd": false,
@@ -7817,8 +7823,8 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
-      "psram_mb": 4,
+      "flash_mb": 4,
+      "psram_mb": 2,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -7839,8 +7845,8 @@
       "vin_range": "5V",
       "usb_pd": false,
       "solar": false,
-      "gpio": null,
-      "adc_channels": null,
+      "gpio": 21,
+      "adc_channels": 6,
       "dac": false,
       "touch_pads": null,
       "i2c": null,
@@ -7848,7 +7854,7 @@
       "uart": null,
       "can": false,
       "rs485": false,
-      "sd_card": false,
+      "sd_card": true,
       "camera": false,
       "i2s": false,
       "display": {
@@ -7891,17 +7897,17 @@
         "zh-Hans": {
           "good": "要 Qwiic 生态、Feather 尺寸和原生 USB 的人。",
           "bad": "需要屏幕或更大 PSRAM 的项目。",
-          "note": "8 MB Flash / 4 MB PSRAM，跑视觉够用，跑大模型不够。"
+          "note": "4 MB Flash / 2 MB PSRAM，带 microSD 与 Qwiic；跑大模型不够。"
         },
         "zh-Hant": {
           "good": "要 Qwiic 生態、Feather 尺寸和原生 USB 的人。",
           "bad": "需要螢幕或更大 PSRAM 的專案。",
-          "note": "8 MB Flash / 4 MB PSRAM，跑視覺夠用，跑大模型不夠。"
+          "note": "4 MB Flash / 2 MB PSRAM，帶 microSD 與 Qwiic；跑大模型不夠。"
         },
         "en": {
           "good": "Qwiic ecosystem, Feather footprint and native USB.",
           "bad": "A screen or more PSRAM.",
-          "note": "8 MB flash and 4 MB PSRAM suit vision, not large models."
+          "note": "4 MB flash and 2 MB PSRAM, plus microSD and Qwiic; not for large models."
         }
       },
       "sources": [
@@ -7935,7 +7941,10 @@
             "usb_ports",
             "usb_types",
             "vin_range",
-            "wifi"
+            "wifi",
+            "sd_card",
+            "gpio",
+            "adc_channels"
           ]
         }
       ],
@@ -9255,8 +9264,8 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 4,
-      "psram_mb": 2,
+      "flash_mb": 16,
+      "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -9277,7 +9286,7 @@
       "vin_range": "5V",
       "usb_pd": false,
       "solar": false,
-      "gpio": null,
+      "gpio": 21,
       "adc_channels": null,
       "dac": false,
       "touch_pads": null,
@@ -9328,19 +9337,19 @@
       ],
       "editorial": {
         "zh-Hans": {
-          "good": "要 Feather 尺寸、原生 USB 与电池管理的项目。",
-          "bad": "需要大 PSRAM 或屏幕的项目。",
-          "note": "4 MB Flash / 2 MB PSRAM，跑摄像头会紧。"
+          "good": "要 Feather 尺寸、原生 USB 与 16 MB Flash 的项目。",
+          "bad": "需要屏幕或更小体积的项目。",
+          "note": "16 MB Flash / 8 MB PSRAM，双 STEMMA QT，跑摄像头够用。"
         },
         "zh-Hant": {
-          "good": "要 Feather 尺寸、原生 USB 與電池管理的專案。",
-          "bad": "需要大 PSRAM 或螢幕的專案。",
-          "note": "4 MB Flash / 2 MB PSRAM，跑攝影機會緊。"
+          "good": "要 Feather 尺寸、原生 USB 與 16 MB Flash 的專案。",
+          "bad": "需要螢幕或更小體積的專案。",
+          "note": "16 MB Flash / 8 MB PSRAM，雙 STEMMA QT，跑攝影機夠用。"
         },
         "en": {
-          "good": "Feather-sized projects with native USB and battery management.",
-          "bad": "Large PSRAM or a screen.",
-          "note": "4 MB flash and 2 MB PSRAM are tight for camera work."
+          "good": "Feather-sized projects with native USB and 16 MB flash.",
+          "bad": "A screen or an even smaller board.",
+          "note": "16 MB flash and 8 MB PSRAM, dual STEMMA QT; fine for camera work."
         }
       },
       "sources": [
@@ -9374,7 +9383,8 @@
             "usb_ports",
             "usb_types",
             "vin_range",
-            "wifi"
+            "wifi",
+            "gpio"
           ]
         }
       ],
@@ -9827,7 +9837,7 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
+      "flash_mb": 16,
       "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
@@ -9973,7 +9983,7 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
+      "flash_mb": 16,
       "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
@@ -10119,7 +10129,7 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
+      "flash_mb": 16,
       "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
@@ -10265,7 +10275,7 @@
       "soc": "esp32-s3",
       "cores": 2,
       "clock_mhz": 240,
-      "flash_mb": 8,
+      "flash_mb": 16,
       "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"

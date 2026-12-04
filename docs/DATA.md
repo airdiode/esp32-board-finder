@@ -76,7 +76,7 @@
 | `usb_types` | array | ✓ | `usb-c` / `micro-usb` / `usb-a`，无重复 |
 | `usb_native` | bool | ✓ | SoC 内置 USB 直连 |
 | `usb_bridge` | str/null | ✓ | 桥片型号，例如 `CP2102N` |
-| `battery_connector` | enum | ✓ | `jst-ph2.0` / `jst-sh1.0` / `solder-pads` / `none` |
+| `battery_connector` | enum | ✓ | `jst-ph2.0` / `jst-sh1.0` / `jst-gh1.25` / `mx1.25` / `solder-pads` / `none` |
 | `battery_charger` | bool | ✓ | 板载充电管理 |
 | `vin_range` | str | ✓ | 例如 `"5V"` / `"5–12V"` |
 | `usb_pd` | bool | ✓ | 支持 USB PD |
@@ -177,6 +177,8 @@
 ## 6. 与提示词的偏差
 
 提示词附录 A7 的 `ecosystem` 枚举没有 DFRobot 的 Gravity，但附录 B 明确要求覆盖 DFRobot（Gravity）生态。本项目在 `ecosystem` 与模组 `connector` 中补了 `gravity`，并在校验器与本文档同步；这是为了满足附录 B 的覆盖要求，不是新增第三方生态。
+
+同样，`battery_connector` 在原枚举之外补了 `jst-gh1.25` 与 `mx1.25`：T-Display S3 系列使用 1.25 mm 2-pin，Waveshare 1.28/1.8 使用 MX1.25。若强行归入 `jst-sh1.0` 会写错间距，故按实际接口记录。
 
 ## 7. 校验规则
 

@@ -58,10 +58,26 @@
 | `gravity` 连接器 | 提示词 A7 枚举漏了 DFRobot Gravity，但附录 B 要求覆盖；在数据与校验器中补 `gravity`，见 `DATA.md` §6 |
 | `can` / `rs485` | 只有 SoC 控制器、没有板载收发器时填 `false`；这类板仍可通过外接收发器使用，但不计「板载」 |
 
+## 4.1 2026-12-04 复核修正
+
+在首轮 20 块关键字段复核中，按官方数据手册/产品页修正了以下记录：
+
+| 板卡 | 原值 | 修正 |
+|---|---|---|
+| Adafruit Metro ESP32-S3 | 8 MB Flash / 4 MB PSRAM，无电池、无 SD | **16 MB / 8 MB**；JST-PH2.0 + 充电 + MAX17048；microSD；ADC 6 |
+| SparkFun Thing Plus ESP32-S3 | 8 MB / 4 MB | **4 MB / 2 MB**（N4R2）；microSD；GPIO 21；ADC 6 |
+| Unexpected Maker FeatherS3 | 4 MB / 2 MB | **16 MB / 8 MB**；GPIO 21 |
+| Waveshare ESP32-S3-Touch-LCD-1.28 | 8 MB / 8 MB | **16 MB / 2 MB**（ESP32-S3R2） |
+| LilyGO T-Display S3 | 无充电、JST-SH1.0 | **有充电**；1.25 mm 2-pin（JST-GH1.25） |
+| Elecrow CrowPanel Advance 2.8/3.5/4.3/5.0 | 8 MB Flash | **16 MB Flash**（N16R8） |
+| Waveshare 1.28 / AMOLED 1.8 电池接口 | JST-SH1.0 | **MX1.25** |
+
+新增枚举 `jst-gh1.25`、`mx1.25`，原因见 `DATA.md` §6。
+
 ## 5. 抽检与未完成项
 
-- 已重点交叉核对的关键板：M5Stack Core2 / CoreS3、Seeed XIAO ESP32C3 / S3 / S3 Sense、Waveshare ESP32-S3-Touch-LCD-1.28、LilyGO T-Display S3、Heltec WiFi LoRa 32 V3、Espressif ESP32-S3-DevKitC-1。
-- **未完成**提示词要求的 20 块逐字段抽检；当前是首版本地交付，重点核对范围约 9 块。剩余板卡的字段以官方产品页与文档页为准，缺失处留空。
+- 已做 **21 块关键字段复核**（SoC / Flash / PSRAM / 显示 / 电池 / 价格）：Espressif DevKitC V4、S3-DevKitC-1、C6-DevKitC-1；M5Stack Core2 / CoreS3 / M5Paper；Seeed XIAO C3 / S3 / S3 Sense；LilyGO T-Display S3 / T-Beam Supreme / T-Watch S3；DFRobot FireBeetle 2 S3；Adafruit Feather S3 / Metro S3；Waveshare Touch-LCD-1.28；SparkFun Thing Plus S3；WeAct C3 Mini；Heltec WiFi LoRa 32 V3；Unexpected Maker FeatherS3；Elecrow CrowPanel Advance 2.8。
+- 这次复核发现并修正了 6 类、11 条记录（见 §4.1）；**仍未做 20 块全字段逐项复核**，剩余字段以官方页与文档为准，缺失处留空。
 - 未做厂商页面的批量爬取；所有 URL 为人工整理后逐条检查可访问性。
 - 扩展模组的兼容性按连接器 + 品牌 + 板卡三条判定；没有对每个模组做电气/协议实测。
 
