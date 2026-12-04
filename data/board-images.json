@@ -930,6 +930,16 @@
       "notes": "Adafruit official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "dfrobot-beetle-esp32-c6",
+      "file": "assets/img/boards/dfrobot-beetle-esp32-c6.webp",
+      "source_page": "https://www.dfrobot.com/product-2778.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1117/DFR1117-260910%20(1).jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 93,
+  "count": 94,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -13883,6 +13883,175 @@
             "mounting_holes",
             "operating_temp_c",
             "cellular"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "dfrobot-beetle-esp32-c6",
+      "brand_id": "dfrobot",
+      "name": "DFRobot Beetle ESP32-C6",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://www.dfrobot.com/product-2778.html",
+      "url_docs": "https://wiki.dfrobot.com.cn/SKU_DFR1117_Beetle_ESP32_C6",
+      "price": {
+        "min": 49,
+        "max": 59,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-c6",
+      "cores": 1,
+      "clock_mhz": 160,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 13,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 25,
+        "w": 20.5,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做超小 Wi-Fi 6 / Thread / Zigbee 传感器节点或可穿戴原型。",
+          "bad": "需要屏幕、SD、摄像头或大量 GPIO 的项目。",
+          "note": "25×20.5 mm，13 个数字 IO；电池焊盘，不带电池座。"
+        },
+        "zh-Hant": {
+          "good": "做超小 Wi-Fi 6 / Thread / Zigbee 感測節點或穿戴原型。",
+          "bad": "需要螢幕、SD、攝影機或大量 GPIO 的專案。",
+          "note": "25×20.5 mm，13 個數位 IO；電池焊盤，不帶電池座。"
+        },
+        "en": {
+          "good": "Tiny Wi-Fi 6 / Thread / Zigbee sensor nodes or wearable prototypes.",
+          "bad": "Projects needing a screen, SD, camera or many GPIOs.",
+          "note": "25×20.5 mm with 13 digital IOs; battery solder pads, no holder."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-2778.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "psram_mb",
+            "soc",
+            "spi",
+            "tags",
+            "thread",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "wifi",
+            "zigbee",
+            "price",
+            "vin_range"
+          ]
+        },
+        {
+          "url": "https://wiki.dfrobot.com.cn/SKU_DFR1117_Beetle_ESP32_C6",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "camera",
+            "clock_mhz",
+            "cores",
+            "display",
+            "gps",
+            "imu",
+            "ir",
+            "light_sensor",
+            "mic",
+            "nfc",
+            "rtc",
+            "sd_card",
+            "speaker",
+            "i2s",
+            "haptic",
+            "mounting_holes",
+            "operating_temp_c",
+            "cellular",
+            "poe",
+            "rs485",
+            "antenna"
           ]
         }
       ],

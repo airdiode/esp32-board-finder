@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.31（本地）
+
+### DFRobot Beetle ESP32-C6
+
+- 新增 Beetle ESP32-C6：ESP32-C6 160MHz、4MB Flash、13 IO、Wi-Fi 6 / BLE 5 / Thread / Zigbee、25×20.5mm、电池焊盘。
+- 板卡 93 → **94**（86 开发板 + 8 裸模组）；构建 330 → **333**。
+- 首页 154.6 KB / 17.9 KB gzip。
+
 ## 2026-12-05 · v1.0.30（本地）
 
 ### SparkFun Qwiic 执行/识别模组

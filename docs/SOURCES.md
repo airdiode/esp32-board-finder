@@ -28,9 +28,10 @@
 | 11 | 2026-12-05 | LilyGO T-Display S3 Pro / T-SIM7080X-S3 | 2 | 0 | 0 error |
 | 12 | 2026-12-05 | LilyGO T-Beam / T-Watch 2021 | 2 | 0 | 0 error |
 | 13 | 2026-12-05 | Adafruit ESP32-S3 Reverse TFT Feather | 1 | 0 | 0 error |
+| 14 | 2026-12-05 | DFRobot Beetle ESP32-C6 | 1 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：85 款开发板 + 8 款裸模组 + 57 件扩展模组。
+合计：86 款开发板 + 8 款裸模组 + 57 件扩展模组。
 
 ## 3. 链接核对
 
