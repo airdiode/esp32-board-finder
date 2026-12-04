@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 81,
+  "count": 82,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -11924,6 +11924,157 @@
             "vin_range",
             "wifi",
             "antenna",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-atoms3r",
+      "brand_id": "m5stack",
+      "name": "M5Stack AtomS3R",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://docs.m5stack.com/en/core/AtomS3R",
+      "url_docs": "https://docs.m5stack.com/en/core/AtomS3R",
+      "price": {
+        "min": 149,
+        "max": 179,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 6,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "square",
+        "size_in": 0.85,
+        "resolution": "128x128",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "9-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 24,
+        "w": 24,
+        "h": 12.9
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove"
+      ],
+      "tags": [
+        "compact",
+        "display-builtin"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做带 9 轴姿态、红外和 0.85 英寸方屏的超小控制器。",
+          "bad": "需要触摸、喇叭或大量 GPIO 的项目。",
+          "note": "BMI270 + BMM150 是 9 轴；底部只有 6 个 GPIO，扩展靠 Grove。"
+        },
+        "zh-Hant": {
+          "good": "做帶 9 軸姿態、紅外線和 0.85 吋方屏的超小控制器。",
+          "bad": "需要觸控、喇叭或大量 GPIO 的專案。",
+          "note": "BMI270 + BMM150 是 9 軸；底部只有 6 個 GPIO，擴充靠 Grove。"
+        },
+        "en": {
+          "good": "Tiny controllers with 9-axis motion, IR and a 0.85-inch square display.",
+          "bad": "Projects needing touch, a speaker or many GPIOs.",
+          "note": "BMI270 + BMM150 is 9-axis; only six GPIOs at the bottom, expansion via Grove."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/AtomS3R",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
             "mounting_holes",
             "price"
           ]

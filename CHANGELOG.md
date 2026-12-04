@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.19（本地）
+
+### M5Stack AtomS3R
+
+- 新增 AtomS3R：ESP32-S3-PICO-1-N8R8、8 MB Flash / 8 MB PSRAM、0.85" 128×128 屏、BMI270 + BMM150 九轴、红外、Grove。
+- 板卡 81 → **82**（74 开发板 + 8 裸模组）；构建 294 → **297**。
+- 首页卡片 feature 图标仍由前端注入，首页保持 139 KB。
+
 ## 2026-12-05 · v1.0.18（本地）
 
 ### M5Stack Atom 与卡片瘦身
