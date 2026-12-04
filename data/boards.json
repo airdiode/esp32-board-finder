@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 76,
+  "count": 79,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -11166,6 +11166,466 @@
           "covers": [
             "price",
             "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "seeed-xiao-1-47-ips-display-esp32s3",
+      "brand_id": "seeed",
+      "name": "XIAO 1.47'' IPS Display (ESP32-S3)",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.seeedstudio.com/1-47-Inch-Touch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6996.html",
+      "url_docs": "https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3/",
+      "price": {
+        "min": 149,
+        "max": 169,
+        "currency": "CNY",
+        "channel": "Seeed 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 11,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 1.47,
+        "resolution": "172x320",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": 26.4,
+        "w": 51.4,
+        "h": 12.6
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "xiao"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "把屏、麦克风、IMU 和电池口装进一块小板的便携面板。",
+          "bad": "需要喇叭、摄像头或大屏的项目。",
+          "note": "屏幕和 XIAO 已焊好；1.47 才有触摸和 microSD，1.14 才有 Grove。"
+        },
+        "zh-Hant": {
+          "good": "把螢幕、麥克風、IMU 和電池口裝進一塊小板的可攜面板。",
+          "bad": "需要喇叭、攝影機或大螢幕的專案。",
+          "note": "螢幕和 XIAO 已焊好；1.47 才有觸控和 microSD，1.14 才有 Grove。"
+        },
+        "en": {
+          "good": "A compact display panel with screen, mic, IMU and battery connector on one board.",
+          "bad": "Projects needing a speaker, camera or a larger screen.",
+          "note": "Screen and XIAO are pre-soldered; only 1.47 has touch and microSD, only 1.14 has Grove."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.seeedstudio.com/1-47-Inch-Touch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6996.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "buttons",
+            "dimensions_mm",
+            "display",
+            "gpio",
+            "i2c",
+            "imu",
+            "mic",
+            "price",
+            "sd_card",
+            "tags",
+            "ecosystem"
+          ]
+        },
+        {
+          "url": "https://wiki.seeedstudio.com/getting_started_1.47_inch_touch_display_esp32s3/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "ble",
+            "clock_mhz",
+            "cores",
+            "flash_mb",
+            "i2s",
+            "psram_mb",
+            "soc",
+            "spi",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "seeed-xiao-1-14-ips-display-esp32s3",
+      "brand_id": "seeed",
+      "name": "XIAO 1.14'' IPS Display (ESP32-S3)",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.seeedstudio.com/1-14-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6991.html",
+      "url_docs": "https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3/",
+      "price": {
+        "min": 125,
+        "max": 145,
+        "currency": "CNY",
+        "channel": "Seeed 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 11,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 1.14,
+        "resolution": "135x240",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": 26,
+        "w": 48,
+        "h": 10.6
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "xiao",
+        "grove"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "把屏、麦克风、IMU 和电池口装进一块小板的便携面板。",
+          "bad": "需要喇叭、摄像头或大屏的项目。",
+          "note": "屏幕和 XIAO 已焊好；1.47 才有触摸和 microSD，1.14 才有 Grove。"
+        },
+        "zh-Hant": {
+          "good": "把螢幕、麥克風、IMU 和電池口裝進一塊小板的可攜面板。",
+          "bad": "需要喇叭、攝影機或大螢幕的專案。",
+          "note": "螢幕和 XIAO 已焊好；1.47 才有觸控和 microSD，1.14 才有 Grove。"
+        },
+        "en": {
+          "good": "A compact display panel with screen, mic, IMU and battery connector on one board.",
+          "bad": "Projects needing a speaker, camera or a larger screen.",
+          "note": "Screen and XIAO are pre-soldered; only 1.47 has touch and microSD, only 1.14 has Grove."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.seeedstudio.com/1-14-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6991.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "buttons",
+            "dimensions_mm",
+            "display",
+            "gpio",
+            "i2c",
+            "imu",
+            "mic",
+            "price",
+            "sd_card",
+            "tags",
+            "ecosystem"
+          ]
+        },
+        {
+          "url": "https://wiki.seeedstudio.com/getting_started_1.14_inch_display_esp32s3/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "ble",
+            "clock_mhz",
+            "cores",
+            "flash_mb",
+            "i2s",
+            "psram_mb",
+            "soc",
+            "spi",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "seeed-xiao-0-96-ips-display-esp32s3",
+      "brand_id": "seeed",
+      "name": "XIAO 0.96'' IPS Display (ESP32-S3)",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.seeedstudio.com/0-96-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6993.html",
+      "url_docs": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+      "price": {
+        "min": 115,
+        "max": 135,
+        "currency": "CNY",
+        "channel": "Seeed 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 11,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 0.96,
+        "resolution": "80x160",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": 18.8,
+        "w": 43.6,
+        "h": 10.6
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "xiao"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "把屏、麦克风、IMU 和电池口装进一块小板的便携面板。",
+          "bad": "需要喇叭、摄像头或大屏的项目。",
+          "note": "屏幕和 XIAO 已焊好；1.47 才有触摸和 microSD，1.14 才有 Grove。"
+        },
+        "zh-Hant": {
+          "good": "把螢幕、麥克風、IMU 和電池口裝進一塊小板的可攜面板。",
+          "bad": "需要喇叭、攝影機或大螢幕的專案。",
+          "note": "螢幕和 XIAO 已焊好；1.47 才有觸控和 microSD，1.14 才有 Grove。"
+        },
+        "en": {
+          "good": "A compact display panel with screen, mic, IMU and battery connector on one board.",
+          "bad": "Projects needing a speaker, camera or a larger screen.",
+          "note": "Screen and XIAO are pre-soldered; only 1.47 has touch and microSD, only 1.14 has Grove."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.seeedstudio.com/0-96-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6993.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "buttons",
+            "dimensions_mm",
+            "display",
+            "gpio",
+            "i2c",
+            "imu",
+            "mic",
+            "price",
+            "sd_card",
+            "tags",
+            "ecosystem"
+          ]
+        },
+        {
+          "url": "https://wiki.seeedstudio.com/getting_started_0.96_inch_display_esp32s3/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "ble",
+            "clock_mhz",
+            "cores",
+            "flash_mb",
+            "i2s",
+            "psram_mb",
+            "soc",
+            "spi",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
           ]
         }
       ],

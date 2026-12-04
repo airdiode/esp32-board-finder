@@ -303,7 +303,6 @@ def card_html(b, lang, modules=MODULES, root="./"):
         psram_s = f"{psram} MB"
     mem = f"{flash} MB" if flash is not None else "—"
     soc = enum_label(lang, b.get("soc"))
-    data_f = "".join(str(states[k]) for k in FEATURE_KEYS)
     icons = []
     for k in CARD_ICONS:
         st = states.get(k, -1)
@@ -313,14 +312,13 @@ def card_html(b, lang, modules=MODULES, root="./"):
             f'<button class="fbtn {cls}" data-f="{k}" aria-label="{esc(aria)}">'
             f'<svg class=icon aria-hidden=true><use href=#i-{k}></use></svg></button>'
         )
-    return f'''<article class="card" data-id="{b['id']}" data-f="{data_f}">
+    return f'''<article class="card" data-id="{b['id']}">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="{root}{lib.brand_url(b['brand_id'], lang)}">{esc(brand_name)}</a>
     <span class="pill status-{b.get('status')}">{esc(status_label(lang, b.get('status')))}</span>
   </div>
   <h3 class="card-title"><a href="{href}">{esc(title)}</a></h3>
-  <p class="card-desc">{esc(ed.get('good', ''))}</p>
   <div class="ficons" role="group" aria-label="{esc(t(lang, 'board.features'))}">{''.join(icons)}</div>
   <p class="card-spec mono"><span>{esc(soc)}</span><span class="dot">·</span><span>{esc(mem)} / {esc(psram_s)}</span><span class="dot">·</span><span>{esc(price)}</span></p>
   <div class="card-foot">

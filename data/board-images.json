@@ -760,6 +760,36 @@
       "notes": "Official 1600x1200 studio product shot of the GPS variant: 3/4 rear view of the round PCB with the yellow/white GPS patch antenna fitted over the board (u.FL antenna lead, 'GPS' silkscreen, USB-C, ESP32 module). Clearly distinguishable from the non-G board; this slug's gallery only has rear views (-2..-5), no front shot.",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "seeed-xiao-1-47-ips-display-esp32s3",
+      "file": "assets/img/boards/seeed-xiao-1-47-ips-display-esp32s3.webp",
+      "source_page": "https://www.seeedstudio.com/1-47-Inch-Touch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6996.html",
+      "image_url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/147_ESP32S3Plus_display_collection.jpg",
+      "kind": "photo",
+      "notes": "Seeed official display gadget photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-1-14-ips-display-esp32s3",
+      "file": "assets/img/boards/seeed-xiao-1-14-ips-display-esp32s3.webp",
+      "source_page": "https://www.seeedstudio.com/1-14-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6991.html",
+      "image_url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/114_ESP32S3Plus_display_collection.jpg",
+      "kind": "photo",
+      "notes": "Seeed official display gadget photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-0-96-ips-display-esp32s3",
+      "file": "assets/img/boards/seeed-xiao-0-96-ips-display-esp32s3.webp",
+      "source_page": "https://www.seeedstudio.com/0-96-Inch-Display-Powered-by-XIAO-ESP32-S3-Plus-p-6993.html",
+      "image_url": "https://files.seeedstudio.com/wiki/Display_Gadgets/imgs/096_ESP32S3Plus_display_collectionNEW.jpg",
+      "kind": "photo",
+      "notes": "Seeed official display gadget photo",
+      "width": 1000,
+      "height": 750
     }
   ]
 }
