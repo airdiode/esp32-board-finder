@@ -1070,6 +1070,16 @@
       "notes": "Waveshare official documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-85",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-1-85.webp",
+      "source_page": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85",
+      "image_url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.85-showcase-b1f22cb69c56be2e0c325fa48a5ad3eb.webp",
+      "kind": "photo",
+      "notes": "Waveshare official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

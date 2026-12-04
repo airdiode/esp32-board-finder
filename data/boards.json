@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 107,
+  "count": 108,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -16315,6 +16315,168 @@
         },
         {
           "url": "https://www.waveshare.com/esp32-s3-zero.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-85",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-Touch-LCD-1.85",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85",
+      "url_docs": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85",
+      "price": {
+        "min": 159,
+        "max": 189,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-sh1.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 1.85,
+        "resolution": "240x280",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 1.85 英寸 240×280 触摸、RTC 小面板或桌面状态屏。",
+          "bad": "需要 SD 卡、摄像头或大屏的项目。",
+          "note": "1.85 触摸版、16/8、RTC、SH1.0 电池；无 SD。"
+        },
+        "zh-Hant": {
+          "good": "做 1.85 吋 240×280 觸控、RTC 小面板或桌面狀態屏。",
+          "bad": "需要 SD 卡、攝影機或大螢幕的專案。",
+          "note": "1.85 觸控版、16/8、RTC、SH1.0 電池；無 SD。"
+        },
+        "en": {
+          "good": "1.85-inch 240×280 touch panels, RTC devices or desktop status screens.",
+          "bad": "Projects needing SD, a camera or a larger screen.",
+          "note": "1.85 touch version, 16/8, RTC and SH1.0 battery; no SD."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.85",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.com/esp32-s3-touch-lcd-1.85.htm",
           "type": "official-product",
           "checked_at": "2026-12-05",
           "covers": [
