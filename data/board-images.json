@@ -940,6 +940,16 @@
       "notes": "DFRobot official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-c5.webp",
+      "source_page": "https://www.dfrobot.com/product-2976.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1222/DFR1222_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

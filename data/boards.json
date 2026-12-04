@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 94,
+  "count": 95,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -14052,6 +14052,178 @@
             "poe",
             "rs485",
             "antenna"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5",
+      "brand_id": "dfrobot",
+      "name": "DFRobot FireBeetle 2 ESP32-C5",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.dfrobot.com/product-2976.html",
+      "url_docs": "https://wiki.dfrobot.com.cn/_SKU_DFR1222_FireBeetle_2_ESP32-C5",
+      "price": {
+        "min": 69,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": true,
+      "gpio": 18,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 2,
+      "spi": 1,
+      "uart": 3,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 60,
+        "w": 25.4,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "battery-ready",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做双频 Wi-Fi 6、太阳能供电或 Home Assistant 低功耗节点。",
+          "bad": "需要屏幕、摄像头或大量 PSRAM 的项目。",
+          "note": "4MB Flash、无 PSRAM；18 个数字 IO；PH2.0 电池 + 太阳能充电。"
+        },
+        "zh-Hant": {
+          "good": "做雙頻 Wi-Fi 6、太陽能供電或 Home Assistant 低功耗節點。",
+          "bad": "需要螢幕、攝影機或大量 PSRAM 的專案。",
+          "note": "4MB Flash、無 PSRAM；18 個數位 IO；PH2.0 電池 + 太陽能充電。"
+        },
+        "en": {
+          "good": "Dual-band Wi-Fi 6, solar-powered or low-power Home Assistant nodes.",
+          "bad": "Projects needing a screen, camera or more PSRAM.",
+          "note": "4 MB Flash, no PSRAM; 18 digital IOs; PH2.0 battery plus solar charging."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-2976.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "i2s",
+            "psram_mb",
+            "soc",
+            "solar",
+            "spi",
+            "tags",
+            "thread",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "wifi",
+            "zigbee",
+            "price"
+          ]
+        },
+        {
+          "url": "https://wiki.dfrobot.com.cn/_SKU_DFR1222_FireBeetle_2_ESP32-C5",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "camera",
+            "clock_mhz",
+            "cores",
+            "display",
+            "gps",
+            "imu",
+            "ir",
+            "light_sensor",
+            "mic",
+            "nfc",
+            "rtc",
+            "sd_card",
+            "speaker",
+            "haptic",
+            "mounting_holes",
+            "operating_temp_c",
+            "cellular",
+            "poe",
+            "rs485",
+            "antenna",
+            "vin_range"
           ]
         }
       ],

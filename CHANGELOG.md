@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.32（本地）
+
+### DFRobot FireBeetle 2 ESP32-C5
+
+- 新增 FireBeetle 2 ESP32-C5：ESP32-C5 240MHz、4MB Flash、18 IO、双频 Wi-Fi 6、BLE 5 / Thread / Zigbee、PH2.0 电池 + 太阳能充电。
+- 板卡 94 → **95**（87 开发板 + 8 裸模组）；构建 333 → **336**。
+- 首页 155.9 KB / 18.0 KB gzip。
+
 ## 2026-12-05 · v1.0.31（本地）
 
 ### DFRobot Beetle ESP32-C6
