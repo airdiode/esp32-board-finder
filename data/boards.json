@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 72,
+  "count": 73,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -9103,15 +9103,15 @@
       "name": "Wireless Tracker",
       "name_zh": null,
       "type": "devkit",
-      "status": "active",
+      "status": "discontinued",
       "released_year": 2023,
       "url_official": "https://heltec.org/project/wireless-tracker/",
       "url_docs": "https://docs.heltec.org/en/node/esp32/wireless_tracker/index.html",
       "price": {
-        "min": 249,
-        "max": 299,
+        "min": 159,
+        "max": 179,
         "currency": "CNY",
-        "channel": "Heltec 官方店",
+        "channel": "Heltec 官方店（USD 折算）",
         "checked_at": "2026-12-04"
       },
       "soc": "esp32-s3",
@@ -9134,7 +9134,7 @@
       ],
       "usb_native": false,
       "usb_bridge": "CP2102",
-      "battery_connector": "jst-ph2.0",
+      "battery_connector": "jst-gh1.25",
       "battery_charger": true,
       "vin_range": "5V",
       "usb_pd": false,
@@ -9153,8 +9153,8 @@
       "i2s": false,
       "display": {
         "type": "tft",
-        "size_in": 1.14,
-        "resolution": "135x240",
+        "size_in": 0.96,
+        "resolution": "160x80",
         "touch": false,
         "interface": "spi"
       },
@@ -9171,9 +9171,9 @@
       "haptic": false,
       "buttons": 1,
       "dimensions_mm": {
-        "l": 60,
-        "w": 30,
-        "h": 12
+        "l": 65,
+        "w": 28,
+        "h": 14
       },
       "antenna": "pcb",
       "operating_temp_c": null,
@@ -9190,17 +9190,17 @@
         "zh-Hans": {
           "good": "做 LoRa + GPS 的追踪器或车队原型。",
           "bad": "需要触摸屏或长续航的项目。",
-          "note": "GPS 与 LoRa 同时开很费电，外壳要留天线空间。"
+          "note": "已停产，官方替代为 Wireless Tracker V2；GPS 与 LoRa 同时开很费电。"
         },
         "zh-Hant": {
           "good": "做 LoRa + GPS 的追蹤器或車隊原型。",
           "bad": "需要觸控螢幕或長續航的專案。",
-          "note": "GPS 與 LoRa 同時開很費電，外殼要留天線空間。"
+          "note": "已停產，官方替代為 Wireless Tracker V2；GPS 與 LoRa 同時開很耗電。"
         },
         "en": {
           "good": "LoRa and GPS trackers or fleet prototypes.",
           "bad": "Touch screens or long battery life.",
-          "note": "GPS plus LoRa draws heavily; leave room for antennas in the enclosure."
+          "note": "Phaseout; Heltec's replacement is the Wireless Tracker V2. GPS plus LoRa draws heavily."
         }
       },
       "sources": [
@@ -10392,6 +10392,166 @@
             "sd_card",
             "soc",
             "usb_bridge",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete"
+    },
+    {
+      "id": "heltec-wireless-tracker-v2",
+      "brand_id": "heltec",
+      "name": "Wireless Tracker V2",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://heltec.org/project/wireless-tracker-v2/",
+      "url_docs": "https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/lora-32/wireless-tracker-v2/",
+      "price": {
+        "min": 219,
+        "max": 239,
+        "currency": "CNY",
+        "channel": "Heltec 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": true,
+      "lora_band": "863–928MHz",
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": null,
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "size_in": 0.96,
+        "resolution": "160x80",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": true,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 52,
+        "w": 25,
+        "h": 10
+      },
+      "antenna": "pcb",
+      "operating_temp_c": {
+        "min": -20,
+        "max": 70
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "lora-builtin",
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 LoRa + GPS、又想要比 V1 更小更省电的追踪器。",
+          "bad": "需要触摸屏或长期高负载的项目。",
+          "note": "ESP32-S3FN8 + SX1262 + UC6580；GPS 与 LoRa 同时开仍很费电。"
+        },
+        "zh-Hant": {
+          "good": "要 LoRa + GPS、又想要比 V1 更小更省電的追蹤器。",
+          "bad": "需要觸控螢幕或長期高負載的專案。",
+          "note": "ESP32-S3FN8 + SX1262 + UC6580；GPS 與 LoRa 同時開仍很耗電。"
+        },
+        "en": {
+          "good": "LoRa + GPS trackers that need a smaller, more efficient V1 replacement.",
+          "bad": "Touch screens or sustained high loads.",
+          "note": "ESP32-S3FN8 + SX1262 + UC6580; GPS plus LoRa still draws heavily."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://heltec.org/project/wireless-tracker-v2/",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gps",
+            "lora",
+            "lora_band",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/lora-32/wireless-tracker-v2/",
+          "type": "official-doc",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "clock_mhz",
+            "cores",
+            "flash_mb",
+            "gps",
+            "lora",
+            "lora_band",
+            "psram_mb",
+            "soc",
             "usb_ports",
             "usb_types",
             "vin_range",

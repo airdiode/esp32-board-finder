@@ -213,13 +213,11 @@ export async function init() {
 
   function renderModsHint(shown, unknownCount) {
     if (state.mods || state.f.size === 0) { el.modsHint.hidden = true; return; }
-    const trial = { ...state, mods: true };
     let extra = 0;
     for (const b of boards) {
       if (!otherMatch(b)) continue;
-      if (!featureMatch(b).ok) continue;
       let all = true;
-      for (const k of trial.f) {
+      for (const k of state.f) {
         const st = stateOf(b, k);
         if (st !== 1 && st !== 2) { all = false; break; }
       }

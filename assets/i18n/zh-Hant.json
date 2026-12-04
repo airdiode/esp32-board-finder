@@ -179,6 +179,22 @@
     "widevin": {
       "name": "寬壓輸入",
       "desc": "支援 9V 以上輸入"
+    },
+    "gps": {
+      "name": "GPS/GNSS",
+      "desc": "板載 GPS/GNSS 定位"
+    },
+    "nfc": {
+      "name": "NFC",
+      "desc": "板載 NFC 讀卡/標籤"
+    },
+    "ir": {
+      "name": "紅外",
+      "desc": "板載紅外線發射/接收"
+    },
+    "haptic": {
+      "name": "震動馬達",
+      "desc": "板載震動回饋"
     }
   },
   "more": {

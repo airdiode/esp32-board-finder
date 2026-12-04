@@ -109,8 +109,8 @@ function renderStep1(body) {
   modLabel.querySelector('input').addEventListener('change', (e) => { state.mods = e.target.checked; });
   wrap.appendChild(modLabel);
   const groups = [
-    ['display', ['display', 'touch', 'camera', 'buttons2']],
-    ['wireless', ['wifi', 'ble', 'thread', 'lora', 'ethernet']],
+    ['display', ['display', 'touch', 'camera', 'buttons2', 'haptic']],
+    ['wireless', ['wifi', 'ble', 'thread', 'lora', 'ethernet', 'gps', 'nfc', 'ir']],
     ['sensing', ['imu', 'rtc', 'env', 'light']],
     ['audio', ['mic', 'speaker']],
     ['storage', ['sd', 'psram', 'can', 'rs485', 'usb_native', 'grove', 'headers']],

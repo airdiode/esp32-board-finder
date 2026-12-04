@@ -28,8 +28,8 @@ PROVIDES = ["display", "touch", "camera", "mic", "speaker", "sd_card", "imu", "r
             "ethernet", "can", "rs485", "psram"]
 
 FEATURE_GROUPS = [
-    ("display", ["display", "touch", "camera", "buttons2"]),
-    ("wireless", ["wifi", "ble", "thread", "lora", "ethernet"]),
+    ("display", ["display", "touch", "camera", "buttons2", "haptic"]),
+    ("wireless", ["wifi", "ble", "thread", "lora", "ethernet", "gps", "nfc", "ir"]),
     ("sensing", ["imu", "rtc", "env", "light"]),
     ("audio", ["mic", "speaker"]),
     ("storage", ["sd", "psram", "can", "rs485", "usb_native", "grove", "headers"]),
@@ -37,7 +37,7 @@ FEATURE_GROUPS = [
 ]
 FEATURE_KEYS = [k for _, ks in FEATURE_GROUPS for k in ks]
 
-CARD_ICONS = ["display", "touch", "wifi", "ble", "imu", "sd", "camera", "mic", "speaker",
+CARD_ICONS = ["display", "touch", "wifi", "ble", "imu", "sd", "gps", "camera", "mic", "speaker",
               "lora", "can", "ethernet", "battery", "usbc"]
 
 PROVIDE_TO_FEATURE = {
@@ -69,6 +69,8 @@ def board_feature_onboard(b, key):
         return bool(d.get("touch"))
     if key == "camera":
         return b.get("camera")
+    if key in ("gps", "nfc", "ir", "haptic"):
+        return b.get(key)
     if key == "buttons2":
         n = b.get("buttons")
         return None if n is None else n >= 2

@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-04 · v1.0.1（本地）
+
+### 功能
+
+- 首页功能组补入 **GPS/GNSS、NFC、红外、振动马达** 四个 chip（共 30 个），解决「数据里有 GPS、筛选里找不到」的问题；向导、对比矩阵、详情页同步。
+- GPS 过滤默认命中 2 块板载板；打开「包含扩展模组」后，同时命中 Grove / STEMMA QT / FeatherWing / Qwiic / M5 Unit / Gravity 六类 GPS 模组。
+
+### 数据
+
+- 新增 M5Stack **Unit GPS v1.1**（AT6668，Grove）、DFRobot **Gravity GNSS GPS/BeiDou Module with RTC**（L76K + SD3031，Gravity）与 Heltec **Wireless Tracker V2** 开发板。
+- 扩展模组从 35 件增加到 **37 件**，开发板从 64 款增加到 **65 款**，仍在 60–80 的目标区间。
+
 ## 2026-12-04 · v1.0.0（本地首版）
 
 ### 数据

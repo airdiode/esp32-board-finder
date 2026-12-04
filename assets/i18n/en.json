@@ -179,6 +179,22 @@
     "widevin": {
       "name": "Wide input",
       "desc": "Accepts 9 V or more"
+    },
+    "gps": {
+      "name": "GPS/GNSS",
+      "desc": "On-board GPS/GNSS positioning"
+    },
+    "nfc": {
+      "name": "NFC",
+      "desc": "On-board NFC reader/tag"
+    },
+    "ir": {
+      "name": "IR",
+      "desc": "On-board infrared emitter/receiver"
+    },
+    "haptic": {
+      "name": "Haptic",
+      "desc": "On-board vibration motor"
     }
   },
   "more": {
