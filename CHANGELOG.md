@@ -29,7 +29,7 @@
 
 ### 修正
 
-- **关键字段复核修正**：Adafruit Metro S3 改为 16 MB/8 MB、补电池与 microSD；SparkFun Thing Plus S3 改为 4 MB/2 MB、补 microSD/GPIO/ADC；Unexpected Maker FeatherS3 改为 16 MB/8 MB；Waveshare 1.28 改为 16 MB/2 MB；T-Display S3 补充电与 1.25 mm 电池接口；Elecrow CrowPanel Advance 四款改为 16 MB Flash。
+- **关键字段复核修正**：Adafruit Metro S3 改为 16 MB/8 MB、补电池与 microSD；SparkFun Thing Plus S3 改为 4 MB/2 MB、补 microSD/GPIO/ADC；Unexpected Maker FeatherS3 改为 16 MB/8 MB；Waveshare 1.28 改为 16 MB/2 MB；T-Display S3 补充电与 1.25 mm 电池接口；Elecrow CrowPanel Advance 四款改为 16 MB Flash；M5Stack AtomS3 / Cardputer 改为无 PSRAM，M5Stack Dial 补 8 MB PSRAM；M5Stack Fire 补到 8 MB PSRAM；T-Dongle S3 与 Heltec Wireless Tracker 改为无 PSRAM。
 - `battery_connector` 增加 `jst-gh1.25`、`mx1.25` 两个实际接口值，避免把 1.25 mm 误写成 JST-SH1.0。
 - 修正 Espressif / M5Stack / Seeed / SparkFun / LilyGO 等若干失效或过时的官方链接。
 - 修正 T-Beam S3 Supreme 的 Flash 容量为 8 MB；XIAO ESP32S3 Plus 为 16 MB。

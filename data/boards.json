@@ -1999,7 +1999,7 @@
       "cores": 2,
       "clock_mhz": 240,
       "flash_mb": 8,
-      "psram_mb": 8,
+      "psram_mb": 0,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -2142,7 +2142,7 @@
       "cores": 2,
       "clock_mhz": 240,
       "flash_mb": 8,
-      "psram_mb": 2,
+      "psram_mb": 0,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -2596,7 +2596,7 @@
       "cores": 2,
       "clock_mhz": 240,
       "flash_mb": 8,
-      "psram_mb": 0,
+      "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -2667,17 +2667,17 @@
       "editorial": {
         "zh-Hans": {
           "good": "做旋钮交互、智能家居面板或桌面控制器的人。",
-          "bad": "需要 SD 卡、摄像头或大内存的项目。",
+          "bad": "需要 SD 卡或摄像头的项目。",
           "note": "圆形屏与编码器是卖点，但只有一个 Grove 口，扩展有限。"
         },
         "zh-Hant": {
           "good": "做旋鈕互動、智慧家庭面板或桌面控制器的人。",
-          "bad": "需要 SD 卡、攝影機或大記憶體的專案。",
+          "bad": "需要 SD 卡或攝影機的專案。",
           "note": "圓形螢幕與編碼器是賣點，但只有一個 Grove 埠，擴充有限。"
         },
         "en": {
           "good": "Knob-based controls, smart-home panels and desktop controllers.",
-          "bad": "Projects needing an SD slot, camera or more memory.",
+          "bad": "An SD slot or a camera.",
           "note": "The round screen and encoder are the draw, but one Grove port limits expansion."
         }
       },
@@ -2744,7 +2744,7 @@
       "cores": 2,
       "clock_mhz": 240,
       "flash_mb": 16,
-      "psram_mb": 4,
+      "psram_mb": 8,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -4673,7 +4673,7 @@
       "cores": 2,
       "clock_mhz": 240,
       "flash_mb": 16,
-      "psram_mb": 8,
+      "psram_mb": 0,
       "wifi": [
         "802.11b/g/n"
       ],
@@ -4743,17 +4743,17 @@
         "zh-Hans": {
           "good": "做 USB 调试器、状态显示或随身小工具的人。",
           "bad": "需要电池或扩展接口的项目。",
-          "note": "USB-A 直插，机身会挡住旁边接口。"
+          "note": "USB-A 直插，16 MB Flash 但无 PSRAM；机身会挡旁边接口。"
         },
         "zh-Hant": {
           "good": "做 USB 除錯器、狀態顯示或隨身小工具的人。",
           "bad": "需要電池或擴充介面的專案。",
-          "note": "USB-A 直插，機身會擋住旁邊介面。"
+          "note": "USB-A 直插，16 MB Flash 但無 PSRAM；機身會擋旁邊介面。"
         },
         "en": {
           "good": "USB debuggers, status displays and pocket tools.",
           "bad": "Projects needing a battery or expansion port.",
-          "note": "The USB-A plug is fixed, so the body can block neighbouring ports."
+          "note": "USB-A plug, 16 MB flash but no PSRAM; the body can block neighbouring ports."
         }
       },
       "sources": [
@@ -9118,7 +9118,7 @@
       "cores": 2,
       "clock_mhz": 240,
       "flash_mb": 8,
-      "psram_mb": 8,
+      "psram_mb": 0,
       "wifi": [
         "802.11b/g/n"
       ],
