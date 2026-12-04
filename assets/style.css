@@ -791,7 +791,7 @@ table { border-collapse: collapse; width: 100%; }
 .compare-table th, .compare-table td { border-bottom: 1px solid var(--line); padding: 0.5rem 0.55rem; text-align: left; font-size: 0.78rem; vertical-align: middle; }
 .compare-table thead th { position: sticky; top: 0; background: var(--surface-2); z-index: 2; border-bottom: 1px solid var(--ink); }
 .compare-table th[scope="row"], .compare-table td:first-child { position: sticky; left: 0; background: var(--surface); z-index: 1; min-width: 10rem; }
-.compare-table thead th:first-child { z-index: 3; background: var(--surface-2); }
+.compare-table thead th:first-child { position: sticky; left: 0; z-index: 3; background: var(--surface-2); }
 .compare-table tr[data-same="1"] { color: var(--muted); }
 .compare-table tr[data-diff="1"] { background: color-mix(in srgb, var(--accent-soft) 45%, transparent); }
 .matrix-icon { width: 1.7rem; height: 1.7rem; display: inline-grid; place-items: center; border: 1px solid var(--line); position: relative; }

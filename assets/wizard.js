@@ -14,6 +14,10 @@ export function initWizard(context) {
   const dlg = $('#wizard');
   if (!dlg) return;
   dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  dlg.addEventListener('close', () => {
+    document.body.style.overflow = '';
+    if (location.hash === '#wizard') history.replaceState(null, '', location.pathname + location.search);
+  });
   $('[data-wizard-close]', dlg)?.addEventListener('click', close);
   $('[data-wizard-back]', dlg)?.addEventListener('click', () => { if (step > 1) { step--; render(); } });
   $('[data-wizard-skip]', dlg)?.addEventListener('click', () => { if (step < 5) { step++; render(); } });

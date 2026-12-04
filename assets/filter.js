@@ -319,7 +319,10 @@ export async function init() {
       }
       return d[m][n];
     };
-    return boards.map((b) => [b, dist(needle, b.n)]).filter(([, d]) => d <= 3)
+    const prefix = needle.slice(0, Math.min(4, needle.length));
+    return boards.filter((b) => state.modules || b.t !== 'module')
+      .map((b) => [b, dist(needle, b.n)])
+      .filter(([b, d]) => d <= 3 || normalize(b.n).startsWith(prefix) || normalize(b.n).includes(needle))
       .sort((a, b) => a[1] - b[1]).slice(0, 3).map(([b]) => b.n);
   }
 
@@ -445,6 +448,9 @@ export async function init() {
     ensureWizard().then((w) => w.openWizard());
   }));
   if (location.hash === '#wizard') ensureWizard().then((w) => w.openWizard());
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#wizard') ensureWizard().then((w) => w.openWizard());
+  });
   if (invalid) showToast(t('home.empty_hint'));
 
   syncControls();
