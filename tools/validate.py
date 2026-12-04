@@ -267,10 +267,15 @@ def main():
         if not isinstance(d, dict):
             r.err(where, "display must be an object")
         else:
-            for k in ("type", "size_in", "resolution", "touch", "interface"):
+            for k in ("type", "size_in", "resolution", "touch", "interface", "shape"):
                 if k not in d:
                     r.err(where, f"display missing {k}")
             check_enum(d.get("type"), lib.DISPLAY_TYPES, where + ".display.type", r, allow_none=False)
+            check_enum(d.get("shape"), lib.DISPLAY_SHAPES, where + ".display.shape", r, allow_none=True)
+            if d.get("type") in (None, "none") and d.get("shape") is not None:
+                r.err(where, "display.shape set but no display")
+            if d.get("type") not in (None, "none") and d.get("shape") is None:
+                r.err(where, "display.shape missing for display")
             if d.get("type") == "none":
                 if d.get("size_in") is not None or d.get("resolution") is not None:
                     r.err(where, "display.type none but size/resolution set")

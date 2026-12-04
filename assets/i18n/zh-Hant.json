@@ -215,7 +215,8 @@
     "temp_industrial": "覆蓋 −20 °C 或 70 °C",
     "temp_any": "不限",
     "apply": "套用",
-    "clear": "清除"
+    "clear": "清除",
+    "shape": "螢幕形狀"
   },
   "sort": {
     "recommended": "推薦順序",
@@ -404,7 +405,8 @@
       "ecosystem": "生態連接器",
       "tags": "標籤",
       "data_status": "資料狀態",
-      "price": "參考價"
+      "price": "參考價",
+      "display_shape": "螢幕形狀"
     },
     "complete": "完整",
     "partial": "部分"
@@ -710,7 +712,10 @@
     "audio-ready": "音訊就緒",
     "camera-ready": "攝影機就緒",
     "jst-gh1.25": "JST-GH1.25",
-    "mx1.25": "MX1.25"
+    "mx1.25": "MX1.25",
+    "shape_rect": "矩形",
+    "shape_square": "方形",
+    "shape_circle": "圓形"
   },
   "source": {
     "official-product": "官方產品頁",

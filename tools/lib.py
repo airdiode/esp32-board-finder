@@ -15,6 +15,7 @@ BATTERY_CONNECTORS = ["jst-ph2.0", "jst-sh1.0", "jst-gh1.25", "mx1.25", "solder-
 ANTENNAS = ["pcb", "ipex", "ceramic", "none"]
 DISPLAY_TYPES = ["none", "oled", "tft", "eink", "lcd"]
 DISPLAY_INTERFACES = ["spi", "i2c", "rgb", "mipi", "parallel", "qspi"]
+DISPLAY_SHAPES = ["rect", "square", "circle"]
 ECOSYSTEM = ["grove", "qwiic", "stemma", "xiao", "m5bus", "featherwing", "crowtail",
              "gravity", "headers-soldered", "breadboard"]
 TAGS = ["beginner-friendly", "docs-complete", "interface-rich", "best-value", "compact",

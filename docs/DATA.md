@@ -93,8 +93,9 @@
 
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
-| `display` | object | ✓ | `{type,size_in,resolution,touch,interface}` |
+| `display` | object | ✓ | `{type,shape,size_in,resolution,touch,interface}` |
 | `display.type` | enum | ✓ | `none` / `oled` / `tft` / `eink` / `lcd` |
+| `display.shape` | enum/null | ✓ | `rect` / `square` / `circle`；无屏时为 `null` |
 | `display.size_in` | number/null | ✓ | 对角线英寸 |
 | `display.resolution` | str/null | ✓ | 例如 `"320x240"` |
 | `display.touch` | bool | ✓ | 触摸 |

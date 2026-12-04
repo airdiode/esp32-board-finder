@@ -62,7 +62,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -209,7 +210,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -347,7 +349,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -495,7 +498,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -634,7 +638,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -781,7 +786,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -924,7 +930,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1063,7 +1070,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1210,7 +1218,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1346,7 +1355,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1494,7 +1504,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1629,7 +1640,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1764,7 +1776,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -1900,7 +1913,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -2037,7 +2051,8 @@
         "size_in": 0.85,
         "resolution": "128x128",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "square"
       },
       "mic": false,
       "speaker": false,
@@ -2180,7 +2195,8 @@
         "size_in": 1.14,
         "resolution": "240x135",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": true,
       "speaker": true,
@@ -2329,7 +2345,8 @@
         "size_in": 2.0,
         "resolution": "320x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": null,
       "speaker": true,
@@ -2480,7 +2497,8 @@
         "size_in": 2.0,
         "resolution": "320x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": true,
       "speaker": true,
@@ -2634,7 +2652,8 @@
         "size_in": 1.28,
         "resolution": "240x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "circle"
       },
       "mic": false,
       "speaker": true,
@@ -2782,7 +2801,8 @@
         "size_in": 2.0,
         "resolution": "320x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": true,
@@ -2932,7 +2952,8 @@
         "size_in": 4.7,
         "resolution": "540x960",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": true,
@@ -3081,7 +3102,8 @@
         "size_in": 1.14,
         "resolution": "135x240",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": true,
       "speaker": false,
@@ -3230,7 +3252,8 @@
         "size_in": 1.14,
         "resolution": "135x240",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": true,
       "speaker": false,
@@ -3379,7 +3402,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -3528,7 +3552,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -3678,7 +3703,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -3827,7 +3853,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -3975,7 +4002,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": true,
       "speaker": false,
@@ -4127,7 +4155,8 @@
         "size_in": 0.96,
         "resolution": "128x64",
         "touch": false,
-        "interface": "i2c"
+        "interface": "i2c",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -4274,7 +4303,8 @@
         "size_in": 2.8,
         "resolution": "320x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": true,
       "speaker": true,
@@ -4425,7 +4455,8 @@
         "size_in": 1.9,
         "resolution": "170x320",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -4568,7 +4599,8 @@
         "size_in": 1.91,
         "resolution": "240x536",
         "touch": true,
-        "interface": "qspi"
+        "interface": "qspi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -4711,7 +4743,8 @@
         "size_in": 0.96,
         "resolution": "80x160",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -4850,7 +4883,8 @@
         "size_in": 1.54,
         "resolution": "240x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "square"
       },
       "mic": true,
       "speaker": true,
@@ -4995,7 +5029,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -5143,7 +5178,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -5292,7 +5328,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -5440,7 +5477,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -5587,7 +5625,8 @@
         "size_in": 1.14,
         "resolution": "240x135",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -5733,7 +5772,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -5880,7 +5920,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6024,7 +6065,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6169,7 +6211,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6316,7 +6359,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6465,7 +6509,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6607,7 +6652,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6746,7 +6792,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -6888,7 +6935,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -7029,7 +7077,8 @@
         "size_in": 1.8,
         "resolution": "368x448",
         "touch": true,
-        "interface": "qspi"
+        "interface": "qspi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -7173,7 +7222,8 @@
         "size_in": 1.28,
         "resolution": "240x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "circle"
       },
       "mic": false,
       "speaker": false,
@@ -7318,7 +7368,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -7453,7 +7504,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -7589,7 +7641,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -7727,7 +7780,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -7862,7 +7916,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -8009,7 +8064,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -8149,7 +8205,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -8289,7 +8346,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -8431,7 +8489,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -8572,7 +8631,8 @@
         "size_in": 1.9,
         "resolution": "170x320",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -8717,7 +8777,8 @@
         "size_in": 0.96,
         "resolution": "128x64",
         "touch": false,
-        "interface": "i2c"
+        "interface": "i2c",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -8864,7 +8925,8 @@
         "size_in": 0.96,
         "resolution": "128x64",
         "touch": false,
-        "interface": "i2c"
+        "interface": "i2c",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -9010,7 +9072,8 @@
         "size_in": 0.49,
         "resolution": "64x32",
         "touch": false,
-        "interface": "i2c"
+        "interface": "i2c",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -9156,7 +9219,8 @@
         "size_in": 0.96,
         "resolution": "160x80",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -9303,7 +9367,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -9449,7 +9514,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -9591,7 +9657,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -9734,7 +9801,8 @@
         "size_in": null,
         "resolution": null,
         "touch": false,
-        "interface": null
+        "interface": null,
+        "shape": null
       },
       "mic": false,
       "speaker": false,
@@ -9876,7 +9944,8 @@
         "size_in": 2.8,
         "resolution": "240x320",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -10022,7 +10091,8 @@
         "size_in": 3.5,
         "resolution": "320x480",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -10168,7 +10238,8 @@
         "size_in": 4.3,
         "resolution": "480x272",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -10314,7 +10385,8 @@
         "size_in": 5.0,
         "resolution": "800x480",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -10460,7 +10532,8 @@
         "size_in": 0.96,
         "resolution": "160x80",
         "touch": false,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": false,
       "speaker": false,
@@ -10620,7 +10693,8 @@
         "size_in": 2.8,
         "resolution": "320x240",
         "touch": true,
-        "interface": "spi"
+        "interface": "spi",
+        "shape": "rect"
       },
       "mic": true,
       "speaker": true,
@@ -10777,7 +10851,8 @@
         "size_in": 1.75,
         "resolution": "466x466",
         "touch": true,
-        "interface": "qspi"
+        "interface": "qspi",
+        "shape": "circle"
       },
       "mic": true,
       "speaker": true,
@@ -10927,7 +11002,8 @@
         "size_in": 1.75,
         "resolution": "466x466",
         "touch": true,
-        "interface": "qspi"
+        "interface": "qspi",
+        "shape": "circle"
       },
       "mic": true,
       "speaker": true,

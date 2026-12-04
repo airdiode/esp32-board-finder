@@ -348,11 +348,16 @@ def more_panel(lang):
         f'<label class="check"><input type="checkbox" data-soc value="{s}"><span>{esc(enum_label(lang, s))}</span></label>'
         for s in lib.SOCS
     )
+    shape_checks = "".join(
+        f'<label class="check"><input type="checkbox" data-shape value="{s}"><span>{esc(t(lang, "enum.shape_" + s))}</span></label>'
+        for s in lib.DISPLAY_SHAPES
+    )
     price_opts = "".join(f'<option value="{v}">{v and ("≤ ¥" + str(v)) or t(lang, "more.any_price")}</option>' for v in ["", "50", "150", "400", "800"])
     size_opts = "".join(f'<option value="{v}">{v and ("≤ " + str(v) + " mm") or t(lang, "more.any_size")}</option>' for v in ["", "30", "50", "80", "120"])
     return f'''<div class="more-grid">
   <fieldset><legend>{esc(t(lang, 'more.brand'))}</legend><div class="check-grid">{brand_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.soc'))}</legend><div class="check-grid">{soc_checks}</div></fieldset>
+  <fieldset><legend>{esc(t(lang, 'more.shape'))}</legend><div class="check-grid">{shape_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.price'))}</legend><select data-price>{price_opts}</select></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.size'))}</legend><select data-size>{size_opts}</select></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.temp'))}</legend>
@@ -438,6 +443,7 @@ def build_index(lang):
             " ".join(feature_name(lang, k) for k in FEATURE_KEYS if lib.feature_state(b, k, MODULES) in (1, 2)),
             " ".join(tag_label(lang, x) for x in (b.get("tags") or [])),
             " ".join(enum_label(lang, x) for x in (b.get("ecosystem") or [])),
+            enum_label(lang, "shape_" + (b.get("display") or {}).get("shape")) if (b.get("display") or {}).get("shape") else "",
         ])
         on = "".join("1" if lib.board_feature_onboard(b, k) is True else ("0" if lib.board_feature_onboard(b, k) is False else "2") for k in FEATURE_KEYS)
         modkeys = sorted(lib.module_keys_for_board(b, MODULES) & set(FEATURE_KEYS))
@@ -447,7 +453,7 @@ def build_index(lang):
             "s": b.get("soc"), "t": b["type"], "st": b["status"],
             "p": lib.price_of(b), "f": b.get("flash_mb"), "r": b.get("psram_mb"),
             "g": b.get("gpio"), "z": lib.longest_edge(b), "y": b.get("released_year"),
-            "on": on, "m": modkeys,
+            "on": on, "m": modkeys, "sh": (b.get("display") or {}).get("shape"),
             "temp": [tval["min"], tval["max"]] if tval and tval.get("min") is not None else None,
             "d": 1 if b.get("url_docs") else 0,
             "q": normalize(search),
@@ -506,6 +512,11 @@ def spec_value(lang, b, field):
         return str(b["gpio"]) if b.get("gpio") is not None else t(lang, "common.no_data")
     if field in ("adc_channels", "touch_pads", "i2c", "spi", "uart", "buttons"):
         return str(b[field]) if b.get(field) is not None else t(lang, "common.no_data")
+    if field == "display_shape":
+        d = b.get("display") or {}
+        if b.get("type") == "module":
+            return t(lang, "common.not_applicable")
+        return t(lang, "enum.shape_" + d["shape"]) if d.get("shape") else t(lang, "common.no_data")
     if field == "display_type":
         d = b.get("display") or {}
         if b.get("type") == "module":
@@ -555,7 +566,7 @@ SPEC_GROUPS = [
     ("usb", ["usb_ports", "usb_types", "usb_native", "usb_bridge"]),
     ("power", ["battery_connector", "battery_charger", "vin_range", "usb_pd", "solar"]),
     ("io", ["gpio", "adc_channels", "dac", "touch_pads", "i2c", "spi", "uart", "can", "rs485", "sd_card", "camera", "i2s"]),
-    ("display", ["display_type", "display_size", "display_res", "display_touch", "display_if"]),
+    ("display", ["display_type", "display_shape", "display_size", "display_res", "display_touch", "display_if"]),
     ("sensor", ["imu", "rtc", "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic"]),
     ("audio", ["mic", "speaker", "audio_codec"]),
     ("physical", ["dimensions", "antenna", "operating_temp", "mounting_holes"]),

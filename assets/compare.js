@@ -18,7 +18,7 @@ const FIELDS = [
   ['usb', ['usb_ports', 'usb_types', 'usb_native', 'usb_bridge']],
   ['power', ['battery_connector', 'battery_charger', 'vin_range', 'usb_pd', 'solar']],
   ['io', ['gpio', 'adc_channels', 'dac', 'touch_pads', 'i2c', 'spi', 'uart', 'can', 'rs485', 'sd_card', 'camera', 'i2s']],
-  ['display', ['display_type', 'display_size', 'display_res', 'display_touch', 'display_if']],
+  ['display', ['display_type', 'display_shape', 'display_size', 'display_res', 'display_touch', 'display_if']],
   ['sensor', ['imu', 'rtc', 'environment_sensor', 'light_sensor', 'gps', 'nfc', 'ir', 'haptic']],
   ['audio', ['mic', 'speaker', 'audio_codec']],
   ['physical', ['dimensions', 'antenna', 'operating_temp', 'mounting_holes']],
@@ -204,6 +204,7 @@ function fmt(b, f) {
     case 'camera': return bool(b.camera);
     case 'i2s': return bool(b.i2s);
     case 'display_type': return b.type === 'module' ? t('common.not_applicable') : enumLabel(d.type);
+    case 'display_shape': return b.type === 'module' ? t('common.not_applicable') : (d.shape ? t('enum.shape_' + d.shape) : t('common.no_data'));
     case 'display_size': return d.size_in ? `${d.size_in} ${t('unit.inch')}` : t('common.no_data');
     case 'display_res': return d.resolution || t('common.no_data');
     case 'display_touch': return bool(d.touch);

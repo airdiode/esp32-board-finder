@@ -215,7 +215,8 @@
     "temp_industrial": "Covers −20 °C or 70 °C",
     "temp_any": "Any",
     "apply": "Apply",
-    "clear": "Clear"
+    "clear": "Clear",
+    "shape": "Screen shape"
   },
   "sort": {
     "recommended": "Recommended",
@@ -404,7 +405,8 @@
       "ecosystem": "Ecosystem connectors",
       "tags": "Tags",
       "data_status": "Data status",
-      "price": "Reference price"
+      "price": "Reference price",
+      "display_shape": "Screen shape"
     },
     "complete": "Complete",
     "partial": "Partial"
@@ -710,7 +712,10 @@
     "audio-ready": "Audio-ready",
     "camera-ready": "Camera-ready",
     "jst-gh1.25": "JST-GH1.25",
-    "mx1.25": "MX1.25"
+    "mx1.25": "MX1.25",
+    "shape_rect": "Rectangle",
+    "shape_square": "Square",
+    "shape_circle": "Round"
   },
   "source": {
     "official-product": "Official product page",

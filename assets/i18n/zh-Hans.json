@@ -215,7 +215,8 @@
     "temp_industrial": "覆盖 −20 °C 或 70 °C",
     "temp_any": "不限",
     "apply": "应用",
-    "clear": "清除"
+    "clear": "清除",
+    "shape": "屏幕形状"
   },
   "sort": {
     "recommended": "推荐顺序",
@@ -404,7 +405,8 @@
       "ecosystem": "生态连接器",
       "tags": "标签",
       "data_status": "数据状态",
-      "price": "参考价"
+      "price": "参考价",
+      "display_shape": "屏幕形状"
     },
     "complete": "完整",
     "partial": "部分"
@@ -710,7 +712,10 @@
     "audio-ready": "音频就绪",
     "camera-ready": "摄像头就绪",
     "jst-gh1.25": "JST-GH1.25",
-    "mx1.25": "MX1.25"
+    "mx1.25": "MX1.25",
+    "shape_rect": "矩形",
+    "shape_square": "方形",
+    "shape_circle": "圆形"
   },
   "source": {
     "official-product": "官方产品页",
