@@ -10,7 +10,7 @@
       <kbd aria-hidden="true">/</kbd>
     </form>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#wizard" data-wizard-open>{{t.home.wizard_cta}}</a>
+      <a class="btn btn-primary" href="#filter">{{t.home.start_filter}}</a>
       <a class="btn btn-quiet" href="{{root}}about/#export">{{t.home.export}}</a>
     </div>
   </div>
@@ -101,37 +101,4 @@
   </div>
 </section>
 
-<section class="wizard-teaser wrap">
-  <div class="teaser-inner">
-    <div>
-      <p class="section-kicker">03 · WIZARD</p>
-      <h2 class="section-title">{{t.home.wizard_title}}</h2>
-      <p>{{t.home.wizard_lede}}</p>
-    </div>
-    <div class="teaser-actions">
-      <span class="mono">{{t.home.wizard_meta}}</span>
-      <a class="btn btn-primary" href="#wizard" data-wizard-open>{{t.home.wizard_cta}}</a>
-    </div>
-  </div>
-</section>
-
-<dialog class="wizard-dialog" id="wizard" aria-labelledby="wizard-title">
-  <div class="wizard-shell">
-    <header class="wizard-head">
-      <div>
-        <p class="section-kicker">{{t.wizard.title}}</p>
-        <h2 id="wizard-title">{{t.wizard.q1}}</h2>
-      </div>
-      <button class="icon-btn" type="button" data-wizard-close aria-label="{{t.common.close}}">✕</button>
-    </header>
-    <div class="wizard-progress" aria-hidden="true"><span data-wizard-bar></span></div>
-    <p class="wizard-step mono" data-wizard-step>{{wizard_step}} · 1 / 5</p>
-    <div class="wizard-body" data-wizard-body></div>
-    <footer class="wizard-foot">
-      <button class="btn btn-quiet" type="button" data-wizard-back>{{t.wizard.back}}</button>
-      <button class="btn btn-quiet" type="button" data-wizard-skip>{{t.wizard.skip}}</button>
-      <button class="btn btn-primary" type="button" data-wizard-next>{{t.wizard.next}}</button>
-    </footer>
-  </div>
-</dialog>
 <script type="application/json" id="app-index">{{index_json}}</script>

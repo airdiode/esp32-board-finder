@@ -14,7 +14,7 @@
 - 屏幕形状筛选：矩形 / 方形 / 圆形，可多选；位于「更多条件 → 屏幕形状」。
 - 屏幕类型筛选：OLED / TFT / 电子墨水屏 / LCD，可多选；与形状、功能条件取交集。
 - PoE 供电与蜂窝（Cat-M / NB-IoT）筛选；蜂窝目前为模组方案。
-- 五步场景向导（3–5 个候选，带理由与注意点）。
+- 应用场景排序（8 个场景；只影响推荐顺序，不筛掉板子）。
 - 简体中文 / 繁体中文 / 英文三棵静态页面树；亮色 / 暗色 / 跟随系统。
 - 每个数值带来源与核对日期；缺失字段如实留空。
 - JSON / CSV 全量导出，构建可复现。
@@ -52,7 +52,7 @@ python3 tools/serve.py 8765          # 指定端口
 ├── assets/
 │   ├── style.css                     唯一 CSS
 │   ├── app.js                        唯一 JS 入口（按页懒加载）
-│   ├── i18n.js / ui.js / filter.js / modules.js / compare.js / wizard.js
+│   ├── i18n.js / ui.js / filter.js / modules.js / compare.js / modules-page.js
 │   └── i18n/{zh-Hans,zh-Hant,en}.json
 ├── data/
 │   ├── boards.json                   板卡事实源
@@ -112,7 +112,7 @@ python3 tools/serve.py 8765          # 指定端口
 - 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 76 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 99 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈299 KB，gzip ≈22.6 KB。
+- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈298 KB，gzip ≈22.3 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可

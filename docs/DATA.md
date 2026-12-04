@@ -174,7 +174,7 @@
 `scenarios.json` 的 `prefer` 是加权 token，不是硬条件。支持：
 `tag:<tag>`、`feature:<key>`、`max-price:<n>`、`min-gpio:<n>`、`min-adc:<n>`、`min-psram:<n>`、`soc:<soc>`、`not:<feature>`、`antenna:<value>`。
 
-向导的硬条件只有第 1 步功能与第 4 步预算；场景只影响排序，供电/环境是偏好项。
+场景只影响推荐排序，不改变结果集；硬条件是功能、预算、屏幕类型/形状等筛选。
 
 ## 6. 与提示词的偏差
 

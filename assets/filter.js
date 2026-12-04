@@ -43,7 +43,7 @@ export async function init() {
   const state = {
     f: new Set(), mods: false, brand: new Set(), soc: new Set(), shape: new Set(), dtype: new Set(),
     price: null, size: null, temp: false, active: false, modules: false,
-    strict: false, q: '', sort: 'recommended',
+    strict: false, q: '', sort: 'recommended', scenario: '',
   };
 
   let invalid = false;
@@ -62,6 +62,7 @@ export async function init() {
   if (params.has('dtype')) params.get('dtype').split(',').forEach((x) => {
     if (DTYPES.includes(x)) state.dtype.add(x); else invalid = true;
   });
+  if (params.has('scenario') && (index.scenarios || []).some((x) => x.id === params.get('scenario'))) state.scenario = params.get('scenario');
   if (params.get('price')) state.price = Number(params.get('price')) || null;
   if (params.get('size')) state.size = Number(params.get('size')) || null;
   state.temp = params.get('temp') === 'industrial';
@@ -123,6 +124,30 @@ export async function init() {
     return { yes: sortBoards(yes), unknown: sortBoards(unknown) };
   }
 
+  function scenarioScore(b) {
+    const sc = (index.scenarios || []).find((x) => x.id === state.scenario);
+    if (!sc) return 0;
+    let n = 0;
+    for (const tok of sc.prefer || []) {
+      const [kind, val] = tok.split(':');
+      if (kind === 'feature') {
+        const st = stateOf(b, val);
+        if (st === 1 || (st === 2 && state.mods)) n++;
+      } else if (kind === 'not') {
+        if (stateOf(b, val) === 0) n++;
+      } else if (kind === 'max-price') {
+        if (b.p != null && b.p <= Number(val)) n++;
+      } else if (kind === 'min-gpio') {
+        if (b.g != null && b.g >= Number(val)) n++;
+      } else if (kind === 'min-psram') {
+        if (b.r != null && b.r >= Number(val)) n++;
+      } else if (kind === 'soc') {
+        if (b.s === val) n++;
+      }
+    }
+    return n;
+  }
+
   function sortBoards(list) {
     const arr = list.slice();
     const priceKey = (b, dir) => (b.p == null ? (dir > 0 ? 1e9 : -1) : b.p);
@@ -139,7 +164,8 @@ export async function init() {
           const st = (x) => (x.st === 'active' ? 0 : x.st === 'legacy' ? 1 : 2);
           const comp = (x) => x.on.filter((v) => v !== -1).length;
           const onboard = (x) => [...state.f].reduce((n, k) => n + (stateOf(x, k) === 1 ? 1 : 0), 0);
-          return onboard(b) - onboard(a) || st(a) - st(b) || b.d - a.d || comp(b) - comp(a) || priceKey(a, 1) - priceKey(b, 1);
+          const sc = (x) => state.scenario ? scenarioScore(x) : 0;
+          return sc(b) - sc(a) || onboard(b) - onboard(a) || st(a) - st(b) || b.d - a.d || comp(b) - comp(a) || priceKey(a, 1) - priceKey(b, 1);
         });
     }
     return arr;
@@ -375,6 +401,7 @@ export async function init() {
     if (state.soc.size) p.set('soc', [...state.soc].join(','));
     if (state.shape.size) p.set('shape', [...state.shape].join(','));
     if (state.dtype.size) p.set('dtype', [...state.dtype].join(','));
+    if (state.scenario) p.set('scenario', state.scenario);
     if (state.price != null) p.set('price', String(state.price));
     if (state.size != null) p.set('size', String(state.size));
     if (state.temp) p.set('temp', 'industrial');
@@ -393,6 +420,7 @@ export async function init() {
     $$('[data-soc]').forEach((c) => { c.checked = state.soc.has(c.value); });
     $$('[data-shape]').forEach((c) => { c.checked = state.shape.has(c.value); });
     $$('[data-dtype]').forEach((c) => { c.checked = state.dtype.has(c.value); });
+    $$('[data-scenario]').forEach((s) => { s.value = state.scenario; });
     $$('[data-price]').forEach((s) => { s.value = state.price != null ? String(state.price) : ''; });
     $$('[data-size]').forEach((s) => { s.value = state.size != null ? String(state.size) : ''; });
     $$('[data-temp]').forEach((c) => { c.checked = state.temp; });
@@ -434,6 +462,12 @@ export async function init() {
   $$('[data-dtype]').forEach((c) => c.addEventListener('change', () => {
     if (c.checked) state.dtype.add(c.value); else state.dtype.delete(c.value); render();
   }));
+  $$('[data-scenario]').forEach((s) => s.addEventListener('change', () => {
+    state.scenario = s.value;
+    if (s.value) state.sort = 'recommended';
+    syncControls();
+    render();
+  }));
   $$('[data-price]').forEach((s) => s.addEventListener('change', () => { state.price = s.value ? Number(s.value) : null; render(); }));
   $$('[data-size]').forEach((s) => s.addEventListener('change', () => { state.size = s.value ? Number(s.value) : null; render(); }));
   $$('[data-temp]').forEach((c) => c.addEventListener('change', () => { state.temp = c.checked; render(); }));
@@ -441,7 +475,7 @@ export async function init() {
   $$('[data-include-modules]').forEach((c) => c.addEventListener('change', () => { state.modules = c.checked; render(); }));
   $$('[data-strict]').forEach((c) => c.addEventListener('change', () => { state.strict = c.checked; render(); }));
   $('[data-reset]').addEventListener('click', () => {
-    state.f.clear(); state.brand.clear(); state.soc.clear(); state.shape.clear(); state.dtype.clear();
+    state.f.clear(); state.brand.clear(); state.soc.clear(); state.shape.clear(); state.dtype.clear(); state.scenario = '';
     Object.assign(state, { mods: false, price: null, size: null, temp: false, active: false, modules: false, strict: false, q: '', sort: 'recommended' });
     syncControls(); render();
   });
@@ -468,29 +502,6 @@ export async function init() {
     }
   });
 
-  let wizardApi = null;
-  const ensureWizard = async () => {
-    if (!wizardApi) {
-      const mod = await import('./wizard.js');
-      mod.initWizard({
-        index, onRefine: (sel) => {
-          state.f = new Set(sel.f); state.mods = !!sel.mods;
-          syncControls(); render();
-          $('#filter')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        },
-      });
-      wizardApi = mod;
-    }
-    return wizardApi;
-  };
-  $$('[data-wizard-open]').forEach((a) => a.addEventListener('click', (e) => {
-    e.preventDefault();
-    ensureWizard().then((w) => w.openWizard());
-  }));
-  if (location.hash === '#wizard') ensureWizard().then((w) => w.openWizard());
-  window.addEventListener('hashchange', () => {
-    if (location.hash === '#wizard') ensureWizard().then((w) => w.openWizard());
-  });
   if (invalid) showToast(t('home.empty_hint'));
 
   syncControls();

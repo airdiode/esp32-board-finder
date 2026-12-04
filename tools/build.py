@@ -370,6 +370,10 @@ def more_panel(lang):
         f'<label class="check"><input type="checkbox" data-dtype value="{s}"><span>{esc(t(lang, "enum." + s))}</span></label>'
         for s in lib.DISPLAY_TYPES if s != "none"
     )
+    scenario_opts = f'<option value="">{esc(t(lang, "more.any_scenario"))}</option>' + "".join(
+        f'<option value="{esc(s["id"])}">{esc(t(lang, s["title_i18n"]))}</option>'
+        for s in SCEN.get("scenarios", [])
+    )
     price_opts = "".join(f'<option value="{v}">{v and ("≤ ¥" + str(v)) or t(lang, "more.any_price")}</option>' for v in ["", "50", "150", "400", "800"])
     size_opts = "".join(f'<option value="{v}">{v and ("≤ " + str(v) + " mm") or t(lang, "more.any_size")}</option>' for v in ["", "30", "50", "80", "120"])
     return f'''<div class="more-grid">
@@ -377,6 +381,7 @@ def more_panel(lang):
   <fieldset><legend>{esc(t(lang, 'more.soc'))}</legend><div class="check-grid">{soc_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.shape'))}</legend><div class="check-grid">{shape_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.dtype'))}</legend><div class="check-grid">{dtype_checks}</div></fieldset>
+  <fieldset><legend>{esc(t(lang, 'more.scenario'))}</legend><select data-scenario>{scenario_opts}</select><p class="field-hint">{esc(t(lang, 'more.scenario_hint'))}</p></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.price'))}</legend><select data-price>{price_opts}</select></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.size'))}</legend><select data-size>{size_opts}</select></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.temp'))}</legend>
@@ -520,7 +525,6 @@ def page_home(lang):
         "brand_count": len(BRANDS), "module_count": len(MODULES),
         "updated_line": t(lang, "home.updated", date=SITE["dataset_updated"]),
         "count_line": t(lang, "home.count_line", shown=len(boards), total=len(boards)),
-        "wizard_step": t(lang, "wizard.step", n=1),
     })
     title = f"{SITE['name'][lang]} — {SITE['tagline'][lang]}"
     desc = SITE["description"][lang]
