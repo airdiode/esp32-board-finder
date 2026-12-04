@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate the static ESP32 Board Finder site from data/."""
 import argparse
+import base64
 import csv
 import html
 import io
@@ -31,6 +32,15 @@ BRANDS = lib.load("brands.json")["brands"]
 BRAND_BY = {b["id"]: b for b in BRANDS}
 BOARDS = lib.load("boards.json")["boards"]
 MODULES = lib.load("modules.json")["modules"]
+MODULE_CATEGORIES = [
+    ("display", ["display", "touch"]),
+    ("camera", ["camera"]),
+    ("wireless", ["wifi", "ble", "lora", "cellular", "gps"]),
+    ("nfc", ["nfc"]),
+    ("sensing", ["imu", "rtc", "environment_sensor", "light_sensor", "laser", "radar", "fingerprint"]),
+    ("audio", ["mic", "speaker"]),
+    ("storage", ["sd_card", "psram"]),
+]
 SCEN = lib.load("scenarios.json")
 
 FEATURE_KEYS = lib.FEATURE_KEYS
@@ -397,10 +407,92 @@ def base_ctx(lang, path, page, title, description, content, jsonld=""):
         "home_active": ' class="active" aria-current="page"' if page == "home" else "",
         "about_active": ' class="active" aria-current="page"' if page == "about" else "",
         "compare_active": ' class="active" aria-current="page"' if page == "compare" else "",
+        "modules_active": ' class="active" aria-current="page"' if page == "modules" else "",
         "repo": SITE["repo"], "issues": SITE["issues"], "email": SITE["email"],
         "dataset_updated": SITE["dataset_updated"],
         "sprite": sprite(),
     }
+
+
+def module_categories(m):
+    cats = [cid for cid, keys in MODULE_CATEGORIES if any(p in keys for p in m["provides"])]
+    return cats or ["storage"]
+
+
+def module_brand_name(lang, mid):
+    b = BRAND_BY.get(mid) or {}
+    if lang == "en":
+        return b.get("name", mid)
+    if lang == "zh-Hant":
+        return b.get("name_hant") or b.get("name_zh") or b.get("name", mid)
+    return b.get("name_zh") or b.get("name", mid)
+
+
+def module_compat_text(lang, m):
+    cbo = m.get("compatible_boards")
+    if cbo:
+        names = []
+        for bid in cbo:
+            b = next((x for x in BOARDS if x["id"] == bid), None)
+            names.append(b["name"] if b else bid)
+        return " / ".join(names)
+    cb = m.get("compatible_brands")
+    if cb:
+        return " / ".join(module_brand_name(lang, x) for x in cb)
+    return t(lang, "modules.any_board")
+
+
+def module_card_html(lang, m, root):
+    cid = " ".join(module_categories(m))
+    brand = module_brand_name(lang, m["brand_id"])
+    prov = " · ".join(feature_name(lang, lib.PROVIDE_TO_FEATURE.get(p, p)) for p in m["provides"])
+    conn = enum_label(lang, m["connector"])
+    note = m.get("note_" + {"zh-Hans": "zh", "zh-Hant": "hant", "en": "en"}[lang]) or m.get("note_zh") or ""
+    price = price_text(m, lang, t(lang, "common.no_price"))
+    q = normalize(" ".join([m["name"], brand, prov, conn]))
+    return f'''<article class="module-tile" data-module-card data-cat="{cid}" data-provides="{esc(' '.join(m['provides']))}" data-connector="{esc(m['connector'])}" data-brand="{esc(m['brand_id'])}" data-q="{esc(q)}">
+  <div class="module-top"><span class="module-brand">{esc(brand)}</span><span class="module-conn mono">{esc(conn)}</span></div>
+  <h3>{esc(m['name'])}</h3>
+  <p class="module-provides"><span class="mono">{esc(t(lang, 'modules.provides'))}</span> {esc(prov)}</p>
+  <p class="module-note">{esc(note)}</p>
+  <p class="module-compat"><span class="mono">{esc(t(lang, 'modules.compatible'))}</span> {esc(module_compat_text(lang, m))}</p>
+  <div class="module-foot"><span class="mono">{esc(price)}</span><a href="{esc(m['url_official'])}" rel="noopener">{esc(t(lang, 'modules.official'))} ↗</a></div>
+</article>'''
+
+
+def module_cat_chips(lang):
+    out = [f'''<button class="chip" type="button" data-module-cat="" aria-pressed="true"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">{esc(t(lang, 'modules.cat_all'))}</span><span class="chip-count">{len(MODULES)}</span></button>''']
+    for cid, keys in MODULE_CATEGORIES:
+        n = sum(1 for m in MODULES if cid in module_categories(m))
+        label = t(lang, "modules.cat_" + cid)
+        out.append(f'''<button class="chip" type="button" data-module-cat="{cid}" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">{esc(label)}</span><span class="chip-count">{n}</span></button>''')
+    return "".join(out)
+
+
+def module_selects(lang):
+    conns = sorted({m["connector"] for m in MODULES})
+    brands = sorted({m["brand_id"] for m in MODULES}, key=lambda x: module_brand_name(lang, x))
+    conn_opts = f'<option value="">{esc(t(lang, "modules.all_connectors"))}</option>' + "".join(
+        f'<option value="{esc(c)}">{esc(enum_label(lang, c))}</option>' for c in conns)
+    brand_opts = f'<option value="">{esc(t(lang, "modules.all_brands"))}</option>' + "".join(
+        f'<option value="{esc(x)}">{esc(module_brand_name(lang, x))}</option>' for x in brands)
+    return conn_opts, brand_opts
+
+
+def page_modules(lang):
+    path = "modules/"
+    root = root_prefix(page_path(path, lang))
+    cards = "".join(module_card_html(lang, m, root) for m in MODULES)
+    conn_opts, brand_opts = module_selects(lang)
+    content = render("modules.html", {
+        "lang": lang, "root": root, "icon_search": icon("search"),
+        "module_count": len(MODULES), "cards": cards,
+        "cat_chips": module_cat_chips(lang),
+        "connector_options": conn_opts, "brand_options": brand_opts,
+    })
+    title = f"{t(lang, 'modules.title')} — {SITE['name'][lang]}"
+    ctx = base_ctx(lang, path, "modules", title, t(lang, "modules.lede"), content)
+    return render("base.html", ctx)
 
 
 def page_home(lang):
@@ -432,6 +524,23 @@ def normalize(s):
     return re.sub(r"[\s\-_/]+", "", s)
 
 
+def pack_states(states):
+    """Pack 0/1/2 states two bits each into base64; keeps the inline index small."""
+    data = bytearray()
+    acc = 0
+    nbits = 0
+    for v in states:
+        acc = (acc << 2) | v
+        nbits += 2
+        if nbits == 8:
+            data.append(acc)
+            acc = 0
+            nbits = 0
+    if nbits:
+        data.append(acc << (8 - nbits))
+    return base64.b64encode(bytes(data)).decode("ascii")
+
+
 def build_index(lang):
     out = []
     for b in BOARDS:
@@ -445,7 +554,11 @@ def build_index(lang):
             " ".join(enum_label(lang, x) for x in (b.get("ecosystem") or [])),
             enum_label(lang, "shape_" + (b.get("display") or {}).get("shape")) if (b.get("display") or {}).get("shape") else "",
         ])
-        on = "".join("1" if lib.board_feature_onboard(b, k) is True else ("0" if lib.board_feature_onboard(b, k) is False else "2") for k in FEATURE_KEYS)
+        states = []
+        for k in FEATURE_KEYS:
+            v = lib.board_feature_onboard(b, k)
+            states.append(1 if v is True else (0 if v is False else 2))
+        on = pack_states(states)
         modkeys = sorted(lib.module_keys_for_board(b, MODULES) & set(FEATURE_KEYS))
         tval = b.get("operating_temp_c")
         out.append({
@@ -858,7 +971,7 @@ def sitemap():
         urls.append(f"boards/{b['id']}/")
     for br in BRANDS:
         urls.append(f"brands/{br['id']}/")
-    urls += ["compare/", "about/"]
+    urls += ["compare/", "modules/", "about/"]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u in urls:
@@ -940,6 +1053,7 @@ def build(outdir: Path):
             files[lib.brand_url(br["id"], lang) + "index.html"] = page_brand(br, lang)
     for lang in LANGS:
         files[page_path("compare/", lang) + "index.html"] = page_compare(lang)
+        files[page_path("modules/", lang) + "index.html"] = page_modules(lang)
         files[page_path("about/", lang) + "index.html"] = page_about(lang, csv_size)
     files["404.html"] = page_404()
     files["sitemap.xml"] = sitemap()

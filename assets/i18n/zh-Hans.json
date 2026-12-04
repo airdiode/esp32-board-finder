@@ -13,7 +13,8 @@
     "menu": "菜单",
     "search": "搜索",
     "export": "数据导出",
-    "github": "GitHub"
+    "github": "GitHub",
+    "modules": "模组"
   },
   "home": {
     "kicker": "ESP32 BOARD FINDER",
@@ -748,5 +749,35 @@
     "inch": "英寸",
     "user_buttons": "{n} 个用户按键",
     "usb_direct": "SoC 直连"
+  },
+  "modules": {
+    "kicker": "MODULES",
+    "title": "扩展模组目录",
+    "lede": "这里是模组层，不是板载功能。按能力分类浏览 41 件模组，确认连接器、兼容品牌和官方来源。",
+    "count": "{n} 件模组",
+    "search_label": "搜索模组名、品牌或能力",
+    "search_ph": "试试 GPS、继电器、Grove……",
+    "category": "能力分类",
+    "cat_all": "全部",
+    "cat_display": "显示",
+    "cat_camera": "摄像",
+    "cat_wireless": "无线与定位",
+    "cat_nfc": "NFC / RFID",
+    "cat_sensing": "传感",
+    "cat_audio": "音频",
+    "cat_storage": "存储",
+    "connector": "连接器",
+    "all_connectors": "全部连接器",
+    "brand": "品牌",
+    "all_brands": "全部品牌",
+    "reset": "清空条件",
+    "empty": "没有匹配的模组",
+    "empty_hint": "换一个能力或连接器，或清空条件。",
+    "provides": "提供",
+    "compatible": "兼容",
+    "any_board": "不限具体板",
+    "official": "官方页",
+    "layer_note": "模组需要另购；兼容性按连接器、品牌白名单和具体板白名单判断，不等同于板载。",
+    "unit": "件模组"
   }
 }

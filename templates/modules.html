@@ -1,0 +1,35 @@
+<section class="modules-page wrap" data-modules-page>
+  <header class="modules-head">
+    <p class="section-kicker">{{t.modules.kicker}}</p>
+    <h1 class="display">{{t.modules.title}}</h1>
+    <p class="lede">{{t.modules.lede}}</p>
+    <p class="modules-count"><span data-module-count>{{module_count}}</span> <span>{{t.modules.unit}}</span></p>
+  </header>
+
+  <section class="module-filters" aria-labelledby="module-filter-title">
+    <div class="module-filter-head">
+      <h2 id="module-filter-title" class="section-title">{{t.modules.category}}</h2>
+      <form class="search-form module-search" role="search" data-module-search-form>
+        <label class="sr-only" for="module-q">{{t.modules.search_label}}</label>
+        <span class="search-icon" aria-hidden="true">{{icon_search}}</span>
+        <input id="module-q" name="q" type="search" autocomplete="off" placeholder="{{t.modules.search_ph}}" data-module-search>
+      </form>
+    </div>
+    <div class="module-cat-chips" data-module-cats>
+      {{cat_chips}}
+    </div>
+    <div class="module-filter-row">
+      <label class="select-wrap"><span>{{t.modules.connector}}</span><select data-module-connector>{{connector_options}}</select></label>
+      <label class="select-wrap"><span>{{t.modules.brand}}</span><select data-module-brand>{{brand_options}}</select></label>
+      <button class="btn btn-quiet" type="button" data-module-reset>{{t.modules.reset}}</button>
+    </div>
+    <p class="module-layer-note">{{t.modules.layer_note}}</p>
+  </section>
+
+  <div class="module-grid" data-module-grid>{{cards}}</div>
+  <div class="empty-state" data-module-empty hidden>
+    <p class="empty-mark" aria-hidden="true">∅</p>
+    <h2>{{t.modules.empty}}</h2>
+    <p>{{t.modules.empty_hint}}</p>
+  </div>
+</section>

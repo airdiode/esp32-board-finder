@@ -13,7 +13,8 @@
     "menu": "Menu",
     "search": "Search",
     "export": "Data export",
-    "github": "GitHub"
+    "github": "GitHub",
+    "modules": "Modules"
   },
   "home": {
     "kicker": "ESP32 BOARD FINDER",
@@ -748,5 +749,35 @@
     "inch": "in",
     "user_buttons": "{n} user buttons",
     "usb_direct": "wired to the SoC"
+  },
+  "modules": {
+    "kicker": "MODULES",
+    "title": "Expansion module catalog",
+    "lede": "This is the module layer, not onboard features. Browse 41 modules by capability, connector, compatible brand and official source.",
+    "count": "{n} modules",
+    "search_label": "Search module, brand or capability",
+    "search_ph": "Try GPS, relay, Grove…",
+    "category": "Capability",
+    "cat_all": "All",
+    "cat_display": "Display",
+    "cat_camera": "Camera",
+    "cat_wireless": "Wireless & positioning",
+    "cat_nfc": "NFC / RFID",
+    "cat_sensing": "Sensing",
+    "cat_audio": "Audio",
+    "cat_storage": "Storage",
+    "connector": "Connector",
+    "all_connectors": "All connectors",
+    "brand": "Brand",
+    "all_brands": "All brands",
+    "reset": "Clear filters",
+    "empty": "No matching modules",
+    "empty_hint": "Try another capability or connector, or clear the filters.",
+    "provides": "Provides",
+    "compatible": "Compatible",
+    "any_board": "Any board",
+    "official": "Official page",
+    "layer_note": "Modules are sold separately. Compatibility is decided by connector, brand allow-list and board allow-list; it is not an onboard feature.",
+    "unit": "modules"
   }
 }

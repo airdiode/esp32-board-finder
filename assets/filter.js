@@ -13,7 +13,15 @@ export async function init() {
   const index = JSON.parse(raw);
   const keys = index.keys;
   const boards = index.boards;
-  for (const b of boards) b.on = b.on.split('').map((c) => (c === '2' ? -1 : Number(c)));
+  for (const b of boards) {
+    const raw = atob(b.on);
+    b.on = [];
+    for (let i = 0; i < keys.length; i++) {
+      const byte = raw.charCodeAt(i >> 2);
+      const v = (byte >> (6 - 2 * (i & 3))) & 3;
+      b.on.push(v === 2 ? -1 : v);
+    }
+  }
   const brandNames = index.brands || {};
   const byId = new Map(boards.map((b) => [b.id, b]));
   const grid = $('[data-card-grid]');
