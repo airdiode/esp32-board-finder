@@ -6,7 +6,7 @@
 
 ## 当前规模
 
-- 100 条板卡 = 92 款开发板 + 8 款裸模组
+- 101 条板卡 = 93 款开发板 + 8 款裸模组
 - 57 件扩展模组
 - 12 个品牌
 
@@ -23,7 +23,7 @@
 | WeAct | 4 | https://github.com/WeActStudio |
 | Heltec | 6 | https://heltec.org/products/ |
 | Unexpected Maker | 4 | https://www.unexpectedmaker.com/ |
-| Elecrow | 4 | https://www.elecrow.com/ |
+| Elecrow | 5 | https://www.elecrow.com/ |
 
 模组记录按品牌：M5Stack 16、Seeed 17、DFRobot 7、Adafruit 7、SparkFun 7、Elecrow 3。
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 100,
+  "count": 101,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -15163,6 +15163,170 @@
         },
         {
           "url": "https://www.waveshare.com/esp32-s3-touch-lcd-2.8.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "crowpanel-7-0-inch-esp32-s3-hmi",
+      "brand_id": "elecrow",
+      "name": "Elecrow CrowPanel 7.0\" ESP32-S3 HMI",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://www.elecrow.com/wiki/esp32-display-702727-intelligent-touch-screen-wi-fi26ble-800480-hmi-display.html",
+      "url_docs": "https://www.elecrow.com/wiki/esp32-display-702727-intelligent-touch-screen-wi-fi26ble-800480-hmi-display.html",
+      "price": {
+        "min": 499,
+        "max": 549,
+        "currency": "CNY",
+        "channel": "Elecrow 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH340",
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 7.0,
+        "resolution": "800x480",
+        "touch": true,
+        "interface": "rgb"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "crowtail",
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 7 英寸 800×480 的 HMI、家庭中控或工业面板。",
+          "bad": "追求小体积或低功耗电池续航的项目。",
+          "note": "ESP32-S3-WROOM-1-N4R8，4MB Flash/8MB PSRAM；TN 屏、GT911 触摸。"
+        },
+        "zh-Hant": {
+          "good": "做 7 吋 800×480 的 HMI、家庭中控或工業面板。",
+          "bad": "追求小體積或低功耗電池續航的專案。",
+          "note": "ESP32-S3-WROOM-1-N4R8，4MB Flash/8MB PSRAM；TN 螢幕、GT911 觸控。"
+        },
+        "en": {
+          "good": "7-inch 800×480 HMIs, home dashboards or industrial panels.",
+          "bad": "Small-footprint or long battery-life projects.",
+          "note": "ESP32-S3-WROOM-1-N4R8, 4 MB Flash / 8 MB PSRAM; TN panel with GT911 touch."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.elecrow.com/wiki/esp32-display-702727-intelligent-touch-screen-wi-fi26ble-800480-hmi-display.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        },
+        {
+          "url": "https://www.elecrow.com/esp32-display-7-inch-hmi-display-rgb-tft-lcd-touch-screen-support-lvgl.html",
           "type": "official-product",
           "checked_at": "2026-12-05",
           "covers": [

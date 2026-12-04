@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.38（本地）
+
+### Elecrow CrowPanel 7.0
+
+- 新增 7.0" 800×480 触摸 HMI：ESP32-S3-WROOM-1-N4R8、4MB Flash / 8MB PSRAM、GT911、Crowtail、电池。
+- 板卡 100 → **101**（93 开发板 + 8 裸模组）；构建 351 → **354**。
+- 首页 164.1 KB / 18.6 KB gzip。
+
 ## 2026-12-05 · v1.0.37（本地）
 
 ### Waveshare 2.8 touch LCD

@@ -1000,6 +1000,16 @@
       "notes": "Waveshare official documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "crowpanel-7-0-inch-esp32-s3-hmi",
+      "file": "assets/img/boards/crowpanel-7-0-inch-esp32-s3-hmi.webp",
+      "source_page": "https://www.elecrow.com/wiki/esp32-display-702727-intelligent-touch-screen-wi-fi26ble-800480-hmi-display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_HMI_7.0-inch_Display/CrowPanel-ESP32-7-0inch.webp",
+      "kind": "photo",
+      "notes": "Elecrow official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }
