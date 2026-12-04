@@ -950,6 +950,16 @@
       "notes": "DFRobot official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "espressif-esp32-s3-devkitm-1",
+      "file": "assets/img/boards/espressif-esp32-s3-devkitm-1.webp",
+      "source_page": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitm-1/user_guide.html",
+      "image_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/esp32-s3-devkitm-1-v1-isometric.png",
+      "kind": "render",
+      "notes": "Espressif official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

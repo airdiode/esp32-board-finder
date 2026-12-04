@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.33（本地）
+
+### ESP32-S3-DevKitM-1
+
+- 新增 ESP32-S3-DevKitM-1：8/8、S3-MINI-1、双 USB（Micro-USB UART + USB-C 原生）、CP2102N。
+- 官方已 EOL；状态标记 discontinued，不推荐新项目首选。
+- 板卡 95 → **96**（88 开发板 + 8 裸模组）；构建 336 → **339**。
+
 ## 2026-12-05 · v1.0.32（本地）
 
 ### DFRobot FireBeetle 2 ESP32-C5

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 95,
+  "count": 96,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -14224,6 +14224,160 @@
             "rs485",
             "antenna",
             "vin_range"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "espressif-esp32-s3-devkitm-1",
+      "brand_id": "espressif",
+      "name": "ESP32-S3-DevKitM-1",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "discontinued",
+      "released_year": 2021,
+      "url_official": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitm-1/user_guide.html",
+      "url_docs": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitm-1/user_guide.html",
+      "price": {
+        "min": 69,
+        "max": 89,
+        "currency": "CNY",
+        "channel": "Espressif 官方渠道（参考）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 2,
+      "usb_types": [
+        "micro-usb",
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": "CP2102N",
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered",
+        "breadboard"
+      ],
+      "tags": [
+        "native-usb",
+        "dual-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "需要 S3-MINI-1 小模块、双 USB 和原生 USB/JTAG 的入门开发。",
+          "bad": "新项目首选；官方已停产，建议改用 DevKitC-1。",
+          "note": "已停产/EOL；双 USB（Micro-USB UART + USB-C 原生），8/8。"
+        },
+        "zh-Hant": {
+          "good": "需要 S3-MINI-1 小模組、雙 USB 和原生 USB/JTAG 的入門開發。",
+          "bad": "新專案首選；官方已停產，建議改用 DevKitC-1。",
+          "note": "已停產/EOL；雙 USB（Micro-USB UART + USB-C 原生），8/8。"
+        },
+        "en": {
+          "good": "Entry development needing the small S3-MINI-1 module, dual USB and native USB/JTAG.",
+          "bad": "A first choice for new projects; it is EOL, prefer DevKitC-1.",
+          "note": "EOL/discontinued; dual USB (Micro-USB UART + USB-C native), 8/8."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitm-1/user_guide.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
           ]
         }
       ],
