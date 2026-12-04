@@ -777,7 +777,7 @@
     "compatible": "Compatible",
     "any_board": "Any board",
     "official": "Official page",
-    "layer_note": "Modules are sold separately. Compatibility is decided by connector, brand allow-list and board allow-list; it is not an onboard feature.",
+    "layer_note": "Modules are sold separately; one module can belong to several capability categories. Compatibility is decided by connector, brand allow-list and board allow-list; it is not an onboard feature.",
     "unit": "modules"
   }
 }
