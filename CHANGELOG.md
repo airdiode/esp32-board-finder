@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.21（本地）
+
+### M5Stack Basic
+
+- 新增 M5Stack Basic：ESP32-D0WDQ6-V3、16 MB Flash、2.0" 320×240 屏、喇叭、3 键、110 mAh 内置电池、Grove/M5-Bus。
+- 板卡 84 → **85**（77 开发板 + 8 裸模组）；构建 303 → **306**。
+- 首页 142.6 KB / 17.0 KB gzip。
+
 ## 2026-12-05 · v1.0.20（本地）
 
 ### M5Stack StampS3 / AtomS3U

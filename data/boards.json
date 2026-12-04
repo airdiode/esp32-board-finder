@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 84,
+  "count": 85,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -12378,6 +12378,163 @@
             "usb_types",
             "vin_range",
             "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-basic",
+      "brand_id": "m5stack",
+      "name": "M5Stack Basic",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2018,
+      "url_official": "https://docs.m5stack.com/en/core/basic",
+      "url_docs": "https://docs.m5stack.com/en/core/basic",
+      "price": {
+        "min": 249,
+        "max": 299,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2104",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 15,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 2.0,
+        "resolution": "320x240",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": 54,
+        "w": 54,
+        "h": 17
+      },
+      "antenna": "pcb",
+      "operating_temp_c": {
+        "min": 0,
+        "max": 60
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove",
+        "m5bus"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做带屏、喇叭、三按键和内置电池的入门桌面控制器。",
+          "bad": "需要触摸、摄像头或大量 GPIO 的项目。",
+          "note": "2.0 屏不支持触摸；内置 110mAh 电池，无外部电池接口。"
+        },
+        "zh-Hant": {
+          "good": "做帶螢幕、喇叭、三按鍵和內建電池的入門桌面控制器。",
+          "bad": "需要觸控、攝影機或大量 GPIO 的專案。",
+          "note": "2.0 螢幕不支援觸控；內建 110mAh 電池，無外部電池介面。"
+        },
+        "en": {
+          "good": "Entry-level desktop controllers with screen, speaker, three buttons and an internal battery.",
+          "bad": "Projects needing touch, a camera or many GPIOs.",
+          "note": "The 2.0-inch screen is not touch; 110 mAh battery is internal, with no external battery connector."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/basic",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "operating_temp_c",
             "mounting_holes",
             "price"
           ]

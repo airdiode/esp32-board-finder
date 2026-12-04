@@ -22,10 +22,10 @@
 | 4 | 2026-12-04 | Heltec / Unexpected Maker / Elecrow | 14 | 0 | 0 error |
 | 5 | 2026-12-04 | Espressif（裸模组） | 0 | 8 | 0 error |
 | 7 | 2026-12-05 | Seeed XIAO Display Gadgets | 3 | 0 | 0 error |
-| 8 | 2026-12-05 | M5Stack Atom Lite / Matrix / S3R / StampS3 / AtomS3U | 5 | 0 | 0 error |
+| 8 | 2026-12-05 | M5Stack Atom Lite / Matrix / S3R / StampS3 / AtomS3U / Basic | 6 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 50 件 | 0 error |
 
-合计：76 款开发板 + 8 款裸模组 + 50 件扩展模组。
+合计：77 款开发板 + 8 款裸模组 + 50 件扩展模组。
 
 ## 3. 链接核对
 
