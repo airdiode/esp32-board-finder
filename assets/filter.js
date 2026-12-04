@@ -4,6 +4,7 @@ import { stateWithModules } from './modules.js';
 
 const SORTS = ['recommended', 'price_asc', 'price_desc', 'features', 'gpio', 'flash', 'year', 'brand'];
 const SHAPES = ['rect', 'square', 'circle'];
+const DTYPES = ['oled', 'tft', 'eink', 'lcd'];
 const normalize = (s) => String(s || '').toLowerCase().replace(/[\s\-_/]+/g, '');
 
 export async function init() {
@@ -40,7 +41,7 @@ export async function init() {
   };
 
   const state = {
-    f: new Set(), mods: false, brand: new Set(), soc: new Set(), shape: new Set(),
+    f: new Set(), mods: false, brand: new Set(), soc: new Set(), shape: new Set(), dtype: new Set(),
     price: null, size: null, temp: false, active: false, modules: false,
     strict: false, q: '', sort: 'recommended',
   };
@@ -57,6 +58,9 @@ export async function init() {
   if (params.has('soc')) params.get('soc').split(',').forEach((x) => x && state.soc.add(x));
   if (params.has('shape')) params.get('shape').split(',').forEach((x) => {
     if (SHAPES.includes(x)) state.shape.add(x); else invalid = true;
+  });
+  if (params.has('dtype')) params.get('dtype').split(',').forEach((x) => {
+    if (DTYPES.includes(x)) state.dtype.add(x); else invalid = true;
   });
   if (params.get('price')) state.price = Number(params.get('price')) || null;
   if (params.get('size')) state.size = Number(params.get('size')) || null;
@@ -78,6 +82,7 @@ export async function init() {
     if (state.brand.size && !state.brand.has(b.b)) return false;
     if (state.soc.size && !state.soc.has(b.s)) return false;
     if (state.shape.size && !state.shape.has(b.sh)) return false;
+    if (state.dtype.size && !state.dtype.has(b.dt)) return false;
     if (state.price != null && (b.p == null || b.p > state.price)) return false;
     if (state.size != null && (b.z == null || b.z > state.size)) return false;
     if (state.temp && !(b.temp && (b.temp[0] <= -20 || b.temp[1] >= 70))) return false;
@@ -211,6 +216,7 @@ export async function init() {
     for (const b of state.brand) items.push(['brand', b, brandLabel(b)]);
     for (const s of state.soc) items.push(['soc', s, t('enum.' + s)]);
     for (const s of state.shape) items.push(['shape', s, t('enum.shape_' + s)]);
+    for (const s of state.dtype) items.push(['dtype', s, t('enum.' + s)]);
     if (state.price != null) items.push(['price', String(state.price), '≤ ¥' + state.price]);
     if (state.size != null) items.push(['size', String(state.size), '≤ ' + state.size + ' mm']);
     if (state.temp) items.push(['temp', 'industrial', t('more.temp_industrial')]);
@@ -257,6 +263,7 @@ export async function init() {
     for (const b of state.brand) candidates.push(['brand', b, brandLabel(b)]);
     for (const s of state.soc) candidates.push(['soc', s, t('enum.' + s)]);
     for (const s of state.shape) candidates.push(['shape', s, t('enum.shape_' + s)]);
+    for (const s of state.dtype) candidates.push(['dtype', s, t('enum.' + s)]);
     if (state.price != null) candidates.push(['price', String(state.price), '≤ ¥' + state.price]);
     if (state.size != null) candidates.push(['size', String(state.size), '≤ ' + state.size + ' mm']);
     if (state.temp) candidates.push(['temp', 'industrial', t('more.temp_industrial')]);
@@ -274,7 +281,7 @@ export async function init() {
 
   function cloneState() {
     return {
-      ...state, f: new Set(state.f), brand: new Set(state.brand), soc: new Set(state.soc), shape: new Set(state.shape),
+      ...state, f: new Set(state.f), brand: new Set(state.brand), soc: new Set(state.soc), shape: new Set(state.shape), dtype: new Set(state.dtype),
     };
   }
 
@@ -282,6 +289,7 @@ export async function init() {
     if (st.brand.size && !st.brand.has(b.b)) return 'no';
     if (st.soc.size && !st.soc.has(b.s)) return 'no';
     if (st.shape.size && !st.shape.has(b.sh)) return 'no';
+    if (st.dtype.size && !st.dtype.has(b.dt)) return 'no';
     if (st.price != null && (b.p == null || b.p > st.price)) return 'no';
     if (st.size != null && (b.z == null || b.z > st.size)) return 'no';
     if (st.temp && !(b.temp && (b.temp[0] <= -20 || b.temp[1] >= 70))) return 'no';
@@ -304,6 +312,7 @@ export async function init() {
     else if (kind === 'brand') st.brand.delete(value);
     else if (kind === 'soc') st.soc.delete(value);
     else if (kind === 'shape') st.shape.delete(value);
+    else if (kind === 'dtype') st.dtype.delete(value);
     else if (kind === 'price') st.price = null;
     else if (kind === 'size') st.size = null;
     else if (kind === 'temp') st.temp = false;
@@ -359,6 +368,7 @@ export async function init() {
     if (state.brand.size) p.set('brand', [...state.brand].join(','));
     if (state.soc.size) p.set('soc', [...state.soc].join(','));
     if (state.shape.size) p.set('shape', [...state.shape].join(','));
+    if (state.dtype.size) p.set('dtype', [...state.dtype].join(','));
     if (state.price != null) p.set('price', String(state.price));
     if (state.size != null) p.set('size', String(state.size));
     if (state.temp) p.set('temp', 'industrial');
@@ -376,6 +386,7 @@ export async function init() {
     $$('[data-brand]').forEach((c) => { c.checked = state.brand.has(c.value); });
     $$('[data-soc]').forEach((c) => { c.checked = state.soc.has(c.value); });
     $$('[data-shape]').forEach((c) => { c.checked = state.shape.has(c.value); });
+    $$('[data-dtype]').forEach((c) => { c.checked = state.dtype.has(c.value); });
     $$('[data-price]').forEach((s) => { s.value = state.price != null ? String(state.price) : ''; });
     $$('[data-size]').forEach((s) => { s.value = state.size != null ? String(state.size) : ''; });
     $$('[data-temp]').forEach((c) => { c.checked = state.temp; });
@@ -414,6 +425,9 @@ export async function init() {
   $$('[data-shape]').forEach((c) => c.addEventListener('change', () => {
     if (c.checked) state.shape.add(c.value); else state.shape.delete(c.value); render();
   }));
+  $$('[data-dtype]').forEach((c) => c.addEventListener('change', () => {
+    if (c.checked) state.dtype.add(c.value); else state.dtype.delete(c.value); render();
+  }));
   $$('[data-price]').forEach((s) => s.addEventListener('change', () => { state.price = s.value ? Number(s.value) : null; render(); }));
   $$('[data-size]').forEach((s) => s.addEventListener('change', () => { state.size = s.value ? Number(s.value) : null; render(); }));
   $$('[data-temp]').forEach((c) => c.addEventListener('change', () => { state.temp = c.checked; render(); }));
@@ -421,7 +435,7 @@ export async function init() {
   $$('[data-include-modules]').forEach((c) => c.addEventListener('change', () => { state.modules = c.checked; render(); }));
   $$('[data-strict]').forEach((c) => c.addEventListener('change', () => { state.strict = c.checked; render(); }));
   $('[data-reset]').addEventListener('click', () => {
-    state.f.clear(); state.brand.clear(); state.soc.clear(); state.shape.clear();
+    state.f.clear(); state.brand.clear(); state.soc.clear(); state.shape.clear(); state.dtype.clear();
     Object.assign(state, { mods: false, price: null, size: null, temp: false, active: false, modules: false, strict: false, q: '', sort: 'recommended' });
     syncControls(); render();
   });

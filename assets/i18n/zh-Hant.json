@@ -257,7 +257,8 @@
     "temp_any": "不限",
     "apply": "套用",
     "clear": "清除",
-    "shape": "螢幕形狀"
+    "shape": "螢幕形狀",
+    "dtype": "螢幕類型"
   },
   "sort": {
     "recommended": "推薦順序",
@@ -714,7 +715,7 @@
     "ceramic": "陶瓷天線",
     "oled": "OLED",
     "tft": "TFT",
-    "eink": "電子紙",
+    "eink": "墨水屏",
     "lcd": "LCD",
     "spi": "SPI",
     "i2c": "I2C",

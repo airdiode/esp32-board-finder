@@ -334,7 +334,7 @@ def card_html(b, lang, modules=MODULES, root="./"):
 
 def feature_chip(lang, key, count):
     name = feature_name(lang, key)
-    return f'''<button type="button" class="chip" data-feature="{key}" aria-pressed="false" aria-label="{esc(t(lang, 'a11y.facet', feature=name, count=count))}">
+    return f'''<button type="button" class="chip" data-feature="{key}" aria-label="{esc(t(lang, 'a11y.facet', feature=name, count=count))}">
   <span class="chip-box" aria-hidden="true"></span>
   <span class="chip-label">{esc(name)}</span>
   <span class="chip-count" data-facet="{key}">{count}</span>
@@ -366,12 +366,17 @@ def more_panel(lang):
         f'<label class="check"><input type="checkbox" data-shape value="{s}"><span>{esc(t(lang, "enum.shape_" + s))}</span></label>'
         for s in lib.DISPLAY_SHAPES
     )
+    dtype_checks = "".join(
+        f'<label class="check"><input type="checkbox" data-dtype value="{s}"><span>{esc(t(lang, "enum." + s))}</span></label>'
+        for s in lib.DISPLAY_TYPES if s != "none"
+    )
     price_opts = "".join(f'<option value="{v}">{v and ("≤ ¥" + str(v)) or t(lang, "more.any_price")}</option>' for v in ["", "50", "150", "400", "800"])
     size_opts = "".join(f'<option value="{v}">{v and ("≤ " + str(v) + " mm") or t(lang, "more.any_size")}</option>' for v in ["", "30", "50", "80", "120"])
     return f'''<div class="more-grid">
   <fieldset><legend>{esc(t(lang, 'more.brand'))}</legend><div class="check-grid">{brand_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.soc'))}</legend><div class="check-grid">{soc_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.shape'))}</legend><div class="check-grid">{shape_checks}</div></fieldset>
+  <fieldset><legend>{esc(t(lang, 'more.dtype'))}</legend><div class="check-grid">{dtype_checks}</div></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.price'))}</legend><select data-price>{price_opts}</select></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.size'))}</legend><select data-size>{size_opts}</select></fieldset>
   <fieldset><legend>{esc(t(lang, 'more.temp'))}</legend>
@@ -572,6 +577,7 @@ def build_index(lang):
             "p": lib.price_of(b), "f": b.get("flash_mb"), "r": b.get("psram_mb"),
             "g": b.get("gpio"), "z": lib.longest_edge(b), "y": b.get("released_year"),
             "on": on, "m": modkeys, "sh": (b.get("display") or {}).get("shape"),
+            "dt": (b.get("display") or {}).get("type") if (b.get("display") or {}).get("type") not in (None, "none") else None,
             "temp": [tval["min"], tval["max"]] if tval and tval.get("min") is not None else None,
             "d": 1 if b.get("url_docs") else 0,
             "q": normalize(search),

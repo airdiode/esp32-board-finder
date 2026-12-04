@@ -257,7 +257,8 @@
     "temp_any": "Any",
     "apply": "Apply",
     "clear": "Clear",
-    "shape": "Screen shape"
+    "shape": "Screen shape",
+    "dtype": "Screen type"
   },
   "sort": {
     "recommended": "Recommended",
@@ -714,7 +715,7 @@
     "ceramic": "Ceramic antenna",
     "oled": "OLED",
     "tft": "TFT",
-    "eink": "E-paper",
+    "eink": "E-ink",
     "lcd": "LCD",
     "spi": "SPI",
     "i2c": "I2C",
