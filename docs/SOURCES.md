@@ -24,9 +24,10 @@
 | 7 | 2026-12-05 | Seeed XIAO Display Gadgets | 3 | 0 | 0 error |
 | 8 | 2026-12-05 | M5Stack Atom Lite / Matrix / S3R / StampS3 / AtomS3U / Basic | 6 | 0 | 0 error |
 | 9 | 2026-12-05 | M5Stack Tough / CoreInk | 2 | 0 | 0 error |
+| 10 | 2026-12-05 | M5Stack Core2 v1.1 | 1 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 54 件 | 0 error |
 
-合计：79 款开发板 + 8 款裸模组 + 54 件扩展模组。
+合计：80 款开发板 + 8 款裸模组 + 54 件扩展模组。
 
 ## 3. 链接核对
 

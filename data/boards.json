@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 87,
+  "count": 88,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -12849,6 +12849,162 @@
             "vin_range",
             "wifi",
             "operating_temp_c",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-core2-v1-1",
+      "brand_id": "m5stack",
+      "name": "M5Stack Core2 v1.1",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2023,
+      "url_official": "https://docs.m5stack.com/en/core/Core2_v1.1",
+      "url_docs": "https://docs.m5stack.com/en/core/Core2_v1.1",
+      "price": {
+        "min": 399,
+        "max": 499,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH9102F",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 2.0,
+        "resolution": "320x240",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": true,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": 54,
+        "w": 54,
+        "h": 24
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": true,
+      "ecosystem": [
+        "grove",
+        "m5bus"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要触摸、IMU、麦克风、喇叭、RTC 和振动的桌面控制器。",
+          "bad": "需要摄像头、LoRa 或大量 GPIO 的项目。",
+          "note": "AXP2101 + INA3221，带 RTC 电池和振动马达；屏幕下方三点是触摸热区。"
+        },
+        "zh-Hant": {
+          "good": "要觸控、IMU、麥克風、喇叭、RTC 和震動的桌面控制器。",
+          "bad": "需要攝影機、LoRa 或大量 GPIO 的專案。",
+          "note": "AXP2101 + INA3221，帶 RTC 電池和震動馬達；螢幕下方三點是觸控熱區。"
+        },
+        "en": {
+          "good": "Desktop controllers needing touch, IMU, mic, speaker, RTC and haptics.",
+          "bad": "Projects needing a camera, LoRa or many GPIOs.",
+          "note": "AXP2101 + INA3221 with RTC battery and vibration motor; three dots below the screen are touch zones."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/Core2_v1.1",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "haptic",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
             "mounting_holes",
             "price"
           ]
