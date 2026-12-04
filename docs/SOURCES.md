@@ -34,9 +34,10 @@
 | 17 | 2026-12-05 | Waveshare ESP32-S3-Touch-LCD-1.47 | 1 | 0 | 0 error |
 | 18 | 2026-12-05 | Waveshare ESP32-S3-Touch-AMOLED-1.43 | 1 | 0 | 0 error |
 | 19 | 2026-12-05 | Waveshare ESP32-S3-Touch-LCD-1.69 | 1 | 0 | 0 error |
+| 20 | 2026-12-05 | Waveshare ESP32-S3-Touch-LCD-2.8 | 1 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：91 款开发板 + 8 款裸模组 + 57 件扩展模组。
+合计：92 款开发板 + 8 款裸模组 + 57 件扩展模组。
 
 ## 3. 链接核对
 
