@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 97,
+  "count": 98,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -7542,6 +7542,14 @@
             "vin_range",
             "wifi"
           ]
+        },
+        {
+          "url": "https://www.sparkfun.com/products/13907",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -7680,6 +7688,14 @@
             "usb_types",
             "vin_range",
             "wifi"
+          ]
+        },
+        {
+          "url": "https://www.sparkfun.com/products/15663",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -7822,6 +7838,14 @@
             "wifi",
             "zigbee"
           ]
+        },
+        {
+          "url": "https://www.sparkfun.com/products/22924",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -7959,6 +7983,14 @@
             "usb_types",
             "vin_range",
             "wifi"
+          ]
+        },
+        {
+          "url": "https://www.sparkfun.com/products/17743",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -11856,6 +11888,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/Atom-Lite",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -12006,6 +12046,14 @@
             "antenna",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/Atom-Matrix",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -12159,6 +12207,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/AtomS3R",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -12310,6 +12366,14 @@
             "wifi",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/StampS3",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -12463,6 +12527,14 @@
             "wifi",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/AtomS3U",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -12622,6 +12694,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/basic",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -12777,6 +12857,14 @@
             "wifi",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/tough",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -12938,6 +13026,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/CoreInk",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -13095,6 +13191,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://docs.m5stack.com/en/core/Core2_v1.1",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -13249,6 +13353,14 @@
             "wifi",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -13405,6 +13517,14 @@
             "wifi",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -13563,6 +13683,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -13718,6 +13846,14 @@
             "light_sensor",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],
@@ -14379,6 +14515,14 @@
             "mounting_holes",
             "price"
           ]
+        },
+        {
+          "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitm-1/user_guide.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
         }
       ],
       "data_status": "complete",
@@ -14530,6 +14674,175 @@
             "wifi",
             "mounting_holes",
             "price"
+          ]
+        },
+        {
+          "url": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.47",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-43",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-Touch-AMOLED-1.43",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43",
+      "url_docs": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43",
+      "price": {
+        "min": 249,
+        "max": 299,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "oled",
+        "shape": "circle",
+        "size_in": 1.43,
+        "resolution": "466x466",
+        "touch": true,
+        "interface": "qspi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 1.43 英寸圆形 AMOLED 表盘、旋钮或桌面小屏。",
+          "bad": "需要摄像头、SD 卡或音频的项目。",
+          "note": "466×466 圆屏、触摸、RTC、六轴 IMU；带金属外壳版本另售。"
+        },
+        "zh-Hant": {
+          "good": "做 1.43 吋圓形 AMOLED 錶盤、旋鈕或桌面小螢幕。",
+          "bad": "需要攝影機、SD 卡或音訊的專案。",
+          "note": "466×466 圓屏、觸控、RTC、六軸 IMU；帶金屬外殼版本另售。"
+        },
+        "en": {
+          "good": "1.43-inch round AMOLED dials, knobs or small desktop screens.",
+          "bad": "Projects needing a camera, SD card or audio.",
+          "note": "466×466 round touch screen, RTC and 6-axis IMU; metal-case version sold separately."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.com/esp32-s3-touch-amoled-1.43.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "tags"
           ]
         }
       ],

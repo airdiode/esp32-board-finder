@@ -970,6 +970,16 @@
       "notes": "Waveshare official documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-43",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-amoled-1-43.webp",
+      "source_page": "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.43",
+      "image_url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-AMOLED-1.43-1-8365cc89233eb3dbb8fbf4562174ef8e.webp",
+      "kind": "photo",
+      "notes": "Waveshare official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

@@ -32,9 +32,10 @@
 | 15 | 2026-12-05 | DFRobot FireBeetle 2 ESP32-C5 | 1 | 0 | 0 error |
 | 16 | 2026-12-05 | Espressif ESP32-S3-DevKitM-1 | 1 | 0 | 0 error |
 | 17 | 2026-12-05 | Waveshare ESP32-S3-Touch-LCD-1.47 | 1 | 0 | 0 error |
+| 18 | 2026-12-05 | Waveshare ESP32-S3-Touch-AMOLED-1.43 | 1 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：89 款开发板 + 8 款裸模组 + 57 件扩展模组。
+合计：90 款开发板 + 8 款裸模组 + 57 件扩展模组。
 
 ## 3. 链接核对
 
