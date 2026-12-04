@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.30（本地）
+
+### SparkFun Qwiic 执行/识别模组
+
+- 新增 Qwiic Relay、Qwiic Ultrasonic、Qwiic Dynamic NFC/RFID Tag。
+- 扩展模组 54 → **57 件**；SparkFun 模组 4 → **7 件**。
+- 板卡 93 不变，首页不受影响。
+
 ## 2026-12-05 · v1.0.29（本地）
 
 ### Adafruit ESP32-S3 Reverse TFT Feather

@@ -705,7 +705,7 @@
   "modules": {
     "kicker": "MODULES",
     "title": "Expansion module catalog",
-    "lede": "This is the module layer, not onboard features. Browse 54 modules by capability, connector, compatible brand and official source.",
+    "lede": "This is the module layer, not onboard features. Browse 57 modules by capability, connector, compatible brand and official source.",
     "count": "{n} modules",
     "search_label": "Search module, brand or capability",
     "search_ph": "Try GPS, relay, Grove…",

@@ -7,7 +7,7 @@
 ## 当前规模
 
 - 93 条板卡 = 85 款开发板 + 8 款裸模组
-- 54 件扩展模组
+- 57 件扩展模组
 - 12 个品牌
 
 | 品牌 | 开发板记录 | 官方盘点入口 |
@@ -25,7 +25,7 @@
 | Unexpected Maker | 4 | https://www.unexpectedmaker.com/ |
 | Elecrow | 4 | https://www.elecrow.com/ |
 
-模组记录按品牌：M5Stack 16、Seeed 17、DFRobot 7、Adafruit 7、SparkFun 4、Elecrow 3。
+模组记录按品牌：M5Stack 16、Seeed 17、DFRobot 7、Adafruit 7、SparkFun 7、Elecrow 3。
 
 ## 本轮补入：Seeed XIAO Display Gadgets
 

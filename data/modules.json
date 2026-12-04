@@ -1715,6 +1715,84 @@
           ]
         }
       ]
+    },
+    {
+      "id": "sparkfun-qwiic-relay",
+      "brand_id": "sparkfun",
+      "name": "SparkFun Qwiic Relay",
+      "provides": [
+        "relay"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.sparkfun.com/qwiic_relay_py/",
+      "price": null,
+      "note_zh": "Qwiic 单路继电器，I2C 控制。",
+      "note_hant": "Qwiic 單路繼電器，I2C 控制。",
+      "note_en": "Single-channel Qwiic relay over I2C.",
+      "sources": [
+        {
+          "url": "https://docs.sparkfun.com/qwiic_relay_py/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparkfun-qwiic-ultrasonic",
+      "brand_id": "sparkfun",
+      "name": "SparkFun Qwiic Ultrasonic Distance Sensor",
+      "provides": [
+        "ultrasonic"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.sparkfun.com/SparkFun_Ultrasonic_Distance_Sensor-Qwiic/",
+      "price": null,
+      "note_zh": "Qwiic 超声波测距，2–400 cm。",
+      "note_hant": "Qwiic 超音波測距，2–400 cm。",
+      "note_en": "Qwiic ultrasonic ranging, 2–400 cm.",
+      "sources": [
+        {
+          "url": "https://docs.sparkfun.com/SparkFun_Ultrasonic_Distance_Sensor-Qwiic/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "ultrasonic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparkfun-qwiic-nfc",
+      "brand_id": "sparkfun",
+      "name": "SparkFun Qwiic Dynamic NFC/RFID Tag",
+      "provides": [
+        "nfc"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://learn.sparkfun.com/tutorials/qwiic-dynamic-nfcrfid-tag-hookup-guide",
+      "price": null,
+      "note_zh": "ST25DV64KC 动态 NFC/RFID 标签，Qwiic I2C。",
+      "note_hant": "ST25DV64KC 動態 NFC/RFID 標籤，Qwiic I2C。",
+      "note_en": "ST25DV64KC dynamic NFC/RFID tag over Qwiic I2C.",
+      "sources": [
+        {
+          "url": "https://learn.sparkfun.com/tutorials/qwiic-dynamic-nfcrfid-tag-hookup-guide",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "nfc"
+          ]
+        }
+      ]
     }
   ]
 }
