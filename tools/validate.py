@@ -391,8 +391,8 @@ def main():
             r.warn(where, "matches no board")
     if len(set(mids)) != len(mids):
         r.err("modules", "duplicate ids")
-    if not 25 <= len(modules) <= 50:
-        r.err("modules", f"expected 25-50 modules, got {len(modules)}")
+    if not 25 <= len(modules) <= 60:
+        r.err("modules", f"expected 25-60 modules, got {len(modules)}")
 
     # scenarios
     for s in scenarios.get("scenarios", []):

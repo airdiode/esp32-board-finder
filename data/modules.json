@@ -1611,6 +1611,110 @@
           ]
         }
       ]
+    },
+    {
+      "id": "grove-relay",
+      "brand_id": "seeed",
+      "name": "Grove - Relay",
+      "provides": [
+        "relay"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-Relay/",
+      "price": null,
+      "note_zh": "单路 Grove 继电器，控制大功率负载。",
+      "note_hant": "單路 Grove 繼電器，控制大功率負載。",
+      "note_en": "Single-channel Grove relay for switching higher-power loads.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-Relay/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-ultrasonic-ranger",
+      "brand_id": "seeed",
+      "name": "Grove - Ultrasonic Ranger",
+      "provides": [
+        "ultrasonic"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/",
+      "price": null,
+      "note_zh": "Grove 超声波测距，适合避障与液位。",
+      "note_hant": "Grove 超音波測距，適合避障與液位。",
+      "note_en": "Grove ultrasonic ranging for obstacle and level sensing.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "ultrasonic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-fingerprint-sensor",
+      "brand_id": "seeed",
+      "name": "Grove - Fingerprint Sensor",
+      "provides": [
+        "fingerprint"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/",
+      "price": null,
+      "note_zh": "Grove 电容式指纹识别，UART。",
+      "note_hant": "Grove 電容式指紋辨識，UART。",
+      "note_en": "Grove capacitive fingerprint sensor over UART.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "fingerprint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grove-nfc",
+      "brand_id": "seeed",
+      "name": "Grove - NFC (PN532)",
+      "provides": [
+        "nfc"
+      ],
+      "connector": "grove",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://wiki.seeedstudio.com/Grove_NFC/",
+      "price": null,
+      "note_zh": "PN532 NFC/RFID 读卡，Grove I2C/UART。",
+      "note_hant": "PN532 NFC/RFID 讀卡，Grove I2C/UART。",
+      "note_en": "PN532 NFC/RFID reader over Grove I2C/UART.",
+      "sources": [
+        {
+          "url": "https://wiki.seeedstudio.com/Grove_NFC/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "nfc"
+          ]
+        }
+      ]
     }
   ]
 }

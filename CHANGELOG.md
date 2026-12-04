@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.22（本地）
+
+### Seeed Grove 执行/识别模组
+
+- 新增 Grove Relay、Grove Ultrasonic Ranger、Grove Fingerprint Sensor、Grove NFC (PN532) 四件。
+- 扩展模组 50 → **54 件**；模组目录「执行器」「传感」「NFC」分类同步。
+- 板卡 85 不变，首页不受影响。
+
 ## 2026-12-05 · v1.0.21（本地）
 
 ### M5Stack Basic
