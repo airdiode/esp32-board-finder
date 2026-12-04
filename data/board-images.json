@@ -920,6 +920,16 @@
       "notes": "LilyGO official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "adafruit-esp32s3-reverse-tft-feather",
+      "file": "assets/img/boards/adafruit-esp32s3-reverse-tft-feather.webp",
+      "source_page": "https://www.adafruit.com/product/5691",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5691-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

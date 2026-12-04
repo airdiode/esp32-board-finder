@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.29（本地）
+
+### Adafruit ESP32-S3 Reverse TFT Feather
+
+- 新增 Reverse TFT Feather：ESP32-S3、4/2、1.14" 240×135 背面 TFT、三按键、LiPo、STEMMA QT。
+- 屏幕不是触摸；`f=display` 43。
+- 板卡 92 → **93**（85 开发板 + 8 裸模组）；构建 327 → **330**。
+
 ## 2026-12-05 · v1.0.28（本地）
 
 ### LilyGO T-Beam / T-Watch 2021

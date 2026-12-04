@@ -6,7 +6,7 @@
 
 ## 当前规模
 
-- 92 条板卡 = 84 款开发板 + 8 款裸模组
+- 93 条板卡 = 85 款开发板 + 8 款裸模组
 - 54 件扩展模组
 - 12 个品牌
 
@@ -17,7 +17,7 @@
 | Seeed Studio | 8 | https://www.seeedstudio.com/Seeed-Studio-XIAO-c-2428.html |
 | LilyGO | 11 | https://lilygo.cc/collections/all |
 | DFRobot | 4 | https://www.dfrobot.com/ |
-| Adafruit | 6 | https://www.adafruit.com/ |
+| Adafruit | 7 | https://www.adafruit.com/ |
 | Waveshare | 8 | https://www.waveshare.com/product/esp32.htm |
 | SparkFun | 5 | https://www.sparkfun.com/ |
 | WeAct | 4 | https://github.com/WeActStudio |
