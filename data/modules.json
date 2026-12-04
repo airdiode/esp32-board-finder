@@ -1369,6 +1369,118 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m5stack-module-rs232",
+      "brand_id": "m5stack",
+      "name": "Module13.2 RS232F",
+      "provides": [
+        "rs232"
+      ],
+      "connector": "m5bus",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/module/rs232",
+      "price": null,
+      "note_zh": "RS232 串口转换模块，适合工业设备与老式串口设备。",
+      "note_hant": "RS232 串口轉換模組，適合工業設備與舊式串口設備。",
+      "note_en": "RS232 serial converter for industrial and legacy serial equipment.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/module/rs232",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "rs232"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-ultrasonic",
+      "brand_id": "m5stack",
+      "name": "Unit Ultrasonic",
+      "provides": [
+        "ultrasonic"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/Ultrasonic",
+      "price": null,
+      "note_zh": "RCWL-9600 超声波测距，I2C，40 kHz，适合避障与液位。",
+      "note_hant": "RCWL-9600 超音波測距，I2C，40 kHz，適合避障與液位。",
+      "note_en": "RCWL-9600 ultrasonic ranging over I2C, 40 kHz, for obstacle and level sensing.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/Ultrasonic",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "ultrasonic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-relay",
+      "brand_id": "m5stack",
+      "name": "Unit Relay",
+      "provides": [
+        "relay"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/relay",
+      "price": null,
+      "note_zh": "单路继电器，Grove 控制，可切换 AC 220V/3A 或 DC 30V 负载。",
+      "note_hant": "單路繼電器，Grove 控制，可切換 AC 220V/3A 或 DC 30V 負載。",
+      "note_en": "Single-channel relay, Grove-controlled, switches AC 220V/3A or DC 30V loads.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/relay",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "relay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m5stack-unit-encodermotor",
+      "brand_id": "m5stack",
+      "name": "Unit EncoderMotor Driver",
+      "provides": [
+        "motor"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/protocol/U232/I2C",
+      "price": null,
+      "note_zh": "带编码器的直流电机驱动，I2C 控制，可读转速/位置。",
+      "note_hant": "帶編碼器的直流馬達驅動，I2C 控制，可讀轉速/位置。",
+      "note_en": "DC motor driver with encoder feedback over I2C; reads speed and position.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/protocol/U232/I2C",
+          "type": "official-doc",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "motor"
+          ]
+        }
+      ]
     }
   ]
 }

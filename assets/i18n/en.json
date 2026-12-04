@@ -218,6 +218,22 @@
     "poe": {
       "name": "PoE power",
       "desc": "IEEE 802.3af Power over Ethernet; no separate supply."
+    },
+    "rs232": {
+      "name": "RS232 serial",
+      "desc": "Industrial/legacy serial devices; level conversion needed."
+    },
+    "ultrasonic": {
+      "name": "Ultrasonic ranging",
+      "desc": "40 kHz ultrasonic for obstacle and level sensing."
+    },
+    "relay": {
+      "name": "Relay",
+      "desc": "Switch high-power loads from logic-level control."
+    },
+    "motor": {
+      "name": "Motor driver",
+      "desc": "DC, stepper or encoder motor drivers."
     }
   },
   "more": {
@@ -753,7 +769,7 @@
   "modules": {
     "kicker": "MODULES",
     "title": "Expansion module catalog",
-    "lede": "This is the module layer, not onboard features. Browse 41 modules by capability, connector, compatible brand and official source.",
+    "lede": "This is the module layer, not onboard features. Browse 45 modules by capability, connector, compatible brand and official source.",
     "count": "{n} modules",
     "search_label": "Search module, brand or capability",
     "search_ph": "Try GPS, relay, Grove…",
@@ -778,6 +794,8 @@
     "any_board": "Any board",
     "official": "Official page",
     "layer_note": "Modules are sold separately; one module can belong to several capability categories. Compatibility is decided by connector, brand allow-list and board allow-list; it is not an onboard feature.",
-    "unit": "modules"
+    "unit": "modules",
+    "cat_industrial": "Industrial & bus",
+    "cat_actuator": "Actuators"
   }
 }

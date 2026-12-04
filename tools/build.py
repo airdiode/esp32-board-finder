@@ -37,9 +37,11 @@ MODULE_CATEGORIES = [
     ("camera", ["camera"]),
     ("wireless", ["wifi", "ble", "lora", "cellular", "gps"]),
     ("nfc", ["nfc"]),
-    ("sensing", ["imu", "rtc", "environment_sensor", "light_sensor", "laser", "radar", "fingerprint"]),
+    ("sensing", ["imu", "rtc", "environment_sensor", "light_sensor", "laser", "radar", "fingerprint", "ultrasonic"]),
     ("audio", ["mic", "speaker"]),
     ("storage", ["sd_card", "psram"]),
+    ("industrial", ["rs232", "mbus"]),
+    ("actuator", ["relay", "motor"]),
 ]
 SCEN = lib.load("scenarios.json")
 
