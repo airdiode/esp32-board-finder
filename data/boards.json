@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 79,
+  "count": 81,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -11626,6 +11626,306 @@
             "usb_types",
             "vin_range",
             "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-atom-lite",
+      "brand_id": "m5stack",
+      "name": "M5Stack Atom Lite",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2020,
+      "url_official": "https://docs.m5stack.com/en/core/Atom-Lite",
+      "url_docs": "https://docs.m5stack.com/en/core/Atom-Lite",
+      "price": {
+        "min": 69,
+        "max": 89,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2104",
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 6,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": null,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 24,
+        "w": 24,
+        "h": 10
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove"
+      ],
+      "tags": [
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做超小体积的 Wi-Fi/BLE 节点、遥控或灯效控制器。",
+          "bad": "需要屏幕、电池或大量 GPIO 的项目。",
+          "note": "只有 6 个可用 GPIO；Atom Lite 无 IMU，Matrix 有 5×5 RGB 点阵和 MPU6886。"
+        },
+        "zh-Hant": {
+          "good": "做超小體積的 Wi-Fi/BLE 節點、遙控或燈效控制器。",
+          "bad": "需要螢幕、電池或大量 GPIO 的專案。",
+          "note": "只有 6 個可用 GPIO；Atom Lite 無 IMU，Matrix 有 5×5 RGB 點陣和 MPU6886。"
+        },
+        "en": {
+          "good": "Tiny Wi-Fi/BLE nodes, remotes and LED-effect controllers.",
+          "bad": "Projects needing a screen, battery or many GPIOs.",
+          "note": "Only six exposed GPIOs; Lite has no IMU, Matrix has a 5×5 RGB matrix and MPU6886."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/Atom-Lite",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "antenna",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-atom-matrix",
+      "brand_id": "m5stack",
+      "name": "M5Stack Atom Matrix",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2021,
+      "url_official": "https://docs.m5stack.com/en/core/Atom-Matrix",
+      "url_docs": "https://docs.m5stack.com/en/core/Atom-Matrix",
+      "price": {
+        "min": 99,
+        "max": 119,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2104",
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 6,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": null,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 24,
+        "w": 24,
+        "h": 13.8
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove"
+      ],
+      "tags": [
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做超小体积的 Wi-Fi/BLE 节点、遥控或灯效控制器。",
+          "bad": "需要屏幕、电池或大量 GPIO 的项目。",
+          "note": "只有 6 个可用 GPIO；Atom Lite 无 IMU，Matrix 有 5×5 RGB 点阵和 MPU6886。"
+        },
+        "zh-Hant": {
+          "good": "做超小體積的 Wi-Fi/BLE 節點、遙控或燈效控制器。",
+          "bad": "需要螢幕、電池或大量 GPIO 的專案。",
+          "note": "只有 6 個可用 GPIO；Atom Lite 無 IMU，Matrix 有 5×5 RGB 點陣和 MPU6886。"
+        },
+        "en": {
+          "good": "Tiny Wi-Fi/BLE nodes, remotes and LED-effect controllers.",
+          "bad": "Projects needing a screen, battery or many GPIOs.",
+          "note": "Only six exposed GPIOs; Lite has no IMU, Matrix has a 5×5 RGB matrix and MPU6886."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/Atom-Matrix",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "antenna",
+            "mounting_holes",
+            "price"
           ]
         }
       ],

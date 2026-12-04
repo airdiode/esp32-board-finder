@@ -6,14 +6,14 @@
 
 ## 当前规模
 
-- 79 条板卡 = 71 款开发板 + 8 款裸模组
+- 81 条板卡 = 73 款开发板 + 8 款裸模组
 - 50 件扩展模组
 - 12 个品牌
 
 | 品牌 | 开发板记录 | 官方盘点入口 |
 |---|---:|---|
 | Espressif | 14 | https://www.espressif.com/en/products/devkits |
-| M5Stack | 9 | https://shop.m5stack.com/collections/all |
+| M5Stack | 11 | https://shop.m5stack.com/collections/all |
 | Seeed Studio | 8 | https://www.seeedstudio.com/Seeed-Studio-XIAO-c-2428.html |
 | LilyGO | 7 | https://lilygo.cc/collections/all |
 | DFRobot | 4 | https://www.dfrobot.com/ |

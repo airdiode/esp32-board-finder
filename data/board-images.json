@@ -790,6 +790,26 @@
       "notes": "Seeed official display gadget photo",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "m5stack-atom-lite",
+      "file": "assets/img/boards/m5stack-atom-lite.webp",
+      "source_page": "https://docs.m5stack.com/en/core/Atom-Lite",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/ATOM%20Lite/img-b87e8051-87c6-41d7-a710-eb27f62eb785.webp",
+      "kind": "render",
+      "notes": "M5Stack official documentation image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atom-matrix",
+      "file": "assets/img/boards/m5stack-atom-matrix.webp",
+      "source_page": "https://docs.m5stack.com/en/core/Atom-Matrix",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/ATOM%20Matrix/img-bc9c8013-4f56-43ff-9dc5-0f6b8558790c.webp",
+      "kind": "render",
+      "notes": "M5Stack official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

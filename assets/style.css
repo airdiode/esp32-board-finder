@@ -508,7 +508,7 @@ table { border-collapse: collapse; width: 100%; }
 .status-active { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 55%, var(--line)); }
 .status-legacy { color: var(--module); border-color: color-mix(in srgb, var(--module) 55%, var(--line)); }
 .status-discontinued { color: var(--unknown); border-style: dashed; }
-.ficons { display: flex; flex-wrap: wrap; gap: 2px; margin: 0.85rem 0 0.65rem; }
+.ficons { display: flex; flex-wrap: wrap; gap: 2px; margin: 0.85rem 0 0.65rem; min-height: 3.5rem; align-content: flex-start; }
 .fbtn {
   width: 1.72rem; height: 1.72rem;
   display: grid; place-items: center;

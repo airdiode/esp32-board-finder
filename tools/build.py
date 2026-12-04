@@ -284,7 +284,6 @@ def feature_aria(lang, key, state):
 
 
 def card_html(b, lang, modules=MODULES, root="./"):
-    states = lib.feature_states(b, modules)
     ed = (b.get("editorial") or {}).get(lang) or {}
     href = root + lib.board_url(b, lang)
     title = b["name"]
@@ -303,15 +302,6 @@ def card_html(b, lang, modules=MODULES, root="./"):
         psram_s = f"{psram} MB"
     mem = f"{flash} MB" if flash is not None else "—"
     soc = enum_label(lang, b.get("soc"))
-    icons = []
-    for k in CARD_ICONS:
-        st = states.get(k, -1)
-        cls = {1: "on", 2: "mod", 0: "off", -1: "unknown"}[st]
-        aria = feature_name(lang, k) + " " + state_word(lang, st)
-        icons.append(
-            f'<button class="fbtn {cls}" data-f="{k}" aria-label="{esc(aria)}">'
-            f'<svg class=icon aria-hidden=true><use href=#i-{k}></use></svg></button>'
-        )
     return f'''<article class="card" data-id="{b['id']}">
   <div class="card-media"></div>
   <div class="card-top">
@@ -319,7 +309,7 @@ def card_html(b, lang, modules=MODULES, root="./"):
     <span class="pill status-{b.get('status')}">{esc(status_label(lang, b.get('status')))}</span>
   </div>
   <h3 class="card-title"><a href="{href}">{esc(title)}</a></h3>
-  <div class="ficons" role="group" aria-label="{esc(t(lang, 'board.features'))}">{''.join(icons)}</div>
+  <div class="ficons" data-card-features role="group" aria-label="{esc(t(lang, 'board.features'))}"></div>
   <p class="card-spec mono"><span>{esc(soc)}</span><span class="dot">·</span><span>{esc(mem)} / {esc(psram_s)}</span><span class="dot">·</span><span>{esc(price)}</span></p>
   <div class="card-foot">
     <button class="btn btn-small" type="button" data-compare-id="{b['id']}">{esc(t(lang, 'home.compare_add'))}</button>
@@ -580,7 +570,7 @@ def build_index(lang):
             "d": 1 if b.get("url_docs") else 0,
             "q": normalize(search),
         })
-    return {"lang": lang, "keys": FEATURE_KEYS, "boards": out, "total": len(out),
+    return {"lang": lang, "keys": FEATURE_KEYS, "icons": CARD_ICONS, "boards": out, "total": len(out),
             "brands": {b["id"]: (b["name_zh"] if lang != "en" and b.get("name_zh") else b["name"]) for b in BRANDS},
             "scenarios": SCEN.get("scenarios", [])}
 

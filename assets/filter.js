@@ -1,5 +1,5 @@
 import { loadI18n, t } from './i18n.js';
-import { $, $$, setBoardNames, showToast, debounce, copyText, escapeHtml } from './ui.js';
+import { $, $$, setBoardNames, showToast, debounce, copyText, escapeHtml, icon } from './ui.js';
 import { stateWithModules } from './modules.js';
 
 const SORTS = ['recommended', 'price_asc', 'price_desc', 'features', 'gpio', 'flash', 'year', 'brand'];
@@ -77,6 +77,21 @@ export async function init() {
     if (on === 1) return 1;
     if ((b.m || []).includes(key)) return 2;
     return on;
+  }
+
+  function hydrateFeatureIcons() {
+    const icons = index.icons || [];
+    for (const card of cards) {
+      const b = byId.get(card.dataset.id);
+      const box = $('.ficons', card);
+      if (!b || !box) continue;
+      box.innerHTML = icons.map((k) => {
+        const st = stateOf(b, k);
+        const cls = { 1: 'on', 2: 'mod', 0: 'off', '-1': 'unknown' }[st];
+        const word = t({ 1: 'a11y.onboard', 2: 'a11y.module', 0: 'a11y.none', '-1': 'a11y.unknown' }[st]);
+        return `<button class="fbtn ${cls}" data-f="${k}" aria-label="${escapeHtml(t('features.' + k + '.name') + ' ' + word)}">${icon(k)}</button>`;
+      }).join('');
+    }
   }
 
   function otherMatch(b) {
@@ -504,6 +519,7 @@ export async function init() {
 
   if (invalid) showToast(t('home.empty_hint'));
 
+  hydrateFeatureIcons();
   syncControls();
   render();
 }
