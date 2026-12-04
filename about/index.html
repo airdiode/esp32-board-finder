@@ -113,7 +113,6 @@
       <a href="#license">许可与复用</a>
       <a href="#privacy">本地偏好</a>
       <a href="#correction">发现错误</a>
-      <a href="#export">数据导出</a>
       <a href="#design">设计与实现</a>
     </nav>
     <div class="about-body">
@@ -131,18 +130,11 @@
       <section id="s6"><h2>06 · 扩展模组怎么判兼容</h2><p>同时满足三条才算「即插即用可通」：模组的连接器在该板的生态连接器列表里；模组没有品牌限制或包含该品牌；模组没有板卡限制或包含该板。只收官方或同生态的成品模组，不收需要飞线的转接板。</p></section>
       <section id="s7"><h2>07 · 排序与推荐怎么算</h2><p>推荐顺序是四条规则的依次比较：板载命中优先 → 在售优先 → 官方文档齐全优先 → 字段完整度优先 → 价格升序。没有综合评分，没有排名，没有「最值得买」。场景排序只改变推荐顺序，不改变结果集；硬条件是功能、预算和屏幕类型等筛选。</p></section>
       <section id="s8"><h2>08 · 本站不做什么</h2><p>不卖板，不做联盟链接，不接广告，不收集访问者数据，不做用户系统，不做实时价格，不做 AI 问答，不做排行榜。页脚的非官方声明适用于全站：本站与 Espressif 及各板卡厂商没有隶属或合作关系，品牌与商标归各自所有者。</p></section>
-      <section id="license"><h2>许可与复用</h2><p>代码以 MIT 许可发布，数据与站点文案以 CC BY 4.0 发布，署名「ESP32 选板器 contributors」。你可以下载全量 JSON / CSV，按自己的用途复用，标注来源即可。</p></section>
+      <section id="license"><h2>许可与复用</h2><p>代码以 MIT 许可发布，数据与站点文案以 CC BY 4.0 发布，署名「ESP32 选板器 contributors」。</p></section>
       <section id="privacy"><h2>本地偏好</h2><p>本站不收集访问者数据，没有统计脚本、cookie 或第三方请求。浏览器里只存四项：主题、语言偏好、候选池与当前对比选择。你可以一键清除。</p>
         <button class="btn btn-quiet" type="button" data-clear-local>清除本地偏好</button>
       </section>
       <section id="correction"><h2>发现错误</h2><p>数据由人工整理，难免有错。发现型号、参数或来源问题时，请在 GitHub 提交 issue，附上厂商页面链接与要改的字段。也可以发邮件到 contact@airdiode.com。</p></section>
-      <section id="export"><h2>数据导出</h2><p>导出与站点同源、同版本，未做删减。CSV 使用 UTF-8 BOM，Excel 可直接打开；功能列用 0/1/2 表示无 / 板载 / 仅扩展模组可通。</p>
-        <ul class="export-list">
-          <li><a href="../data/boards.json" download>boards.json</a><span class="mono">289 KB</span></li>
-          <li><a href="../data/modules.json" download>modules.json</a><span class="mono">43 KB</span></li>
-          <li><a href="../data/boards.csv" download>boards.csv</a><span class="mono">47 KB</span></li>
-        </ul>
-      </section>
       <section id="design"><h2>设计与实现</h2><p>站点是纯静态 HTML/CSS/原生 JavaScript，没有框架、没有打包器、没有外部请求。所有页面由 Python 标准库脚本从 data/ 生成，构建可复现。</p></section>
     </div>
   </div>
@@ -160,7 +152,6 @@
         <h2>数据说明</h2>
         <a href="../about/">数据说明</a>
         <a href="../about/#license">代码 MIT · 数据 CC BY 4.0</a>
-        <a href="../about/#export">数据导出</a>
       </div>
       <div>
         <h2>源码</h2>

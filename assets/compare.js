@@ -298,10 +298,6 @@ function bindToolbar() {
   $('[data-diff-only]')?.addEventListener('change', applyRowVisibility);
   $('[data-same-toggle]')?.addEventListener('change', applyRowVisibility);
   $('[data-stack-toggle]')?.addEventListener('change', applyStack);
-  $('[data-copy-md]')?.addEventListener('click', async () => {
-    const ok = await copyText(toMarkdown(current));
-    showToast(ok ? t('compare.copied') : t('compare.copy_md'));
-  });
   $('[data-share-compare]')?.addEventListener('click', async () => {
     const ok = await copyText(location.href);
     showToast(ok ? t('home.shared') : t('compare.share'));
@@ -309,27 +305,4 @@ function bindToolbar() {
   $('[data-clear-compare]')?.addEventListener('click', () => {
     clearCompare();
   });
-}
-
-function toMarkdown(boards) {
-  const head = `| ${t('compare.matrix')} | ${boards.map((b) => b.name).join(' | ')} |\n|${'---|'.repeat(boards.length + 1)}\n`;
-  let body = '';
-  for (const [gid, keys] of GROUPS) {
-    body += `| **${t('groups.' + gid)}** |${' |'.repeat(boards.length)}\n`;
-    for (const k of keys) {
-      const cells = boards.map((b) => {
-        const st = stateWithModules(b, k, DATA.modules);
-        return t({ 1: 'state.onboard', 2: 'state.module', 0: 'state.none', '-1': 'state.unknown' }[st]);
-      });
-      body += `| ${t('features.' + k + '.name')} | ${cells.join(' | ')} |\n`;
-    }
-  }
-  let specs = '';
-  for (const [gid, fields] of FIELDS) {
-    specs += `| **${t('board.spec_group.' + gid)}** |${' |'.repeat(boards.length)}\n`;
-    for (const f of fields) {
-      specs += `| ${t('board.field.' + f)} | ${boards.map((b) => String(fmt(b, f)).replace(/\|/g, '\\|')).join(' | ')} |\n`;
-    }
-  }
-  return head + body + '\n' + specs;
 }

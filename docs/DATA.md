@@ -1,7 +1,7 @@
 # 数据字典与口径
 
 > 版本 1.2.0｜与 `data/boards.json`、`data/modules.json`、`tools/validate.py` 一一对应。
-> 事实源只有 `data/` 下的 JSON；页面、CSV、sitemap 都由构建脚本生成，构建脚本不回写数据。
+> 事实源只有 `data/` 下的 JSON；页面、sitemap 都由构建脚本生成，构建脚本不回写数据。
 
 ## 1. 文件结构
 

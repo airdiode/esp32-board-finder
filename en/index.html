@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ESP32 Board Finder — Filter by on-board features, ask by scenario, compare side by side</title>
-<meta name="description" content="An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, a scenario wizard, and four-state comparison.">
+<title>ESP32 Board Finder — Filter by on-board features, rank by scenario, compare side by side</title>
+<meta name="description" content="An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, scenario ranking and four-state comparison.">
 <link rel="canonical" href="https://airdiode.github.io/esp32-board-finder/en/">
 <link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/">
 <link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/">
@@ -14,13 +14,13 @@
 <meta name="theme-color" content="#101411" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ESP32 Board Finder">
-<meta property="og:title" content="ESP32 Board Finder — Filter by on-board features, ask by scenario, compare side by side">
-<meta property="og:description" content="An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, a scenario wizard, and four-state comparison.">
+<meta property="og:title" content="ESP32 Board Finder — Filter by on-board features, rank by scenario, compare side by side">
+<meta property="og:description" content="An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, scenario ranking and four-state comparison.">
 <meta property="og:url" content="https://airdiode.github.io/esp32-board-finder/en/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="ESP32 Board Finder — Filter by on-board features, ask by scenario, compare side by side">
-<meta name="twitter:description" content="An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, a scenario wizard, and four-state comparison.">
+<meta name="twitter:title" content="ESP32 Board Finder — Filter by on-board features, rank by scenario, compare side by side">
+<meta name="twitter:description" content="An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, scenario ranking and four-state comparison.">
 
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
@@ -95,19 +95,7 @@
 <main id="main">
 <section class="hero wrap">
   <div class="hero-copy">
-    <p class="kicker"><span class="kicker-dot"></span>ESP32 BOARD FINDER</p>
-    <h1 class="display">Pick the features first. Specs come second.</h1>
-    <p class="lede">Tick the on-board features you need to prove this time — display, touch, Wi-Fi, IMU, SD card. What remains already has them out of the box. Chip, price and looks come later.</p>
-    <form class="search-form" role="search" data-search-form>
-      <label class="sr-only" for="q">Search a model, brand, chip or feature</label>
-      <span class="search-icon" aria-hidden="true"></span>
-      <input id="q" name="q" type="search" autocomplete="off" placeholder="Try m5stick, S3, touch…" data-search-input>
-      <kbd aria-hidden="true">/</kbd>
-    </form>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#filter">Start filtering</a>
-      <a class="btn btn-quiet" href="../about/#export">Download the full dataset</a>
-    </div>
+    <h1 class="display">ESP32 Board Finder</h1>
   </div>
   <aside class="hero-aside" aria-label="ESP32 BOARD FINDER">
     <div class="stat-grid">
@@ -128,16 +116,23 @@
     <div class="filter-head">
       <div>
         <p class="section-kicker">01 · FILTER</p>
-        <h2 id="filter-title" class="section-title">What do you need to prove?</h2>
+        <h2 id="filter-title" class="section-title">Filter</h2>
       </div>
       <label class="switch">
         <input type="checkbox" data-mods-toggle>
         <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
-        <span class="switch-text"><strong>Include expansion modules sold separately</strong><small>When on, a board also matches if the feature is missing on-board but a same-brand or same-ecosystem plug-in module provides it. Results say “sold separately”. Bare pins never count.</small></span>
+        <span class="switch-text"><strong>Include expansion modules sold separately</strong></span>
       </label>
     </div>
-    <p class="filter-lede">Six groups. Ticked features must all be present. Only on-board counts by default; plug-in modules can be included with one switch.</p>
     <p class="no-js-note" data-nojs>Filtering needs JavaScript. Every board is listed below, so you can still open each one.</p>
+    <div class="filter-search">
+      <label class="filter-search-label" for="q">Search a model, brand, chip or feature</label>
+      <form class="search-form" role="search" data-search-form>
+        <span class="search-icon" aria-hidden="true"></span>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="Try m5stick, S3, touch…" data-search-input>
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+    </div>
     <div class="feature-groups" data-feature-groups>
       <div class="feature-group" data-group="display">
   <div class="group-head"><span class="group-index mono">01</span><h3>Display &amp; interaction</h3></div>
@@ -1450,7 +1445,6 @@
         <h2>About the data</h2>
         <a href="../about/">About the data</a>
         <a href="../about/#license">Code MIT · Data CC BY 4.0</a>
-        <a href="../about/#export">Data export</a>
       </div>
       <div>
         <h2>Source</h2>

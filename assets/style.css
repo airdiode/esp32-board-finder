@@ -304,7 +304,6 @@ table { border-collapse: collapse; width: 100%; }
   color: var(--muted);
   background: var(--surface-2);
 }
-.hero-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.4rem; }
 
 .hero-aside { border-top: 2px solid var(--ink); padding-top: 0.9rem; }
 .stat-grid { display: grid; grid-template-columns: 1fr 1fr; }
@@ -364,7 +363,6 @@ table { border-collapse: collapse; width: 100%; }
 .filter-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 2rem; }
 .section-title { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.55rem, 2.6vw, 2.2rem); line-height: 1.1; letter-spacing: -0.01em; }
 .filter-head .section-title { margin-top: 0.35rem; }
-.filter-lede { color: var(--muted); font-size: 0.9rem; max-width: 62ch; margin-top: 0.7rem; }
 
 .switch { display: flex; align-items: flex-start; gap: 0.7rem; cursor: pointer; max-width: 27rem; }
 .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
@@ -387,8 +385,10 @@ table { border-collapse: collapse; width: 100%; }
 .switch input:checked + .switch-track .switch-thumb { transform: translateX(1.2rem); background: var(--brand-ink); }
 .switch input:focus-visible + .switch-track { outline: 2px solid var(--accent); outline-offset: 3px; }
 .switch-text strong { display: block; font-size: 0.84rem; font-weight: 600; }
-.switch-text small { display: block; font-size: 0.73rem; color: var(--muted); line-height: 1.5; margin-top: 0.15rem; }
 
+.filter-search { margin-top: 1rem; max-width: 36rem; }
+.filter-search-label { display: block; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.filter-search .search-form { margin-top: 0.35rem; max-width: none; height: 3rem; }
 .no-js-note { display: none; }
 .no-js-note.show { display: block; }
 
@@ -757,10 +757,6 @@ table { border-collapse: collapse; width: 100%; }
 .tier-off .tier-mark { color: var(--faint); }
 .tier h3 { font-size: 0.85rem; margin-top: 0.3rem; }
 .tier p { font-size: 0.76rem; color: var(--muted); margin-top: 0.25rem; line-height: 1.5; }
-.export-list { margin-top: 0.8rem; border-top: 1px solid var(--line); }
-.export-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.5rem 0; border-bottom: 1px solid var(--line); font-size: 0.8rem; }
-.export-list a { color: var(--accent); }
-.export-list .mono { color: var(--muted); font-size: 0.7rem; }
 
 /* ---------- 404 ---------- */
 .error-page { padding-block: clamp(3rem, 8vw, 7rem); text-align: center; }

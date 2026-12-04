@@ -113,7 +113,6 @@
       <a href="#license">授權與重用</a>
       <a href="#privacy">本機偏好</a>
       <a href="#correction">發現錯誤</a>
-      <a href="#export">資料匯出</a>
       <a href="#design">設計與實作</a>
     </nav>
     <div class="about-body">
@@ -131,18 +130,11 @@
       <section id="s6"><h2>06 · 擴充模組怎麼判相容</h2><p>同時滿足三條才算「隨插即用可通」：模組的連接器在該板的生態連接器清單裡；模組沒有品牌限制或包含該品牌；模組沒有板卡限制或包含該板。只收官方或同生態的成品模組，不收需要飛線的轉接板。</p></section>
       <section id="s7"><h2>07 · 排序與推薦怎麼算</h2><p>推薦順序是四條規則的依次比較：板載命中優先 → 販售中優先 → 官方文件齊全優先 → 欄位完整度優先 → 價格升序。沒有綜合評分，沒有排名，沒有「最值得買」。場景排序只改變推薦順序，不改變結果集；硬條件是功能、預算和螢幕類型等篩選。</p></section>
       <section id="s8"><h2>08 · 本站不做什麼</h2><p>不賣板，不做聯盟連結，不接廣告，不收集訪客資料，不做使用者系統，不做即時價格，不做 AI 問答，不做排行榜。頁尾的非官方聲明適用於全站：本站與 Espressif 及各板卡廠商沒有隸屬或合作關係，品牌與商標歸各自所有者。</p></section>
-      <section id="license"><h2>授權與重用</h2><p>程式碼以 MIT 授權發布，資料與網站文案以 CC BY 4.0 發布，署名「ESP32 選板器 contributors」。你可以下載全量 JSON / CSV，按自己的用途重用，標註來源即可。</p></section>
+      <section id="license"><h2>授權與重用</h2><p>程式碼以 MIT 授權發布，資料與網站文案以 CC BY 4.0 發布，署名「ESP32 選板器 contributors」。</p></section>
       <section id="privacy"><h2>本機偏好</h2><p>本站不收集訪客資料，沒有統計腳本、cookie 或第三方請求。瀏覽器裡只存四項：主題、語言偏好、候選池與目前比較選擇。你可以一鍵清除。</p>
         <button class="btn btn-quiet" type="button" data-clear-local>清除本機偏好</button>
       </section>
       <section id="correction"><h2>發現錯誤</h2><p>資料由人工整理，難免有錯。發現型號、參數或來源問題時，請在 GitHub 提交 issue，附上廠商頁面連結與要改的欄位。也可以寄信到 contact@airdiode.com。</p></section>
-      <section id="export"><h2>資料匯出</h2><p>匯出與網站同源、同版本，未做刪減。CSV 使用 UTF-8 BOM，Excel 可直接開啟；功能欄用 0/1/2 表示無 / 板載 / 僅擴充模組可通。</p>
-        <ul class="export-list">
-          <li><a href="../../data/boards.json" download>boards.json</a><span class="mono">289 KB</span></li>
-          <li><a href="../../data/modules.json" download>modules.json</a><span class="mono">43 KB</span></li>
-          <li><a href="../../data/boards.csv" download>boards.csv</a><span class="mono">47 KB</span></li>
-        </ul>
-      </section>
       <section id="design"><h2>設計與實作</h2><p>網站是純靜態 HTML/CSS/原生 JavaScript，沒有框架、沒有打包器、沒有外部請求。所有頁面由 Python 標準庫腳本從 data/ 產生，建置可重現。</p></section>
     </div>
   </div>
@@ -160,7 +152,6 @@
         <h2>資料說明</h2>
         <a href="../../about/">資料說明</a>
         <a href="../../about/#license">程式碼 MIT · 資料 CC BY 4.0</a>
-        <a href="../../about/#export">資料匯出</a>
       </div>
       <div>
         <h2>原始碼</h2>

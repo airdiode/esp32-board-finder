@@ -10,14 +10,14 @@
 - 六组功能筛选（35 个 chip，AND 组合）、扩展模组开关、facet 计数、搜索、8 种排序。
 - 独立 `/modules/` 扩展模组目录：46 件模组，按能力、连接器、品牌筛选，标注兼容板与官方来源。
 - 每块板卡配本地 WebP 产品图（用户提供，来源记录在 `data/board-images.json`）；说明见 `docs/IMAGE-NOTES.md`。
-- 四态对比（候选池不设上限，同时最多 4 块；板载 / 需模组 / 无 / 未标注）、差异高亮、相同行折叠、堆叠卡片、Markdown 导出。
+- 四态对比（候选池不设上限，同时最多 4 块；板载 / 需模组 / 无 / 未标注）、差异高亮、相同行折叠、堆叠卡片。
 - 屏幕形状筛选：矩形 / 方形 / 圆形，可多选；位于「更多条件 → 屏幕形状」。
 - 屏幕类型筛选：OLED / TFT / 电子墨水屏 / LCD，可多选；与形状、功能条件取交集。
 - PoE 供电与蜂窝（Cat-M / NB-IoT）筛选；蜂窝目前为模组方案。
 - 应用场景排序（8 个场景；只影响推荐顺序，不筛掉板子）。
 - 简体中文 / 繁体中文 / 英文三棵静态页面树；亮色 / 暗色 / 跟随系统。
 - 每个数值带来源与核对日期；缺失字段如实留空。
-- JSON / CSV 全量导出，构建可复现。
+- 纯静态构建，页面与数据同源可复现。
 
 ## 环境
 
@@ -28,7 +28,7 @@
 
 ```bash
 python3 tools/validate.py      # 数据校验，必须 0 error
-python3 tools/build.py         # 生成全部页面、sitemap、robots、CSV
+python3 tools/build.py         # 生成全部页面、sitemap、robots
 python3 tools/serve.py         # 本地预览 http://127.0.0.1:8000/
 ```
 
@@ -58,7 +58,6 @@ python3 tools/serve.py 8765          # 指定端口
 │   ├── boards.json                   板卡事实源
 │   ├── modules.json                  扩展模组事实源
 │   ├── brands.json / scenarios.json / site.json
-│   └── boards.csv                    构建生成
 ├── templates/                        HTML 模板（字符串拼装）
 ├── tools/                            build.py / validate.py / serve.py / lib.py
 ├── docs/                             DATA / DESIGN / SOURCES / DATA-QUALITY / 验收记录
@@ -112,7 +111,7 @@ python3 tools/serve.py 8765          # 指定端口
 - 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 76 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈298 KB，gzip ≈22.3 KB。
+- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈298 KB，gzip ≈21.9 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可

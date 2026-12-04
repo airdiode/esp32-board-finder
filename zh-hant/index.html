@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ESP32 選板器 — 按板載功能篩、按情境問、並排比較</title>
-<meta name="description" content="以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境精靈與四態比較。">
+<title>ESP32 選板器 — 按板載功能篩、按情境排序、並排比較</title>
+<meta name="description" content="以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境排序與四態比較。">
 <link rel="canonical" href="https://airdiode.github.io/esp32-board-finder/zh-hant/">
 <link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/">
 <link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/">
@@ -14,13 +14,13 @@
 <meta name="theme-color" content="#101411" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ESP32 選板器">
-<meta property="og:title" content="ESP32 選板器 — 按板載功能篩、按情境問、並排比較">
-<meta property="og:description" content="以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境精靈與四態比較。">
+<meta property="og:title" content="ESP32 選板器 — 按板載功能篩、按情境排序、並排比較">
+<meta property="og:description" content="以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境排序與四態比較。">
 <meta property="og:url" content="https://airdiode.github.io/esp32-board-finder/zh-hant/">
 <meta property="og:locale" content="zh_TW">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="ESP32 選板器 — 按板載功能篩、按情境問、並排比較">
-<meta name="twitter:description" content="以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境精靈與四態比較。">
+<meta name="twitter:title" content="ESP32 選板器 — 按板載功能篩、按情境排序、並排比較">
+<meta name="twitter:description" content="以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境排序與四態比較。">
 
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
@@ -95,19 +95,7 @@
 <main id="main">
 <section class="hero wrap">
   <div class="hero-copy">
-    <p class="kicker"><span class="kicker-dot"></span>ESP32 BOARD FINDER</p>
-    <h1 class="display">先選功能，再看參數。</h1>
-    <p class="lede">勾選你這次要驗證的板載功能——螢幕、觸控、Wi-Fi、IMU、SD 卡……結果只留下開箱就帶這些能力的板子。晶片、價格、外觀排在後面。</p>
-    <form class="search-form" role="search" data-search-form>
-      <label class="sr-only" for="q">搜尋型號、品牌、晶片或功能</label>
-      <span class="search-icon" aria-hidden="true"></span>
-      <input id="q" name="q" type="search" autocomplete="off" placeholder="試試 m5stick、S3、觸控……" data-search-input>
-      <kbd aria-hidden="true">/</kbd>
-    </form>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#filter">開始篩選</a>
-      <a class="btn btn-quiet" href="../about/#export">下載全量資料</a>
-    </div>
+    <h1 class="display">ESP32 選板器</h1>
   </div>
   <aside class="hero-aside" aria-label="ESP32 BOARD FINDER">
     <div class="stat-grid">
@@ -128,16 +116,23 @@
     <div class="filter-head">
       <div>
         <p class="section-kicker">01 · FILTER</p>
-        <h2 id="filter-title" class="section-title">你要驗證什麼？</h2>
+        <h2 id="filter-title" class="section-title">篩選</h2>
       </div>
       <label class="switch">
         <input type="checkbox" data-mods-toggle>
         <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
-        <span class="switch-text"><strong>包含需另購的擴充模組</strong><small>打開後，板載沒有、但同品牌或同生態有隨插即用模組的功能也算命中，結果會標註「需另購」。僅腳位外接不計入。</small></span>
+        <span class="switch-text"><strong>包含需另購的擴充模組</strong></span>
       </label>
     </div>
-    <p class="filter-lede">六組功能，勾選之間為「全部具備」。預設只認板載；需要另購的擴充模組可以一鍵納入。</p>
     <p class="no-js-note" data-nojs>篩選需要啟用 JavaScript。下面已經列出全部板卡，仍然可以逐塊查看詳情。</p>
+    <div class="filter-search">
+      <label class="filter-search-label" for="q">搜尋型號、品牌、晶片或功能</label>
+      <form class="search-form" role="search" data-search-form>
+        <span class="search-icon" aria-hidden="true"></span>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="試試 m5stick、S3、觸控……" data-search-input>
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+    </div>
     <div class="feature-groups" data-feature-groups>
       <div class="feature-group" data-group="display">
   <div class="group-head"><span class="group-index mono">01</span><h3>顯示與互動</h3></div>
@@ -1450,7 +1445,6 @@
         <h2>資料說明</h2>
         <a href="../about/">資料說明</a>
         <a href="../about/#license">程式碼 MIT · 資料 CC BY 4.0</a>
-        <a href="../about/#export">資料匯出</a>
       </div>
       <div>
         <h2>原始碼</h2>

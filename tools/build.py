@@ -2,9 +2,7 @@
 """Generate the static ESP32 Board Finder site from data/."""
 import argparse
 import base64
-import csv
 import html
-import io
 import json
 import os
 import re
@@ -956,14 +954,11 @@ def page_compare(lang):
     return render("base.html", ctx)
 
 
-def page_about(lang, csv_size="—"):
+def page_about(lang):
     path = "about/"
     counts = t(lang, "about.counts", boards=len(BOARDS), modules=sum(1 for b in BOARDS if b["type"] == "module"), exp=len(MODULES))
     content = render("about.html", {
         "lang": lang, "root": root_prefix(page_path(path, lang)),
-        "boards_size": f"{os.path.getsize(ROOT / 'data/boards.json') / 1024:.0f} KB",
-        "modules_size": f"{os.path.getsize(ROOT / 'data/modules.json') / 1024:.0f} KB",
-        "csv_size": csv_size,
         "about_updated": t(lang, "about.updated", date=SITE["dataset_updated"]),
         "about_counts": counts,
         "about_correction": t(lang, "about.correction", email=SITE["email"]),
@@ -1007,61 +1002,9 @@ def sitemap():
     return "\n".join(out) + "\n"
 
 
-def csv_text():
-    base_cols = ["id", "brand_id", "name", "name_zh", "type", "status", "released_year", "soc", "cores",
-                 "clock_mhz", "flash_mb", "psram_mb", "wifi", "ble", "thread", "zigbee", "lora", "lora_band",
-                 "ethernet", "usb_ports", "usb_types", "usb_native", "usb_bridge", "battery_connector",
-                 "battery_charger", "vin_range", "usb_pd", "solar", "gpio", "adc_channels", "dac", "touch_pads",
-                 "i2c", "spi", "uart", "can", "rs485", "sd_card", "camera", "i2s", "display_type", "display_size_in",
-                 "display_resolution", "display_touch", "display_interface", "mic", "speaker", "audio_codec",
-                 "imu", "rtc", "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "buttons",
-                 "dim_l", "dim_w", "dim_h", "antenna", "operating_temp_min", "operating_temp_max",
-                 "mounting_holes", "ecosystem", "tags", "price_min", "price_max", "price_currency",
-                 "price_channel", "price_checked_at", "url_official", "url_docs", "data_status"]
-    feat_cols = [f"f_{k}" for k in FEATURE_KEYS]
-    cols = base_cols + feat_cols
-    labels = ["ID", "品牌", "型号", "中文名", "类型", "状态", "发布年份", "芯片", "核心数", "主频 MHz", "Flash MB",
-              "PSRAM MB", "Wi-Fi", "蓝牙", "Thread", "Zigbee", "LoRa", "LoRa 频段", "以太网", "USB 口", "USB 类型",
-              "原生 USB", "USB 桥片", "电池接口", "板载充电", "输入电压", "USB PD", "太阳能", "GPIO", "ADC",
-              "DAC", "触摸通道", "I2C", "SPI", "UART", "CAN", "RS485", "SD 卡", "摄像头", "I2S", "屏幕类型",
-              "屏幕尺寸", "分辨率", "触摸", "屏幕接口", "麦克风", "喇叭", "音频编解码", "IMU", "RTC", "温湿度气压",
-              "光照", "GPS", "NFC", "红外", "振动马达", "按键", "长 mm", "宽 mm", "高 mm", "天线", "工作温度下限",
-              "工作温度上限", "安装孔", "生态连接器", "标签", "价格下限", "价格上限", "币种", "渠道", "价格核对日期",
-              "官方页面", "官方文档", "数据状态"] + [f"功能 {feature_name('zh-Hans', k)}" for k in FEATURE_KEYS]
-    buf = io.StringIO()
-    w = csv.writer(buf, lineterminator="\n")
-    w.writerow(cols)
-    w.writerow(labels)
-    for b in BOARDS:
-        d = b.get("display") or {}
-        p = b.get("price") or {}
-        temp = b.get("operating_temp_c") or {}
-        vals = [b.get("id"), b.get("brand_id"), b.get("name"), b.get("name_zh"), b.get("type"), b.get("status"),
-                b.get("released_year"), b.get("soc"), b.get("cores"), b.get("clock_mhz"), b.get("flash_mb"),
-                b.get("psram_mb"), ";".join(b.get("wifi") or []), b.get("ble"), b.get("thread"), b.get("zigbee"),
-                b.get("lora"), b.get("lora_band"), b.get("ethernet"), b.get("usb_ports"), ";".join(b.get("usb_types") or []),
-                b.get("usb_native"), b.get("usb_bridge"), b.get("battery_connector"), b.get("battery_charger"),
-                b.get("vin_range"), b.get("usb_pd"), b.get("solar"), b.get("gpio"), b.get("adc_channels"),
-                b.get("dac"), b.get("touch_pads"), b.get("i2c"), b.get("spi"), b.get("uart"), b.get("can"),
-                b.get("rs485"), b.get("sd_card"), b.get("camera"), b.get("i2s"), d.get("type"), d.get("size_in"),
-                d.get("resolution"), d.get("touch"), d.get("interface"), b.get("mic"), b.get("speaker"),
-                b.get("audio_codec"), b.get("imu"), b.get("rtc"), b.get("environment_sensor"), b.get("light_sensor"),
-                b.get("gps"), b.get("nfc"), b.get("ir"), b.get("haptic"), b.get("buttons"),
-                (b.get("dimensions_mm") or {}).get("l"), (b.get("dimensions_mm") or {}).get("w"),
-                (b.get("dimensions_mm") or {}).get("h"), b.get("antenna"), temp.get("min"), temp.get("max"),
-                b.get("mounting_holes"), ";".join(b.get("ecosystem") or []), ";".join(b.get("tags") or []),
-                p.get("min"), p.get("max"), p.get("currency"), p.get("channel"), p.get("checked_at"),
-                b.get("url_official"), b.get("url_docs"), b.get("data_status")]
-        vals += [lib.feature_state(b, k, MODULES) for k in FEATURE_KEYS]
-        w.writerow(["" if v is None else v for v in vals])
-    return "\ufeff" + buf.getvalue()
-
-
 def build(outdir: Path):
     outdir.mkdir(parents=True, exist_ok=True)
     files = {}
-    csv_data = csv_text()
-    csv_size = f"{len(csv_data.encode('utf-8')) / 1024:.0f} KB"
     for lang in LANGS:
         files[page_path("", lang) + "index.html"] = page_home(lang)
     for b in BOARDS:
@@ -1073,11 +1016,10 @@ def build(outdir: Path):
     for lang in LANGS:
         files[page_path("compare/", lang) + "index.html"] = page_compare(lang)
         files[page_path("modules/", lang) + "index.html"] = page_modules(lang)
-        files[page_path("about/", lang) + "index.html"] = page_about(lang, csv_size)
+        files[page_path("about/", lang) + "index.html"] = page_about(lang)
     files["404.html"] = page_404()
     files["sitemap.xml"] = sitemap()
     files["robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {SITE['url']}sitemap.xml\n"
-    files["data/boards.csv"] = csv_data
     for rel, content in files.items():
         p = outdir / rel
         p.parent.mkdir(parents=True, exist_ok=True)

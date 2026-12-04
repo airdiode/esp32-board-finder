@@ -1,18 +1,6 @@
 <section class="hero wrap">
   <div class="hero-copy">
-    <p class="kicker"><span class="kicker-dot"></span>{{t.home.kicker}}</p>
     <h1 class="display">{{t.home.title}}</h1>
-    <p class="lede">{{t.home.lede}}</p>
-    <form class="search-form" role="search" data-search-form>
-      <label class="sr-only" for="q">{{t.home.search_label}}</label>
-      <span class="search-icon" aria-hidden="true">{{icon_search}}</span>
-      <input id="q" name="q" type="search" autocomplete="off" placeholder="{{t.home.search_ph}}" data-search-input>
-      <kbd aria-hidden="true">/</kbd>
-    </form>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#filter">{{t.home.start_filter}}</a>
-      <a class="btn btn-quiet" href="{{root}}about/#export">{{t.home.export}}</a>
-    </div>
   </div>
   <aside class="hero-aside" aria-label="{{t.home.kicker}}">
     <div class="stat-grid">
@@ -38,11 +26,18 @@
       <label class="switch">
         <input type="checkbox" data-mods-toggle>
         <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
-        <span class="switch-text"><strong>{{t.home.mods}}</strong><small>{{t.home.mods_hint}}</small></span>
+        <span class="switch-text"><strong>{{t.home.mods}}</strong></span>
       </label>
     </div>
-    <p class="filter-lede">{{t.home.filter_lede}}</p>
     <p class="no-js-note" data-nojs>{{t.home.no_js}}</p>
+    <div class="filter-search">
+      <label class="filter-search-label" for="q">{{t.home.search_label}}</label>
+      <form class="search-form" role="search" data-search-form>
+        <span class="search-icon" aria-hidden="true">{{icon_search}}</span>
+        <input id="q" name="q" type="search" autocomplete="off" placeholder="{{t.home.search_ph}}" data-search-input>
+        <kbd aria-hidden="true">/</kbd>
+      </form>
+    </div>
     <div class="feature-groups" data-feature-groups>
       {{groups}}
     </div>

@@ -5,14 +5,14 @@
     "en": "ESP32 Board Finder"
   },
   "tagline": {
-    "zh-Hans": "按板载功能筛、按场景问、并排对比",
-    "zh-Hant": "按板載功能篩、按情境問、並排比較",
-    "en": "Filter by on-board features, ask by scenario, compare side by side"
+    "zh-Hans": "按板载功能筛、按场景排序、并排对比",
+    "zh-Hant": "按板載功能篩、按情境排序、並排比較",
+    "en": "Filter by on-board features, rank by scenario, compare side by side"
   },
   "description": {
-    "zh-Hans": "以板载功能为第一筛选轴的 ESP32 开发板选型工具：屏幕、无线、传感、音频、存储、供电六组功能，支持扩展模组、场景向导与四态对比。",
-    "zh-Hant": "以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境精靈與四態比較。",
-    "en": "An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, a scenario wizard, and four-state comparison."
+    "zh-Hans": "以板载功能为第一筛选轴的 ESP32 开发板选型工具：屏幕、无线、传感、音频、存储、供电六组功能，支持扩展模组、场景排序与四态对比。",
+    "zh-Hant": "以板載功能為第一篩選軸的 ESP32 開發板選型工具：螢幕、無線、感測、音訊、儲存、供電六組功能，支援擴充模組、情境排序與四態比較。",
+    "en": "An ESP32 board picker built around on-board features: six groups from display to power, with expansion modules, scenario ranking and four-state comparison."
   },
   "url": "https://airdiode.github.io/esp32-board-finder/",
   "base_path": "/esp32-board-finder/",
@@ -21,7 +21,11 @@
   "email": "contact@airdiode.com",
   "version": "1.0.0",
   "dataset_updated": "2026-12-04",
-  "languages": ["zh-Hans", "zh-Hant", "en"],
+  "languages": [
+    "zh-Hans",
+    "zh-Hant",
+    "en"
+  ],
   "default_language": "zh-Hans",
   "license_code": "MIT",
   "license_data": "CC BY 4.0"
