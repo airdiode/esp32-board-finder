@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 90,
+  "count": 92,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -13411,6 +13411,319 @@
       "data_status": "complete",
       "poe": false,
       "cellular": true
+    },
+    {
+      "id": "lilygo-t-beam",
+      "brand_id": "lilygo",
+      "name": "LilyGO T-Beam",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2020,
+      "url_official": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "url_docs": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "price": {
+        "min": 249,
+        "max": 299,
+        "currency": "CNY",
+        "channel": "LilyGO 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": true,
+      "lora_band": "433/868/915MHz",
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "micro-usb"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2104",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "oled",
+        "shape": "rect",
+        "size_in": 0.96,
+        "resolution": "128x64",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": true,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "lora-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 LoRa + GPS 追踪、Meshtastic 节点或手表原型。",
+          "bad": "需要大屏、摄像头或高算力的项目。",
+          "note": "T-Beam：4MB Flash、0.96 OLED、18650；GPS 为 NEO-6M。"
+        },
+        "zh-Hant": {
+          "good": "做 LoRa + GPS 追蹤、Meshtastic 節點或手錶原型。",
+          "bad": "需要大螢幕、攝影機或高算力的專案。",
+          "note": "T-Beam：4MB Flash、0.96 OLED、18650；GPS 為 NEO-6M。"
+        },
+        "en": {
+          "good": "LoRa + GPS trackers, Meshtastic nodes or watch prototypes.",
+          "bad": "Projects needing a large screen, camera or high compute.",
+          "note": "T-Beam: 4 MB Flash, 0.96 OLED, 18650; NEO-6M GPS."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "gps",
+            "haptic",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "lora",
+            "lora_band",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "light_sensor",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "lilygo-t-watch-2021",
+      "brand_id": "lilygo",
+      "name": "LilyGO T-Watch 2021",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2021,
+      "url_official": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/",
+      "url_docs": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/",
+      "price": {
+        "min": 299,
+        "max": 399,
+        "currency": "CNY",
+        "channel": "LilyGO 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2104",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "square",
+        "size_in": 1.54,
+        "resolution": "240x240",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": true,
+      "nfc": false,
+      "ir": false,
+      "haptic": true,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 LoRa + GPS 追踪、Meshtastic 节点或手表原型。",
+          "bad": "需要大屏、摄像头或高算力的项目。",
+          "note": "T-Watch 2021：1.54 触摸、BMA423 加速度计、S76G GNSS、380mAh、振动马达。"
+        },
+        "zh-Hant": {
+          "good": "做 LoRa + GPS 追蹤、Meshtastic 節點或手錶原型。",
+          "bad": "需要大螢幕、攝影機或高算力的專案。",
+          "note": "T-Watch 2021：1.54 觸控、BMA423 加速度計、S76G GNSS、380mAh、震動馬達。"
+        },
+        "en": {
+          "good": "LoRa + GPS trackers, Meshtastic nodes or watch prototypes.",
+          "bad": "Projects needing a large screen, camera or high compute.",
+          "note": "T-Watch 2021: 1.54 touch, BMA423 accelerometer, S76G GNSS, 380 mAh, vibration motor."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "gps",
+            "haptic",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "lora",
+            "lora_band",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "light_sensor",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
     }
   ]
 }

@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.28（本地）
+
+### LilyGO T-Beam / T-Watch 2021
+
+- 新增 T-Beam：ESP32、4 MB、SX1276 LoRa、NEO-6M GPS、0.96 OLED、AXP192、18650。
+- 新增 T-Watch 2021：ESP32、4/8、1.54 240×240 触摸、S76G GNSS、BMA423、380 mAh、振动马达。
+- 板卡 90 → **92**（84 开发板 + 8 裸模组）；构建 321 → **327**。
+- GPS 8 款、LoRa 10 款、触摸 23 款。
+
 ## 2026-12-05 · v1.0.27（本地）
 
 ### LilyGO T-SIM7080X-S3

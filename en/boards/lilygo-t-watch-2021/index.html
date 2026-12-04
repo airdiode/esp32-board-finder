@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" data-root="../../../" data-page="board">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LilyGO T-Watch 2021 — LilyGO | ESP32 Board Finder</title>
+<meta name="description" content="LoRa + GPS trackers, Meshtastic nodes or watch prototypes. Projects needing a large screen, camera or high compute.">
+<link rel="canonical" href="https://airdiode.github.io/esp32-board-finder/en/boards/lilygo-t-watch-2021/">
+<link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/lilygo-t-watch-2021/">
+<link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/lilygo-t-watch-2021/">
+<link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/lilygo-t-watch-2021/">
+<link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/lilygo-t-watch-2021/">
+<meta name="theme-color" content="#F4F1E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101411" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ESP32 Board Finder">
+<meta property="og:title" content="LilyGO T-Watch 2021 — LilyGO | ESP32 Board Finder">
+<meta property="og:description" content="LoRa + GPS trackers, Meshtastic nodes or watch prototypes. Projects needing a large screen, camera or high compute.">
+<meta property="og:url" content="https://airdiode.github.io/esp32-board-finder/en/boards/lilygo-t-watch-2021/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="LilyGO T-Watch 2021 — LilyGO | ESP32 Board Finder">
+<meta name="twitter:description" content="LoRa + GPS trackers, Meshtastic nodes or watch prototypes. Projects needing a large screen, camera or high compute.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "LilyGO T-Watch 2021", "brand": {"@type": "Brand", "name": "LilyGO"}, "description": "LoRa + GPS trackers, Meshtastic nodes or watch prototypes.", "url": "https://airdiode.github.io/esp32-board-finder/en/boards/lilygo-t-watch-2021/", "offers": {"@type": "AggregateOffer", "priceCurrency": "CNY", "lowPrice": 299, "highPrice": 399}}</script>
+<script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../../assets/style.css">
+
+</head>
+<body data-page="board">
+<a class="skip-link" href="#main">Skip to main content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
+<symbol id="i-display" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M9 20h6M12 16.5V20"/></symbol>
+<symbol id="i-touch" viewBox="0 0 24 24"><path d="M9 11.5V6a1.8 1.8 0 0 1 3.6 0v5"/><path d="M12.6 11V9.2a1.8 1.8 0 0 1 3.6 0v6.3a4.8 4.8 0 0 1-4.8 4.8h-.7a4.2 4.2 0 0 1-3.2-1.5l-3-3.7a1.7 1.7 0 0 1 2.6-2.1l2 1.9"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.4-2.5h7.2L17 8h3v10H4z"/><circle cx="12" cy="13" r="3.3"/></symbol>
+<symbol id="i-buttons2" viewBox="0 0 24 24"><circle cx="8" cy="12" r="3.2"/><circle cx="16" cy="12" r="3.2"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2.5 8.5a14 14 0 0 1 19 0"/><path d="M5.5 12a9.5 9.5 0 0 1 13 0"/><path d="M8.7 15.4a5 5 0 0 1 6.6 0"/><circle cx="12" cy="19" r=".9"/></symbol>
+<symbol id="i-ble" viewBox="0 0 24 24"><path d="M7 7l10 10-5 4V3l5 4L7 17"/></symbol>
+<symbol id="i-thread" viewBox="0 0 24 24"><path d="M12 3l7.5 4.3v9.4L12 21l-7.5-4.3V7.3z"/><circle cx="12" cy="12" r="2.2"/></symbol>
+<symbol id="i-lora" viewBox="0 0 24 24"><path d="M12 21V9"/><path d="M8.5 5.5a5 5 0 0 1 7 0"/><path d="M5.5 2.5a9 9 0 0 1 13 0"/><circle cx="12" cy="9" r="1.2"/></symbol>
+<symbol id="i-ethernet" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="8" rx="1.5"/><path d="M9 11v4h6v-4M12 15v6M9.5 6.5v1M12 6.5v1M14.5 6.5v1"/></symbol>
+<symbol id="i-imu" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 3v9M4 7.5l8 4.5 8-4.5"/></symbol>
+<symbol id="i-rtc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5.5l3.5 2"/></symbol>
+<symbol id="i-env" viewBox="0 0 24 24"><path d="M10 13.5V5a2 2 0 0 1 4 0v8.5a4 4 0 1 1-4 0z"/><path d="M12 9v6"/></symbol>
+<symbol id="i-light" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7"/></symbol>
+<symbol id="i-speaker" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></symbol>
+<symbol id="i-sd" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M9 3v6h6V3"/><path d="M9.5 15h5"/></symbol>
+<symbol id="i-psram" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><path d="M9 2.5v3.5M12 2.5v3.5M15 2.5v3.5M9 18v3.5M12 18v3.5M15 18v3.5M2.5 9H6M2.5 12H6M2.5 15H6M18 9h3.5M18 12h3.5M18 15h3.5"/></symbol>
+<symbol id="i-can" viewBox="0 0 24 24"><path d="M4 7h4M16 7h4M4 17h4M16 17h4"/><rect x="8" y="4.5" width="8" height="5" rx="1"/><rect x="8" y="14.5" width="8" height="5" rx="1"/><path d="M7 9.5v5M17 9.5v5"/></symbol>
+<symbol id="i-rs485" viewBox="0 0 24 24"><path d="M3 8h12l-3-3M21 16H9l3 3"/><circle cx="5" cy="8" r="1.4"/><circle cx="19" cy="16" r="1.4"/></symbol>
+<symbol id="i-usb_native" viewBox="0 0 24 24"><circle cx="12" cy="4" r="1.6"/><path d="M12 5.6V20M12 9l-4 3M12 12l4-3"/><rect x="9.5" y="17" width="5" height="4" rx="1"/></symbol>
+<symbol id="i-grove" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="2"/><circle cx="7.5" cy="12" r="1"/><circle cx="11" cy="12" r="1"/><circle cx="14.5" cy="12" r="1"/><circle cx="18" cy="12" r="1"/></symbol>
+<symbol id="i-headers" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/><path d="M7 5v6M12 5v6M17 5v6M7 13v6M12 13v6M17 13v6"/></symbol>
+<symbol id="i-battery" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4M6 10v4"/></symbol>
+<symbol id="i-charger" viewBox="0 0 24 24"><rect x="2.5" y="7" width="15" height="10" rx="2"/><path d="M20 10v4M13.5 8.5l-3 4h2.5l-1.5 3.5"/></symbol>
+<symbol id="i-usbc" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="10" rx="5"/><path d="M8 12h8"/></symbol>
+<symbol id="i-widevin" viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+<symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 5a7 7 0 0 0 0 14z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-compare" viewBox="0 0 24 24"><path d="M4 7h6M4 17h6M14 7h6M14 17h6"/><path d="M8 4v6M16 14v6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-8 8"/><path d="M18 14v6H4V6h6"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 6"/></symbol>
+</svg>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand-lockup" href="../../../">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="7" width="18" height="18" rx="2"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4"/><path d="M12 12h8v8h-8z"/></svg></span>
+      <span class="brand-type"><strong>ESP32 Board Finder</strong><span>BOARD FINDER</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Menu">
+      <a href="../../../">Home</a>
+      <a href="../../../modules/">Modules</a>
+      <a href="../../../about/">About the data</a>
+      <a href="../../../compare/" class="nav-compare">Compare <span class="count-pill" data-compare-count>0</span></a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn theme-btn" type="button" data-theme-toggle aria-label="Change theme">
+        <span class="theme-icon" data-theme-icon aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-theme"/></svg></span>
+      </button>
+      <details class="lang-menu">
+        <summary><span aria-hidden="true">文</span><span class="lang-code">EN</span></summary>
+        <div class="lang-list">
+          <a href="../../../boards/lilygo-t-watch-2021/" hreflang="zh-Hans" lang="zh-Hans">简体中文<span class="mono">简</span></a>
+<a href="../../../zh-hant/boards/lilygo-t-watch-2021/" hreflang="zh-Hant" lang="zh-Hant">繁體中文<span class="mono">繁</span></a>
+<a href="../../../en/boards/lilygo-t-watch-2021/" class="active" hreflang="en" lang="en">English<span class="mono">EN</span></a>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main">
+<article class="board-page wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../../../">Home</a><span class="sep">/</span><span>Boards</span><span class="sep">/</span><a href="../../../en/brands/lilygo/">LilyGO</a><span class="sep">/</span><span aria-current="page">LilyGO T-Watch 2021</span></nav>
+  <figure class="board-figure">
+    <img src="../../../assets/img/boards/lilygo-t-watch-2021.webp" alt="LilyGO T-Watch 2021 product image" width="1000" height="750" loading="eager" decoding="async">
+    <figcaption>Product image · <a href="https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/" rel="noopener">wiki.lilygo.cc</a></figcaption>
+  </figure>
+  <header class="board-hero">
+    <div class="board-hero-main">
+      <p class="board-brand"><a href="../../../en/brands/lilygo/">LilyGO</a><span class="sep">/</span><span>Dev board</span><span class="sep">/</span><span class="mono">ESP32-S3</span></p>
+      <h1 class="display board-title">LilyGO T-Watch 2021</h1>
+      <p class="board-lede">LoRa + GPS trackers, Meshtastic nodes or watch prototypes.</p>
+      <div class="board-pills">
+        <span class="pill status-active">On sale</span>
+        <span class="pill">¥299–399</span>
+        <span class="pill mono">2026-12-04</span>
+      </div>
+      <div class="board-actions">
+        <button class="btn btn-primary" type="button" data-compare-id="lilygo-t-watch-2021">Add to comparison</button>
+        <a class="btn btn-quiet" href="https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/" rel="noopener">Official page ↗</a>
+        <a class="btn btn-quiet" href="https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/" rel="noopener">Official docs ↗</a>
+      </div>
+    </div>
+    <aside class="board-key" aria-label="Full specifications">
+      <dl>
+        <div><dt>ESP32-S3</dt><dd>4 MB Flash / 8 MB PSRAM</dd></div><div><dt>Display</dt><dd>TFT · 1.54 in · 240x240 · Touch</dd></div><div><dt>Battery connector</dt><dd>None</dd></div><div><dt>USB types</dt><dd>USB-C</dd></div><div><dt>Size</dt><dd>—（未标注）</dd></div><div><dt>Reference price</dt><dd>¥299–399</dd></div>
+      </dl>
+    </aside>
+  </header>
+
+  <section class="section functions" aria-labelledby="features-title">
+    <div class="section-head">
+      <p class="section-kicker">01 · ON BOARD</p>
+      <h2 id="features-title" class="section-title">On-board features</h2>
+      <p class="section-desc">Present from the factory. Only parts or connectors the manufacturer explicitly documents appear here.</p>
+    </div>
+    <div class="function-grid">
+      <div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-display"/></svg></span>
+  <div><h3>Display</h3><p>TFT · 1.54 in · 240x240 · Touch</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-touch"/></svg></span>
+  <div><h3>Touch</h3><p>1.54 in Touch</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-haptic"/></svg></span>
+  <div><h3>Haptic</h3><p></p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-wifi"/></svg></span>
+  <div><h3>Wi-Fi</h3><p>802.11b/g/n</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-ble"/></svg></span>
+  <div><h3>Bluetooth</h3><p>Bluetooth 4.2</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-gps"/></svg></span>
+  <div><h3>GPS/GNSS</h3><p></p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span>
+  <div><h3>Microphone</h3><p>On-board microphone</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-speaker"/></svg></span>
+  <div><h3>Speaker</h3><p>On-board speaker</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-sd"/></svg></span>
+  <div><h3>SD card</h3><p>On-board SD slot</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-psram"/></svg></span>
+  <div><h3>PSRAM</h3><p>8 MB</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-charger"/></svg></span>
+  <div><h3>Charging</h3><p>On-board charge management</p></div>
+</div><div class="function-card">
+  <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
+  <div><h3>USB-C</h3><p>USB-C</p></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>None</h3><p>Camera、Thread·Zigbee、LoRa、Ethernet、Cellular (Cat-M/NB-IoT)、NFC、IR、RTC、Temp/humidity/pressure、Light、Laser ranging、mmWave radar、Fingerprint、CAN、RS485、Native USB、Grove·Qwiic·STEMMA、Headers soldered、Battery connector、Wide input、PoE power</p></div></div><div class="function-card muted"><span class="function-icon unknown">?</span><div><h3>Not stated</h3><p>2+ buttons、IMU</p></div></div>
+    </div>
+    <p class="footnote">Features available only through pins are not counted as on-board and never appear in filter results.</p>
+  </section>
+
+  <section class="section modules-section" aria-labelledby="modules-title">
+    <div class="section-head">
+      <p class="section-kicker">02 · PLUG-IN</p>
+      <h2 id="modules-title" class="section-title">Compatible expansion modules</h2>
+      <p class="section-desc">Finished modules from the same brand or ecosystem, attached through the board&#x27;s connector with no soldering or flying leads. Sold separately.</p>
+    </div>
+    <div class="module-grid">
+      <p class="module-empty">No plug-and-play expansion module recorded.</p>
+    </div>
+  </section>
+
+  <section class="section specs-section" aria-labelledby="specs-title">
+    <div class="section-head">
+      <p class="section-kicker">03 · DATA</p>
+      <h2 id="specs-title" class="section-title">Full specifications</h2>
+      <p class="section-desc">Values follow the manufacturer&#x27;s published material. Missing fields are left empty, not inferred.</p>
+      
+    </div>
+    <div class="spec-groups">
+      <section class="spec-group"><h3>Identity &amp; status</h3><table class="spec-table"><tbody><tr><th scope="row">Brand</th><td>LilyGO</td></tr><tr><th scope="row">Type</th><td>Dev board</td></tr><tr><th scope="row">Status</th><td>On sale</td></tr><tr><th scope="row">Released</th><td>2021</td></tr><tr><th scope="row">Reference price</th><td>¥299–399</td></tr><tr><th scope="row">Data status</th><td>Complete</td></tr></tbody></table></section><section class="spec-group"><h3>Chip &amp; memory</h3><table class="spec-table"><tbody><tr><th scope="row">Chip</th><td>ESP32-S3</td></tr><tr><th scope="row">Cores</th><td>2</td></tr><tr><th scope="row">Clock</th><td>240 MHz</td></tr><tr><th scope="row">Flash</th><td>4 MB</td></tr><tr><th scope="row">PSRAM</th><td>8 MB</td></tr></tbody></table></section><section class="spec-group"><h3>Wireless &amp; network</h3><table class="spec-table"><tbody><tr><th scope="row">Wi-Fi</th><td>802.11b/g/n</td></tr><tr><th scope="row">Bluetooth</th><td>4.2</td></tr><tr><th scope="row">Thread/Zigbee</th><td>No</td></tr><tr><th scope="row">Zigbee</th><td>No</td></tr><tr><th scope="row">LoRa</th><td>No</td></tr><tr><th scope="row">LoRa band</th><td>No</td></tr><tr><th scope="row">Ethernet</th><td>No</td></tr></tbody></table></section><section class="spec-group"><h3>USB &amp; debug</h3><table class="spec-table"><tbody><tr><th scope="row">USB ports</th><td>1</td></tr><tr><th scope="row">USB types</th><td>USB-C</td></tr><tr><th scope="row">Native USB</th><td>No</td></tr><tr><th scope="row">USB bridge</th><td>CP2104</td></tr></tbody></table></section><section class="spec-group"><h3>Power &amp; battery</h3><table class="spec-table"><tbody><tr><th scope="row">Battery connector</th><td>None</td></tr><tr><th scope="row">On-board charging</th><td>Yes</td></tr><tr><th scope="row">Input voltage</th><td>5V</td></tr><tr><th scope="row">USB PD</th><td>No</td></tr><tr><th scope="row">Solar input</th><td>No</td></tr><tr><th scope="row">PoE power</th><td>No</td></tr></tbody></table></section><section class="spec-group"><h3>Pins &amp; buses</h3><table class="spec-table"><tbody><tr><th scope="row">Usable GPIO</th><td>— (not stated)</td></tr><tr><th scope="row">ADC channels</th><td>— (not stated)</td></tr><tr><th scope="row">DAC</th><td>No</td></tr><tr><th scope="row">Touch channels</th><td>— (not stated)</td></tr><tr><th scope="row">I2C</th><td>1</td></tr><tr><th scope="row">SPI</th><td>1</td></tr><tr><th scope="row">UART</th><td>1</td></tr><tr><th scope="row">CAN</th><td>No</td></tr><tr><th scope="row">RS485</th><td>No</td></tr><tr><th scope="row">SD card</th><td>Yes</td></tr><tr><th scope="row">Camera</th><td>No</td></tr><tr><th scope="row">I2S</th><td>No</td></tr></tbody></table></section><section class="spec-group"><h3>Display &amp; interaction</h3><table class="spec-table"><tbody><tr><th scope="row">Display</th><td>TFT</td></tr><tr><th scope="row">Screen shape</th><td>Square</td></tr><tr><th scope="row">Display size</th><td>1.54 in</td></tr><tr><th scope="row">Resolution</th><td>240x240</td></tr><tr><th scope="row">Touch</th><td>Yes</td></tr><tr><th scope="row">Display interface</th><td>SPI</td></tr></tbody></table></section><section class="spec-group"><h3>Sensing</h3><table class="spec-table"><tbody><tr><th scope="row">IMU (accel/gyro)</th><td>— (not stated)</td></tr><tr><th scope="row">RTC</th><td>No</td></tr><tr><th scope="row">Temp/humidity/pressure</th><td>No</td></tr><tr><th scope="row">Light sensor</th><td>No</td></tr><tr><th scope="row">GPS</th><td>Yes</td></tr><tr><th scope="row">NFC</th><td>No</td></tr><tr><th scope="row">Infrared</th><td>No</td></tr><tr><th scope="row">Haptic motor</th><td>Yes</td></tr></tbody></table></section><section class="spec-group"><h3>Audio</h3><table class="spec-table"><tbody><tr><th scope="row">Microphone</th><td>Yes</td></tr><tr><th scope="row">Speaker</th><td>Yes</td></tr><tr><th scope="row">Audio codec</th><td>No</td></tr></tbody></table></section><section class="spec-group"><h3>Size &amp; environment</h3><table class="spec-table"><tbody><tr><th scope="row">Size</th><td>—（未标注）</td></tr><tr><th scope="row">Antenna</th><td>PCB antenna</td></tr><tr><th scope="row">Operating temperature</th><td>— (not stated)</td></tr><tr><th scope="row">Mounting holes</th><td>No</td></tr></tbody></table></section><section class="spec-group"><h3>Ecosystem &amp; tags</h3><table class="spec-table"><tbody><tr><th scope="row">Ecosystem connectors</th><td>No</td></tr><tr><th scope="row">Tags</th><td>Built-in display, Battery-ready</td></tr></tbody></table></section>
+    </div>
+  </section>
+
+  <section class="section editorial-section" aria-labelledby="editorial-title">
+    <div class="section-head">
+      <p class="section-kicker">04 · OPINION</p>
+      <h2 id="editorial-title" class="section-title">Editor&#x27;s note <span class="tag-inline">Editorial opinion</span></h2>
+    </div>
+    <div class="editorial-grid">
+      <div class="editorial-block good"><span class="ed-label">Good for</span><p>LoRa + GPS trackers, Meshtastic nodes or watch prototypes.</p></div>
+      <div class="editorial-block bad"><span class="ed-label">Not for</span><p>Projects needing a large screen, camera or high compute.</p></div>
+      <div class="editorial-block note"><span class="ed-label">Watch out</span><p>T-Watch 2021: 1.54 touch, BMA423 accelerometer, S76G GNSS, 380 mAh, vibration motor.</p></div>
+    </div>
+  </section>
+
+  <section class="section sources-section" aria-labelledby="sources-title">
+    <div class="section-head">
+      <p class="section-kicker">05 · PROVENANCE</p>
+      <h2 id="sources-title" class="section-title">Sources &amp; checks</h2>
+      <p class="section-desc">Every value traces back to one of the sources below. The check date is when the official material was last read.</p>
+    </div>
+    <ul class="source-list">
+      <li>
+  <div class="source-main"><a href="https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/" rel="noopener">https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/ ↗</a><span class="pill">Official docs</span></div>
+  <div class="source-meta"><span class="mono">checked 2026-12-05</span><span>Covers: Antenna, On-board charging, Battery connector, Bluetooth, User buttons, Camera, Clock, Cores, Size, Display, Ecosystem connectors, Flash, Usable GPIO, GPS, Haptic motor, I2C, IMU (accel/gyro), Infrared, I2S, LoRa, LoRa band, Microphone, PSRAM, RTC, SD card, Chip, Speaker, SPI, Tags, UART, USB bridge, Native USB, USB ports, USB types, Input voltage, Wi-Fi, Light sensor, Mounting holes, Reference price</span></div>
+</li>
+    </ul>
+    <div class="correction">
+      <div>
+        <h3>Found an error?</h3>
+        <p>Include the manufacturer page and the field to change; it helps a lot.</p>
+      </div>
+      <a class="btn btn-quiet" href="https://github.com/airdiode/esp32-board-finder/issues/new?template=data-correction.md&amp;title=Data%20correction%3A%20LilyGO%20T-Watch%202021%20%28lilygo-t-watch-2021%29" rel="noopener">Report it ↗</a>
+    </div>
+  </section>
+
+  <section class="section related-section" aria-labelledby="related-title">
+    <div class="section-head">
+      <p class="section-kicker">06 · NEARBY</p>
+      <h2 id="related-title" class="section-title">Other boards with the same chip</h2>
+    </div>
+    <div class="card-grid"><article class="card" data-id="crowpanel-2-8-inch-esp32-s3-ips-display">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../en/brands/elecrow/">Elecrow</a>
+    <span class="pill status-active">On sale</span>
+  </div>
+  <h3 class="card-title"><a href="../../../en/boards/crowpanel-2-8-inch-esp32-s3-ips-display/">CrowPanel 2.8&quot; ESP32-S3</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥199–249</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="crowpanel-2-8-inch-esp32-s3-ips-display">Compare</button>
+    <a class="card-link" href="../../../en/boards/crowpanel-2-8-inch-esp32-s3-ips-display/">Details <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="crowpanel-3-5-inch-esp32-s3-ips-display">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../en/brands/elecrow/">Elecrow</a>
+    <span class="pill status-active">On sale</span>
+  </div>
+  <h3 class="card-title"><a href="../../../en/boards/crowpanel-3-5-inch-esp32-s3-ips-display/">CrowPanel 3.5&quot; ESP32-S3</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥249–299</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="crowpanel-3-5-inch-esp32-s3-ips-display">Compare</button>
+    <a class="card-link" href="../../../en/boards/crowpanel-3-5-inch-esp32-s3-ips-display/">Details <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="crowpanel-4-3-inch-esp32-s3-ips-display">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../en/brands/elecrow/">Elecrow</a>
+    <span class="pill status-active">On sale</span>
+  </div>
+  <h3 class="card-title"><a href="../../../en/boards/crowpanel-4-3-inch-esp32-s3-ips-display/">CrowPanel 4.3&quot; ESP32-S3</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥299–349</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="crowpanel-4-3-inch-esp32-s3-ips-display">Compare</button>
+    <a class="card-link" href="../../../en/boards/crowpanel-4-3-inch-esp32-s3-ips-display/">Details <span aria-hidden="true">→</span></a>
+  </div>
+</article></div>
+  </section>
+  <p class="page-end"><a href="../../../">Back to all boards ↑</a></p>
+</article>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark small" aria-hidden="true"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="7" width="18" height="18" rx="2"/><path d="M16 3v4M16 25v4M3 16h4M25 16h4"/><path d="M12 12h8v8h-8z"/></svg></span>
+      <p class="footer-claim">An unofficial project, not affiliated with Espressif or any board vendor. Brands and trademarks belong to their owners.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h2>About the data</h2>
+        <a href="../../../about/">About the data</a>
+        <a href="../../../about/#license">Code MIT · Data CC BY 4.0</a>
+      </div>
+      <div>
+        <h2>Source</h2>
+        <a href="https://github.com/airdiode/esp32-board-finder" rel="noopener">Source</a>
+        <a href="https://github.com/airdiode/esp32-board-finder/issues/new?template=data-correction.md" rel="noopener">Corrections</a>
+        <a href="mailto:contact@airdiode.com">Email</a>
+      </div>
+      <div>
+        <h2>Updated</h2>
+        <p class="mono">2026-12-04</p>
+        <p class="footer-built">Static · no tracking · no external requests</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>Code MIT · Data CC BY 4.0</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<div class="compare-dock" id="compare-dock" hidden aria-live="polite">
+  <div class="wrap compare-dock-inner">
+    <span class="dock-label">CANDIDATE POOL</span>
+    <div class="dock-items" data-compare-items></div>
+    <span class="dock-count" data-compare-count-text>0 / 4</span>
+    <a class="btn btn-primary" href="../../../compare/" data-compare-go>Compare now</a>
+    <button class="btn btn-ghost" type="button" data-compare-clear>Clear pool</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="../../../assets/app.js"></script>
+</body>
+</html>

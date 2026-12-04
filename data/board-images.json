@@ -900,6 +900,26 @@
       "notes": "LilyGO official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "lilygo-t-beam",
+      "file": "assets/img/boards/lilygo-t-beam.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/",
+      "image_url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam/index/image/t-beam-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-watch-2021",
+      "file": "assets/img/boards/lilygo-t-watch-2021.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/",
+      "image_url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-2021/index/image/t-watch-2021-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

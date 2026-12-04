@@ -26,9 +26,10 @@
 | 9 | 2026-12-05 | M5Stack Tough / CoreInk | 2 | 0 | 0 error |
 | 10 | 2026-12-05 | M5Stack Core2 v1.1 | 1 | 0 | 0 error |
 | 11 | 2026-12-05 | LilyGO T-Display S3 Pro / T-SIM7080X-S3 | 2 | 0 | 0 error |
+| 12 | 2026-12-05 | LilyGO T-Beam / T-Watch 2021 | 2 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 54 件 | 0 error |
 
-合计：82 款开发板 + 8 款裸模组 + 54 件扩展模组。
+合计：84 款开发板 + 8 款裸模组 + 54 件扩展模组。
 
 ## 3. 链接核对
 
