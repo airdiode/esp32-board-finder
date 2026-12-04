@@ -6,7 +6,7 @@
 
 ## 现在有什么
 
-- 12 个品牌、66 款开发板、8 款裸模组、37 件扩展模组（共 74 条板卡记录）。
+- 12 个品牌、68 款开发板、8 款裸模组、37 件扩展模组（共 76 条板卡记录）。
 - 六组功能筛选（30 个 chip，AND 组合）、扩展模组开关、facet 计数、搜索、8 种排序。
 - 四态对比（板载 / 需模组 / 无 / 未标注）、差异高亮、相同行折叠、堆叠卡片、Markdown 导出。
 - 五步场景向导（3–5 个候选，带理由与注意点）。
@@ -104,10 +104,10 @@ python3 tools/serve.py 8765          # 指定端口
 
 ## 已知边界
 
-- 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 74 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
+- 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 76 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 99 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈286 KB，gzip ≈21.3 KB。
+- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈293 KB，gzip ≈21.6 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可

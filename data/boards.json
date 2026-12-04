@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 74,
+  "count": 76,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -10713,6 +10713,307 @@
             "usb_types",
             "vin_range",
             "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete"
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-75",
+      "brand_id": "waveshare",
+      "name": "ESP32-S3-Touch-AMOLED-1.75",
+      "name_zh": "ESP32-S3 1.75 英寸 AMOLED 触摸屏开发板",
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.75.htm",
+      "url_docs": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-1.75/",
+      "price": {
+        "min": 199,
+        "max": 239,
+        "currency": "CNY",
+        "channel": "微雪官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 3,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "oled",
+        "size_in": 1.75,
+        "resolution": "466x466",
+        "touch": true,
+        "interface": "qspi"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做圆形 AMOLED、双麦和 RTC 的小型语音面板。",
+          "bad": "需要 LoRa 或标配 GPS 的项目。",
+          "note": "标准版无 GPS；GPS 版为 -G，内置 LC76G。AMOLED 注意烧屏。"
+        },
+        "zh-Hant": {
+          "good": "做圓形 AMOLED、雙麥與 RTC 的小型語音面板。",
+          "bad": "需要 LoRa 或標配 GPS 的專案。",
+          "note": "標準版無 GPS；GPS 版為 -G，內建 LC76G。AMOLED 注意烙印。"
+        },
+        "en": {
+          "good": "Small voice panels with a round AMOLED, dual mics and RTC.",
+          "bad": "LoRa or GPS as standard.",
+          "note": "The standard board has no GPS; the -G version adds LC76G. AMOLED can burn in."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-1.75/",
+          "type": "official-doc",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "display",
+            "flash_mb",
+            "gpio",
+            "i2s",
+            "imu",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "audio_codec",
+            "antenna",
+            "dimensions_mm"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.75.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "price",
+            "tags"
+          ]
+        }
+      ],
+      "data_status": "complete"
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-75-g",
+      "brand_id": "waveshare",
+      "name": "ESP32-S3-Touch-AMOLED-1.75-G",
+      "name_zh": "ESP32-S3 1.75 英寸 AMOLED 触摸屏开发板（GPS 版）",
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2025,
+      "url_official": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.75.htm",
+      "url_docs": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-1.75/",
+      "price": {
+        "min": 229,
+        "max": 269,
+        "currency": "CNY",
+        "channel": "微雪官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 3,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "oled",
+        "size_in": 1.75,
+        "resolution": "466x466",
+        "touch": true,
+        "interface": "qspi"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": true,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要圆形 AMOLED、双麦和板载 GPS 的语音/定位面板。",
+          "bad": "不需要 GPS 或需要 LoRa 的项目。",
+          "note": "GPS 版内置 LC76G，价格高于标准版；AMOLED 注意烧屏。"
+        },
+        "zh-Hant": {
+          "good": "要圓形 AMOLED、雙麥與板載 GPS 的語音/定位面板。",
+          "bad": "不需要 GPS 或需要 LoRa 的專案。",
+          "note": "GPS 版內建 LC76G，價格高於標準版；AMOLED 注意烙印。"
+        },
+        "en": {
+          "good": "Voice/location panels needing a round AMOLED, dual mics and onboard GPS.",
+          "bad": "Projects without GPS or needing LoRa.",
+          "note": "The -G version has LC76G and costs more than the standard board; AMOLED can burn in."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-1.75/",
+          "type": "official-doc",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "display",
+            "flash_mb",
+            "gpio",
+            "i2s",
+            "imu",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "audio_codec",
+            "antenna",
+            "dimensions_mm",
+            "gps"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.75.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "price",
+            "tags"
           ]
         }
       ],
