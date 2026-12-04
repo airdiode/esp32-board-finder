@@ -1050,6 +1050,16 @@
       "notes": "SparkFun official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-83",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-1-83.webp",
+      "source_page": "https://docs.waveshare.com/ESP32-S3-Touch-LCD-1.83",
+      "image_url": "https://docs.waveshare.com/assets/images/ESP32-S3-Touch-LCD-1.83-1-ab4908b7c0d405d7fd8ab9c9b3306b5e.webp",
+      "kind": "photo",
+      "notes": "Waveshare official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }
