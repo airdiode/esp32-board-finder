@@ -138,7 +138,8 @@ export async function init() {
         arr.sort((a, b) => {
           const st = (x) => (x.st === 'active' ? 0 : x.st === 'legacy' ? 1 : 2);
           const comp = (x) => x.on.filter((v) => v !== -1).length;
-          return st(a) - st(b) || b.d - a.d || comp(b) - comp(a) || priceKey(a, 1) - priceKey(b, 1);
+          const onboard = (x) => [...state.f].reduce((n, k) => n + (stateOf(x, k) === 1 ? 1 : 0), 0);
+          return onboard(b) - onboard(a) || st(a) - st(b) || b.d - a.d || comp(b) - comp(a) || priceKey(a, 1) - priceKey(b, 1);
         });
     }
     return arr;
@@ -159,7 +160,12 @@ export async function init() {
   function render() {
     const { yes, unknown } = counts();
     el.count.textContent = String(yes.length);
-    el.sub.textContent = t('home.count_line', { shown: yes.length, total: boards.length });
+    let sub = t('home.count_line', { shown: yes.length, total: boards.length });
+    if (state.mods && state.f.size) {
+      const onBoard = yes.filter((b) => [...state.f].every((k) => stateOf(b, k) === 1)).length;
+      sub += ' · ' + t('home.onboard_line', { n: onBoard });
+    }
+    el.sub.textContent = sub;
     const yesIds = new Set(yes.map((b) => b.id));
     yes.forEach((b) => {
       const c = cardById.get(b.id);

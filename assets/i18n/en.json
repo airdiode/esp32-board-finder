@@ -33,7 +33,7 @@
     "results": "boards",
     "results_one": "board",
     "sort_label": "Sort",
-    "sort_hint": "Recommended order: on sale first → complete official docs → most fields filled → lowest price. This is not a score.",
+    "sort_hint": "Recommended order: onboard matches first → on sale → best documentation → most complete fields → lowest price. Not a composite score.",
     "empty": "No board has all of these features.",
     "empty_hint": "Try removing one condition, or turn on “Include expansion modules”.",
     "empty_widest": "Removing “{name}” recovers the most results ({count}).",
@@ -68,7 +68,8 @@
     "stat_modules": "Expansion modules",
     "stat_dev": "Dev boards",
     "compare_pooled": "In pool",
-    "compare_pool_remove": "Remove from pool"
+    "compare_pool_remove": "Remove from pool",
+    "onboard_line": "onboard {n} first"
   },
   "groups": {
     "display": "Display & interaction",

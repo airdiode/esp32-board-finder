@@ -33,7 +33,7 @@
     "results": "款板",
     "results_one": "款板",
     "sort_label": "排序",
-    "sort_hint": "推薦順序：販售中優先 → 資料齊全優先 → 欄位完整優先 → 價格升冪。不是綜合評分。",
+    "sort_hint": "推薦順序：板載命中優先 → 販售中優先 → 資料齊全優先 → 欄位完整優先 → 價格升序。不是綜合評分。",
     "empty": "沒有同時滿足這些條件的板子。",
     "empty_hint": "試試去掉一個條件，或打開「包含需另購的擴充模組」。",
     "empty_widest": "去掉「{name}」能恢復最多結果（{count} 款）。",
@@ -68,7 +68,8 @@
     "stat_modules": "擴充模組",
     "stat_dev": "開發板",
     "compare_pooled": "候選池",
-    "compare_pool_remove": "移出候選池"
+    "compare_pool_remove": "移出候選池",
+    "onboard_line": "板載 {n} 款優先"
   },
   "groups": {
     "display": "顯示與互動",
