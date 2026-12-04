@@ -820,6 +820,26 @@
       "notes": "M5Stack official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "m5stack-stamps3",
+      "file": "assets/img/boards/m5stack-stamps3.webp",
+      "source_page": "https://docs.m5stack.com/en/core/StampS3",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/StampS3/img-964c4df6-26ff-49e0-9950-87ee1a0f3b18.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3u",
+      "file": "assets/img/boards/m5stack-atoms3u.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3U",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/AtomS3U/img-82d5d251-1bfd-4133-9324-404242e5acc7.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

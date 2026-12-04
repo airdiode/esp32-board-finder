@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 82,
+  "count": 84,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -12041,6 +12041,309 @@
       "sources": [
         {
           "url": "https://docs.m5stack.com/en/core/AtomS3R",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-stamps3",
+      "brand_id": "m5stack",
+      "name": "M5Stack StampS3",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2023,
+      "url_official": "https://docs.m5stack.com/en/core/StampS3",
+      "url_docs": "https://docs.m5stack.com/en/core/StampS3",
+      "price": {
+        "min": 79,
+        "max": 99,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 23,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": null,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 24,
+        "w": 18,
+        "h": 4.7
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做超小 Wi-Fi/BLE 节点、USB 语音输入或灯效控制器。",
+          "bad": "需要屏幕、电池或大量 GPIO 的项目。",
+          "note": "StampS3 是 23 GPIO 的核心板；AtomS3U 是 USB-A 形态，带麦克风/红外/Grove。"
+        },
+        "zh-Hant": {
+          "good": "做超小 Wi-Fi/BLE 節點、USB 語音輸入或燈效控制器。",
+          "bad": "需要螢幕、電池或大量 GPIO 的專案。",
+          "note": "StampS3 是 23 GPIO 的核心板；AtomS3U 是 USB-A 形態，帶麥克風/紅外線/Grove。"
+        },
+        "en": {
+          "good": "Tiny Wi-Fi/BLE nodes, USB voice input or LED controllers.",
+          "bad": "Projects needing a screen, battery or many GPIOs.",
+          "note": "StampS3 is a 23-GPIO core board; AtomS3U is USB-A with mic, IR and Grove."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/StampS3",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-atoms3u",
+      "brand_id": "m5stack",
+      "name": "M5Stack AtomS3U",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2023,
+      "url_official": "https://docs.m5stack.com/en/core/AtomS3U",
+      "url_docs": "https://docs.m5stack.com/en/core/AtomS3U",
+      "price": {
+        "min": 99,
+        "max": 119,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-a"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 4,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": null,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": true,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": 53,
+        "w": 20,
+        "h": 10.3
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove",
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做超小 Wi-Fi/BLE 节点、USB 语音输入或灯效控制器。",
+          "bad": "需要屏幕、电池或大量 GPIO 的项目。",
+          "note": "StampS3 是 23 GPIO 的核心板；AtomS3U 是 USB-A 形态，带麦克风/红外/Grove。"
+        },
+        "zh-Hant": {
+          "good": "做超小 Wi-Fi/BLE 節點、USB 語音輸入或燈效控制器。",
+          "bad": "需要螢幕、電池或大量 GPIO 的專案。",
+          "note": "StampS3 是 23 GPIO 的核心板；AtomS3U 是 USB-A 形態，帶麥克風/紅外線/Grove。"
+        },
+        "en": {
+          "good": "Tiny Wi-Fi/BLE nodes, USB voice input or LED controllers.",
+          "bad": "Projects needing a screen, battery or many GPIOs.",
+          "note": "StampS3 is a 23-GPIO core board; AtomS3U is USB-A with mic, IR and Grove."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/AtomS3U",
           "type": "official-doc",
           "checked_at": "2026-12-05",
           "covers": [

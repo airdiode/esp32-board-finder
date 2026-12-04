@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.20（本地）
+
+### M5Stack StampS3 / AtomS3U
+
+- 新增 StampS3：ESP32-S3FN8、8 MB Flash、23 GPIO 核心板。
+- 新增 AtomS3U：ESP32-S3FN8、USB-A OTG、SPM1423 麦克风、红外、Grove。
+- 板卡 82 → **84**（76 开发板 + 8 裸模组）；构建 297 → **303**。
+
 ## 2026-12-05 · v1.0.19（本地）
 
 ### M5Stack AtomS3R
