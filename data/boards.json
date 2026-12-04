@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 88,
+  "count": 89,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -12992,6 +12992,160 @@
             "mic",
             "psram_mb",
             "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "lilygo-t-display-s3-pro",
+      "brand_id": "lilygo",
+      "name": "LilyGO T-Display S3 Pro",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/",
+      "url_docs": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/",
+      "price": {
+        "min": 399,
+        "max": 499,
+        "currency": "CNY",
+        "channel": "LilyGO 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 2.2,
+        "resolution": "222x480",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": true,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "qwiic",
+        "stemma"
+      ],
+      "tags": [
+        "display-builtin",
+        "camera-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 2.2 英寸长条触摸屏、带 DVP 摄像头扩展的手持面板。",
+          "bad": "需要板载摄像头、麦克风或喇叭的项目。",
+          "note": "摄像头通过 DVP 排线另配，不计板载；2× STEMMA QT/QWIIC，SY6970 PMU。"
+        },
+        "zh-Hant": {
+          "good": "做 2.2 吋長條觸控螢幕、帶 DVP 攝影機擴充的手持面板。",
+          "bad": "需要板載攝影機、麥克風或喇叭的專案。",
+          "note": "攝影機透過 DVP 排線另購，不計板載；2× STEMMA QT/QWIIC，SY6970 PMU。"
+        },
+        "en": {
+          "good": "Handheld panels with a 2.2-inch tall touch screen and DVP camera expansion.",
+          "bad": "Projects needing an onboard camera, mic or speaker.",
+          "note": "Camera is a separate DVP module and not counted as onboard; 2× STEMMA QT/QWIIC, SY6970 PMU."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "light_sensor",
+            "mic",
+            "psram_mb",
             "rtc",
             "sd_card",
             "soc",

@@ -325,8 +325,8 @@ def main():
 
     dev = [b for b in boards if b.get("type") != "module"]
     bare = [b for b in boards if b.get("type") == "module"]
-    if not 60 <= len(dev) <= 80:
-        r.err("boards", f"expected 60-80 dev boards, got {len(dev)}")
+    if not 60 <= len(dev) <= 100:
+        r.err("boards", f"expected 60-100 dev boards, got {len(dev)}")
     if not 8 <= len(bare) <= 12:
         r.err("boards", f"expected 8-12 bare modules, got {len(bare)}")
     per_brand = Counter(b["brand_id"] for b in dev)

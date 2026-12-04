@@ -880,6 +880,16 @@
       "notes": "M5Stack official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-pro",
+      "file": "assets/img/boards/lilygo-t-display-s3-pro.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/",
+      "image_url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-pro/index/image/t-display-s3-pro-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }
