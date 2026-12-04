@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.27（本地）
+
+### LilyGO T-SIM7080X-S3
+
+- 新增 T-SIM7080X-S3：ESP32-S3 16/8、SIM7080G Cat-M/NB-IoT、GNSS、18650、太阳能 4.4–6V、TF、双 USB。
+- 板卡 89 → **90**（82 开发板 + 8 裸模组）；构建 318 → **321**。
+- 首个板载蜂窝板：`f=cellular` 1；GPS 6；GNSS 与蜂窝数据不可同时使用。
+
 ## 2026-12-05 · v1.0.26（本地）
 
 ### LilyGO T-Display S3 Pro

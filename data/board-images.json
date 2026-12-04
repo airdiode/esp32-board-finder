@@ -890,6 +890,16 @@
       "notes": "LilyGO official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "lilygo-t-sim7080x-s3",
+      "file": "assets/img/boards/lilygo-t-sim7080x-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/",
+      "image_url": "https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/index/image/t-sim7080x-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

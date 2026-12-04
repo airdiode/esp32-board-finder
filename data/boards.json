@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 89,
+  "count": 90,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -152,7 +152,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-c3-mini-1",
@@ -290,7 +291,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-c6-devkitc-1",
@@ -442,7 +444,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-c6-wroom-1",
@@ -581,7 +584,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-devkitc-v4",
@@ -732,7 +736,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-h2-devkitm-1",
@@ -879,7 +884,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-h2-mini-1",
@@ -1016,7 +1022,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-s2-devkitm-1",
@@ -1167,7 +1174,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-s2-wroom",
@@ -1303,7 +1311,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-s3-devkitc-1",
@@ -1455,7 +1464,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-s3-wroom-1",
@@ -1592,7 +1602,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-s3-wroom-2",
@@ -1729,7 +1740,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-wroom-32e",
@@ -1867,7 +1879,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "espressif-esp32-wrover-e",
@@ -2004,7 +2017,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-atoms3",
@@ -2149,7 +2163,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-cardputer",
@@ -2300,7 +2315,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-core2",
@@ -2453,7 +2469,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-cores3",
@@ -2609,7 +2626,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-dial",
@@ -2759,7 +2777,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-fire",
@@ -2911,7 +2930,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-paper",
@@ -3062,7 +3082,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-stickc-plus",
@@ -3213,7 +3234,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-stickc-plus2",
@@ -3364,7 +3386,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-esp32c3",
@@ -3515,7 +3538,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-esp32c6",
@@ -3667,7 +3691,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-esp32s3",
@@ -3818,7 +3843,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-esp32s3-plus",
@@ -3968,7 +3994,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-esp32s3-sense",
@@ -4122,7 +4149,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-beam-s3-supreme",
@@ -4271,7 +4299,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-deck",
@@ -4424,7 +4453,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-display-s3",
@@ -4569,7 +4599,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-display-s3-amoled",
@@ -4714,7 +4745,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-dongle-s3",
@@ -4855,7 +4887,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-watch-s3",
@@ -5002,7 +5035,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "dfrobot-beetle-esp32-c3",
@@ -5152,7 +5186,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "dfrobot-firebeetle-2-esp32-c6",
@@ -5303,7 +5338,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "dfrobot-firebeetle-2-esp32-s3",
@@ -5453,7 +5489,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "dfrobot-firebeetle-esp32-e",
@@ -5602,7 +5639,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "adafruit-esp32-s3-tft-feather",
@@ -5750,7 +5788,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "adafruit-feather-esp32-c6",
@@ -5899,7 +5938,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "adafruit-feather-esp32-s2",
@@ -6045,7 +6085,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "adafruit-feather-esp32-s3",
@@ -6192,7 +6233,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "adafruit-metro-esp32-s3",
@@ -6341,7 +6383,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "adafruit-qt-py-esp32-s3",
@@ -6492,7 +6535,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-c6-dev-kit-n8",
@@ -6638,7 +6682,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-p4-nano",
@@ -6777,7 +6822,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-s3-dev-kit-n8r8",
@@ -6921,7 +6967,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-s3-poe-eth",
@@ -7065,7 +7112,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": true
+      "poe": true,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-s3-touch-amoled-1-8",
@@ -7211,7 +7259,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-s3-touch-lcd-1-28",
@@ -7358,7 +7407,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "sparkfun-esp32-thing",
@@ -7495,7 +7545,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "sparkfun-esp32-thing-plus",
@@ -7633,7 +7684,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "sparkfun-thing-plus-esp32-c6",
@@ -7773,7 +7825,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "sparkfun-thing-plus-esp32-s2",
@@ -7910,7 +7963,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "sparkfun-thing-plus-esp32-s3",
@@ -8059,7 +8113,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "weact-esp32-c3-mini",
@@ -8201,7 +8256,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "weact-esp32-c6-devkit",
@@ -8345,7 +8401,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "weact-esp32-h2-devkit",
@@ -8487,7 +8544,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "weact-esp32-s3-devkit",
@@ -8630,7 +8688,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "heltec-vision-master-t190",
@@ -8777,7 +8836,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "heltec-wifi-lora-32-v3",
@@ -8926,7 +8986,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "heltec-wifi-lora-32-v4",
@@ -9074,7 +9135,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "heltec-wireless-stick-v3",
@@ -9222,7 +9284,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "heltec-wireless-tracker",
@@ -9371,7 +9434,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "um-feathers3",
@@ -9519,7 +9583,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "um-nanos3",
@@ -9663,7 +9728,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "um-pros3",
@@ -9808,7 +9874,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "um-tinys3",
@@ -9952,7 +10019,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "crowpanel-2-8-inch-esp32-s3-ips-display",
@@ -10100,7 +10168,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "crowpanel-3-5-inch-esp32-s3-ips-display",
@@ -10248,7 +10317,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "crowpanel-4-3-inch-esp32-s3-ips-display",
@@ -10396,7 +10466,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "crowpanel-5-0-inch-esp32-s3-ips-display",
@@ -10544,7 +10615,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "heltec-wireless-tracker-v2",
@@ -10706,7 +10778,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-deck-plus",
@@ -10865,7 +10938,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-s3-touch-amoled-1-75",
@@ -11017,7 +11091,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "waveshare-esp32-s3-touch-amoled-1-75-g",
@@ -11170,7 +11245,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-1-47-ips-display-esp32s3",
@@ -11323,7 +11399,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-1-14-ips-display-esp32s3",
@@ -11477,7 +11554,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "seeed-xiao-0-96-ips-display-esp32s3",
@@ -11630,7 +11708,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-atom-lite",
@@ -11780,7 +11859,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-atom-matrix",
@@ -11930,7 +12010,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-atoms3r",
@@ -12081,7 +12162,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-stamps3",
@@ -12232,7 +12314,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-atoms3u",
@@ -12384,7 +12467,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-basic",
@@ -12541,7 +12625,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-tough",
@@ -12696,7 +12781,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-coreink",
@@ -12855,7 +12941,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "m5stack-core2-v1-1",
@@ -13011,7 +13098,8 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
     },
     {
       "id": "lilygo-t-display-s3-pro",
@@ -13165,7 +13253,164 @@
         }
       ],
       "data_status": "complete",
-      "poe": false
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "lilygo-t-sim7080x-s3",
+      "brand_id": "lilygo",
+      "name": "LilyGO T-SIM7080X-S3",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2026,
+      "url_official": "https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/",
+      "url_docs": "https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/",
+      "price": {
+        "min": 349,
+        "max": 399,
+        "currency": "CNY",
+        "channel": "LilyGO 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 2,
+      "usb_types": [
+        "usb-c",
+        "micro-usb"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": true,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": true,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "compact",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 Cat-M/NB-IoT 远程上报、资产追踪或太阳能野外节点。",
+          "bad": "需要边传数据边定位，或需要 LoRa/大屏的项目。",
+          "note": "GNSS 走 SIM7080G，不能与蜂窝数据同时使用；18650 电池座 + 4.4–6V 太阳能输入。"
+        },
+        "zh-Hant": {
+          "good": "做 Cat-M/NB-IoT 遠端回報、資產追蹤或太陽能野外節點。",
+          "bad": "需要邊傳資料邊定位，或需要 LoRa/大螢幕的專案。",
+          "note": "GNSS 走 SIM7080G，不能與蜂窩資料同時使用；18650 電池座 + 4.4–6V 太陽能輸入。"
+        },
+        "en": {
+          "good": "Cat-M/NB-IoT telemetry, asset tracking or solar field nodes.",
+          "bad": "Simultaneous data and GNSS, or projects needing LoRa or a large screen.",
+          "note": "GNSS runs through SIM7080G and cannot run together with cellular data; 18650 holder plus 4.4–6 V solar input."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "cellular",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "gps",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "solar",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": true
     }
   ]
 }
