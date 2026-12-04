@@ -224,7 +224,7 @@ def main():
         check_enum(b.get("soc"), lib.SOCS, where + ".soc", r, allow_none=False)
         if not isinstance(b.get("name"), str) or not b["name"].strip():
             r.err(where, "name missing")
-        if not os.path.exists(os.path.join(ROOT, "assets", "img", "boards", f"{b.get('id')}.svg")):
+        if not os.path.exists(os.path.join(ROOT, "assets", "img", "boards", f"{b.get('id')}.webp")):
             r.err(where, "missing board illustration")
         if b.get("name_zh") is not None and not isinstance(b["name_zh"], str):
             r.err(where, "name_zh must be str or null")

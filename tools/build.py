@@ -32,6 +32,7 @@ BRANDS = lib.load("brands.json")["brands"]
 BRAND_BY = {b["id"]: b for b in BRANDS}
 BOARDS = lib.load("boards.json")["boards"]
 MODULES = lib.load("modules.json")["modules"]
+BOARD_IMAGES = {x["id"]: x for x in (lib.load("board-images.json")["images"] if (ROOT / "data" / "board-images.json").exists() else [])}
 MODULE_CATEGORIES = [
     ("display", ["display", "touch"]),
     ("camera", ["camera", "depth"]),
@@ -886,8 +887,10 @@ def page_board(b, lang):
         "key_facts": key_facts(lang, b),
         "feature_cards": "".join(fcards),
         "module_cards": module_cards(lang, b),
-        "board_image": f'{root}assets/img/boards/{b["id"]}.svg',
-        "image_alt": t(lang, "board.illustration_alt", name=b["name"]),
+        "board_image": f'{root}assets/img/boards/{b["id"]}.webp',
+        "image_alt": t(lang, "board.image_alt", name=b["name"]),
+        "image_source": (BOARD_IMAGES.get(b["id"]) or {}).get("source_page") or b.get("url_official"),
+        "image_source_label": urllib.parse.urlparse((BOARD_IMAGES.get(b["id"]) or {}).get("source_page") or b.get("url_official")).netloc,
         "partial_note": f'<p class="footnote">{esc(t(lang, "board.specs_partial"))}</p>' if b.get("data_status") == "partial" else "",
         "spec_groups": spec_groups_html(lang, b),
         "editorial_good": esc(ed.get("good", "")), "editorial_bad": esc(ed.get("bad", "")),

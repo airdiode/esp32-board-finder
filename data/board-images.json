@@ -1,0 +1,765 @@
+{
+  "version": "1.0",
+  "images": [
+    {
+      "id": "espressif-esp32-c3-devkitm-1",
+      "file": "assets/img/boards/espressif-esp32-c3-devkitm-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits/esp32-c3-devkitm-1",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-C3-DevKitM-1%20V1.0%20.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-c3-mini-1",
+      "file": "assets/img/boards/espressif-esp32-c3-mini-1.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32-c3",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-C3-MINI-1%20L_1.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-c6-devkitc-1",
+      "file": "assets/img/boards/espressif-esp32-c6-devkitc-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits/esp32-c6-devkitc-1",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-C6-DevKitC-1_L.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-c6-wroom-1",
+      "file": "assets/img/boards/espressif-esp32-c6-wroom-1.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32-c6",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-C6-WROOM-1%20L_1.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-devkitc-v4",
+      "file": "assets/img/boards/espressif-esp32-devkitc-v4.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits/esp32-devkitc",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-DevKitC_L_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-h2-devkitm-1",
+      "file": "assets/img/boards/espressif-esp32-h2-devkitm-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits/esp32-h2-devkitm-1",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-H2-DevKitM-1_L_0.jpg",
+      "kind": "render",
+      "notes": "Espressif official 3D render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-h2-mini-1",
+      "file": "assets/img/boards/espressif-esp32-h2-mini-1.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32-h2",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-H2-MINI-1%20L_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s2-devkitm-1",
+      "file": "assets/img/boards/espressif-esp32-s2-devkitm-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits/esp32-s2-devkitm-1",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-S2-DeVkitM-1_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s2-wroom",
+      "file": "assets/img/boards/espressif-esp32-s2-wroom.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32-s2",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-S2-WROOM%20L_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s3-devkitc-1",
+      "file": "assets/img/boards/espressif-esp32-s3-devkitc-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits/esp32-s3-devkitc-1",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-S3-DevKitC-1%20%E5%A4%A7.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s3-wroom-1",
+      "file": "assets/img/boards/espressif-esp32-s3-wroom-1.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32-s3",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-S3-WROOM-1%20L_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s3-wroom-2",
+      "file": "assets/img/boards/espressif-esp32-s3-wroom-2.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32-s3",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-S3-WROOM-2%20L_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-wroom-32e",
+      "file": "assets/img/boards/espressif-esp32-wroom-32e.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-WROOM-32E%20L_0.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-wrover-e",
+      "file": "assets/img/boards/espressif-esp32-wrover-e.webp",
+      "source_page": "https://www.espressif.com/en/products/modules/esp32",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/modules/ESP32-WROVER-E%20L.png",
+      "kind": "render",
+      "notes": "Espressif official 3D render (top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3",
+      "file": "assets/img/boards/m5stack-atoms3.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3",
+      "image_url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/products/core/AtomS3/6.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-cardputer",
+      "file": "assets/img/boards/m5stack-cardputer.webp",
+      "source_page": "https://docs.m5stack.com/en/core/Cardputer",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/Cardputer/img-bceba3da-490a-41d8-9927-64d0279a3cb1.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-core2",
+      "file": "assets/img/boards/m5stack-core2.webp",
+      "source_page": "https://docs.m5stack.com/en/core/Core2",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/core2/core2_04.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-cores3",
+      "file": "assets/img/boards/m5stack-cores3.webp",
+      "source_page": "https://docs.m5stack.com/en/core/CoreS3",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/490/K128_main_pictures_01.jpg",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-dial",
+      "file": "assets/img/boards/m5stack-dial.webp",
+      "source_page": "https://docs.m5stack.com/en/core/M5Dial",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/M5Dial/img-1091d85e-5192-4202-8033-349ec6d99b15.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-fire",
+      "file": "assets/img/boards/m5stack-fire.webp",
+      "source_page": "https://docs.m5stack.com/en/core/fire",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/fire/fire_02.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-paper",
+      "file": "assets/img/boards/m5stack-paper.webp",
+      "source_page": "https://docs.m5stack.com/en/core/paper",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/m5paper/m5paper_02.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-stickc-plus",
+      "file": "assets/img/boards/m5stack-stickc-plus.webp",
+      "source_page": "https://docs.m5stack.com/en/core/m5stickc_plus",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/m5stickc_plus/m5stickc_plus_02.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-stickc-plus2",
+      "file": "assets/img/boards/m5stack-stickc-plus2.webp",
+      "source_page": "https://docs.m5stack.com/en/core/M5StickC%20Plus2",
+      "image_url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/products/core/M5StickC%20PLUS2/6.webp",
+      "kind": "render",
+      "notes": "M5Stack official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-esp32c3",
+      "file": "assets/img/boards/seeed-xiao-esp32c3.webp",
+      "source_page": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html",
+      "image_url": "https://media-cdn.seeedstudio.com/media/catalog/product/1/-/1-113991054-seeed-studio-xiao-esp32c3-45font_1.jpg",
+      "kind": "render",
+      "notes": "Seeed official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-esp32c6",
+      "file": "assets/img/boards/seeed-xiao-esp32c6.webp",
+      "source_page": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32C6-p-5884.html",
+      "image_url": "https://media-cdn.seeedstudio.com/cdn-cgi/image/format=auto%2Cwidth=3840%2Cquality=85/media/catalog/product/1/-/1-113991254-seeedxiao-esp32c6-45font_1.jpg",
+      "kind": "render",
+      "notes": "Seeed official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-esp32s3",
+      "file": "assets/img/boards/seeed-xiao-esp32s3.webp",
+      "source_page": "https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html",
+      "image_url": "https://media-cdn.seeedstudio.com/media/catalog/product/1/-/1-113991114-xiao-esp32s3-font_1.jpg",
+      "kind": "render",
+      "notes": "Seeed official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-esp32s3-plus",
+      "file": "assets/img/boards/seeed-xiao-esp32s3-plus.webp",
+      "source_page": "https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Plus-p-6361.html",
+      "image_url": "https://media-cdn.seeedstudio.com/cdn-cgi/image/format=auto%2Cwidth=3840%2Cquality=85/media/catalog/product/2/-/2-102010671-seeedstudio-xiao-esp32s3-plus-45font_1.jpg",
+      "kind": "render",
+      "notes": "Seeed official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-esp32s3-sense",
+      "file": "assets/img/boards/seeed-xiao-esp32s3-sense.webp",
+      "source_page": "https://www.seeedstudio.com/XIAO-ESP32S3-Sense-p-5639.html",
+      "image_url": "https://media-cdn.seeedstudio.com/media/catalog/product/2/-/2-113991115-xiao-esp32-s3-sense_1.jpg",
+      "kind": "render",
+      "notes": "Seeed official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-beam-s3-supreme",
+      "file": "assets/img/boards/lilygo-t-beam-s3-supreme.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/",
+      "image_url": "https://wiki.lilygo.cc/products/t-beam-series/t-beam-supreme/index/image/t-beam-supreme-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-deck",
+      "file": "assets/img/boards/lilygo-t-deck.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/",
+      "image_url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck/index/image/t-deck-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3",
+      "file": "assets/img/boards/lilygo-t-display-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3/",
+      "image_url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3/index/image/t-display-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-amoled",
+      "file": "assets/img/boards/lilygo-t-display-s3-amoled.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-amoled/",
+      "image_url": "https://wiki.lilygo.cc/products/t-display-series/t-display-s3-amoled/index/image/t-display-s3-amoled-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-dongle-s3",
+      "file": "assets/img/boards/lilygo-t-dongle-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-dongle-series/t-dongle-s3/",
+      "image_url": "https://wiki.lilygo.cc/products/t-dongle-series/t-dongle-s3/index/image/t-dongle-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-watch-s3",
+      "file": "assets/img/boards/lilygo-t-watch-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-s3/",
+      "image_url": "https://wiki.lilygo.cc/products/t-watch-series/t-watch-s3/index/image/t-watch-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-beetle-esp32-c3",
+      "file": "assets/img/boards/dfrobot-beetle-esp32-c3.webp",
+      "source_page": "https://www.dfrobot.com/product-2566.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0868/DFR0868_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c6",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-c6.webp",
+      "source_page": "https://www.dfrobot.com/product-2771.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1075/DFR1075_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official photo (og:image)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-s3",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-s3.webp",
+      "source_page": "https://www.dfrobot.com/product-2676.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0975/DFR0975_261030%20(1).jpg",
+      "kind": "photo",
+      "notes": "DFRobot official photo (og:image)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-esp32-e",
+      "file": "assets/img/boards/dfrobot-firebeetle-esp32-e.webp",
+      "source_page": "https://www.dfrobot.com/product-2195.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0654/DFR0654_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-esp32-s3-tft-feather",
+      "file": "assets/img/boards/adafruit-esp32-s3-tft-feather.webp",
+      "source_page": "https://www.adafruit.com/product/5483",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5483-06.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-feather-esp32-c6",
+      "file": "assets/img/boards/adafruit-feather-esp32-c6.webp",
+      "source_page": "https://www.adafruit.com/product/5933",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5933-08.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-feather-esp32-s2",
+      "file": "assets/img/boards/adafruit-feather-esp32-s2.webp",
+      "source_page": "https://www.adafruit.com/product/5000",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5000-12.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-feather-esp32-s3",
+      "file": "assets/img/boards/adafruit-feather-esp32-s3.webp",
+      "source_page": "https://www.adafruit.com/product/5477",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5477-06.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-metro-esp32-s3",
+      "file": "assets/img/boards/adafruit-metro-esp32-s3.webp",
+      "source_page": "https://www.adafruit.com/product/5500",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5500-10.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-qt-py-esp32-s3",
+      "file": "assets/img/boards/adafruit-qt-py-esp32-s3.webp",
+      "source_page": "https://www.adafruit.com/product/5426",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5426-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-dev-kit-n8",
+      "file": "assets/img/boards/waveshare-esp32-c6-dev-kit-n8.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-C6-DEV-KIT-N8.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-DEV-KIT-N8/ESP32-C6-DEV-KIT-N8-1.jpg",
+      "kind": "render",
+      "notes": "Waveshare official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-p4-nano",
+      "file": "assets/img/boards/waveshare-esp32-p4-nano.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-P4-NANO.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-P4-NANO/ESP32-P4-NANO-1.jpg?v=261008",
+      "kind": "render",
+      "notes": "Waveshare official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-dev-kit-n8r8",
+      "file": "assets/img/boards/waveshare-esp32-s3-dev-kit-n8r8.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-S3-DEV-KIT-N8R8.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-DEV-KIT-N8R8/ESP32-S3-DEV-KIT-N8R8-1.jpg?v=1",
+      "kind": "render",
+      "notes": "Waveshare official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-poe-eth",
+      "file": "assets/img/boards/waveshare-esp32-s3-poe-eth.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-S3-POE-ETH.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-POE-ETH/ESP32-S3-POE-ETH-1.jpg",
+      "kind": "render",
+      "notes": "Waveshare official render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-8",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-amoled-1-8.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.8.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-1.8/ESP32-S3-Touch-AMOLED-1.8-1.jpg",
+      "kind": "photo",
+      "notes": "Official 1600x1200 studio product shot, 3/4 front view of the rounded-square 1.8in 368x448 AMOLED board; matte case, side buttons and USB-C visible (screen shows a deer wallpaper).",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-28",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-1-28.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-S3-Touch-LCD-1.28.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.28/ESP32-S3-Touch-LCD-1.28-1.jpg",
+      "kind": "photo",
+      "notes": "Official 1600x1200 studio product shot, 3/4 front view of the 1.28in 240x240 round LCD board running a watchface UI; USB-C connector and PCB edge visible.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-esp32-thing",
+      "file": "assets/img/boards/sparkfun-esp32-thing.webp",
+      "source_page": "https://www.sparkfun.com/products/13907",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/3/13907-01.jpg",
+      "kind": "photo",
+      "notes": "SparkFun official photo (full size)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-esp32-thing-plus",
+      "file": "assets/img/boards/sparkfun-esp32-thing-plus.webp",
+      "source_page": "https://www.sparkfun.com/products/15663",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/5/15663-SparkFun_Thing_Plus_-_ESP32_WROOM-01.jpg",
+      "kind": "photo",
+      "notes": "SparkFun official photo (full size)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-thing-plus-esp32-c6",
+      "file": "assets/img/boards/sparkfun-thing-plus-esp32-c6.webp",
+      "source_page": "https://www.sparkfun.com/products/22924",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/D/E/DEV-22924-Thing-Plus-ESP32-C6-Feature.jpg",
+      "kind": "photo",
+      "notes": "SparkFun official photo (full size)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-thing-plus-esp32-s2",
+      "file": "assets/img/boards/sparkfun-thing-plus-esp32-s2.webp",
+      "source_page": "https://www.sparkfun.com/products/17743",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/7/17743-SparkFun_Thing_Plus_-_ESP32-S2_WROOM-01.jpg",
+      "kind": "photo",
+      "notes": "SparkFun official photo (full size)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-thing-plus-esp32-s3",
+      "file": "assets/img/boards/sparkfun-thing-plus-esp32-s3.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-thing-plus-esp32-s3.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/W/R/WRL-24408-ESP-32-S3-Feature.jpg",
+      "kind": "photo",
+      "notes": "SparkFun official photo (full size)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-esp32-c3-mini",
+      "file": "assets/img/boards/weact-esp32-c3-mini.webp",
+      "source_page": "https://docs.zephyrproject.org/latest/boards/weact/esp32c3_mini/doc/index.html",
+      "image_url": "https://docs.zephyrproject.org/latest/_images/weact_esp32c3_mini.webp",
+      "kind": "render",
+      "notes": "Flat top-down product render of the WeAct ESP32-C3-Mini (ESP32-C3FH4), white background, bare board. Fallback source: weactstudio.com only lists STM32 products and AliExpress/Taobao/Alibaba are blocked from this network; the WeAct gitee/github repos for ESP32 contain only a text-heavy banner (Images/1.png). Source was just 344x718 px, so this is the lowest-resolution file of the set; trimmed and padded to white.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-esp32-c6-devkit",
+      "file": "assets/img/boards/weact-esp32-c6-devkit.webp",
+      "source_page": "https://arduino.ua/prod8599-plata-rozrobnika-weact-esp32-c6-mini",
+      "image_url": "https://arduino.ua/products_pictures/dpc304/large_dpc304-1.jpg",
+      "kind": "photo",
+      "notes": "WeAct studio photo of the ESP32C6-MINI-V1.0 core board (3/4 front view, white background, pin headers fitted). Official WeAct channels unreachable (weactstudio.com has no ESP32 pages; AliExpress/Taobao blocked; gitee/github ESP32 repos have no product photos), so this is the reseller-hosted copy of the official shot. 800x800 source.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-esp32-h2-devkit",
+      "file": "assets/img/boards/weact-esp32-h2-devkit.webp",
+      "source_page": "https://arduino.ua/prod8598-plata-rozrobnika-weact-esp32h2-n4",
+      "image_url": "https://arduino.ua/products_pictures/dpc356/large_dpc356-1.jpg",
+      "kind": "photo",
+      "notes": "WeAct studio photo of the ESP32-H2-N4 dev kit board (ESP32-H2-DevKitM-1 compatible, 3/4 front view, white background, headers fitted). Reseller-hosted copy of the official shot for the same reason as the C6 board. 750x750 source.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-esp32-s3-devkit",
+      "file": "assets/img/boards/weact-esp32-s3-devkit.webp",
+      "source_page": "https://arduino.ua/prod8837-weact-studio-esp32-s3-h4r2-mini-plata-rozrobki-na-esp32-s3-4-mb-flash-2-mb-psram",
+      "image_url": "https://arduino.ua/products_pictures/asc423/large_asc423-1.jpg",
+      "kind": "photo",
+      "notes": "WeAct studio photo of the current ESP32-S3 core board (silkscreen 'ESP32-S3 FH4R2 N8R2', 3/4 front view, white background, headers fitted). Reseller-hosted copy of the official shot; the WeAct ESP32S3-A/ESP32S3-AorB repos carry no product images. 800x533 source.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-vision-master-t190",
+      "file": "assets/img/boards/heltec-vision-master-t190.webp",
+      "source_page": "https://heltec.org/project/vision-master-t190/",
+      "image_url": "https://static.heltec.org/media/35f4684528a04c308ab75389c5018b41.png",
+      "kind": "photo",
+      "notes": "Heltec official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wifi-lora-32-v3",
+      "file": "assets/img/boards/heltec-wifi-lora-32-v3.webp",
+      "source_page": "https://heltec.org/project/wifi-lora-32-v3/",
+      "image_url": "https://static.heltec.org/media/2ce0d77c8f2b4bf796560a02a579732a.png",
+      "kind": "photo",
+      "notes": "Heltec official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wifi-lora-32-v4",
+      "file": "assets/img/boards/heltec-wifi-lora-32-v4.webp",
+      "source_page": "https://heltec.org/project/wifi-lora-32-v4/",
+      "image_url": "https://static.heltec.org/media/8658c441d5a14384ba32d74fca009150.png",
+      "kind": "photo",
+      "notes": "Heltec official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wireless-stick-v3",
+      "file": "assets/img/boards/heltec-wireless-stick-v3.webp",
+      "source_page": "https://heltec.org/project/wireless-stick-v3/",
+      "image_url": "https://static.heltec.org/media/bda53a31917c466f8f472e4c67dcc933.png",
+      "kind": "photo",
+      "notes": "Heltec official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wireless-tracker",
+      "file": "assets/img/boards/heltec-wireless-tracker.webp",
+      "source_page": "https://heltec.org/project/wireless-tracker/",
+      "image_url": "https://static.heltec.org/media/6c184250c53545a294f14f6179214e7a.png",
+      "kind": "photo",
+      "notes": "Heltec official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-feathers3",
+      "file": "assets/img/boards/um-feathers3.webp",
+      "source_page": "https://unexpectedmaker.com/images/products/",
+      "image_url": "https://unexpectedmaker.com/images/products/FeatherS3D.webp",
+      "kind": "render",
+      "notes": "Official Unexpected Maker 2500x2500 transparent render, front view of the full PCB. Trimmed transparent margin + 5% padding on white, long side 1600 px. Shows the current Series[D] (USB-C) revision of the FeatherS3; the original micro-USB FeatherS3 is discontinued and no clean official image of it remains.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-nanos3",
+      "file": "assets/img/boards/um-nanos3.webp",
+      "source_page": "https://unexpectedmaker.com/images/products/",
+      "image_url": "https://unexpectedmaker.com/images/products/NanoS3.webp",
+      "kind": "render",
+      "notes": "Official Unexpected Maker 2500x2500 transparent render, front view of the NanoS3 (no headers, castellated edges). Trimmed + 5% padding on white; NanoS3 is still the current product, so no revision caveat.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-pros3",
+      "file": "assets/img/boards/um-pros3.webp",
+      "source_page": "https://unexpectedmaker.com/images/products/",
+      "image_url": "https://unexpectedmaker.com/images/products/ProS3D.webp",
+      "kind": "render",
+      "notes": "Official Unexpected Maker 2500x2500 transparent render, front view of the ProS3[D] (USB-C) PCB. Trimmed + 5% padding on white, long side 1600 px. Same Series[D] caveat as the FeatherS3: this is the revision currently sold as ProS3.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinys3",
+      "file": "assets/img/boards/um-tinys3.webp",
+      "source_page": "https://unexpectedmaker.com/images/products/",
+      "image_url": "https://unexpectedmaker.com/images/products/TinyS3D.webp",
+      "kind": "render",
+      "notes": "Official Unexpected Maker 2500x2500 transparent render, front view of the TinyS3[D] (USB-C) PCB. Trimmed + 5% padding on white. Series[D] revision is the one currently sold as TinyS3.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "crowpanel-2-8-inch-esp32-s3-ips-display",
+      "file": "assets/img/boards/crowpanel-2-8-inch-esp32-s3-ips-display.webp",
+      "source_page": "https://www.elecrow.com/esp32-display-2-8-inch-hmi-display-spi-tft-lcd-touch-screen.html",
+      "image_url": "https://www.elecrow.com/media/catalog/product/2/_/2.8_hmi_esp32_display.jpg",
+      "kind": "photo",
+      "notes": "Elecrow official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "crowpanel-3-5-inch-esp32-s3-ips-display",
+      "file": "assets/img/boards/crowpanel-3-5-inch-esp32-s3-ips-display.webp",
+      "source_page": "https://www.elecrow.com/esp32-display-3-5-inch-hmi-display-spi-tft-lcd-touch-screen.html",
+      "image_url": "https://www.elecrow.com/media/catalog/product/3/_/3.5_hmi_esp32_display_2.jpg",
+      "kind": "photo",
+      "notes": "Elecrow official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "crowpanel-4-3-inch-esp32-s3-ips-display",
+      "file": "assets/img/boards/crowpanel-4-3-inch-esp32-s3-ips-display.webp",
+      "source_page": "https://www.elecrow.com/esp32-display-4-3-inch-hmi-display-rgb-tft-lcd-touch-screen.html",
+      "image_url": "https://www.elecrow.com/media/catalog/product/4/_/4.3_hmi_esp32_display_1.jpg",
+      "kind": "photo",
+      "notes": "Elecrow official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "crowpanel-5-0-inch-esp32-s3-ips-display",
+      "file": "assets/img/boards/crowpanel-5-0-inch-esp32-s3-ips-display.webp",
+      "source_page": "https://www.elecrow.com/esp32-display-5-inch-hmi-display-rgb-tft-lcd-touch-screen-support-lvgl.html",
+      "image_url": "https://www.elecrow.com/media/catalog/product/e/s/esp32_hmi_display_5inch_1.jpg",
+      "kind": "photo",
+      "notes": "Elecrow official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wireless-tracker-v2",
+      "file": "assets/img/boards/heltec-wireless-tracker-v2.webp",
+      "source_page": "https://heltec.org/project/wireless-tracker-v2/",
+      "image_url": "https://static.heltec.org/media/c425f6a9e27d412682f2ab4c6acb430d.png",
+      "kind": "photo",
+      "notes": "Heltec official product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-deck-plus",
+      "file": "assets/img/boards/lilygo-t-deck-plus.webp",
+      "source_page": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/",
+      "image_url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/index/image/t-deck-plus-1.jpg",
+      "kind": "photo",
+      "notes": "LilyGO official product photo/render",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-75",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-amoled-1-75.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.75.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-4.jpg",
+      "kind": "photo",
+      "notes": "Official 1600x1200 studio product shot, 3/4 front view of the 1.75in 466x466 round AMOLED board with screen off; round metal bezel, stacked PCB edge and USB-C port are visible. Chosen over the parrot-wallpaper hero image (-1) because it shows the hardware rather than only on-screen artwork.",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-75-g",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-amoled-1-75-g.webp",
+      "source_page": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-1.75-G.htm",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-1.75-G/ESP32-S3-Touch-AMOLED-1.75-G-3.jpg",
+      "kind": "photo",
+      "notes": "Official 1600x1200 studio product shot of the GPS variant: 3/4 rear view of the round PCB with the yellow/white GPS patch antenna fitted over the board (u.FL antenna lead, 'GPS' silkscreen, USB-C, ESP32 module). Clearly distinguishable from the non-G board; this slug's gallery only has rear views (-2..-5), no front shot.",
+      "width": 1000,
+      "height": 750
+    }
+  ]
+}

@@ -452,8 +452,9 @@
     },
     "complete": "完整",
     "partial": "部分",
-    "illustration": "示意图 · 非实拍",
-    "illustration_alt": "{name} 板卡示意图"
+    "illustration": "产品图",
+    "illustration_alt": "{name} 板卡示意图",
+    "image_alt": "{name} 产品图"
   },
   "compare": {
     "title": "并排对比",

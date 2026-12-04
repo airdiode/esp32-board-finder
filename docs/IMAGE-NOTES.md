@@ -1,33 +1,36 @@
 # 板卡图片说明
 
-站内 76 块板卡使用 **本地生成的示意图**，不是厂商实拍照片。
+站内 76 块板卡使用**用户提供的产品图**，已转为本地 WebP。
 
-## 为什么不用官网图
+## 文件与来源
 
-- 各厂商商品图有版权，且 Waveshare / LilyGO / SparkFun 等站点有防盗链或 403；
-- 直接热链会引入外部请求、隐私和可用性问题；
-- 生成图可以随仓库离线分发，不依赖第三方 CDN。
+- 原图目录：`/Users/jianghui/Downloads/板子配图_76款`（不随仓库提交）
+- 站内文件：`assets/img/boards/<board-id>.webp`
+- 统一画布：1000×750（4:3），纸色背景，等比缩放留白
+- 来源清单：`data/board-images.json`
+  - `source_page`：图片来源页
+  - `image_url`：原始图片 URL
+  - `kind`：photo / render
+  - `notes`：原图说明
+- 详情页图注会显示来源域名，并链接到 `source_page`。
 
-## 图上有什么
-
-- 品牌色、板卡类型（DEVKIT / ENCLOSED / MODULE）；
-- 屏幕形状（矩形 / 方形 / 圆形）或“无屏”模块；
-- 排针、USB、天线等轮廓；
-- 少量 headline 能力（Wi-Fi / LoRa / GPS / ETH / CAM / SD / BAT）。
-
-**它不是引脚图，也不是按比例的产品图。** 详情页图注写的是「示意图 · 非实拍」。
-
-## 如何重新生成
+## 重新导入
 
 ```sh
-python3 tools/make_board_images.py
+python3 tools/import_board_images.py --src "/path/to/板子配图_76款"
 ```
 
-输出：
+脚本需要 Pillow；本机可用 DSH 自带 Python：
 
-- `assets/img/boards/<board-id>.svg`（76 个）
-- `assets/board-thumbs.css`（卡片缩略图规则）
+```sh
+/Users/jianghui/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/bin/python3 \
+  tools/import_board_images.py --src "/Users/jianghui/Downloads/板子配图_76款"
+```
 
-## 以后换官方图
+输出 `assets/img/boards/*.webp`、`assets/board-thumbs.css` 和 `data/board-images.json`。
 
-需要逐张确认授权并记录来源；替换时保留同样的 `<board-id>.svg` 或改用 `.webp` 并同步 `board-thumbs.css`，同时在卡片/详情页加来源与 credit。
+## 注意
+
+- 这些是产品展示图，不是引脚图；不能代替原理图/尺寸图。
+- 原图来自厂商页面或用户整理；公开上线前请确认图片授权与商标使用范围。
+- 卡片缩略图按滚动懒加载；原图不随仓库保存，只保留优化后的 WebP。
