@@ -15,7 +15,6 @@
     "modules": "Modules"
   },
   "home": {
-    "kicker": "ESP32 BOARD FINDER",
     "title": "ESP32 Board Finder",
     "search_label": "Search a model, brand, chip or feature",
     "search_ph": "Try m5stick, S3, touch…",
@@ -28,7 +27,6 @@
     "results": "boards",
     "results_one": "board",
     "sort_label": "Sort",
-    "sort_hint": "Recommended order: onboard matches first → on sale → best documentation → most complete fields → lowest price. Not a composite score.",
     "empty": "No board has all of these features.",
     "empty_hint": "Try removing one condition, or turn on “Include expansion modules”.",
     "empty_widest": "Removing “{name}” recovers the most results ({count}).",
@@ -47,16 +45,11 @@
     "compare_clear": "Clear pool",
     "compare_go": "Compare now",
     "compare_count": "{count} / 4",
-    "updated": "Data updated {date}",
     "count_line": "{shown} / {total} boards",
     "facet_all": "All",
     "no_js": "Filtering needs JavaScript. Every board is listed below, so you can still open each one.",
     "share": "Copy this filtered link",
     "shared": "Link copied",
-    "stat_boards": "Boards",
-    "stat_brands": "Brands",
-    "stat_modules": "Expansion modules",
-    "stat_dev": "Dev boards",
     "compare_pooled": "In pool",
     "compare_pool_remove": "Remove from pool",
     "onboard_line": "onboard {n} first"

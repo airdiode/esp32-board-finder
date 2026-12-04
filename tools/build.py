@@ -519,9 +519,7 @@ def page_home(lang):
         "lang": lang, "root": home_root,
         "groups": groups, "more_panel": more_panel(lang), "sort_options": sort_options(lang),
         "cards": cards, "index_json": json.dumps(idx, ensure_ascii=False, separators=(",", ":")),
-        "board_count": len(boards), "dev_count": sum(1 for b in boards if b["type"] != "module"),
-        "brand_count": len(BRANDS), "module_count": len(MODULES),
-        "updated_line": t(lang, "home.updated", date=SITE["dataset_updated"]),
+        "board_count": len(boards),
         "count_line": t(lang, "home.count_line", shown=len(boards), total=len(boards)),
     })
     title = f"{SITE['name'][lang]} — {SITE['tagline'][lang]}"

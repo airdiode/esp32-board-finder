@@ -15,7 +15,6 @@
     "modules": "模组"
   },
   "home": {
-    "kicker": "ESP32 BOARD FINDER",
     "title": "ESP32 选板器",
     "search_label": "搜索型号、品牌、芯片或功能",
     "search_ph": "试试 m5stick、S3、触摸……",
@@ -28,7 +27,6 @@
     "results": "款板",
     "results_one": "款板",
     "sort_label": "排序",
-    "sort_hint": "推荐顺序：板载命中优先 → 在售优先 → 资料齐全优先 → 字段完整优先 → 价格升序。不是综合评分。",
     "empty": "没有同时满足这些条件的板子。",
     "empty_hint": "试试去掉一个条件，或打开「包含需另购的扩展模组」。",
     "empty_widest": "去掉「{name}」能恢复最多结果（{count} 款）。",
@@ -47,16 +45,11 @@
     "compare_clear": "清空候选池",
     "compare_go": "开始对比",
     "compare_count": "{count} / 4",
-    "updated": "数据更新于 {date}",
     "count_line": "{shown} / {total} 款",
     "facet_all": "全部",
     "no_js": "筛选需要启用 JavaScript。下面已经列出全部板卡，仍然可以逐块查看详情。",
     "share": "复制当前筛选链接",
     "shared": "链接已复制",
-    "stat_boards": "款板",
-    "stat_brands": "品牌",
-    "stat_modules": "扩展模组",
-    "stat_dev": "开发板",
     "compare_pooled": "候选池",
     "compare_pool_remove": "移出候选池",
     "onboard_line": "板载 {n} 款优先"

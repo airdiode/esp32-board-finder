@@ -251,11 +251,8 @@ table { border-collapse: collapse; width: 100%; }
 
 /* ---------- hero ---------- */
 .hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(17rem, 0.7fr);
-  gap: clamp(2rem, 6vw, 5rem);
-  padding-block: clamp(3rem, 8vw, 6.5rem) clamp(2rem, 5vw, 4rem);
-  align-items: end;
+  display: block;
+  padding-block: clamp(2rem, 5vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
 }
 .kicker, .section-kicker {
   font-family: var(--font-mono);
@@ -305,18 +302,6 @@ table { border-collapse: collapse; width: 100%; }
   background: var(--surface-2);
 }
 
-.hero-aside { border-top: 2px solid var(--ink); padding-top: 0.9rem; }
-.stat-grid { display: grid; grid-template-columns: 1fr 1fr; }
-.stat {
-  padding: 0.9rem 0 1rem;
-  border-bottom: 1px solid var(--line);
-}
-.stat:nth-child(odd) { border-right: 1px solid var(--line); padding-right: 0.8rem; }
-.stat:nth-child(even) { padding-left: 0.9rem; }
-.stat-num { display: block; font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: 1; }
-.stat-label { display: block; margin-top: 0.45rem; font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
-.aside-note { padding-top: 1rem; font-size: 0.82rem; color: var(--muted); }
-.aside-note .mono { color: var(--ink); font-size: 0.72rem; margin-bottom: 0.4rem; }
 
 /* ---------- buttons ---------- */
 .btn {
@@ -833,7 +818,6 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.05em; }
   .header-inner { gap: 1rem; }
   .site-nav { gap: 0.9rem; }
   .hero { grid-template-columns: 1fr; gap: 2rem; align-items: start; }
-  .hero-aside { max-width: 34rem; }
   .board-hero { grid-template-columns: 1fr; gap: 1.8rem; }
   .board-key { max-width: 34rem; }
   .spec-groups { grid-template-columns: 1fr; }
@@ -889,7 +873,6 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.05em; }
   .brand-type span { display: none; }
   .header-tools { gap: 0.25rem; }
   .icon-btn, .lang-menu summary { width: 2rem; height: 2rem; }
-  .stat-num { font-size: 1.9rem; }
   .card { padding: 0.9rem; }
   .card-title { font-size: 1.2rem; }
   .fbtn { width: 1.55rem; height: 1.55rem; }
@@ -902,7 +885,7 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.05em; }
 }
 
 @media print {
-  .site-header, .site-footer, .compare-dock, .hero-aside, .filter-shell, .results-tools { display: none !important; }
+  .site-header, .site-footer, .compare-dock, .filter-shell, .results-tools { display: none !important; }
   body { background: #fff; color: #000; }
   .card { break-inside: avoid; }
 }

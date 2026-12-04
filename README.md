@@ -111,7 +111,7 @@ python3 tools/serve.py 8765          # 指定端口
 - 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 76 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈298 KB，gzip ≈21.9 KB。
+- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈297 KB，gzip ≈21.7 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可
