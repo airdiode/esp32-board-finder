@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 73,
+  "count": 74,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -10552,6 +10552,163 @@
             "lora_band",
             "psram_mb",
             "soc",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete"
+    },
+    {
+      "id": "lilygo-t-deck-plus",
+      "brand_id": "lilygo",
+      "name": "T-Deck Plus",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://lilygo.cc/products/t-deck-plus",
+      "url_docs": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/",
+      "price": {
+        "min": 499,
+        "max": 549,
+        "currency": "CNY",
+        "channel": "LilyGO 官方店（USD 折算）",
+        "checked_at": "2026-12-04"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": true,
+      "lora_band": "868/915MHz",
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH9102F",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 2.8,
+        "resolution": "320x240",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": true,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 0,
+      "dimensions_mm": {
+        "l": 100,
+        "w": 68,
+        "h": 20
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "lora-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要键盘、LoRa 和 GPS 的手持终端或离线通信器。",
+          "bad": "追求轻便或需要高分辨率屏的人。",
+          "note": "GPS 占用 Grove 口，不能再接 Grove 外设；内置 2000mAh 电池。"
+        },
+        "zh-Hant": {
+          "good": "要鍵盤、LoRa 和 GPS 的手持終端或離線通訊器。",
+          "bad": "追求輕便或需要高解析度螢幕的人。",
+          "note": "GPS 佔用 Grove 埠，不能再接 Grove 外設；內建 2000mAh 電池。"
+        },
+        "en": {
+          "good": "Handheld terminals or offline messengers with keyboard, LoRa and GPS.",
+          "bad": "A light body or a high-resolution screen.",
+          "note": "GPS uses the Grove pins, so no general Grove peripherals; 2000 mAh battery is built in."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://lilygo.cc/products/t-deck-plus",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "buttons",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "gps",
+            "lora",
+            "lora_band",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "mic",
+            "speaker",
+            "imu"
+          ]
+        },
+        {
+          "url": "https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/",
+          "type": "official-doc",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "clock_mhz",
+            "cores",
+            "flash_mb",
+            "gps",
+            "i2s",
+            "lora",
+            "lora_band",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "usb_bridge",
             "usb_ports",
             "usb_types",
             "vin_range",

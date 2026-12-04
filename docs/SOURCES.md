@@ -17,13 +17,13 @@
 | 批次 | 日期 | 品牌 | 开发板 | 裸模组 | 校验 |
 |---|---|---|---|---|---|
 | 1 | 2026-12-04 | Espressif / M5Stack / Seeed | 20 | 0 | `validate.py` 0 error |
-| 2 | 2026-12-04 | LilyGO / DFRobot / Adafruit | 16 | 0 | 0 error |
+| 2 | 2026-12-04 | LilyGO / DFRobot / Adafruit | 17 | 0 | 0 error |
 | 3 | 2026-12-04 | Waveshare / SparkFun / WeAct | 15 | 0 | 0 error |
 | 4 | 2026-12-04 | Heltec / Unexpected Maker / Elecrow | 14 | 0 | 0 error |
 | 5 | 2026-12-04 | Espressif（裸模组） | 0 | 8 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 37 件 | 0 error |
 
-合计：65 款开发板 + 8 款裸模组 + 37 件扩展模组。
+合计：66 款开发板 + 8 款裸模组 + 37 件扩展模组。
 
 ## 3. 链接核对
 
@@ -60,7 +60,7 @@
 
 ## 4.1 2026-12-04 复核修正
 
-在 31 块关键字段复核中，按官方数据手册/产品页修正了以下记录：
+在 32 块关键字段复核中，按官方数据手册/产品页修正了以下记录：
 
 | 板卡 | 原值 | 修正 |
 |---|---|---|
@@ -85,7 +85,7 @@
 
 ## 5. 抽检与未完成项
 
-- 已做 **31 块关键字段复核**（SoC / Flash / PSRAM / 显示 / 电池 / 价格）：Espressif DevKitC V4、S3-DevKitC-1、C6-DevKitC-1；M5Stack Core2 / CoreS3 / M5Paper；Seeed XIAO C3 / S3 / S3 Sense；LilyGO T-Display S3 / T-Beam Supreme / T-Watch S3；DFRobot FireBeetle 2 S3；Adafruit Feather S3 / Metro S3；Waveshare Touch-LCD-1.28；SparkFun Thing Plus S3；WeAct C3 Mini；Heltec WiFi LoRa 32 V3；Unexpected Maker FeatherS3；Elecrow CrowPanel Advance 2.8；M5Stack AtomS3 / Dial / Cardputer / Fire；LilyGO T-Dongle S3；Heltec Wireless Tracker；Unexpected Maker NanoS3 / TinyS3 / ProS3；Heltec Wireless Tracker V2。
+- 已做 **32 块关键字段复核**（SoC / Flash / PSRAM / 显示 / 电池 / 价格）：Espressif DevKitC V4、S3-DevKitC-1、C6-DevKitC-1；M5Stack Core2 / CoreS3 / M5Paper；Seeed XIAO C3 / S3 / S3 Sense；LilyGO T-Display S3 / T-Beam Supreme / T-Watch S3；DFRobot FireBeetle 2 S3；Adafruit Feather S3 / Metro S3；Waveshare Touch-LCD-1.28；SparkFun Thing Plus S3；WeAct C3 Mini；Heltec WiFi LoRa 32 V3；Unexpected Maker FeatherS3；Elecrow CrowPanel Advance 2.8；M5Stack AtomS3 / Dial / Cardputer / Fire；LilyGO T-Dongle S3；Heltec Wireless Tracker；Unexpected Maker NanoS3 / TinyS3 / ProS3；Heltec Wireless Tracker V2；LilyGO T-Deck Plus。
 - 这次复核发现并修正了 6 类、11 条记录（见 §4.1）；**仍未做 20 块全字段逐项复核**，剩余字段以官方页与文档为准，缺失处留空。
 - 未做厂商页面的批量爬取；所有 URL 为人工整理后逐条检查可访问性。
 - 扩展模组的兼容性按连接器 + 品牌 + 板卡三条判定；没有对每个模组做电气/协议实测。
@@ -101,14 +101,13 @@
 
 已在站内可筛选的 GPS 选项：
 
-- 板载：LilyGO T-Beam S3 Supreme、Heltec Wireless Tracker、Heltec Wireless Tracker V2。
+- 板载：LilyGO T-Beam S3 Supreme、Heltec Wireless Tracker、Heltec Wireless Tracker V2；LilyGO T-Deck Plus。
 - 扩展模组：Seeed Grove GPS、Adafruit STEMMA QT PA1010D GPS、Adafruit Ultimate GPS FeatherWing、SparkFun Qwiic GPS、M5Stack Unit GPS v1.1、DFRobot Gravity GNSS GPS/BeiDou Module with RTC。
 
 已确认存在、但本轮**尚未收录**的 GPS 产品（供下一轮决定是否补）：
 
 | 产品 | 类型 | 说明 / 来源 |
 |---|---|---|
-| LilyGO T-Deck Plus | 开发板 | 在 T-Deck 基础上加 MIA-M10Q GPS；https://wiki.lilygo.cc/products/t-deck-series/t-deck-plus/ |
 | LilyGO T-SIM7080X-S3 | 开发板 | SIM7080G 提供 GNSS，但不能与蜂窝数据同时使用；https://wiki.lilygo.cc/products/t-sim-series/t-sim7080x-s3/ |
 | Elecrow Crowtail SIM808 | 扩展模组 | GPRS + GPS，Crowtail 接口；官方商品页当前 404，需补可用来源后再收 |
 

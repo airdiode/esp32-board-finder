@@ -9,8 +9,8 @@
 
 ### 数据
 
-- 新增 M5Stack **Unit GPS v1.1**（AT6668，Grove）、DFRobot **Gravity GNSS GPS/BeiDou Module with RTC**（L76K + SD3031，Gravity）与 Heltec **Wireless Tracker V2** 开发板。
-- 扩展模组从 35 件增加到 **37 件**，开发板从 64 款增加到 **65 款**，仍在 60–80 的目标区间。
+- 新增 M5Stack **Unit GPS v1.1**（AT6668，Grove）、DFRobot **Gravity GNSS GPS/BeiDou Module with RTC**（L76K + SD3031，Gravity）与 Heltec **Wireless Tracker V2**、LilyGO **T-Deck Plus** 开发板。
+- 扩展模组从 35 件增加到 **37 件**，开发板从 64 款增加到 **66 款**，仍在 60–80 的目标区间。
 
 ## 2026-12-04 · v1.0.0（本地首版）
 
