@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 103,
+  "count": 104,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -15662,6 +15662,169 @@
             "rtc",
             "sd_card",
             "speaker"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-1-9",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-LCD-1.9",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://docs.waveshare.com/ESP32-S3-LCD-1.9",
+      "url_docs": "https://docs.waveshare.com/ESP32-S3-LCD-1.9",
+      "price": {
+        "min": 149,
+        "max": 179,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 1.9,
+        "resolution": "170x320",
+        "touch": false,
+        "interface": "spi"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered",
+        "breadboard"
+      ],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 1.9 英寸 170×320 非触摸显示、桌面状态屏或 Pico 形态扩展。",
+          "bad": "需要触摸或音频的项目。",
+          "note": "QMI8658 六轴、TF、MX1.25 电池；这块 SKU 没有触摸。"
+        },
+        "zh-Hant": {
+          "good": "做 1.9 吋 170×320 非觸控顯示、桌面狀態屏或 Pico 形態擴充。",
+          "bad": "需要觸控或音訊的專案。",
+          "note": "QMI8658 六軸、TF、MX1.25 電池；這塊 SKU 沒有觸控。"
+        },
+        "en": {
+          "good": "1.9-inch 170×320 non-touch status displays or Pico-form expansion.",
+          "bad": "Projects needing touch or audio.",
+          "note": "QMI8658 6-axis, TF and MX1.25 battery; this SKU has no touch."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.com/ESP32-S3-LCD-1.9",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.com/esp32-s3-lcd-1.9.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "tags"
           ]
         }
       ],

@@ -6,7 +6,7 @@
 
 ## 当前规模
 
-- 103 条板卡 = 95 款开发板 + 8 款裸模组
+- 104 条板卡 = 96 款开发板 + 8 款裸模组
 - 57 件扩展模组
 - 12 个品牌
 
@@ -18,7 +18,7 @@
 | LilyGO | 11 | https://lilygo.cc/collections/all |
 | DFRobot | 6 | https://www.dfrobot.com/ |
 | Adafruit | 7 | https://www.adafruit.com/ |
-| Waveshare | 12 | https://www.waveshare.com/product/esp32.htm |
+| Waveshare | 13 | https://www.waveshare.com/product/esp32.htm |
 | SparkFun | 5 | https://www.sparkfun.com/ |
 | WeAct | 5 | https://github.com/WeActStudio |
 | Heltec | 6 | https://heltec.org/products/ |

@@ -1030,6 +1030,16 @@
       "notes": "Unexpected Maker official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-1-9",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-1-9.webp",
+      "source_page": "https://docs.waveshare.com/ESP32-S3-LCD-1.9",
+      "image_url": "https://docs.waveshare.com/assets/images/ESP32-S3-LCD-1.9-DocHeader-1-3fb6c6f989099a5ddf578b8ca3ea3a65.webp",
+      "kind": "photo",
+      "notes": "Waveshare official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }
