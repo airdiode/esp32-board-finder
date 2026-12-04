@@ -134,7 +134,7 @@
 | `brand_id` | enum | ✓ | 12 个品牌之一 |
 | `name` | str | ✓ | 官方名称 |
 | `provides` | array | ✓ | 功能键，至少 1 项 |
-| `connector` | enum | ✓ | `m5bus` / `grove` / `qwiic` / `stemma` / `xiao` / `featherwing` / `crowtail` / `gravity` |
+| `connector` | enum | ✓ | `m5bus` / `grove` / `qwiic` / `stemma` / `xiao` / `featherwing` / `crowtail` / `gravity` / `headers-soldered` |
 | `compatible_brands` | array/null | ✓ | `null` = 连接器通用 |
 | `compatible_boards` | array/null | ✓ | `null` = 不限具体板 |
 | `url_official` | str | ✓ | 官方页 |
@@ -142,7 +142,7 @@
 | `note_zh` / `note_hant` / `note_en` | str | ✓ | 一句说明 |
 | `sources` | array | ✓ | `covers` 取 `provides` + `price` |
 
-`provides` 只能取：`display`、`touch`、`camera`、`mic`、`speaker`、`sd_card`、`imu`、`rtc`、`environment_sensor`、`light_sensor`、`gps`、`nfc`、`ir`、`haptic`、`lora`、`ethernet`、`can`、`rs485`、`psram`、`laser`、`radar`、`fingerprint`、`cellular`。
+`provides` 只能取：`display`、`touch`、`camera`、`mic`、`speaker`、`sd_card`、`imu`、`rtc`、`environment_sensor`、`light_sensor`、`gps`、`nfc`、`ir`、`haptic`、`lora`、`ethernet`、`can`、`rs485`、`psram`、`laser`、`radar`、`fingerprint`、`cellular`、`rs232`、`ultrasonic`、`relay`、`motor`、`depth`。
 
 **兼容判定**（三条同时满足）：
 1. `module.connector ∈ board.ecosystem`；

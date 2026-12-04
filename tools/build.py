@@ -34,7 +34,7 @@ BOARDS = lib.load("boards.json")["boards"]
 MODULES = lib.load("modules.json")["modules"]
 MODULE_CATEGORIES = [
     ("display", ["display", "touch"]),
-    ("camera", ["camera"]),
+    ("camera", ["camera", "depth"]),
     ("wireless", ["wifi", "ble", "lora", "cellular", "gps"]),
     ("nfc", ["nfc"]),
     ("sensing", ["imu", "rtc", "environment_sensor", "light_sensor", "laser", "radar", "fingerprint", "ultrasonic"]),

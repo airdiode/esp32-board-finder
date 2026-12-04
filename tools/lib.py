@@ -23,11 +23,11 @@ TAGS = ["beginner-friendly", "docs-complete", "interface-rich", "best-value", "c
         "dual-usb", "ecosystem-rich", "audio-ready", "camera-ready"]
 SOURCE_TYPES = ["official-product", "official-doc", "official-store", "distributor"]
 IMU_VALUES = ["none", "6-axis", "9-axis"]
-CONNECTORS = ["m5bus", "grove", "qwiic", "stemma", "xiao", "featherwing", "crowtail", "gravity"]
+CONNECTORS = ["m5bus", "grove", "qwiic", "stemma", "xiao", "featherwing", "crowtail", "gravity", "headers-soldered"]
 PROVIDES = ["display", "touch", "camera", "mic", "speaker", "sd_card", "imu", "rtc",
             "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "lora",
             "ethernet", "can", "rs485", "psram", "laser", "radar", "fingerprint", "cellular",
-            "rs232", "ultrasonic", "relay", "motor"]
+            "rs232", "ultrasonic", "relay", "motor", "depth"]
 
 FEATURE_GROUPS = [
     ("display", ["display", "touch", "camera", "buttons2", "haptic"]),
@@ -48,7 +48,7 @@ PROVIDE_TO_FEATURE = {
     "gps": "gps", "nfc": "nfc", "ir": "ir", "haptic": "haptic", "lora": "lora", "ethernet": "ethernet",
     "can": "can", "rs485": "rs485", "psram": "psram", "laser": "laser", "radar": "radar",
     "fingerprint": "fingerprint", "cellular": "cellular", "rs232": "rs232",
-    "ultrasonic": "ultrasonic", "relay": "relay", "motor": "motor",
+    "ultrasonic": "ultrasonic", "relay": "relay", "motor": "motor", "depth": "depth",
 }
 
 
@@ -75,7 +75,7 @@ def board_feature_onboard(b, key):
         return b.get("camera")
     if key in ("gps", "nfc", "ir", "haptic"):
         return b.get(key)
-    if key in ("laser", "radar", "fingerprint", "rs232", "ultrasonic", "relay", "motor"):
+    if key in ("laser", "radar", "fingerprint", "rs232", "ultrasonic", "relay", "motor", "depth"):
         return b.get(key, False)
     if key == "poe":
         return b.get("poe", False)

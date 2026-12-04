@@ -1481,6 +1481,32 @@
           ]
         }
       ]
+    },
+    {
+      "id": "dfrobot-3d-tof-depth-camera",
+      "brand_id": "dfrobot",
+      "name": "3D ToF Depth Sensor Camera (SEN0581)",
+      "provides": [
+        "depth"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.dfrobot.com/product-2741.html",
+      "price": null,
+      "note_zh": "BL702 + 100×100 ToF，0.15–1.5 m 深度图，USB-C/UART，带 1.14 英寸预览屏。",
+      "note_hant": "BL702 + 100×100 ToF，0.15–1.5 m 深度圖，USB-C/UART，附 1.14 吋預覽螢幕。",
+      "note_en": "BL702 + 100×100 ToF, 0.15–1.5 m depth maps over USB-C/UART, with a 1.14-inch preview screen.",
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-2741.html",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "depth"
+          ]
+        }
+      ]
     }
   ]
 }

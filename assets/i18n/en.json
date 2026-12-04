@@ -234,6 +234,10 @@
     "motor": {
       "name": "Motor driver",
       "desc": "DC, stepper or encoder motor drivers."
+    },
+    "depth": {
+      "name": "Depth camera",
+      "desc": "ToF or stereo depth module outputting depth maps; not a plain camera."
     }
   },
   "more": {
@@ -769,7 +773,7 @@
   "modules": {
     "kicker": "MODULES",
     "title": "Expansion module catalog",
-    "lede": "This is the module layer, not onboard features. Browse 45 modules by capability, connector, compatible brand and official source.",
+    "lede": "This is the module layer, not onboard features. Browse 46 modules by capability, connector, compatible brand and official source.",
     "count": "{n} modules",
     "search_label": "Search module, brand or capability",
     "search_ph": "Try GPS, relay, Grove…",
