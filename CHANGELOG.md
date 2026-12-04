@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.39（本地）
+
+### WeAct ESP32-S3-B
+
+- 新增 ESP32-S3-B：S3R8、16MB Flash / 8MB PSRAM、21 GPIO、RGB LED、用户键。
+- 板卡 101 → **102**（94 开发板 + 8 裸模组）；构建 354 → **357**。
+- 首页 165.2 KB / 18.6 KB gzip。
+
 ## 2026-12-05 · v1.0.38（本地）
 
 ### Elecrow CrowPanel 7.0

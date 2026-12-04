@@ -1010,6 +1010,16 @@
       "notes": "Elecrow official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "weact-esp32-s3-b",
+      "file": "assets/img/boards/weact-esp32-s3-b.webp",
+      "source_page": "https://docs.zephyrproject.org/4.4.2/boards/weact/esp32s3_b/doc/index.html",
+      "image_url": "https://docs.zephyrproject.org/4.4.2/_images/weact_esp32s3_b.webp",
+      "kind": "photo",
+      "notes": "Zephyr board documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

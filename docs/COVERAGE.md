@@ -6,7 +6,7 @@
 
 ## 当前规模
 
-- 101 条板卡 = 93 款开发板 + 8 款裸模组
+- 102 条板卡 = 94 款开发板 + 8 款裸模组
 - 57 件扩展模组
 - 12 个品牌
 
@@ -20,7 +20,7 @@
 | Adafruit | 7 | https://www.adafruit.com/ |
 | Waveshare | 12 | https://www.waveshare.com/product/esp32.htm |
 | SparkFun | 5 | https://www.sparkfun.com/ |
-| WeAct | 4 | https://github.com/WeActStudio |
+| WeAct | 5 | https://github.com/WeActStudio |
 | Heltec | 6 | https://heltec.org/products/ |
 | Unexpected Maker | 4 | https://www.unexpectedmaker.com/ |
 | Elecrow | 5 | https://www.elecrow.com/ |
