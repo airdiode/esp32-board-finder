@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.44（本地）
+
+### Waveshare ESP32-S3-Zero
+
+- 新增 ESP32-S3-Zero：ESP32-S3-FH4R2、4MB Flash / 2MB PSRAM、半孔/排针、USB-C。
+- 板卡 106 → **107**（99 开发板 + 8 裸模组）；构建 369 → **372**。
+- 首页 171.9 KB / 19.1 KB gzip。
+
 ## 2026-12-05 · v1.0.43（本地）
 
 ### Waveshare 1.83 touch LCD

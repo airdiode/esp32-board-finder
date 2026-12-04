@@ -1060,6 +1060,16 @@
       "notes": "Waveshare official documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-zero",
+      "file": "assets/img/boards/waveshare-esp32-s3-zero.webp",
+      "source_page": "https://docs.waveshare.com/ESP32-S3-Zero",
+      "image_url": "https://docs.waveshare.com/assets/images/ESP32-S3-Zero-8573ad3032296badfa40eaca2db4fb16.webp",
+      "kind": "photo",
+      "notes": "Waveshare official documentation image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

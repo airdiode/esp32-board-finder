@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 106,
+  "count": 107,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -16153,6 +16153,168 @@
         },
         {
           "url": "https://www.waveshare.com/esp32-s3-touch-lcd-1.83.htm",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "waveshare-esp32-s3-zero",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-Zero",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://docs.waveshare.com/ESP32-S3-Zero",
+      "url_docs": "https://docs.waveshare.com/ESP32-S3-Zero",
+      "price": {
+        "min": 59,
+        "max": 79,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered",
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做极小 S3 模块、可穿戴或直接焊到载板上的 IoT 节点。",
+          "bad": "需要屏幕、电池充电或大量 GPIO 的项目。",
+          "note": "ESP32-S3-FH4R2、4MB Flash/2MB PSRAM；半孔/排针；无电池接口。"
+        },
+        "zh-Hant": {
+          "good": "做極小 S3 模組、穿戴或直接焊到載板上的 IoT 節點。",
+          "bad": "需要螢幕、電池充電或大量 GPIO 的專案。",
+          "note": "ESP32-S3-FH4R2、4MB Flash/2MB PSRAM；半孔/排針；無電池介面。"
+        },
+        "en": {
+          "good": "Tiny S3 modules, wearables or IoT nodes soldered onto a carrier.",
+          "bad": "Projects needing a screen, battery charging or many GPIOs.",
+          "note": "ESP32-S3-FH4R2, 4 MB Flash / 2 MB PSRAM; castellated/headers; no battery connector."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.com/ESP32-S3-Zero",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "mounting_holes",
+            "price"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.com/esp32-s3-zero.htm",
           "type": "official-product",
           "checked_at": "2026-12-05",
           "covers": [
