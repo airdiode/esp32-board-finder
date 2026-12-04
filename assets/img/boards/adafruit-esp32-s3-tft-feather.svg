@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="ESP32-S3 TFT Feather illustration">
+  <rect width="800" height="600" fill="#F4F1E8"/>
+  <text x="44" y="55" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" letter-spacing="2" fill="#5B665B">ADAFRUIT</text>
+  <text x="756" y="55" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#8A9488">ILLUSTRATION · DEVKIT</text>
+  <rect x="140" y="130" width="520" height="310" rx="16" fill="#1B1F1B" stroke="#8A1C1C" stroke-width="4"/>
+  <rect x="164.0" y="116" width="8" height="14" fill="#C6A15B"/><rect x="164.0" y="440" width="8" height="14" fill="#C6A15B"/><rect x="206.2" y="116" width="8" height="14" fill="#C6A15B"/><rect x="206.2" y="440" width="8" height="14" fill="#C6A15B"/><rect x="248.4" y="116" width="8" height="14" fill="#C6A15B"/><rect x="248.4" y="440" width="8" height="14" fill="#C6A15B"/><rect x="290.5" y="116" width="8" height="14" fill="#C6A15B"/><rect x="290.5" y="440" width="8" height="14" fill="#C6A15B"/><rect x="332.7" y="116" width="8" height="14" fill="#C6A15B"/><rect x="332.7" y="440" width="8" height="14" fill="#C6A15B"/><rect x="374.9" y="116" width="8" height="14" fill="#C6A15B"/><rect x="374.9" y="440" width="8" height="14" fill="#C6A15B"/><rect x="417.1" y="116" width="8" height="14" fill="#C6A15B"/><rect x="417.1" y="440" width="8" height="14" fill="#C6A15B"/><rect x="459.3" y="116" width="8" height="14" fill="#C6A15B"/><rect x="459.3" y="440" width="8" height="14" fill="#C6A15B"/><rect x="501.5" y="116" width="8" height="14" fill="#C6A15B"/><rect x="501.5" y="440" width="8" height="14" fill="#C6A15B"/><rect x="543.6" y="116" width="8" height="14" fill="#C6A15B"/><rect x="543.6" y="440" width="8" height="14" fill="#C6A15B"/><rect x="585.8" y="116" width="8" height="14" fill="#C6A15B"/><rect x="585.8" y="440" width="8" height="14" fill="#C6A15B"/><rect x="628.0" y="116" width="8" height="14" fill="#C6A15B"/><rect x="628.0" y="440" width="8" height="14" fill="#C6A15B"/>
+  <rect x="128" y="267.0" width="14" height="36" rx="4" fill="#8C9789"/>
+  <path d="M626 154 q30 24 0 48 q-30 24 0 48 q30 24 0 48" fill="none" stroke="#8A1C1C" stroke-width="4" opacity="0.85"/>
+  <rect x="282.0" y="203.0" width="236" height="156" rx="4" fill="#0B0E0C" stroke="#8A9587" stroke-width="3"/><text x="400.0" y="286.0" text-anchor="middle" font-size="15" fill="#B9C4B5">DISPLAY</text>
+  <text x="166" y="418" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#C6A15B">DEVKIT</text>
+  <text x="44" y="520" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="600" fill="#171A16">ESP32-S3 TFT Feather</text>
+  
+  <text x="756" y="536" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" letter-spacing="1" fill="#5B665B">DISPLAY  ·  Wi-Fi  ·  BAT</text>
+  <text x="756" y="560" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#8A9488">示意图 / NOT TO SCALE</text>
+</svg>

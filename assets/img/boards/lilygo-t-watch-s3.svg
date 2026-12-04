@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="T-Watch S3 illustration">
+  <rect width="800" height="600" fill="#F4F1E8"/>
+  <text x="44" y="55" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" letter-spacing="2" fill="#5B665B">LILYGO</text>
+  <text x="756" y="55" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#8A9488">ILLUSTRATION · ENCLOSED</text>
+  <rect x="120" y="120" width="560" height="330" rx="26" fill="#1B1F1B" stroke="#7A3A8F" stroke-width="4"/>
+  <rect x="144.0" y="106" width="8" height="14" fill="#C6A15B"/><rect x="144.0" y="450" width="8" height="14" fill="#C6A15B"/><rect x="189.8" y="106" width="8" height="14" fill="#C6A15B"/><rect x="189.8" y="450" width="8" height="14" fill="#C6A15B"/><rect x="235.6" y="106" width="8" height="14" fill="#C6A15B"/><rect x="235.6" y="450" width="8" height="14" fill="#C6A15B"/><rect x="281.5" y="106" width="8" height="14" fill="#C6A15B"/><rect x="281.5" y="450" width="8" height="14" fill="#C6A15B"/><rect x="327.3" y="106" width="8" height="14" fill="#C6A15B"/><rect x="327.3" y="450" width="8" height="14" fill="#C6A15B"/><rect x="373.1" y="106" width="8" height="14" fill="#C6A15B"/><rect x="373.1" y="450" width="8" height="14" fill="#C6A15B"/><rect x="418.9" y="106" width="8" height="14" fill="#C6A15B"/><rect x="418.9" y="450" width="8" height="14" fill="#C6A15B"/><rect x="464.7" y="106" width="8" height="14" fill="#C6A15B"/><rect x="464.7" y="450" width="8" height="14" fill="#C6A15B"/><rect x="510.5" y="106" width="8" height="14" fill="#C6A15B"/><rect x="510.5" y="450" width="8" height="14" fill="#C6A15B"/><rect x="556.4" y="106" width="8" height="14" fill="#C6A15B"/><rect x="556.4" y="450" width="8" height="14" fill="#C6A15B"/><rect x="602.2" y="106" width="8" height="14" fill="#C6A15B"/><rect x="602.2" y="450" width="8" height="14" fill="#C6A15B"/><rect x="648.0" y="106" width="8" height="14" fill="#C6A15B"/><rect x="648.0" y="450" width="8" height="14" fill="#C6A15B"/>
+  <rect x="108" y="267.0" width="14" height="36" rx="4" fill="#8C9789"/>
+  <path d="M646 144 q30 24 0 48 q-30 24 0 48 q30 24 0 48" fill="none" stroke="#7A3A8F" stroke-width="4" opacity="0.85"/>
+  <rect x="308.0" y="189.0" width="184" height="184" fill="#0B0E0C" stroke="#8A9587" stroke-width="3"/><text x="400.0" y="286.0" text-anchor="middle" font-size="15" fill="#B9C4B5">DISPLAY</text>
+  <text x="146" y="428" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#C6A15B">ENCLOSED</text>
+  <text x="44" y="520" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="600" fill="#171A16">T-Watch S3</text>
+  
+  <text x="756" y="536" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" letter-spacing="1" fill="#5B665B">DISPLAY  ·  Wi-Fi  ·  BAT</text>
+  <text x="756" y="560" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#8A9488">示意图 / NOT TO SCALE</text>
+</svg>

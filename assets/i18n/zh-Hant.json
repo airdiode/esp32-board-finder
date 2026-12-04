@@ -451,7 +451,9 @@
       "poe": "PoE 供電"
     },
     "complete": "完整",
-    "partial": "部分"
+    "partial": "部分",
+    "illustration": "示意圖 · 非實拍",
+    "illustration_alt": "{name} 板卡示意圖"
   },
   "compare": {
     "title": "並排比較",

@@ -19,6 +19,9 @@ loadI18n()
     applyTheme(document.documentElement.dataset.themeMode || 'system');
     if (page === 'home') {
       import('./filter.js').then((m) => m.init());
+      import('./thumbs.js');
+    } else if (page === 'brand') {
+      import('./thumbs.js');
     } else if (page === 'modules') {
       import('./modules-page.js').then((m) => m.init());
     } else if (page === 'compare') {

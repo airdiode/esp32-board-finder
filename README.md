@@ -9,6 +9,7 @@
 - 12 个品牌、68 款开发板、8 款裸模组、46 件扩展模组（共 76 条板卡记录）。
 - 六组功能筛选（35 个 chip，AND 组合）、扩展模组开关、facet 计数、搜索、8 种排序。
 - 独立 `/modules/` 扩展模组目录：46 件模组，按能力、连接器、品牌筛选，标注兼容板与官方来源。
+- 每块板卡配本地 SVG 示意图（屏幕形状、板型、headline 能力）；不是厂商实拍，说明见 `docs/IMAGE-NOTES.md`。
 - 四态对比（候选池不设上限，同时最多 4 块；板载 / 需模组 / 无 / 未标注）、差异高亮、相同行折叠、堆叠卡片、Markdown 导出。
 - 屏幕形状筛选：矩形 / 方形 / 圆形，可多选；位于「更多条件 → 屏幕形状」。
 - PoE 供电与蜂窝（Cat-M / NB-IoT）筛选；蜂窝目前为模组方案。
@@ -110,7 +111,7 @@ python3 tools/serve.py 8765          # 指定端口
 - 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 76 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈295 KB，gzip ≈22.2 KB。
+- Lighthouse（移动端，gzip）：Performance 100 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈299 KB，gzip ≈22.6 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可

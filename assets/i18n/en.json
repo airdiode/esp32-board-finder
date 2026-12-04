@@ -451,7 +451,9 @@
       "poe": "PoE power"
     },
     "complete": "Complete",
-    "partial": "Partial"
+    "partial": "Partial",
+    "illustration": "Illustration · not a photo",
+    "illustration_alt": "{name} board illustration"
   },
   "compare": {
     "title": "Compare side by side",

@@ -315,6 +315,7 @@ def card_html(b, lang, modules=MODULES, root="./"):
             f'<svg class=icon aria-hidden=true><use href=#i-{k}></use></svg></button>'
         )
     return f'''<article class="card" data-id="{b['id']}" data-f="{data_f}">
+  <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="{root}{lib.brand_url(b['brand_id'], lang)}">{esc(brand_name)}</a>
     <span class="pill status-{b.get('status')}">{esc(status_label(lang, b.get('status')))}</span>
@@ -413,6 +414,7 @@ def base_ctx(lang, path, page, title, description, content, jsonld=""):
         "repo": SITE["repo"], "issues": SITE["issues"], "email": SITE["email"],
         "dataset_updated": SITE["dataset_updated"],
         "sprite": sprite(),
+        "thumb_css": (f'<link rel="stylesheet" href="{root}assets/board-thumbs.css">' if page in ("home", "brand") else ""),
     }
 
 
@@ -884,6 +886,8 @@ def page_board(b, lang):
         "key_facts": key_facts(lang, b),
         "feature_cards": "".join(fcards),
         "module_cards": module_cards(lang, b),
+        "board_image": f'{root}assets/img/boards/{b["id"]}.svg',
+        "image_alt": t(lang, "board.illustration_alt", name=b["name"]),
         "partial_note": f'<p class="footnote">{esc(t(lang, "board.specs_partial"))}</p>' if b.get("data_status") == "partial" else "",
         "spec_groups": spec_groups_html(lang, b),
         "editorial_good": esc(ed.get("good", "")), "editorial_bad": esc(ed.get("bad", "")),

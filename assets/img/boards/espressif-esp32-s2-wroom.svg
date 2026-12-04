@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="ESP32-S2-WROOM illustration">
+  <rect width="800" height="600" fill="#F4F1E8"/>
+  <text x="44" y="55" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" letter-spacing="2" fill="#5B665B">ESPRESSIF</text>
+  <text x="756" y="55" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#8A9488">ILLUSTRATION · MODULE</text>
+  <rect x="170" y="150" width="460" height="280" rx="14" fill="#1B1F1B" stroke="#E64A3B" stroke-width="4"/>
+  <rect x="194.0" y="136" width="8" height="14" fill="#C6A15B"/><rect x="194.0" y="430" width="8" height="14" fill="#C6A15B"/><rect x="230.7" y="136" width="8" height="14" fill="#C6A15B"/><rect x="230.7" y="430" width="8" height="14" fill="#C6A15B"/><rect x="267.5" y="136" width="8" height="14" fill="#C6A15B"/><rect x="267.5" y="430" width="8" height="14" fill="#C6A15B"/><rect x="304.2" y="136" width="8" height="14" fill="#C6A15B"/><rect x="304.2" y="430" width="8" height="14" fill="#C6A15B"/><rect x="340.9" y="136" width="8" height="14" fill="#C6A15B"/><rect x="340.9" y="430" width="8" height="14" fill="#C6A15B"/><rect x="377.6" y="136" width="8" height="14" fill="#C6A15B"/><rect x="377.6" y="430" width="8" height="14" fill="#C6A15B"/><rect x="414.4" y="136" width="8" height="14" fill="#C6A15B"/><rect x="414.4" y="430" width="8" height="14" fill="#C6A15B"/><rect x="451.1" y="136" width="8" height="14" fill="#C6A15B"/><rect x="451.1" y="430" width="8" height="14" fill="#C6A15B"/><rect x="487.8" y="136" width="8" height="14" fill="#C6A15B"/><rect x="487.8" y="430" width="8" height="14" fill="#C6A15B"/><rect x="524.5" y="136" width="8" height="14" fill="#C6A15B"/><rect x="524.5" y="430" width="8" height="14" fill="#C6A15B"/><rect x="561.3" y="136" width="8" height="14" fill="#C6A15B"/><rect x="561.3" y="430" width="8" height="14" fill="#C6A15B"/><rect x="598.0" y="136" width="8" height="14" fill="#C6A15B"/><rect x="598.0" y="430" width="8" height="14" fill="#C6A15B"/>
+  <rect x="158" y="272.0" width="14" height="36" rx="4" fill="#8C9789"/>
+  <path d="M596 174 q30 24 0 48 q-30 24 0 48 q30 24 0 48" fill="none" stroke="#E64A3B" stroke-width="4" opacity="0.85"/>
+  <rect x="308.0" y="226.0" width="184" height="128" rx="8" fill="#2A312A" stroke="#778275" stroke-width="2"/><text x="400.0" y="295.0" text-anchor="middle" font-size="16" fill="#C9D3C5">ESP32</text>
+  <text x="196" y="408" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="2" fill="#C6A15B">MODULE</text>
+  <text x="44" y="520" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="600" fill="#171A16">ESP32-S2-WROOM</text>
+  
+  <text x="756" y="536" text-anchor="end" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" letter-spacing="1" fill="#5B665B">Wi-Fi</text>
+  <text x="756" y="560" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#8A9488">示意图 / NOT TO SCALE</text>
+</svg>
