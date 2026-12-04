@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.23（本地）
+
+### M5Stack Tough
+
+- 新增 M5Stack Tough：ESP32-D0WDQ6-V3、16 MB Flash / 8 MB PSRAM、2.0" 触摸屏、IP54 外壳、RS485、6–24 V 输入、BM8563 RTC、microSD。
+- 板卡 85 → **86**（78 开发板 + 8 裸模组）；构建 306 → **309**。
+- 首页 144.2 KB / 17.1 KB gzip。
+
 ## 2026-12-05 · v1.0.22（本地）
 
 ### Seeed Grove 执行/识别模组

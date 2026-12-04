@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 85,
+  "count": 86,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -12535,6 +12535,161 @@
             "vin_range",
             "wifi",
             "operating_temp_c",
+            "mounting_holes",
+            "price"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false
+    },
+    {
+      "id": "m5stack-tough",
+      "brand_id": "m5stack",
+      "name": "M5Stack Tough",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2021,
+      "url_official": "https://docs.m5stack.com/en/core/tough",
+      "url_docs": "https://docs.m5stack.com/en/core/tough",
+      "price": {
+        "min": 499,
+        "max": 599,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH9102",
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "6–24V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 2,
+      "can": false,
+      "rs485": true,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "shape": "rect",
+        "size_in": 2.0,
+        "resolution": "320x240",
+        "touch": true,
+        "interface": "spi"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 76,
+        "w": 58,
+        "h": 41.6
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "grove",
+        "m5bus"
+      ],
+      "tags": [
+        "industrial",
+        "display-builtin",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做防尘防水的工业面板、数据采集或 RS485 现场节点。",
+          "bad": "追求轻便或低成本的项目。",
+          "note": "外壳防尘防水但不防浸泡；6–24V 输入，RS485 走 HY2.0-4P。"
+        },
+        "zh-Hant": {
+          "good": "做防塵防水的工業面板、資料採集或 RS485 現場節點。",
+          "bad": "追求輕便或低成本的專案。",
+          "note": "外殼防塵防水但不防浸泡；6–24V 輸入，RS485 走 HY2.0-4P。"
+        },
+        "en": {
+          "good": "Dust/water-resistant industrial panels, data loggers and RS485 field nodes.",
+          "bad": "Lightweight or low-cost projects.",
+          "note": "Dust/water-resistant but not submersible; 6–24 V input, RS485 over HY2.0-4P."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/tough",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
             "mounting_holes",
             "price"
           ]
