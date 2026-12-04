@@ -6,7 +6,7 @@
 
 ## 当前规模
 
-- 104 条板卡 = 96 款开发板 + 8 款裸模组
+- 105 条板卡 = 97 款开发板 + 8 款裸模组
 - 57 件扩展模组
 - 12 个品牌
 
@@ -19,7 +19,7 @@
 | DFRobot | 6 | https://www.dfrobot.com/ |
 | Adafruit | 7 | https://www.adafruit.com/ |
 | Waveshare | 13 | https://www.waveshare.com/product/esp32.htm |
-| SparkFun | 5 | https://www.sparkfun.com/ |
+| SparkFun | 6 | https://www.sparkfun.com/ |
 | WeAct | 5 | https://github.com/WeActStudio |
 | Heltec | 6 | https://heltec.org/products/ |
 | Unexpected Maker | 5 | https://www.unexpectedmaker.com/ |

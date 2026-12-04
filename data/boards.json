@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-04",
-  "count": 104,
+  "count": 105,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -15825,6 +15825,177 @@
           "covers": [
             "price",
             "tags"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "sparkfun-iot-redboard-esp32",
+      "brand_id": "sparkfun",
+      "name": "SparkFun IoT RedBoard - ESP32",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2024,
+      "url_official": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-development-board.html",
+      "url_docs": "https://docs.sparkfun.com/SparkFun_IoT_RedBoard_ESP32/",
+      "price": {
+        "min": 299,
+        "max": 329,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2102N",
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 1,
+      "uart": 1,
+      "can": true,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "shape": null,
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "qwiic",
+        "headers-soldered"
+      ],
+      "tags": [
+        "interface-rich",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做带 microSD、Qwiic、CAN 和 LiPo 的 Arduino 形态 ESP32 控制板。",
+          "bad": "需要屏幕、PSRAM 或原生 USB 的项目。",
+          "note": "ESP32-D0WD-V3、4MB Flash、无 PSRAM；TWAI/CAN 可用；USB 走 CP2102N。"
+        },
+        "zh-Hant": {
+          "good": "做帶 microSD、Qwiic、CAN 和 LiPo 的 Arduino 形態 ESP32 控制板。",
+          "bad": "需要螢幕、PSRAM 或原生 USB 的專案。",
+          "note": "ESP32-D0WD-V3、4MB Flash、無 PSRAM；TWAI/CAN 可用；USB 走 CP2102N。"
+        },
+        "en": {
+          "good": "Arduino-form ESP32 controllers with microSD, Qwiic, CAN and LiPo.",
+          "bad": "Projects needing a screen, PSRAM or native USB.",
+          "note": "ESP32-D0WD-V3, 4 MB Flash, no PSRAM; TWAI/CAN available; USB via CP2102N."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-development-board.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "can",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "imu",
+            "ir",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "spi",
+            "tags",
+            "uart",
+            "usb_bridge",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "wifi",
+            "price"
+          ]
+        },
+        {
+          "url": "https://docs.sparkfun.com/SparkFun_IoT_RedBoard_ESP32/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "can",
+            "clock_mhz",
+            "cores",
+            "gps",
+            "light_sensor",
+            "rtc",
+            "nfc",
+            "haptic",
+            "mounting_holes",
+            "operating_temp_c",
+            "cellular",
+            "poe",
+            "rs485",
+            "antenna",
+            "vin_range"
           ]
         }
       ],

@@ -1040,6 +1040,16 @@
       "notes": "Waveshare official documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "sparkfun-iot-redboard-esp32",
+      "file": "assets/img/boards/sparkfun-iot-redboard-esp32.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-development-board.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/E/S/ESP32_03.jpg",
+      "kind": "photo",
+      "notes": "SparkFun official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

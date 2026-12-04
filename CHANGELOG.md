@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.42（本地）
+
+### SparkFun IoT RedBoard ESP32
+
+- 新增 Arduino 形态 ESP32：4MB Flash、microSD、Qwiic、LiPo、TWAI/CAN、IR。
+- 板卡 104 → **105**（97 开发板 + 8 裸模组）；构建 363 → **366**。
+- 首个可筛选 CAN 的板卡；首页 169.3 KB / 18.9 KB gzip。
+
 ## 2026-12-05 · v1.0.41（本地）
 
 ### Waveshare LCD 1.9
