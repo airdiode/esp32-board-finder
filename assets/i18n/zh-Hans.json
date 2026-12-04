@@ -209,6 +209,14 @@
     "fingerprint": {
       "name": "指纹识别",
       "desc": "电容式指纹模块，可注册、比对、存储指纹。"
+    },
+    "cellular": {
+      "name": "蜂窝网络（4G/NB-IoT）",
+      "desc": "Cat-M / NB-IoT 模组，适合远程上报；不等于 5G。"
+    },
+    "poe": {
+      "name": "PoE 供电",
+      "desc": "IEEE 802.3af 以太网供电，省掉单独电源。"
     }
   },
   "more": {
@@ -418,7 +426,8 @@
       "tags": "标签",
       "data_status": "数据状态",
       "price": "参考价",
-      "display_shape": "屏幕形状"
+      "display_shape": "屏幕形状",
+      "poe": "PoE 供电"
     },
     "complete": "完整",
     "partial": "部分"

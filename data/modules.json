@@ -1341,6 +1341,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "m5stack-unit-catm",
+      "brand_id": "m5stack",
+      "name": "Unit CatM",
+      "provides": [
+        "cellular"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/cat_m",
+      "price": null,
+      "note_zh": "SIM7080G Cat-M / NB-IoT 双模，串口 AT 指令，SMA 外接天线。",
+      "note_hant": "SIM7080G Cat-M / NB-IoT 雙模，串口 AT 指令，SMA 外接天線。",
+      "note_en": "SIM7080G Cat-M / NB-IoT dual mode over UART AT commands, SMA antenna.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/cat_m",
+          "type": "official-product",
+          "checked_at": "2026-12-04",
+          "covers": [
+            "cellular"
+          ]
+        }
+      ]
     }
   ]
 }

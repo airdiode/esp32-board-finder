@@ -16,7 +16,7 @@ const FIELDS = [
   ['chip', ['soc', 'cores', 'clock_mhz', 'flash_mb', 'psram_mb']],
   ['wireless', ['wifi', 'ble', 'thread', 'zigbee', 'lora', 'lora_band', 'ethernet']],
   ['usb', ['usb_ports', 'usb_types', 'usb_native', 'usb_bridge']],
-  ['power', ['battery_connector', 'battery_charger', 'vin_range', 'usb_pd', 'solar']],
+  ['power', ['battery_connector', 'battery_charger', 'vin_range', 'usb_pd', 'solar', 'poe']],
   ['io', ['gpio', 'adc_channels', 'dac', 'touch_pads', 'i2c', 'spi', 'uart', 'can', 'rs485', 'sd_card', 'camera', 'i2s']],
   ['display', ['display_type', 'display_shape', 'display_size', 'display_res', 'display_touch', 'display_if']],
   ['sensor', ['imu', 'rtc', 'environment_sensor', 'light_sensor', 'gps', 'nfc', 'ir', 'haptic']],
@@ -192,6 +192,7 @@ function fmt(b, f) {
     case 'usb_bridge': return b.usb_bridge || t('common.no');
     case 'battery_connector': return enumLabel(b.battery_connector);
     case 'battery_charger': return bool(b.battery_charger);
+    case 'poe': return bool(b.poe);
     case 'vin_range': return b.vin_range || t('common.no_data');
     case 'usb_pd': return bool(b.usb_pd);
     case 'solar': return bool(b.solar);

@@ -151,7 +151,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-c3-mini-1",
@@ -288,7 +289,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-c6-devkitc-1",
@@ -439,7 +441,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-c6-wroom-1",
@@ -577,7 +580,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-devkitc-v4",
@@ -727,7 +731,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-h2-devkitm-1",
@@ -873,7 +878,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-h2-mini-1",
@@ -1009,7 +1015,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-s2-devkitm-1",
@@ -1159,7 +1166,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-s2-wroom",
@@ -1294,7 +1302,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-s3-devkitc-1",
@@ -1445,7 +1454,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-s3-wroom-1",
@@ -1581,7 +1591,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-s3-wroom-2",
@@ -1717,7 +1728,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-wroom-32e",
@@ -1854,7 +1866,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "espressif-esp32-wrover-e",
@@ -1990,7 +2003,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-atoms3",
@@ -2134,7 +2148,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-cardputer",
@@ -2284,7 +2299,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-core2",
@@ -2436,7 +2452,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-cores3",
@@ -2591,7 +2608,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-dial",
@@ -2740,7 +2758,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-fire",
@@ -2891,7 +2910,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-paper",
@@ -3041,7 +3061,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-stickc-plus",
@@ -3191,7 +3212,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "m5stack-stickc-plus2",
@@ -3341,7 +3363,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "seeed-xiao-esp32c3",
@@ -3491,7 +3514,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "seeed-xiao-esp32c6",
@@ -3642,7 +3666,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "seeed-xiao-esp32s3",
@@ -3792,7 +3817,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "seeed-xiao-esp32s3-plus",
@@ -3941,7 +3967,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "seeed-xiao-esp32s3-sense",
@@ -4094,7 +4121,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-beam-s3-supreme",
@@ -4242,7 +4270,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-deck",
@@ -4394,7 +4423,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-display-s3",
@@ -4538,7 +4568,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-display-s3-amoled",
@@ -4682,7 +4713,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-dongle-s3",
@@ -4822,7 +4854,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-watch-s3",
@@ -4968,7 +5001,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "dfrobot-beetle-esp32-c3",
@@ -5117,7 +5151,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "dfrobot-firebeetle-2-esp32-c6",
@@ -5267,7 +5302,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "dfrobot-firebeetle-2-esp32-s3",
@@ -5416,7 +5452,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "dfrobot-firebeetle-esp32-e",
@@ -5564,7 +5601,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "adafruit-esp32-s3-tft-feather",
@@ -5711,7 +5749,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "adafruit-feather-esp32-c6",
@@ -5859,7 +5898,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "adafruit-feather-esp32-s2",
@@ -6004,7 +6044,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "adafruit-feather-esp32-s3",
@@ -6150,7 +6191,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "adafruit-metro-esp32-s3",
@@ -6298,7 +6340,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "adafruit-qt-py-esp32-s3",
@@ -6448,7 +6491,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-c6-dev-kit-n8",
@@ -6593,7 +6637,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-p4-nano",
@@ -6731,7 +6776,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-s3-dev-kit-n8r8",
@@ -6874,7 +6920,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-s3-poe-eth",
@@ -7012,11 +7059,13 @@
             "usb_ports",
             "usb_types",
             "vin_range",
-            "wifi"
+            "wifi",
+            "poe"
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": true
     },
     {
       "id": "waveshare-esp32-s3-touch-amoled-1-8",
@@ -7161,7 +7210,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-s3-touch-lcd-1-28",
@@ -7307,7 +7357,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "sparkfun-esp32-thing",
@@ -7443,7 +7494,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "sparkfun-esp32-thing-plus",
@@ -7580,7 +7632,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "sparkfun-thing-plus-esp32-c6",
@@ -7719,7 +7772,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "sparkfun-thing-plus-esp32-s2",
@@ -7855,7 +7909,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "sparkfun-thing-plus-esp32-s3",
@@ -8003,7 +8058,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "weact-esp32-c3-mini",
@@ -8144,7 +8200,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "weact-esp32-c6-devkit",
@@ -8287,7 +8344,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "weact-esp32-h2-devkit",
@@ -8428,7 +8486,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "weact-esp32-s3-devkit",
@@ -8570,7 +8629,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "heltec-vision-master-t190",
@@ -8716,7 +8776,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "heltec-wifi-lora-32-v3",
@@ -8864,7 +8925,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "heltec-wifi-lora-32-v4",
@@ -9011,7 +9073,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "heltec-wireless-stick-v3",
@@ -9158,7 +9221,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "heltec-wireless-tracker",
@@ -9306,7 +9370,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "um-feathers3",
@@ -9453,7 +9518,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "um-nanos3",
@@ -9596,7 +9662,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "um-pros3",
@@ -9740,7 +9807,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "um-tinys3",
@@ -9883,7 +9951,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "crowpanel-2-8-inch-esp32-s3-ips-display",
@@ -10030,7 +10099,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "crowpanel-3-5-inch-esp32-s3-ips-display",
@@ -10177,7 +10247,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "crowpanel-4-3-inch-esp32-s3-ips-display",
@@ -10324,7 +10395,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "crowpanel-5-0-inch-esp32-s3-ips-display",
@@ -10471,7 +10543,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "heltec-wireless-tracker-v2",
@@ -10632,7 +10705,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "lilygo-t-deck-plus",
@@ -10790,7 +10864,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-s3-touch-amoled-1-75",
@@ -10941,7 +11016,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     },
     {
       "id": "waveshare-esp32-s3-touch-amoled-1-75-g",
@@ -11093,7 +11169,8 @@
           ]
         }
       ],
-      "data_status": "complete"
+      "data_status": "complete",
+      "poe": false
     }
   ]
 }

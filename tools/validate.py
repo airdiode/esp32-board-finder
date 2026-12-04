@@ -23,7 +23,7 @@ BOARD_KEYS = ["id", "brand_id", "name", "name_zh", "type", "status", "released_y
               "battery_charger", "vin_range", "usb_pd", "solar", "gpio", "adc_channels", "dac",
               "touch_pads", "i2c", "spi", "uart", "can", "rs485", "sd_card", "camera", "i2s",
               "display", "mic", "speaker", "audio_codec", "imu", "rtc", "environment_sensor",
-              "light_sensor", "gps", "nfc", "ir", "haptic", "buttons", "dimensions_mm", "antenna",
+              "light_sensor", "gps", "nfc", "ir", "haptic", "poe", "buttons", "dimensions_mm", "antenna",
               "operating_temp_c", "mounting_holes", "ecosystem", "tags", "editorial", "sources",
               "data_status"]
 MODULE_KEYS = ["id", "brand_id", "name", "provides", "connector", "compatible_brands",
@@ -34,7 +34,7 @@ COVER_FIELDS = ["soc", "cores", "clock_mhz", "flash_mb", "psram_mb", "wifi", "bl
                 "usb_bridge", "battery_connector", "battery_charger", "vin_range", "usb_pd", "solar",
                 "gpio", "adc_channels", "dac", "touch_pads", "i2c", "spi", "uart", "can", "rs485",
                 "sd_card", "camera", "i2s", "display", "mic", "speaker", "audio_codec", "imu", "rtc",
-                "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "buttons",
+                "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "poe", "buttons",
                 "dimensions_mm", "antenna", "operating_temp_c", "mounting_holes", "ecosystem", "tags",
                 "price"]
 INT_RANGES = {"gpio": (0, 60), "flash_mb": (0, 64), "psram_mb": (0, 32), "clock_mhz": (40, 400),
@@ -233,7 +233,7 @@ def main():
         check_enum(b.get("data_status"), ["complete", "partial"], where + ".data_status", r, allow_none=False)
         for bk in ("thread","zigbee","lora","ethernet","usb_native","battery_charger","usb_pd",
                    "solar","dac","can","rs485","sd_card","camera","i2s","mic","speaker","rtc",
-                   "environment_sensor","light_sensor","gps","nfc","ir","haptic","mounting_holes"):
+                   "environment_sensor","light_sensor","gps","nfc","ir","haptic","poe","mounting_holes"):
             check_bool_or_none(b.get(bk), where + "." + bk, r)
         if b.get("lora") is True and b.get("lora_band") is None:
             r.err(where, "lora true but lora_band null")
@@ -389,8 +389,8 @@ def main():
             r.warn(where, "matches no board")
     if len(set(mids)) != len(mids):
         r.err("modules", "duplicate ids")
-    if not 25 <= len(modules) <= 40:
-        r.err("modules", f"expected 25-40 modules, got {len(modules)}")
+    if not 25 <= len(modules) <= 45:
+        r.err("modules", f"expected 25-45 modules, got {len(modules)}")
 
     # scenarios
     for s in scenarios.get("scenarios", []):

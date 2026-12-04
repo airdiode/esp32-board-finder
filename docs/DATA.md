@@ -105,6 +105,7 @@
 | `imu` | enum/null | ✓ | `none` / `6-axis` / `9-axis`；未标注 `null` |
 | `rtc` / `environment_sensor` / `light_sensor` | bool/null | ✓ | 板载 RTC / 温湿度气压 / 光照 |
 | `gps` / `nfc` / `ir` / `haptic` | bool/null | ✓ | GNSS / NFC / 红外 / 振动马达 |
+| `poe` | bool/null | ✓ | IEEE 802.3af PoE 供电；无 PoE 为 `false` |
 | `buttons` | int | ✓ | 用户按键数（不含复位/BOOT） |
 | `dimensions_mm` | object | ✓ | `{l,w,h}`，毫米 |
 | `antenna` | enum | ✓ | `pcb` / `ipex` / `ceramic` / `none` |
@@ -141,7 +142,7 @@
 | `note_zh` / `note_hant` / `note_en` | str | ✓ | 一句说明 |
 | `sources` | array | ✓ | `covers` 取 `provides` + `price` |
 
-`provides` 只能取：`display`、`touch`、`camera`、`mic`、`speaker`、`sd_card`、`imu`、`rtc`、`environment_sensor`、`light_sensor`、`gps`、`nfc`、`ir`、`haptic`、`lora`、`ethernet`、`can`、`rs485`、`psram`、`laser`、`radar`、`fingerprint`。
+`provides` 只能取：`display`、`touch`、`camera`、`mic`、`speaker`、`sd_card`、`imu`、`rtc`、`environment_sensor`、`light_sensor`、`gps`、`nfc`、`ir`、`haptic`、`lora`、`ethernet`、`can`、`rs485`、`psram`、`laser`、`radar`、`fingerprint`、`cellular`。
 
 **兼容判定**（三条同时满足）：
 1. `module.connector ∈ board.ecosystem`；

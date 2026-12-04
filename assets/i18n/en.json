@@ -209,6 +209,14 @@
     "fingerprint": {
       "name": "Fingerprint",
       "desc": "Capacitive fingerprint module for enrolment, matching and storage."
+    },
+    "cellular": {
+      "name": "Cellular (4G/NB-IoT)",
+      "desc": "Cat-M / NB-IoT modules for remote uplink; not 5G."
+    },
+    "poe": {
+      "name": "PoE power",
+      "desc": "IEEE 802.3af Power over Ethernet; no separate supply."
     }
   },
   "more": {
@@ -418,7 +426,8 @@
       "tags": "Tags",
       "data_status": "Data status",
       "price": "Reference price",
-      "display_shape": "Screen shape"
+      "display_shape": "Screen shape",
+      "poe": "PoE power"
     },
     "complete": "Complete",
     "partial": "Partial"

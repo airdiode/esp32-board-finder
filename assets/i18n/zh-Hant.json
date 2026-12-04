@@ -209,6 +209,14 @@
     "fingerprint": {
       "name": "指紋辨識",
       "desc": "電容式指紋模組，可註冊、比對、儲存指紋。"
+    },
+    "cellular": {
+      "name": "蜂窩網路（4G/NB-IoT）",
+      "desc": "Cat-M / NB-IoT 模組，適合遠端回報；不等於 5G。"
+    },
+    "poe": {
+      "name": "PoE 供電",
+      "desc": "IEEE 802.3af 乙太網路供電，省掉獨立電源。"
     }
   },
   "more": {
@@ -418,7 +426,8 @@
       "tags": "標籤",
       "data_status": "資料狀態",
       "price": "參考價",
-      "display_shape": "螢幕形狀"
+      "display_shape": "螢幕形狀",
+      "poe": "PoE 供電"
     },
     "complete": "完整",
     "partial": "部分"

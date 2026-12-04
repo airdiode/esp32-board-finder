@@ -492,7 +492,7 @@ def spec_value(lang, b, field):
         return b["ble"] if b.get("ble") else t(lang, "common.no")
     if field in ("thread", "zigbee", "lora", "ethernet", "usb_native", "battery_charger", "usb_pd", "solar",
                  "dac", "can", "rs485", "sd_card", "camera", "i2s", "mic", "speaker", "rtc",
-                 "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "mounting_holes"):
+                 "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "poe", "mounting_holes"):
         if field == "thread":
             return bool_text(lang, bool(b.get("thread") or b.get("zigbee")))
         return bool_text(lang, b.get(field))
@@ -564,7 +564,7 @@ SPEC_GROUPS = [
     ("chip", ["soc", "cores", "clock_mhz", "flash_mb", "psram_mb"]),
     ("wireless", ["wifi", "ble", "thread", "zigbee", "lora", "lora_band", "ethernet"]),
     ("usb", ["usb_ports", "usb_types", "usb_native", "usb_bridge"]),
-    ("power", ["battery_connector", "battery_charger", "vin_range", "usb_pd", "solar"]),
+    ("power", ["battery_connector", "battery_charger", "vin_range", "usb_pd", "solar", "poe"]),
     ("io", ["gpio", "adc_channels", "dac", "touch_pads", "i2c", "spi", "uart", "can", "rs485", "sd_card", "camera", "i2s"]),
     ("display", ["display_type", "display_shape", "display_size", "display_res", "display_touch", "display_if"]),
     ("sensor", ["imu", "rtc", "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic"]),
