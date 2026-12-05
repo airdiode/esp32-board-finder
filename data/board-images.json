@@ -1080,6 +1080,2166 @@
       "notes": "Waveshare official documentation image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "heltec-wifi-lora-32-v2",
+      "file": "assets/img/boards/heltec-wifi-lora-32-v2.webp",
+      "source_page": "https://resource.heltec.cn/download/WiFi_LoRa_32/WiFi%20Lora32.pdf",
+      "image_url": "https://resource.heltec.cn/download/WiFi_LoRa_32/WiFi%20Lora32.pdf",
+      "kind": "photo",
+      "notes": "Cropped from the official pinout diagram (Rev 1.1, p.7); product photo supplied by Heltec",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-s3-n4",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-s3-n4.webp",
+      "source_page": "https://www.dfrobot.com/product-2836.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1145/DFR1145_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1145)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-s3-u",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-s3-u.webp",
+      "source_page": "https://www.dfrobot.com/product-2677.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0975-U/DFR0975-U_261109 (3).jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR0975-U)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-e-n16r2",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-e-n16r2.webp",
+      "source_page": "https://www.dfrobot.com/product-2837.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1139/DFR1139_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1139)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-ue-n16r2",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-ue-n16r2.webp",
+      "source_page": "https://www.dfrobot.com/product-2841.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1140/DFR1140_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1140)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-p4",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-p4.webp",
+      "source_page": "https://www.dfrobot.com/product-2915.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1172/DFR1172_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1172)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-esp32-s3-round-touch-1-85",
+      "file": "assets/img/boards/dfrobot-esp32-s3-round-touch-1-85.webp",
+      "source_page": "https://www.dfrobot.com/product-2964.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1221/DFR1221_Overview.png",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1221)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-lorawan-esp32-s3",
+      "file": "assets/img/boards/dfrobot-lorawan-esp32-s3.webp",
+      "source_page": "https://www.dfrobot.com/product-2933.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1195/DFR1195_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1195)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-romeo-esp32-s3",
+      "file": "assets/img/boards/dfrobot-romeo-esp32-s3.webp",
+      "source_page": "https://www.dfrobot.com/product-2743.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0994/DFR0994_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR0994)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-romeo-mini-esp32-c3",
+      "file": "assets/img/boards/dfrobot-romeo-mini-esp32-c3.webp",
+      "source_page": "https://www.dfrobot.com/product-2792.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1063/DFR1063_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1063)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-beetle-esp32",
+      "file": "assets/img/boards/dfrobot-beetle-esp32.webp",
+      "source_page": "https://www.dfrobot.com/product-1798.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0575/DFR0575_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR0575)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-esp32",
+      "file": "assets/img/boards/dfrobot-firebeetle-esp32.webp",
+      "source_page": "https://www.dfrobot.com/product-1590.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0478/DFR0478_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR0478)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5-u",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-c5-u.webp",
+      "source_page": "https://www.dfrobot.com/product-3144.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1287/DFR1287_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1287)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-c6-devkitm-1",
+      "file": "assets/img/boards/espressif-esp32-c6-devkitm-1.webp",
+      "source_page": "https://www.dfrobot.com/product-2693.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1055/DFR1055_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR1055)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s2-devkitc-1-n8r2",
+      "file": "assets/img/boards/espressif-esp32-s2-devkitc-1-n8r2.webp",
+      "source_page": "https://www.dfrobot.com/product-2249.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0813/DFR0813_260212 (1).jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR0813)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s2-mini-1",
+      "file": "assets/img/boards/espressif-esp32-s2-mini-1.webp",
+      "source_page": "https://www.dfrobot.com/product-2250.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0814/DFR0814_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product photo (DFR0814)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-esp32-feather-v2",
+      "file": "assets/img/boards/adafruit-esp32-feather-v2.webp",
+      "source_page": "https://www.adafruit.com/product/5400",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5400-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5400)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-esp32-feather-v2-wfl",
+      "file": "assets/img/boards/adafruit-esp32-feather-v2-wfl.webp",
+      "source_page": "https://www.adafruit.com/product/5438",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5438-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5438)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-qt-py-esp32-s2",
+      "file": "assets/img/boards/adafruit-qt-py-esp32-s2.webp",
+      "source_page": "https://www.adafruit.com/product/5325",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5325-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5325)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-qt-py-esp32-s2-ufl",
+      "file": "assets/img/boards/adafruit-qt-py-esp32-s2-ufl.webp",
+      "source_page": "https://www.adafruit.com/product/5348",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5348-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5348)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-qt-py-esp32-pico",
+      "file": "assets/img/boards/adafruit-qt-py-esp32-pico.webp",
+      "source_page": "https://www.adafruit.com/product/5395",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5395-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5395)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-qt-py-esp32-c3",
+      "file": "assets/img/boards/adafruit-qt-py-esp32-c3.webp",
+      "source_page": "https://www.adafruit.com/product/5405",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5405-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5405)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-itsybitsy-esp32",
+      "file": "assets/img/boards/adafruit-itsybitsy-esp32.webp",
+      "source_page": "https://www.adafruit.com/product/5889",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5889-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5889)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-itsybitsy-esp32-wfl",
+      "file": "assets/img/boards/adafruit-itsybitsy-esp32-wfl.webp",
+      "source_page": "https://www.adafruit.com/product/5890",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5890-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5890)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-huzzah32-breakout",
+      "file": "assets/img/boards/adafruit-huzzah32-breakout.webp",
+      "source_page": "https://www.adafruit.com/product/4172",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/4172-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 4172)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-huzzah32-feather",
+      "file": "assets/img/boards/adafruit-huzzah32-feather.webp",
+      "source_page": "https://www.adafruit.com/product/3405",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/3405-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 3405)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-esp32-s2-tft-feather",
+      "file": "assets/img/boards/adafruit-esp32-s2-tft-feather.webp",
+      "source_page": "https://www.adafruit.com/product/5300",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5300-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5300)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-metro-esp32-s2",
+      "file": "assets/img/boards/adafruit-metro-esp32-s2.webp",
+      "source_page": "https://www.adafruit.com/product/4775",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/4775-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 4775)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-funhouse",
+      "file": "assets/img/boards/adafruit-funhouse.webp",
+      "source_page": "https://www.adafruit.com/product/4985",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/4985-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 4985)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-magtag",
+      "file": "assets/img/boards/adafruit-magtag.webp",
+      "source_page": "https://www.adafruit.com/product/4800",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/4800-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 4800)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-matrix-portal-s3",
+      "file": "assets/img/boards/adafruit-matrix-portal-s3.webp",
+      "source_page": "https://www.adafruit.com/product/5778",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5778-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5778)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-qualia-esp32-s3",
+      "file": "assets/img/boards/adafruit-qualia-esp32-s3.webp",
+      "source_page": "https://www.adafruit.com/product/5800",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5800-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5800)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-memento",
+      "file": "assets/img/boards/adafruit-memento.webp",
+      "source_page": "https://www.adafruit.com/product/5420",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5420-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5420)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-metro-esp32-p4-hydra",
+      "file": "assets/img/boards/adafruit-metro-esp32-p4-hydra.webp",
+      "source_page": "https://www.adafruit.com/product/6536",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6536-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 6536)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-sparkle-motion",
+      "file": "assets/img/boards/adafruit-sparkle-motion.webp",
+      "source_page": "https://www.adafruit.com/product/6100",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6100-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 6100)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-mini-sparkle-motion",
+      "file": "assets/img/boards/adafruit-mini-sparkle-motion.webp",
+      "source_page": "https://www.adafruit.com/product/6160",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6160-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 6160)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-sparkle-motion-stick",
+      "file": "assets/img/boards/adafruit-sparkle-motion-stick.webp",
+      "source_page": "https://www.adafruit.com/product/6332",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6332-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 6332)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s3-box-3",
+      "file": "assets/img/boards/espressif-esp32-s3-box-3.webp",
+      "source_page": "https://www.adafruit.com/product/5835",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5835-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit official product photo (PID 5835)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-feathers3-d",
+      "file": "assets/img/boards/um-feathers3-d.webp",
+      "source_page": "https://www.adafruit.com/product/6399",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6399-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 6399",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-pros3-d",
+      "file": "assets/img/boards/um-pros3-d.webp",
+      "source_page": "https://www.adafruit.com/product/6398",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6398-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 6398",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinys3-d",
+      "file": "assets/img/boards/um-tinys3-d.webp",
+      "source_page": "https://www.adafruit.com/product/6401",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6401-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 6401",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinyc6-d",
+      "file": "assets/img/boards/um-tinyc6-d.webp",
+      "source_page": "https://www.adafruit.com/product/6561",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6561-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 6561",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinypico-d",
+      "file": "assets/img/boards/um-tinypico-d.webp",
+      "source_page": "https://www.adafruit.com/product/6560",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/6560-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 6560",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-feathers2-neo",
+      "file": "assets/img/boards/um-feathers2-neo.webp",
+      "source_page": "https://www.adafruit.com/product/5629",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5629-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 5629",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinypico",
+      "file": "assets/img/boards/um-tinypico.webp",
+      "source_page": "https://www.adafruit.com/product/5028",
+      "image_url": "https://cdn-shop.adafruit.com/970x728/5028-00.jpg",
+      "kind": "photo",
+      "notes": "Adafruit distributor photo for PID 5028",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wifi-kit-32-v3",
+      "file": "assets/img/boards/heltec-wifi-kit-32-v3.webp",
+      "source_page": "https://heltec.org/project/wifi-kit32-v3",
+      "image_url": "https://static.heltec.org/media/082f364b84684740beee43479061582c.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (wifi-kit32-v3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-capsule-sensor-v3",
+      "file": "assets/img/boards/heltec-capsule-sensor-v3.webp",
+      "source_page": "https://heltec.org/project/heltec-capsule-sensor-v3",
+      "image_url": "https://static.heltec.org/media/e82d239c310441fba66dc61370fa8503.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (heltec-capsule-sensor-v3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-ht-ct62",
+      "file": "assets/img/boards/heltec-ht-ct62.webp",
+      "source_page": "https://heltec.org/project/ht-ct62",
+      "image_url": "https://static.heltec.org/media/88c2928e6af746e4b9e7a4c9a526c19d.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (ht-ct62)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-vision-master-e213",
+      "file": "assets/img/boards/heltec-vision-master-e213.webp",
+      "source_page": "https://heltec.org/project/vision-master-e213",
+      "image_url": "https://static.heltec.org/media/4b101391d2b54e329983746d8d1ee3a3.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (vision-master-e213)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-vision-master-e290",
+      "file": "assets/img/boards/heltec-vision-master-e290.webp",
+      "source_page": "https://heltec.org/project/vision-master-e290",
+      "image_url": "https://static.heltec.org/media/0833f2c21cc84812a875611e14b924cd.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (vision-master-e290)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wireless-paper",
+      "file": "assets/img/boards/heltec-wireless-paper.webp",
+      "source_page": "https://heltec.org/project/wireless-paper",
+      "image_url": "https://static.heltec.org/media/e97336fff46149cd86bf840d420464e0.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (wireless-paper)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wireless-bridge",
+      "file": "assets/img/boards/heltec-wireless-bridge.webp",
+      "source_page": "https://heltec.org/project/wireless-bridge",
+      "image_url": "https://static.heltec.org/media/9762bd5530544fa3bce88a12d92e8047.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (wireless-bridge)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wireless-shell-v3",
+      "file": "assets/img/boards/heltec-wireless-shell-v3.webp",
+      "source_page": "https://heltec.org/project/wireless-shell-v3",
+      "image_url": "https://static.heltec.org/media/9f47feaa75f141fdaecb5d752710c985.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (wireless-shell-v3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-wifi-lora-32-v4-r2",
+      "file": "assets/img/boards/heltec-wifi-lora-32-v4-r2.webp",
+      "source_page": "https://heltec.org/project/wifi-lora-32-v4-r2",
+      "image_url": "https://static.heltec.org/media/6902d90379d845708966c8f3139aa860.png",
+      "kind": "photo",
+      "notes": "Heltec official product image (wifi-lora-32-v4-r2)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-epaper-1-54",
+      "file": "assets/img/boards/elecrow-crowpanel-epaper-1-54.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_E-Paper_HMI_1.54-inch_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_E-Paper_HMI_1.54-inch_Display/1.54_inch_hmi_e-paper_display.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_E-Paper_HMI_1.54-inch_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-epaper-2-13",
+      "file": "assets/img/boards/elecrow-crowpanel-epaper-2-13.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_E-Paper_HMI_2.13-inch_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_E-Paper_HMI_2.13-inch_Display/2.13inch_hmi_e_paper_display.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_E-Paper_HMI_2.13-inch_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-epaper-2-9",
+      "file": "assets/img/boards/elecrow-crowpanel-epaper-2-9.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_E-paper_2.9-inch_HMI_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_E-paper_2.9-inch_HMI_Display/e-paper-2.9.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_E-paper_2.9-inch_HMI_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-epaper-3-7",
+      "file": "assets/img/boards/elecrow-crowpanel-epaper-3-7.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_E-paper_3.7-inch_HMI_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_E-paper_3.7-inch_HMI_Display/e-paper-3.7.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_E-paper_3.7-inch_HMI_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-epaper-4-2",
+      "file": "assets/img/boards/elecrow-crowpanel-epaper-4-2.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_E-paper_4.2-inch_HMI_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_E-paper_4.2-inch_HMI_Display/e-paper-4.2.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_E-paper_4.2-inch_HMI_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-epaper-5-79",
+      "file": "assets/img/boards/elecrow-crowpanel-epaper-5-79.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_E-paper_5.79-inch_HMI_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_E-paper_5.79-inch_HMI_Display/CrowPanel-ESP32-EPAPER-5.79inch.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_E-paper_5.79-inch_HMI_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-1-28-round",
+      "file": "assets/img/boards/elecrow-crowpanel-1-28-round.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_ESP32_1.28-inch_Round_Display.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_ESP32_1.28-inch_Round_Display/CrowPanel-1.28.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_ESP32_1.28-inch_Round_Display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-2-1-rotary",
+      "file": "assets/img/boards/elecrow-crowpanel-2-1-rotary.webp",
+      "source_page": "https://www.elecrow.com/wiki/CrowPanel_2.1inch-HMI_ESP32_Rotary_Display_480_IPS_Round_Touch_Knob_Screen.html",
+      "image_url": "https://www.elecrow.com/wiki/assets/images/CrowPanel_2.1inch-HMI_ESP32_Rotary_Display_480_IPS_Round_Touch_Knob_Screen/feature_of_2.1inch_rotary_knob_screen-ezgif.com-jpg-to-webp-converter.webp",
+      "kind": "photo",
+      "notes": "Elecrow wiki product image (CrowPanel_2.1inch-HMI_ESP32_Rotary_Display_480_IPS_Round_Touch_Knob_Screen)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-watch-2019",
+      "file": "assets/img/boards/lilygo-t-watch-2019.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-watch-series/t-watch-2019/",
+      "image_url": "/products/t-watch-series/t-watch-2019/index/image/t-watch-2019-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-watch-2019)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-long",
+      "file": "assets/img/boards/lilygo-t-display-s3-long.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-s3-long/",
+      "image_url": "/products/t-display-series/t-display-s3-long/index/image/t-display-s3-long-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-s3-long)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-beam-1w",
+      "file": "assets/img/boards/lilygo-t-beam-1w.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-beam-series/t-beam-1w/",
+      "image_url": "/products/t-beam-series/t-beam-1w/index/image/t-beam-1w-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-beam-1w)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-camera-s3",
+      "file": "assets/img/boards/lilygo-t-camera-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-camera-series/t-camera-s3/",
+      "image_url": "/products/t-camera-series/t-camera-s3/index/image/t-camera-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-camera-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-amoled-1-64",
+      "file": "assets/img/boards/lilygo-t-display-s3-amoled-1-64.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-s3-amoled-1.64/",
+      "image_url": "/products/t-display-series/t-display-s3-amoled-1.64/index/image/t-display-s3-amoled-1.64-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-s3-amoled-1.64)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-c5",
+      "file": "assets/img/boards/lilygo-t-display-c5.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-c5/",
+      "image_url": "/products/t-display-series/t-display-c5/index/image/t-display-c5-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-c5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-dongle-c5",
+      "file": "assets/img/boards/lilygo-t-dongle-c5.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-dongle-series/t-dongle-c5/",
+      "image_url": "/products/t-dongle-series/t-dongle-c5/index/image/t-dongle-c5-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-dongle-c5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-embed",
+      "file": "assets/img/boards/lilygo-t-embed.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-embed-series/t-embed/",
+      "image_url": "/products/t-embed-series/t-embed/index/image/t-embed-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-embed)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-encoder",
+      "file": "assets/img/boards/lilygo-t-encoder.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-encoder-series/t-encoder/",
+      "image_url": "/products/t-encoder-series/t-encoder/index/image/t-encoder-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-encoder)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-twr-plus",
+      "file": "assets/img/boards/lilygo-t-twr-plus.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-twr-series/t-twr-plus/",
+      "image_url": "/products/t-twr-series/t-twr-plus/index/image/t-twr-plus-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-twr-plus)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-tab5",
+      "file": "assets/img/boards/m5stack-tab5.webp",
+      "source_page": "https://docs.m5stack.com/en/core/Tab5",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1132/C145_03.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (Tab5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-corep4x",
+      "file": "assets/img/boards/m5stack-corep4x.webp",
+      "source_page": "https://docs.m5stack.com/en/core/CoreP4X",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1302/C157_CoreP4X_main_pictures_02.jpg",
+      "kind": "photo",
+      "notes": "M5Stack official product image (CoreP4X)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-cores3-se",
+      "file": "assets/img/boards/m5stack-cores3-se.webp",
+      "source_page": "https://docs.m5stack.com/en/core/CoreS3-SE",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/498/K128-SE_01.jpg",
+      "kind": "photo",
+      "notes": "M5Stack official product image (CoreS3-SE)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-cores3-lite",
+      "file": "assets/img/boards/m5stack-cores3-lite.webp",
+      "source_page": "https://docs.m5stack.com/en/core/CoreS3-Lite",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1162/K128-Lite-02.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (CoreS3-Lite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-toughc5",
+      "file": "assets/img/boards/m5stack-toughc5.webp",
+      "source_page": "https://docs.m5stack.com/en/core/ToughC5",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1275/K162_ToughC5_main_pictures_02.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (ToughC5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-sticks3",
+      "file": "assets/img/boards/m5stack-sticks3.webp",
+      "source_page": "https://docs.m5stack.com/en/core/StickS3",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1207/K150-stickS3_main-products_03.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (StickS3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3-lite",
+      "file": "assets/img/boards/m5stack-atoms3-lite.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3-Lite",
+      "image_url": "https://static-cdn.m5stack.com/resource/docs/products/core/AtomS3 Lite/img-3db34239-aaae-4acf-ad5f-a8a00adec82b.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (AtomS3-Lite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3r-cam",
+      "file": "assets/img/boards/m5stack-atoms3r-cam.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3R-CAM",
+      "image_url": "https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/docs/products/core/AtomS3R%20Cam/5.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (AtomS3R-CAM)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-esp32c5",
+      "file": "assets/img/boards/seeed-xiao-esp32c5.webp",
+      "source_page": "https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/",
+      "image_url": "",
+      "kind": "photo",
+      "notes": "Seeed official XIAO ESP32-C5 product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-46",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-1-46.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-1.46/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.46/ESP32-S3-Touch-LCD-1.46-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-1.46)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-1-85b",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-1-85b.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-1.85B/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-1.85B)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-3-49",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-3-49.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-3.49/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-3.49/ESP32-S3-Touch-LCD-3.49-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-3.49)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-esp32-c3-mini-dev",
+      "file": "assets/img/boards/sparkfun-esp32-c3-mini-dev.webp",
+      "source_page": "https://www.sparkfun.com/esp32-c3-mini-development-board.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/8/18036-ESP32-C3_Mini_Development_Board-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (WRL-18036)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-esp32-c3-wroom-dev",
+      "file": "assets/img/boards/sparkfun-esp32-c3-wroom-dev.webp",
+      "source_page": "https://www.sparkfun.com/esp32-c3-wroom-development-board.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/8/18035-ESP32-C3_WROOM_Development_Board-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (WRL-18035)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-iot-redboard-esp32-p4-c5",
+      "file": "assets/img/boards/sparkfun-iot-redboard-esp32-p4-c5.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-esp32-c5-wifi-ble.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/3/0/30909-Redboard-ESP32-P4-_-ESP32-C5-WiFi-BLE-Feature.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (DEV-30909)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-iot-redboard-esp32-p4-poe",
+      "file": "assets/img/boards/sparkfun-iot-redboard-esp32-p4-poe.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-iot-redboard-esp32-p4-poe.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/3/0/30910-Redboard-ESP32-P4-PoE-Feature.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (DEV-30910)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-pro-micro-esp32-c3",
+      "file": "assets/img/boards/sparkfun-pro-micro-esp32-c3.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-pro-micro-esp32-c3.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/D/E/DEV-23484-Pro-Micro-ESP32-C3-Feature.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (DEV-23484)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-pocket-esp32-c6",
+      "file": "assets/img/boards/sparkfun-qwiic-pocket-esp32-c6.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-pocket-development-board-esp32-c6.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/2/22925_QwiicPocket_Feature1.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (DEV-22925)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-thing-plus-esp32-c5",
+      "file": "assets/img/boards/sparkfun-thing-plus-esp32-c5.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-thing-plus-esp32-c5.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/3/0/30678-ESP32-C5-Thing-Plus-Feature.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (WRL-30678)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-pro-mini-esp32",
+      "file": "assets/img/boards/sparkfun-qwiic-pro-mini-esp32.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-esp32-qwiic-pro-mini.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/3/23386-Pro-Mini-ESP32-Feature-new_1.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=&width=",
+      "kind": "photo",
+      "notes": "SparkFun official product image (DEV-23386)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-esp32-s3-mini",
+      "file": "assets/img/boards/weact-esp32-s3-mini.webp",
+      "source_page": "https://docs.zephyrproject.org/latest/boards/weact/esp32s3_mini/doc/index.html",
+      "image_url": "",
+      "kind": "photo",
+      "notes": "Zephyr project board image (weact_esp32s3_mini.webp); board photo credited to WeAct",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-can485-devboard-v1",
+      "file": "assets/img/boards/weact-can485-devboard-v1.webp",
+      "source_page": "https://docs.zephyrproject.org/latest/boards/weact/can485dbv1/doc/index.html",
+      "image_url": "",
+      "kind": "photo",
+      "notes": "Zephyr project board image (can485dbv1.webp); board photo credited to WeAct",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display",
+      "file": "assets/img/boards/lilygo-t-display.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display/",
+      "image_url": "/products/t-display-series/t-display/index/image/t-display-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-amoled-lite",
+      "file": "assets/img/boards/lilygo-t-display-amoled-lite.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-amoled-lite/",
+      "image_url": "/products/t-display-series/t-display-amoled-lite/index/image/t-display-amoled-lite-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-amoled-lite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-bar",
+      "file": "assets/img/boards/lilygo-t-display-bar.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-bar/",
+      "image_url": "/products/t-display-series/t-display-bar/index/image/t-display-bar-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-bar)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-amoled-1-75",
+      "file": "assets/img/boards/lilygo-t-display-s3-amoled-1-75.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-s3-amoled-1.75/",
+      "image_url": "/products/t-display-series/t-display-s3-amoled-1.75/index/image/t-display-s3-amoled-1.75-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-s3-amoled-1.75)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-deck-max",
+      "file": "assets/img/boards/lilygo-t-deck-max.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-deck-series/t-deck-max/",
+      "image_url": "/products/t-deck-series/t-deck-max/index/image/t-deck-max-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-deck-max)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-deck-pro",
+      "file": "assets/img/boards/lilygo-t-deck-pro.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-deck-series/t-deck-pro/",
+      "image_url": "/products/t-deck-series/t-deck-pro/index/image/t-deck-pro1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-deck-pro)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-s3",
+      "file": "assets/img/boards/lilygo-t3-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-s3/",
+      "image_url": "/products/t3-series/t3-s3/index/image/t3s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-s3-e-paper",
+      "file": "assets/img/boards/lilygo-t3-s3-e-paper.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-s3-e-paper/",
+      "image_url": "/products/t3-series/t3-s3-e-paper/index/image/t3-s3-e-paper-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-s3-e-paper)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-lora-pager",
+      "file": "assets/img/boards/lilygo-t-lora-pager.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-lora-series/t-lora-pager/",
+      "image_url": "/products/t-lora-series/t-lora-pager/index/image/t-lorapager-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-lora-pager)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t4-s3",
+      "file": "assets/img/boards/lilygo-t4-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t4-series/t4-s3/",
+      "image_url": "/products/t4-series/t4-s3/index/image/t4-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t4-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t5-e-paper",
+      "file": "assets/img/boards/lilygo-t5-e-paper.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t5-series/t5-e-paper/",
+      "image_url": "/products/t5-series/t5-e-paper/index/image/t5-e-paper-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t5-e-paper)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t7-s3",
+      "file": "assets/img/boards/lilygo-t7-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t7-series/t7-s3/",
+      "image_url": "/products/t7-series/t7-s3/index/image/t7-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t7-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t8",
+      "file": "assets/img/boards/lilygo-t8.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t8-series/t8/",
+      "image_url": "/products/t8-series/t8/index/image/t8-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t8)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-eth-lite-s3",
+      "file": "assets/img/boards/lilygo-t-eth-lite-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-eth-series/t-eth-lite-s3/",
+      "image_url": "/products/t-eth-series/t-eth-lite-s3/index/image/t-eth-lite-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-eth-lite-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-sim7670g-s3",
+      "file": "assets/img/boards/lilygo-t-sim7670g-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-sim-series/t-sim7670g-s3/",
+      "image_url": "/products/t-sim-series/t-sim7670g-s3/index/image/t-sim7670g-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-sim7670g-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-halow",
+      "file": "assets/img/boards/lilygo-t-halow.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-halow-series/t-halow/",
+      "image_url": "/products/t-halow-series/t-halow/index/image/t-halow-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-halow)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-watch-ultra",
+      "file": "assets/img/boards/lilygo-t-watch-ultra.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-watch-series/t-watch-ultra/",
+      "image_url": "/products/t-watch-series/t-watch-ultra/index/image/t-watch-ultra-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-watch-ultra)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-panel-s3",
+      "file": "assets/img/boards/lilygo-t-panel-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-panel-series/t-panel-s3/",
+      "image_url": "/products/t-panel-series/t-panel-s3/index/image/t-panel-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-panel-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-dongle-s3-plus",
+      "file": "assets/img/boards/lilygo-t-dongle-s3-plus.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-dongle-series/t-dongle-s3-plus/",
+      "image_url": "/products/t-dongle-series/t-dongle-s3-plus/index/image/t-dongle-s3-plus-1.png",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-dongle-s3-plus)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-connect-pro",
+      "file": "assets/img/boards/lilygo-t-connect-pro.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-connect-series/t-connect-pro/",
+      "image_url": "/products/t-connect-series/t-connect-pro/index/image/t-connect-pro-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-connect-pro)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-eth-elite",
+      "file": "assets/img/boards/lilygo-t-eth-elite.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-eth-series/t-eth-elite/",
+      "image_url": "/products/t-eth-series/t-eth-elite/index/image/t-eth-elite-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-eth-elite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-eth-lite",
+      "file": "assets/img/boards/lilygo-t-eth-lite.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-eth-series/t-eth-lite/",
+      "image_url": "/products/t-eth-series/t-eth-lite/index/image/t-eth-lite-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-eth-lite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-sim7600x",
+      "file": "assets/img/boards/lilygo-t-sim7600x.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-sim-series/t-sim7600x/",
+      "image_url": "/products/t-sim-series/t-sim7600x/index/image/t-sim7600x-e.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-sim7600x)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-simcam",
+      "file": "assets/img/boards/lilygo-t-simcam.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-sim-series/t-simcam/",
+      "image_url": "/products/t-sim-series/t-simcam/index/image/t-simcam-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-simcam)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-watch-s3-plus",
+      "file": "assets/img/boards/lilygo-t-watch-s3-plus.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-watch-series/t-watch-s3-plus/",
+      "image_url": "/products/t-watch-series/t-watch-s3-plus/index/image/t-watch-s3-plus1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-watch-s3-plus)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-embed-cc1101",
+      "file": "assets/img/boards/lilygo-t-embed-cc1101.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-embed-series/t-embed-cc1101/",
+      "image_url": "/products/t-embed-series/t-embed-cc1101/index/image/t-embed-cc1101-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-embed-cc1101)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-camera-plus-s3",
+      "file": "assets/img/boards/lilygo-t-camera-plus-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-camera-series/t-camera-plus-s3/",
+      "image_url": "/products/t-camera-series/t-camera-plus-s3/index/image/t-cameraplus-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-camera-plus-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-circle-s3",
+      "file": "assets/img/boards/lilygo-t-circle-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/other/t-circle-s3/",
+      "image_url": "/products/other/t-circle-s3/index/image/t-circle-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-circle-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-mini-e-paper-s3",
+      "file": "assets/img/boards/lilygo-t-mini-e-paper-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/other/t-mini-e-paper-s3/",
+      "image_url": "/products/other/t-mini-e-paper-s3/index/image/t-mini-e-paper-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-mini-e-paper-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-qt-c6",
+      "file": "assets/img/boards/lilygo-t-qt-c6.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/other/t-qt-c6/",
+      "image_url": "/products/other/t-qt-c6/index/image/t-qt-c6-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-qt-c6)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-corematrix",
+      "file": "assets/img/boards/m5stack-corematrix.webp",
+      "source_page": "https://docs.m5stack.com/en/core/CoreMatrix",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1274/C158_CoreMatrix_main_pictures_02.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (CoreMatrix)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3r-m12",
+      "file": "assets/img/boards/m5stack-atoms3r-m12.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3R-M12",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/683/C126-M12_01.jpg",
+      "kind": "photo",
+      "notes": "M5Stack official product image (AtomS3R-M12)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atom-voice",
+      "file": "assets/img/boards/m5stack-atom-voice.webp",
+      "source_page": "https://docs.m5stack.com/en/atom/Atom_Voice",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/676/C008-C_02.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (Atom_Voice)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-stickc-plus-se",
+      "file": "assets/img/boards/m5stack-stickc-plus-se.webp",
+      "source_page": "https://docs.m5stack.com/en/core/StickC-Plus_SE",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1234/K016-P-SE-StickC-Plus_SE_main_pictures_02.webp",
+      "kind": "photo",
+      "notes": "M5Stack official product image (StickC-Plus_SE)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-beam-bpf",
+      "file": "assets/img/boards/lilygo-t-beam-bpf.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-beam-series/t-beam-bpf/",
+      "image_url": "/products/t-beam-series/t-beam-bpf/index/image/t-beam-bpf-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-beam-bpf)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-lora32",
+      "file": "assets/img/boards/lilygo-t3-lora32.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-lora32/",
+      "image_url": "/products/t3-series/t3-lora32/index/image/lora32-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-lora32)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-s3-v1-3",
+      "file": "assets/img/boards/lilygo-t3-s3-v1-3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-s3-v1.3/",
+      "image_url": "/products/t3-series/t3-s3-v1.3/index/image/t3-s3-v1.3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-s3-v1.3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-txco",
+      "file": "assets/img/boards/lilygo-t3-txco.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-txco/",
+      "image_url": "/products/t3-series/t3-txco/index/image/t3-txco-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-txco)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-lora-c6",
+      "file": "assets/img/boards/lilygo-t-lora-c6.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-lora-series/t-lora-c6/",
+      "image_url": "/products/t-lora-series/t-lora-c6/index/image/t-lora-c6-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-lora-c6)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t7-c5",
+      "file": "assets/img/boards/lilygo-t7-c5.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t7-series/t7-c5/",
+      "image_url": "/products/t7-series/t7-c5/index/image/t7-c5-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t7-c5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t7-c6",
+      "file": "assets/img/boards/lilygo-t7-c6.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t7-series/t7-c6/",
+      "image_url": "/products/t7-series/t7-c6/index/image/t7_c6_1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t7-c6)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-2can-fd",
+      "file": "assets/img/boards/lilygo-t-2can-fd.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/industrial-series/t-2can-fd/",
+      "image_url": "/products/industrial-series/t-2can-fd/index/image/t-2can-fd-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-2can-fd)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-can485-c5",
+      "file": "assets/img/boards/lilygo-t-can485-c5.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/industrial-series/t-can485-c5/",
+      "image_url": "/products/industrial-series/t-can485-c5/index/image/t-can485-c5-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-can485-c5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-glass",
+      "file": "assets/img/boards/lilygo-t-glass.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/other/t-glass/",
+      "image_url": "/products/other/t-glass/index/image/t-glass-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-glass)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t5-e-paper-s3-pro",
+      "file": "assets/img/boards/lilygo-t5-e-paper-s3-pro.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t5-series/t5-e-paper-s3-pro/",
+      "image_url": "/products/t5-series/t5-e-paper-s3-pro/index/image/t5-e-paper-s3-pro1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t5-e-paper-s3-pro)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t5-v2-4",
+      "file": "assets/img/boards/lilygo-t5-v2-4.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t5-series/t5-epaper-2.13inch/",
+      "image_url": "/products/t5-series/t5-epaper-2.13inch/index/image/t5-epaper-2.13inch-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t5-epaper-2.13inch)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-knob",
+      "file": "assets/img/boards/lilygo-t-knob.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/other/t-knob/",
+      "image_url": "/products/other/t-knob/index/image/t-knob-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-knob)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-2can",
+      "file": "assets/img/boards/lilygo-t-2can.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/industrial-series/t-2can/",
+      "image_url": "/products/industrial-series/t-2can/index/image/t-2can-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-2can)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-spe",
+      "file": "assets/img/boards/lilygo-t-spe.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/industrial-series/t-spe/",
+      "image_url": "/products/industrial-series/t-spe/index/image/t-spe-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-spe)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-connect",
+      "file": "assets/img/boards/lilygo-t-connect.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-connect-series/t-connect/",
+      "image_url": "/products/t-connect-series/t-connect/index/image/t-connect-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-connect)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-amoled-plus",
+      "file": "assets/img/boards/lilygo-t-display-s3-amoled-plus.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-s3-amoled-plus/",
+      "image_url": "/products/t-display-series/t-display-s3-amoled-plus/index/image/t-display-s3-amoled-plus-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-s3-amoled-plus)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-s3-lr1121",
+      "file": "assets/img/boards/lilygo-t3-s3-lr1121.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-s3-lr1121/",
+      "image_url": "/products/t3-series/t3-s3-lr1121/index/image/t3-s3-lr1121-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-s3-lr1121)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-embed-si4732",
+      "file": "assets/img/boards/lilygo-t-embed-si4732.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-embed-series/t-embed-si4732/",
+      "image_url": "/products/t-embed-series/t-embed-si4732/index/image/t-embed-si4732-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-embed-si4732)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-panel-s3-lite",
+      "file": "assets/img/boards/lilygo-t-panel-s3-lite.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-panel-series/t-panel-s3-lite/",
+      "image_url": "/products/t-panel-series/t-panel-s3-lite/index/image/t-panel-s3-lite-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-panel-s3-lite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-keyboard",
+      "file": "assets/img/boards/lilygo-t-display-keyboard.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-keyboard/",
+      "image_url": "/products/t-display-series/t-display-keyboard/index/image/t-display-keyboard-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-keyboard)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-p4",
+      "file": "assets/img/boards/lilygo-t-display-p4.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-p4/",
+      "image_url": "/products/t-display-series/t-display-p4/index/image/t-display-p4-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-p4)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-pro-lr1121",
+      "file": "assets/img/boards/lilygo-t-display-s3-pro-lr1121.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-s3-pro-lr1121/",
+      "image_url": "/products/t-display-series/t-display-s3-pro-lr1121/index/image/t-display-s3-pro-lr1121-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-s3-pro-lr1121)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t3-s3-mvsr",
+      "file": "assets/img/boards/lilygo-t3-s3-mvsr.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t3-series/t3-s3-mvsr/",
+      "image_url": "/products/t3-series/t3-s3-mvsr/index/image/t3-s3_mvsrboard01.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t3-s3-mvsr)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-lora-dual",
+      "file": "assets/img/boards/lilygo-t-lora-dual.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-lora-series/t-lora-dual/",
+      "image_url": "/products/t-lora-series/t-lora-dual/index/image/t-lora-dual-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-lora-dual)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-dongle",
+      "file": "assets/img/boards/lilygo-t-dongle.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-dongle-series/t-dongle/",
+      "image_url": "/products/t-dongle-series/t-dongle/index/image/t-dongle-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-dongle)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-dongle-s3-dual",
+      "file": "assets/img/boards/lilygo-t-dongle-s3-dual.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-dongle-series/t-dongle-s3-dual/",
+      "image_url": "/products/t-dongle-series/t-dongle-s3-dual/index/image/t-dongle-s3-dual-1.png",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-dongle-s3-dual)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-halow-p4",
+      "file": "assets/img/boards/lilygo-t-halow-p4.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-halow-series/t-halow-p4/",
+      "image_url": "/products/t-halow-series/t-halow-p4/index/image/t-halow-p4-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-halow-p4)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t7",
+      "file": "assets/img/boards/lilygo-t7.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t7-series/t7/",
+      "image_url": "/products/t7-series/t7/index/image/t7-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t7)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t5-e-paper-basic",
+      "file": "assets/img/boards/lilygo-t5-e-paper-basic.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t5-series/t5-e-paper-basic/",
+      "image_url": "/products/t5-series/t5-e-paper-basic/index/image/t5-e-paper-basic-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t5-e-paper-basic)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-display-s3-amoled-1-43",
+      "file": "assets/img/boards/lilygo-t-display-s3-amoled-1-43.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-display-series/t-display-s3-amoled-1.43/",
+      "image_url": "/products/t-display-series/t-display-s3-amoled-1.43/index/image/t-display-s3-amoled-1.43-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-display-s3-amoled-1.43)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-encoder-pro",
+      "file": "assets/img/boards/lilygo-t-encoder-pro.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-encoder-series/t-encoder-pro/",
+      "image_url": "/products/t-encoder-series/t-encoder-pro/index/image/t-encoder-pro-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-encoder-pro)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-relay-s3",
+      "file": "assets/img/boards/lilygo-t-relay-s3.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-relay-series/t-relay-s3/",
+      "image_url": "/products/t-relay-series/t-relay-s3/index/image/t-relay-s3-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-relay-s3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-relay",
+      "file": "assets/img/boards/lilygo-t-relay.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-relay-series/t-relay/",
+      "image_url": "/products/t-relay-series/t-relay/index/image/t-relay-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-relay)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-a7670",
+      "file": "assets/img/boards/lilygo-t-a7670.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-sim-series/t-a7670/",
+      "image_url": "/products/t-sim-series/t-a7670/index/image/t-a7670e-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-a7670)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-pcie",
+      "file": "assets/img/boards/lilygo-t-pcie.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-sim-series/t-pcie/",
+      "image_url": "/products/t-sim-series/t-pcie/index/image/t-pcie-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-pcie)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-sim7000g",
+      "file": "assets/img/boards/lilygo-t-sim7000g.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-sim-series/t-sim7000/",
+      "image_url": "/products/t-sim-series/t-sim7000/index/image/t-sim7000-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-sim7000)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t5-e-paper-2-7",
+      "file": "assets/img/boards/lilygo-t5-e-paper-2-7.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t5-series/t5-epaper-2.7inch/",
+      "image_url": "/products/t5-series/t5-epaper-2.7inch/index/image/t5-epaper-2.7inch-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t5-epaper-2.7inch)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-circle",
+      "file": "assets/img/boards/lilygo-t-circle.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/other/t-circle/",
+      "image_url": "/products/other/t-circle/index/image/t-circle-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-circle)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t-twr",
+      "file": "assets/img/boards/lilygo-t-twr.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t-twr-series/t-twr/",
+      "image_url": "/products/t-twr-series/t-twr/index/image/t-twr-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t-twr)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "lilygo-t5-e-paper-s3-lite",
+      "file": "assets/img/boards/lilygo-t5-e-paper-s3-lite.webp",
+      "source_page": "https://wiki.lilygo.cc/zh/products/t5-series/t5-e-paper-s3-lite/",
+      "image_url": "/products/t5-series/t5-e-paper-s3-lite/index/image/t5-e-paper-lite-1.jpg",
+      "kind": "photo",
+      "notes": "LILYGO wiki product image (t5-e-paper-s3-lite)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-rs485-can",
+      "file": "assets/img/boards/waveshare-esp32-s3-rs485-can.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-RS485-CAN/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-RS485-CAN/ESP32-S3-RS485-CAN-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-RS485-CAN)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-can-2ch",
+      "file": "assets/img/boards/waveshare-esp32-s3-can-2ch.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-CAN-2CH/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-CAN-2CH/ESP32-S3-CAN-2CH-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-CAN-2CH)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-relay-6ch",
+      "file": "assets/img/boards/waveshare-esp32-s3-relay-6ch.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Relay-6CH/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Relay-6CH/ESP32-S3-Relay-6CH-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Relay-6CH)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-amoled-2-16",
+      "file": "assets/img/boards/waveshare-esp32-c6-touch-amoled-2-16.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-Touch-AMOLED-2.16/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-AMOLED-2.16/ESP32-C6-Touch-AMOLED-2.16-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-Touch-AMOLED-2.16)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-lcd-1-9",
+      "file": "assets/img/boards/waveshare-esp32-c6-lcd-1-9.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-LCD-1.9/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.9/ESP32-C6-LCD-1.9-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-LCD-1.9)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-4-3b",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-4-3b.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-4.3B/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-4.3B/ESP32-S3-Touch-LCD-4.3B-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-4.3B)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-photopainter",
+      "file": "assets/img/boards/waveshare-esp32-s3-photopainter.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-PhotoPainter/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-PhotoPainter/ESP32-S3-PhotoPainter-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-PhotoPainter)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c5-lcd-1-47",
+      "file": "assets/img/boards/waveshare-esp32-c5-lcd-1-47.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C5-LCD-1.47/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C5-LCD-1.47/ESP32-C5-LCD-1.47-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C5-LCD-1.47)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-audio-board",
+      "file": "assets/img/boards/waveshare-esp32-s3-audio-board.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-AUDIO-Board/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-AUDIO-Board/ESP32-S3-AUDIO-Board-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-AUDIO-Board)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-lcd-1-28",
+      "file": "assets/img/boards/waveshare-esp32-c6-lcd-1-28.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-LCD-1.28/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.28/ESP32-C6-LCD-1.28-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-LCD-1.28)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-lcd-1-28",
+      "file": "assets/img/boards/waveshare-esp32-c6-touch-lcd-1-28.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-Touch-LCD-1.28/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.28/ESP32-C6-Touch-LCD-1.28-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-Touch-LCD-1.28)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-lcd-1-47",
+      "file": "assets/img/boards/waveshare-esp32-c6-lcd-1-47.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-LCD-1.47/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.47/ESP32-C6-LCD-1.47-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-LCD-1.47)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-lcd-1-54",
+      "file": "assets/img/boards/waveshare-esp32-c6-touch-lcd-1-54.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-Touch-LCD-1.54/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-LCD-1.54/ESP32-C6-Touch-LCD-1.54-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-Touch-LCD-1.54)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-1-85",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-1-85.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-1.85/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-LCD-1.85/ESP32-S3-LCD-1.85-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-LCD-1.85)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-1-28",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-1-28.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-1.28/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-LCD-1.28/ESP32-S3-LCD-1.28-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-LCD-1.28)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-epaper-1-69-er2",
+      "file": "assets/img/boards/waveshare-esp32-s3-epaper-1-69-er2.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-ePaper-1.69-ER2/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-ePaper-1.69-ER2/ESP32-S3-ePaper-1.69-ER2-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-ePaper-1.69-ER2)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-rs485-2ch",
+      "file": "assets/img/boards/waveshare-esp32-s3-rs485-2ch.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-RS485-2CH/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-RS485-2CH/ESP32-S3-RS485-2CH-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-RS485-2CH)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-relay-1ch",
+      "file": "assets/img/boards/waveshare-esp32-s3-relay-1ch.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Relay-1CH/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Relay-1CH/ESP32-S3-Relay-1CH-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Relay-1CH)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-2",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-2.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-2/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-LCD-2/ESP32-S3-LCD-2-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-LCD-2)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-5",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-5.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-5/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-5/ESP32-S3-Touch-LCD-5-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-5)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-4-3",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-4-3.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-4.3/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-4.3/ESP32-S3-Touch-LCD-4.3-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-4.3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-7",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-7.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-7/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-7/ESP32-S3-Touch-LCD-7-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-7)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-7b",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-7b.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-7B/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-7B/ESP32-S3-Touch-LCD-7B-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-7B)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-rs485-rs232",
+      "file": "assets/img/boards/waveshare-esp32-s3-rs485-rs232.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-RS485-RS232/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-RS485-RS232/ESP32-S3-RS485-RS232-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-RS485-RS232)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c5-relay-1ch-u",
+      "file": "assets/img/boards/waveshare-esp32-c5-relay-1ch-u.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C5-Relay-1CH-U/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C5-Relay-1CH-U/ESP32-C5-Relay-1CH-U-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C5-Relay-1CH-U)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-eth-8di-8ro",
+      "file": "assets/img/boards/waveshare-esp32-s3-eth-8di-8ro.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-ETH-8DI-8RO/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-ETH-8DI-8RO/ESP32-S3-ETH-8DI-8RO-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-ETH-8DI-8RO)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-poe-eth-8di-8do",
+      "file": "assets/img/boards/waveshare-esp32-s3-poe-eth-8di-8do.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-POE-ETH-8DI-8DO/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-POE-ETH-8DI-8DO/ESP32-S3-POE-ETH-8DI-8DO-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-POE-ETH-8DI-8DO)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-relay-1ch-u",
+      "file": "assets/img/boards/waveshare-esp32-c6-relay-1ch-u.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-Relay-1CH-U/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Relay-1CH-U/ESP32-C6-Relay-1CH-U-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-Relay-1CH-U)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-epaper-esp32-driver-board",
+      "file": "assets/img/boards/waveshare-epaper-esp32-driver-board.webp",
+      "source_page": "https://docs.waveshare.net/E-Paper_ESP32_Driver_Board/",
+      "image_url": "https://www.waveshare.net/photo/development-board/E-Paper_ESP32_Driver_Board/E-Paper_ESP32_Driver_Board-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (E-Paper_ESP32_Driver_Board)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-1-43c",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-amoled-1-43c.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-1.43C/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-AMOLED-1.43C/ESP32-S3-Touch-AMOLED-1.43C-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-AMOLED-1.43C)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-eth-8di-8ro-c",
+      "file": "assets/img/boards/waveshare-esp32-s3-eth-8di-8ro-c.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-ETH-8DI-8RO-C/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-ETH-8DI-8RO-C/ESP32-S3-ETH-8DI-8RO-C-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-ETH-8DI-8RO-C)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-7c-box",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-7c-box.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-7C-BOX/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-7C-BOX/ESP32-S3-Touch-LCD-7C-BOX-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-7C-BOX)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c3-lcd-1-47",
+      "file": "assets/img/boards/waveshare-esp32-c3-lcd-1-47.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C3-LCD-1.47/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C3-LCD-1.47/ESP32-C3-LCD-1.47-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C3-LCD-1.47)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-amoled-1-64",
+      "file": "assets/img/boards/waveshare-esp32-c6-touch-amoled-1-64.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-Touch-AMOLED-1.64/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-Touch-AMOLED-1.64/ESP32-C6-Touch-AMOLED-1.64-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-Touch-AMOLED-1.64)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-1-47",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-1-47.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-1.47/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-LCD-1.47/ESP32-S3-LCD-1.47-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-LCD-1.47)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-1-47b",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-1-47b.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-1.47B/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-LCD-1.47B/ESP32-S3-LCD-1.47B-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-LCD-1.47B)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-2",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-2.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-2/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-2/ESP32-S3-Touch-LCD-2-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-2)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-servo-driver-with-esp32",
+      "file": "assets/img/boards/waveshare-servo-driver-with-esp32.webp",
+      "source_page": "https://docs.waveshare.net/Servo_Driver_with_ESP32/",
+      "image_url": "https://www.waveshare.net/photo/development-board/Servo_Driver_with_ESP32/Servo_Driver_with_ESP32-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (Servo_Driver_with_ESP32)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-geek",
+      "file": "assets/img/boards/waveshare-esp32-c6-geek.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-GEEK/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-GEEK/ESP32-C6-GEEK-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-GEEK)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-geek",
+      "file": "assets/img/boards/waveshare-esp32-s3-geek.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-GEEK/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-GEEK/ESP32-S3-GEEK-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-GEEK)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-lcd-1-3",
+      "file": "assets/img/boards/waveshare-esp32-c6-lcd-1-3.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-LCD-1.3/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-1.3/ESP32-C6-LCD-1.3-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-C6-LCD-1.3)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-3-16",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-3-16.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-3.16/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-LCD-3.16/ESP32-S3-LCD-3.16-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-LCD-3.16)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6",
+      "file": "assets/img/boards/waveshare-esp32-p4-wifi6.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-P4-WIFI6/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-P4-WIFI6/ESP32-P4-WIFI6-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-P4-WIFI6)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6-dev-kit",
+      "file": "assets/img/boards/waveshare-esp32-p4-wifi6-dev-kit.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-P4-WIFI6-DEV-KIT/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-P4-WIFI6-DEV-KIT/ESP32-P4-WIFI6-DEV-KIT-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-P4-WIFI6-DEV-KIT)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-matrix",
+      "file": "assets/img/boards/waveshare-esp32-s3-matrix.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Matrix/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Matrix/ESP32-S3-Matrix-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Matrix)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-rlcd-4-2",
+      "file": "assets/img/boards/waveshare-esp32-s3-rlcd-4-2.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-RLCD-4.2/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-RLCD-4.2/ESP32-S3-RLCD-4.2-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-RLCD-4.2)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-lcd-2-8b",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-lcd-2-8b.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-LCD-2.8B/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S3-Touch-LCD-2.8B/ESP32-S3-Touch-LCD-2.8B-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-2.8B)",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

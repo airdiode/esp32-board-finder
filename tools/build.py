@@ -29,6 +29,15 @@ SITE = lib.load("site.json")
 BRANDS = lib.load("brands.json")["brands"]
 BRAND_BY = {b["id"]: b for b in BRANDS}
 BOARDS = lib.load("boards.json")["boards"]
+MATRIX = lib.load("matrix.json")
+# libraries/ is 1.4 GB and stays out of the repo; when it is not deployed the
+# matrix and brand-library links point at the vendor's own site instead.
+DEPLOY_LIBRARIES = os.environ.get("DEPLOY_LIBRARIES", "1") != "0"
+# brand_id -> that vendor's library entry page (first library that lists the brand)
+BRAND_LIBRARY = {}
+for _lib in (MATRIX.get("libraries") or []):
+    for _b in (_lib.get("brands") or []):
+        BRAND_LIBRARY.setdefault(_b, _lib["entry"])
 MODULES = lib.load("modules.json")["modules"]
 BOARD_IMAGES = {x["id"]: x for x in (lib.load("board-images.json")["images"] if (ROOT / "data" / "board-images.json").exists() else [])}
 MODULE_CATEGORIES = [
@@ -39,7 +48,7 @@ MODULE_CATEGORIES = [
     ("sensing", ["imu", "rtc", "environment_sensor", "light_sensor", "laser", "radar", "fingerprint", "ultrasonic"]),
     ("audio", ["mic", "speaker"]),
     ("storage", ["sd_card", "psram"]),
-    ("industrial", ["rs232", "mbus"]),
+    ("industrial", ["rs232", "rs485", "can", "ethernet", "poe", "mbus"]),
     ("actuator", ["relay", "motor"]),
 ]
 SCEN = lib.load("scenarios.json")
@@ -408,10 +417,12 @@ def base_ctx(lang, path, page, title, description, content, jsonld=""):
         "about_active": ' class="active" aria-current="page"' if page == "about" else "",
         "compare_active": ' class="active" aria-current="page"' if page == "compare" else "",
         "modules_active": ' class="active" aria-current="page"' if page == "modules" else "",
+        "matrix_active": ' class="active" aria-current="page"' if page == "matrix" else "",
         "repo": SITE["repo"], "issues": SITE["issues"], "email": SITE["email"],
         "dataset_updated": SITE["dataset_updated"],
         "sprite": sprite(),
-        "thumb_css": (f'<link rel="stylesheet" href="{root}assets/board-thumbs.css">' if page in ("home", "brand") else ""),
+        "thumb_css": (f'<link rel="stylesheet" href="{root}assets/board-thumbs.css">' if page in ("home", "brand", "board") else "")
+        + (f'<link rel="stylesheet" href="{root}assets/module-thumbs.css">' if page == "modules" else ""),
     }
 
 
@@ -451,7 +462,13 @@ def module_card_html(lang, m, root):
     note = m.get("note_" + {"zh-Hans": "zh", "zh-Hant": "hant", "en": "en"}[lang]) or m.get("note_zh") or ""
     price = price_text(m, lang, t(lang, "common.no_price"))
     q = normalize(" ".join([m["name"], brand, prov, conn]))
-    return f'''<article class="module-tile" data-module-card data-cat="{cid}" data-provides="{esc(' '.join(m['provides']))}" data-connector="{esc(m['connector'])}" data-brand="{esc(m['brand_id'])}" data-q="{esc(q)}">
+    if m.get("image"):
+        media = f'<div class="module-media" role="img" aria-label="{esc(m["name"])}"></div>'
+    else:
+        media = (f'<div class="module-media is-empty" role="img" aria-label="{esc(m["name"])}">'
+                 f'<span class="module-media-label mono">{esc(t(lang, "modules.no_photo"))}</span></div>')
+    return f'''<article class="module-tile" data-module-card data-module-id="{esc(m["id"])}" data-cat="{cid}" data-provides="{esc(' '.join(m['provides']))}" data-connector="{esc(m['connector'])}" data-brand="{esc(m['brand_id'])}" data-q="{esc(q)}">
+  {media}
   <div class="module-top"><span class="module-brand">{esc(brand)}</span><span class="module-conn mono">{esc(conn)}</span></div>
   <h3>{esc(m['name'])}</h3>
   <p class="module-provides"><span class="mono">{esc(t(lang, 'modules.provides'))}</span> {esc(prov)}</p>
@@ -690,7 +707,10 @@ def key_facts(lang, b):
     rows = []
     def row(label, value):
         rows.append(f'<div><dt>{esc(label)}</dt><dd>{esc(value)}</dd></div>')
-    row(enum_label(lang, b.get("soc")), f"{b.get('flash_mb') if b.get('flash_mb') is not None else '—'} MB Flash / {b.get('psram_mb') if b.get('psram_mb') else '0'} MB PSRAM")
+    flash_s = f"{b['flash_mb']} MB" if b.get("flash_mb") is not None else "—"
+    psram_v = b.get("psram_mb")
+    psram_s = "—" if psram_v is None else f"{psram_v} MB"
+    row(enum_label(lang, b.get("soc")), f"{flash_s} Flash / {psram_s} PSRAM")
     d = b.get("display") or {}
     if d.get("type") not in (None, "none"):
         row(t(lang, "board.field.display_type"), display_text(b, lang))
@@ -819,21 +839,25 @@ def source_items(lang, b):
 
 
 def spec_label(lang, c):
-    key = {
-        "display": "board.field.display_type", "dimensions_mm": "board.field.dimensions",
-        "operating_temp_c": "board.field.operating_temp", "price": "common.price",
-        "mounting_holes": "board.field.mounting_holes", "environment_sensor": "board.field.environment_sensor",
-        "light_sensor": "board.field.light_sensor", "battery_connector": "board.field.battery_connector",
-        "battery_charger": "board.field.battery_charger", "usb_native": "board.field.usb_native",
-        "usb_types": "board.field.usb_types", "usb_ports": "board.field.usb_ports",
-        "usb_bridge": "board.field.usb_bridge", "vin_range": "board.field.vin_range",
-        "operating_temp": "board.field.operating_temp", "dimensions": "board.field.dimensions",
-        "audio_codec": "board.field.audio_codec", "environment_sensor": "board.field.environment_sensor",
-        "sd_card": "board.field.sd_card", "lora_band": "board.field.lora_band",
-        "usb_pd": "board.field.usb_pd", "adc_channels": "board.field.adc_channels",
-        "touch_pads": "board.field.touch_pads", "mounting_holes": "board.field.mounting_holes",
-    }.get(c, "board.field." + c)
+    override = lib.COVER_LABEL_KEYS.get(c)
+    if override == "__common_price__":
+        return t(lang, "common.price")
+    key = "board.field." + (override or c)
     return t(lang, key)
+
+
+def library_link(brand_id, root, lang):
+    entry = BRAND_LIBRARY.get(brand_id)
+    if not entry:
+        return ""
+    if not DEPLOY_LIBRARIES:
+        url = next((b["url"] for b in BRANDS if b["id"] == brand_id), "")
+        if not url:
+            return ""
+        return (f'<a class="btn btn-quiet" href="{esc(url)}" target="_blank" rel="noopener">'
+                f'{esc(t(lang, "board.library"))} ↗</a>')
+    return (f'<a class="btn btn-quiet" href="{root}{esc(entry)}" rel="noopener">'
+            f'{esc(t(lang, "board.library"))} ↗</a>')
 
 
 def page_board(b, lang):
@@ -869,6 +893,7 @@ def page_board(b, lang):
         related = [x for x in BOARDS if x["brand_id"] == b["brand_id"] and x["id"] != b["id"]][:3]
     correction_url = SITE["issues"] + "&title=" + urllib.parse.quote(f"Data correction: {b['name']} ({b['id']})")
     content = render("board.html", {
+        "library_link": library_link(b["brand_id"], root_prefix(page_path(raw, lang)), lang),
         "lang": lang, "root": root, "breadcrumb": breadcrumb,
         "brand_url": f"{root}{lib.brand_url(b['brand_id'], lang)}", "brand_name": brand_name,
         "type_label": type_label(lang, b.get("type")), "soc_label": enum_label(lang, b.get("soc")),
@@ -921,6 +946,7 @@ def page_brand(brand, lang):
     intro = brand["intro"][lang]
     breadcrumb = f'<a href="{root}">{esc(t(lang, "board.breadcrumb_home"))}</a><span class="sep">/</span><span aria-current="page">{esc(name)}</span>'
     content = render("brand.html", {
+        "library_link": library_link(brand["id"], root, lang),
         "lang": lang, "root": root, "breadcrumb": breadcrumb,
         "brand_name": esc(name), "initial": esc(name[:1]), "color": brand["color"],
         "founded": esc(str(brand["founded"])), "hq": esc(brand["hq"][lang]),
@@ -937,6 +963,44 @@ def page_compare(lang):
     path = "compare/"
     content = render("compare.html", {"lang": lang, "root": root_prefix(page_path(path, lang)), "empty": ""})
     ctx = base_ctx(lang, path, "compare", f"{t(lang, 'compare.title')} — {SITE['name'][lang]}", t(lang, "compare.lede"), content)
+    return render("base.html", ctx)
+
+
+def page_matrix(lang):
+    path = "matrix/"
+    libs = sorted((MATRIX.get("libraries") or []), key=lambda x: -(x.get("count") or 0))
+    total = sum((x.get("count") or 0) for x in libs)
+    cards = []
+    for x in libs:
+        cover = (f'<div class="matrix-media" style="background-image:url({root_prefix(page_path(path, lang))}{esc(x["cover"])})"></div>'
+                 if x.get("cover") else '<div class="matrix-media is-empty"></div>')
+        if DEPLOY_LIBRARIES:
+            href = root_prefix(page_path(path, lang)) + esc(x["entry"])
+            link_attrs = 'rel="noopener"'
+        else:
+            href = esc(x.get("home") or x["entry"])
+            link_attrs = 'target="_blank" rel="noopener"' 
+        count = (f'{x["count"]} {esc(t(lang, "matrix.u_" + (x.get("unit_key") or "items")))}'
+                 if x.get("count") else "—")
+        cards.append(f'''<article class="matrix-card">
+  <a class="matrix-link" href="{href}" {link_attrs}>
+    {cover}
+    <div class="matrix-body">
+      <p class="matrix-top"><span class="matrix-brand mono">{esc(t(lang, "matrix.independent"))}</span><span class="matrix-count mono">{count}</span></p>
+      <h2>{esc(x["name"])}</h2>
+      <p class="matrix-scope">{esc(x.get("scope") or "")}</p>
+      <p class="matrix-meta mono">{esc(t(lang, "matrix.size"))} {x.get("size_mb") or 0} MB · {esc(t(lang, "matrix.updated"))} {esc(x.get("updated") or "")}</p>
+      <span class="matrix-open">{esc(t(lang, "matrix.open"))} ↗</span>
+    </div>
+  </a>
+</article>''')
+    total_text = f'{total:,} {t(lang, "matrix.records")}'
+    content = render("matrix.html", {
+        "lang": lang, "root": root_prefix(page_path(path, lang)),
+        "cards": "".join(cards), "total_text": total_text,
+    })
+    ctx = base_ctx(lang, path, "matrix", f"{t(lang, 'matrix.title')} — {SITE['name'][lang]}",
+                   f"{t(lang, 'matrix.title')} · {SITE['name'][lang]}", content)
     return render("base.html", ctx)
 
 
@@ -971,7 +1035,7 @@ def sitemap():
         urls.append(f"boards/{b['id']}/")
     for br in BRANDS:
         urls.append(f"brands/{br['id']}/")
-    urls += ["compare/", "modules/", "about/"]
+    urls += ["compare/", "modules/", "about/", "matrix/"]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u in urls:
@@ -1003,6 +1067,7 @@ def build(outdir: Path):
         files[page_path("compare/", lang) + "index.html"] = page_compare(lang)
         files[page_path("modules/", lang) + "index.html"] = page_modules(lang)
         files[page_path("about/", lang) + "index.html"] = page_about(lang)
+        files[page_path("matrix/", lang) + "index.html"] = page_matrix(lang)
     files["404.html"] = page_404()
     files["sitemap.xml"] = sitemap()
     files["robots.txt"] = f"User-agent: *\nAllow: /\nSitemap: {SITE['url']}sitemap.xml\n"

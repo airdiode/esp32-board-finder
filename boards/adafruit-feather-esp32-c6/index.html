@@ -25,7 +25,8 @@
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/style.css">
-
+<link rel="stylesheet" href="../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="board">
 <a class="skip-link" href="#main">跳到主要内容</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="菜单">
       <a href="../../">首页</a>
       <a href="../../modules/">模组</a>
+      <a href="../../matrix/">资料矩阵</a>
       <a href="../../about/">数据说明</a>
       <a href="../../compare/" class="nav-compare">对比 <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -107,12 +109,13 @@
       <div class="board-pills">
         <span class="pill status-active">在售</span>
         <span class="pill">¥179–199</span>
-        <span class="pill mono">2026-12-04</span>
+        <span class="pill mono">2026-12-05</span>
       </div>
       <div class="board-actions">
         <button class="btn btn-primary" type="button" data-compare-id="adafruit-feather-esp32-c6">加入对比</button>
         <a class="btn btn-quiet" href="https://www.adafruit.com/product/5933" rel="noopener">官方页面 ↗</a>
         <a class="btn btn-quiet" href="https://learn.adafruit.com/adafruit-esp32-c6-feather" rel="noopener">官方文档 ↗</a>
+        <a class="btn btn-quiet" href="https://www.adafruit.com/" target="_blank" rel="noopener">厂家资料库 ↗</a>
       </div>
     </div>
     <aside class="board-key" aria-label="完整规格">
@@ -153,7 +156,7 @@
 </div><div class="function-card">
   <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
   <div><h3>USB-C</h3><p>USB-C</p></div>
-</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>无</h3><p>触摸、摄像头、≥2 按键、振动马达、LoRa、以太网、蜂窝网络（Cat-M/NB-IoT）、NFC、红外、RTC、激光测距、毫米波雷达、指纹识别、麦克风、喇叭、SD 卡、PSRAM、CAN、RS485、排针已焊、宽压输入、PoE 供电</p></div></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>无</h3><p>摄像头、≥2 按键、以太网、蜂窝网络（Cat-M/NB-IoT）、NFC、红外、RTC、毫米波雷达、指纹识别、麦克风、SD 卡、PSRAM、CAN、RS485、排针已焊、宽压输入、PoE 供电</p></div></div>
     </div>
     <p class="footnote">仅引脚可外接的功能不计入板载，也不会出现在筛选结果里。</p>
   </section>
@@ -167,22 +170,22 @@
     <div class="module-grid">
       <article class="module-card">
   <div class="module-top"><span class="module-badge">需另购</span><span class="mono">FeatherWing</span></div>
+  <h3>2.13&quot; Monochrome eInk FeatherWing</h3>
+  <p class="module-provides">屏幕</p>
+  <p class="module-note">2.13 英寸黑白墨水屏，叠在 Feather 排针上，断电极省电。</p>
+  <div class="module-foot"><span class="mono">¥205–230</span><a href="https://www.adafruit.com/product/4195" rel="noopener">官方页面 ↗</a></div>
+</article><article class="module-card">
+  <div class="module-top"><span class="module-badge">需另购</span><span class="mono">FeatherWing</span></div>
+  <h3>2.9&quot; Grayscale eInk FeatherWing</h3>
+  <p class="module-provides">屏幕</p>
+  <p class="module-note">2.9 英寸灰度墨水屏，适合做信息牌或价签。</p>
+  <div class="module-foot"><span class="mono">¥205–230</span><a href="https://www.adafruit.com/product/4777" rel="noopener">官方页面 ↗</a></div>
+</article><article class="module-card">
+  <div class="module-top"><span class="module-badge">需另购</span><span class="mono">FeatherWing</span></div>
   <h3>FeatherWing OLED 128x64</h3>
   <p class="module-provides">屏幕</p>
   <p class="module-note">128×64 OLED FeatherWing，叠在 Feather 排针上。</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://www.adafruit.com/product/4650" rel="noopener">官方页面 ↗</a></div>
-</article><article class="module-card">
-  <div class="module-top"><span class="module-badge">需另购</span><span class="mono">STEMMA QT</span></div>
-  <h3>STEMMA QT OLED 0.91</h3>
-  <p class="module-provides">屏幕</p>
-  <p class="module-note">0.91 英寸 OLED，STEMMA QT 即插即用。</p>
-  <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.adafruit.com/product/4440" rel="noopener">官方页面 ↗</a></div>
-</article><article class="module-card">
-  <div class="module-top"><span class="module-badge">需另购</span><span class="mono">STEMMA QT</span></div>
-  <h3>STEMMA QT LIS3DH</h3>
-  <p class="module-provides">IMU</p>
-  <p class="module-note">三轴加速度计，STEMMA QT 即插即用。</p>
-  <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.adafruit.com/product/4344" rel="noopener">官方页面 ↗</a></div>
 </article>
     </div>
   </section>
@@ -305,7 +308,7 @@
       </div>
       <div>
         <h2>更新于</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">纯静态 · 无追踪 · 无外部请求</p>
       </div>
     </div>

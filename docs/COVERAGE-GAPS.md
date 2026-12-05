@@ -6,24 +6,44 @@
 
 ## 当前规模
 
-- 108 条板卡 = 100 款开发板 + 8 款裸模组
-- 57 件扩展模组
+- 324 条板卡 = 313 款开发板 + 11 款裸模组
+- 141 件扩展模组
 - 12 个品牌
 
 | 品牌 | 开发板 | 模组 | 已知未收/待核对（示例，不是全部） |
 |---|---:|---:|---|
-| Espressif | 15 | 0 | 部分 DevKit / 模组变体、旧版 DevKitM/C 变体 |
-| M5Stack | 18 | 16 | Atom Echo、CoreS3 SE、TimerCamera、部分 Unit/Module |
-| Seeed | 8 | 17 | 更多 XIAO Gadgets、Grove 显示/传感、Wio 系列（先核对主控） |
-| LilyGO | 11 | 0 | T-Deck、T-Watch 2019、T-Display S3 Long、T-Beam 1W、T-Camera |
-| DFRobot | 6 | 7 | FireBeetle/Beetle 其他 C3/C5/C6 变体、更多 Gravity 模组 |
-| Adafruit | 7 | 7 | 更多 Feather / Metro / STEMMA QT 型号 |
-| Waveshare | 16 | 0 | 1.46/1.54/1.85B/1.85C、2.1、3.49、4/5/7 寸等大量 LCD/AMOLED 变体 |
-| SparkFun | 6 | 7 | 更多 Thing Plus / RedBoard / Qwiic 型号 |
-| WeAct | 5 | 0 | ESP32-S3-Mini、C3/C6/H2 的更多版本 |
-| Heltec | 6 | 0 | WiFi Kit 32 V3、WiFi LoRa 32 V2（旧款）、Wireless Stick Lite V2 |
-| Unexpected Maker | 5 | 0 | Series[D]（FeatherS3[D]/TinyS3[D]/ProS3[D]/EdgeS3[D]）、TinyWATCH S3、BLING |
-| Elecrow | 5 | 3 | CrowPanel 其余尺寸、Advance 系列、Crowtail 更多模组 |
+| Espressif | 10 | 0 | 部分 DevKit / 模组变体、旧版 DevKitM/C 变体；**本地没有 espressif 目录**，来源是 espressif.com 官方 devkit 页 |
+| M5Stack | 30 | 37 | AtomS3R Ext、AtomS3R AI Chatbot、Paper 系列其余、Core2 For AWS、部分 Unit/Module |
+| Seeed | 9 | 17 | XIAO 系列已收全 6 款 ESP32；Grove 显示/传感模组待补 |
+| LilyGO | 92 | 0 | **ESP32 系列已全部收录**（115 款里非 ESP32 的 nRF/K210/SF32/STM32 型号不入库） |
+| DFRobot | 18 | 7 | Arduino Nano ESP32（品牌不在 12 个内）、DFR0654-F 带排针版、C5/C5-U 扩展套件；Romeo/Gravity 模组 |
+| Adafruit | 28 | 25 | AIRLift 协处理器、PyPortal 等混合主控（不入库）；My Little Hacker（$0 停售） |
+| Waveshare | 66 | 34 | Zephyr 交叉核对后又补 5 款；仍有 ~25 款无参数表的型号（P4-ETH、7C-BOX 等）；**50+ 款裸屏/OLED/e-Paper 模组**可进 modules.json；9 款价格拿不到 |
+| SparkFun | 14 | 18 | MicroMod ESP32、DataLogger IoT、ESP32 Thing 扩展板、RTK 系列（GNSS 整机，另行评估） |
+| WeAct | 7 | 0 | Zephyr 目录里 WeAct 的 ESP32 板已全部收录；仓库里可能还有未进 Zephyr 的版本 |
+| Heltec | 14 | 0 | 只剩配件与 V4 扩展套件（Expansion Kit）未单列 |
+| Unexpected Maker | 12 | 0 | EdgeS3[D]、TinyWATCH S3、BLING（`um_library` 下一步核对） |
+| Elecrow | 13 | 3 | CrowPanel Advance 2.4–7.0、P4 系列 5/7/9/10.1、ThinkNode LoRa 五款、机械键盘（下一组） |
+
+## 来源目录对照（12 个目录 → 品牌）
+
+| 目录 | 对应品牌 | 处理结果 |
+|---|---|---|
+| `adafruit_esp32_library` | Adafruit | 28 板 + 25 模组 |
+| `dfrobot_catalog` | DFRobot | 18 板 + 7 模组 |
+| `elecrow_catalog` | Elecrow | 13 板 + 3 模组 |
+| `heltec_product_library` / `heltec_library` | Heltec | 14 板 |
+| `lilygo_catalog` | LilyGO | 92 板（ESP32 系列全收） |
+| `m5stack_product_library` | M5Stack | 30 板 + 37 模组 |
+| `seeed_xiao_catalog` | Seeed | 9 板 + 17 模组 |
+| `sparkfun_esp32_library` | SparkFun | 14 板 + 18 模组 |
+| `um_library` | Unexpected Maker | 12 板 |
+| `waveshare_catalog` | Waveshare | 66 板 + 34 模组 |
+| `zephyr_catalog` | 交叉核对源（1215 条板级定义） | 反查缺口，补 5 款 Waveshare；其余 ESP32 板属 Olimex / Wemos / Kincony / Makerfabs 等**不在 12 个品牌内**，按范围规则不收 |
+| `vendor` | —— | 是 pdfplumber / Pillow 等 Python 依赖，**不是品牌资料**，跳过 |
+| `bookmark_cleanup` | —— | 浏览器书签（`bookmarks.tsv`），**不是品牌资料**，跳过 |
+
+> 另有两个品牌的来源不在 `~/Downloads/板子` 里：**Espressif**（10 板，来自 espressif.com 官方 devkit/module 页）与 **WeAct**（7 板，来自 weactstudio.com 与官方 GitHub 仓库）。它们已入库并带 `sources`，此处如实说明出处，避免被误认为来自本地目录。
 
 ## 为什么还没结束
 
@@ -39,7 +59,7 @@
 
 ## 下一轮优先级
 
-1. Heltec：WiFi Kit 32 V3、WiFi LoRa 32 V2、Wireless Stick Lite，先解决官方图源。
+1. Heltec：WiFi Kit 32 V3、Wireless Stick Lite；WiFi LoRa 32 V2 已于 2026-12-05 按官方 PDF 入库（无报价，`partial`）。
 2. Unexpected Maker：Series[D] 四款、TinyWATCH S3、BLING。
 3. Waveshare：按尺寸系列补 1.46 / 1.54 / 1.85B / 1.85C / 2.1 / 3.49，不重复已有型号。
 4. LilyGO：T-Deck、T-Watch 2019、T-Display S3 Long、T-Beam 1W。

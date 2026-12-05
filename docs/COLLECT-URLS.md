@@ -6,16 +6,17 @@
 
 ## 1. Heltec（优先）
 
-| 型号 | 官方资料 URL | 需要取 |
+| 型号 | 官方资料 URL | 状态 |
 |---|---|---|
-| WiFi LoRa 32 V2 | https://resource.heltec.cn/download/WiFi_LoRa_32/WiFi%20Lora32.pdf | 规格 PDF、产品图、SKU/价格 |
-| WiFi LoRa 32 V2 产品图 | https://heltec.org/wp-content/uploads/2024/07/wifi-lora-32-v2-1.png | 原图（如浏览器能打开） |
-| Wireless Stick Lite V2 | https://heltec.org/project/wireless-stick-lite-v2 | 规格、产品图、价格 |
-| WiFi Kit 32 V3 | https://wiki.heltec.org/docs/platform/f&t/devices/esp32/ | 页面里找 WiFi Kit 32；如已下架请给旧版存档 |
-| Heltec ESP32 产品索引 | https://heltec.org/products/ | 确认还有哪些 ESP32 在售型号 |
+| WiFi LoRa 32 V2 | https://resource.heltec.cn/download/WiFi_LoRa_32/WiFi%20Lora32.pdf | ✅ 已入库（2026-12-05）；图片用同一 PDF 第 7 页引脚图里的官方实拍裁切 |
+| WiFi LoRa 32 V2 引脚图 | https://resource.heltec.cn/download/WiFi_LoRa_32/WIFI_LoRa_32_V2.1.pdf | ✅ 已作为第二来源 |
+| WiFi LoRa 32 V2 产品图 | https://heltec.org/wp-content/uploads/2024/07/wifi-lora-32-v2-1.png | ❌ 该链接已失效（现在是站点 HTML） |
+| Wireless Stick Lite V2 | https://heltec.org/project/wireless-stick-lite-v2 | 待取 |
+| WiFi Kit 32 V3 | https://wiki.heltec.org/docs/platform/f&t/devices/esp32/ | 待取；该页目前只有 V3/V4 |
+| Heltec ESP32 产品索引 | https://heltec.org/products/ | 待取 |
 
-> Heltec 的 V2 旧商品页已 404；优先用 resource PDF。
-> WiFi Kit 32 V3 当前官网商品页也找不到，若你有旧链接/存档请一起给。
+> Heltec 的 V2 独立商品页已 404，`/project/wifi-lora-32/` 只剩家族页，没有报价，因此 V2 记录 `price` 留空。
+> 仍缺：Wireless Stick Lite V2、WiFi Kit 32 V3 的规格页与产品图。
 
 ## 2. Unexpected Maker
 

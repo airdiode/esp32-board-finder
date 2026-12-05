@@ -7,14 +7,14 @@
 ## 1. 当前状态
 
 - 站点：纯静态 ESP32 选板器，三语（`/`、`/en/`、`/zh-hant/`）。
-- 板卡：**108 条** = 100 款开发板 + 8 款裸模组。
-- 扩展模组：**57 件**。
+- 板卡：**324 条** = 313 款开发板 + 11 款裸模组。
+- 扩展模组：**141 件**（其中 **123 件有产品图**）。
 - 品牌：12 个。
-- 构建产物：**375 个**。
-- 首页：**173.3 KB / 19.2 KB gzip**。
+- 构建产物：**1026 个**（新增 `/matrix/` 三语页面）。
+- 首页：**445 KB / 37.5 KB gzip**。
 - Lighthouse：**99 / 100 / 96 / 100**。
 - 数据校验：`validate.py` **0 error / 0 warning**。
-- 重复构建：`build.py --check` **375 文件逐字节一致**。
+- 重复构建：`build.py --check` **1026 文件逐字节一致**。
 
 ### 这不是“全量产品库”
 
@@ -24,15 +24,26 @@
 
 ```
 data/
-  boards.json          108 条板卡；含 sources、editorial、功能字段
-  modules.json         57 件扩展模组
+  boards.json          324 条板卡；含 sources、editorial、功能字段
+  modules.json         141 件扩展模组（含可选 image 字段）
+  module-images.json   123 条模组图记录
+  module-thumbs.css    模组图样式（CSS 规则 124 条）
+  data/matrix.json       12 个独立资料库的索引（名称/条目数/封面/链接），**不并入 boards/modules**
+  libraries/             **12 个独立库的站点本体（≈1.4 GB）**，各库数据仍各自独立。**不进 git 仓库、不随站点上线**（`.gitignore` 已排除）；构建线上版本必须带 `DEPLOY_LIBRARIES=0`，此时矩阵页与厂家资料库按钮改指各库官网。
+  assets/img/matrix/     12 张资料库首页截图（720×452 WebP）
+  tools/scan_matrix.py   扫描 libraries/ 生成 matrix.json（`--covers` 重拍封面）
+  tools/prune_libraries.py  裁掉 libraries/ 里的 PDF/表格/源码与「产品文档」区块（含卡片徽标、页头统计），只留图片/H5/数据
+  tools/inject_matrix_backlink.py  给每个库页面插入「← 资料矩阵」返回按钮（按深度算相对路径）
+  tools/audit_libraries.py  审计库内「大但无人引用」的文件：删下载缓存 + 无引用大图（--apply）
+  tools/flatten_libraries.py 把库改成纯索引：卡片改指官网、删产品详情页与 documents/
+  tools/layout-probe.html  开发用：同源 iframe 量各页在 360/390/768px 下的 scrollWidth 与越界元素（不参与构建）
   brands.json          12 品牌
   scenarios.json       8 个场景排序
-  board-images.json    108 条产品图记录
+  board-images.json    324 条产品图记录
   site.json            站点元信息
 assets/
   img/boards/*.webp    本地产品图（1000×750）
-  board-thumbs.css     卡片图 CSS，108 条规则
+  board-thumbs.css     卡片图 CSS，324 条规则
   filter.js            筛选/排序/卡片 feature 图标注入
   compare.js           对比候选池
   i18n/*.json          zh-Hans / zh-Hant / en
@@ -45,6 +56,7 @@ docs/
   HANDOFF.md           本文件
   COVERAGE.md          品牌覆盖
   COVERAGE-GAPS.md      明确缺口
+  BATCH-PROGRESS.md     长线批次进度（续做先看这个）
   COLLECT-URLS.md       待取官方资料 URL
   DATA.md / SOURCES.md  数据口径与来源
   验收记录.md           验收用例与指标
@@ -56,7 +68,7 @@ docs/
 
 - 只收 **ESP32 / ESP32-S3 / ESP32-C3/C5/C6/H2/P4** 等 ESP32 系列。
 - 非 ESP32（nRF52、RP2040、纯 Raspberry Pi HAT）**不入库**。
-- 每块板卡至少 **2 条 source**；当前 `validate.py` 要求 ≥80% 板卡至少有 2 条，实际已做到 108/108。
+- 每块板卡至少 **2 条 source**；当前 `validate.py` 要求 ≥80% 板卡至少有 2 条，实际已做到 303/324（Seeed 1、SparkFun 8、WeAct 2 仍是单一入口；LilyGO / M5Stack / Waveshare 均已补官方商店页作第二来源）。
 - `sources[].covers` 必须覆盖所有非空关键字段；不能只写一个产品链接。
 - 价格是官方美元价折算的人民币参考区间，不是实时人民币售价。
 - `status` 可为 `active` / `legacy` / `discontinued`；EOL 型号要如实标注（例：ESP32-S3-DevKitM-1）。
@@ -75,11 +87,14 @@ docs/
 - `modules.json` 目前 validator 上限 **60 件**；当前 57，最多还能加 3 件，加第 4 件前先改上限。
 - 模组需要 `connector`、`compatible_brands`（`null` 表示连接器通用）和 `sources`。
 - 模组目录的显示分类来自 `provides`。
+- **来源 `covers` 的显示名统一走 `lib.COVER_LABEL_KEYS` → `board.field.<key>` 三语标签**；新增 cover 值时必须同时补三种语言的标签，否则页面会显示 `board.field.xxx` 原样（`validate.py` 有检查兜底）。
 
 ### 数量上限
 
-- `tools/validate.py`：开发板上限当前 **100**，当前正好 100；下一块开发板前先把它调到例如 130，并保留“品牌至少 3 款”的规则。
-- 模组上限当前 **60**。
+- `tools/import_module_images.py`：把模组产品图转成 1000×750 WebP 写入 `assets/img/modules/`，并回填 `modules.json` 的 `image`、`data/module-images.json` 与 `assets/module-thumbs.css`。无图的模组由构建输出 `.module-media.is-empty` 占位卡（斜纹 + 「暂无产品图」），后续补图只需再跑一次本脚本。`--trim` 是实验性的白边裁剪开关，默认关闭（对低对比度图会过裁）。
+- `tools/check-docs.py`：比对文档里的关键数字（板卡/模组/图片/CSS/产物数/首页体积/来源比例）与真实数据，不一致就退出码 1 —— 每批收尾跑一次，防止文档漂移。
+- `tools/validate.py`：开发板上限当前 **340**，当前 313；到 340 之前再调高，并保留“品牌至少 3 款”的规则。
+- 模组上限当前 **170**（当前 141），到 170 之前再调高。
 - 首页体积目前有空间；卡片 feature 图标由前端从 `#app-index` 注入，服务端不再输出图标按钮，不要改回全量 SSR 图标。
 
 ## 4. 三条命令
@@ -107,11 +122,12 @@ python3 tools/serve.py 8000   # http://127.0.0.1:8000/
 
 ### 下一批优先级
 
-1. Heltec：WiFi Kit 32 V3、WiFi LoRa 32 V2、Wireless Stick Lite V2；先解决官方图源。
+1. Heltec：已补到 14 款开发板（2026-12-05），余下是配件与配件型套件。
 2. Unexpected Maker：Series[D] 四款、TinyWATCH S3、BLING。
 3. Waveshare：1.46 / 1.54 / 1.85B / 1.85C / 2.1 / 3.49。
-4. LilyGO：T-Deck、T-Watch 2019、T-Display S3 Long、T-Beam 1W、T-Camera S3。
-5. 其余品牌做“官网在售 vs 本地记录”差集审计。
+4. LilyGO：已补 T-Watch 2019 / T-Display S3 Long / T-Beam 1W / T-Camera S3 等 10 款（2026-12-05）。
+5. Adafruit：209 款里 ~40 块 ESP32 开发板待补（资料已就位，见 `~/Downloads/板子/adafruit_esp32_library`）。
+6. 其余品牌做“官网在售 vs 本地记录”差集审计。
 
 ## 6. 当前已知风险
 

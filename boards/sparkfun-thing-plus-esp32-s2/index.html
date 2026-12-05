@@ -25,7 +25,8 @@
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/style.css">
-
+<link rel="stylesheet" href="../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="board">
 <a class="skip-link" href="#main">跳到主要内容</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="菜单">
       <a href="../../">首页</a>
       <a href="../../modules/">模组</a>
+      <a href="../../matrix/">资料矩阵</a>
       <a href="../../about/">数据说明</a>
       <a href="../../compare/" class="nav-compare">对比 <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -107,12 +109,13 @@
       <div class="board-pills">
         <span class="pill status-legacy">旧款</span>
         <span class="pill">¥169–189</span>
-        <span class="pill mono">2026-12-04</span>
+        <span class="pill mono">2026-12-05</span>
       </div>
       <div class="board-actions">
         <button class="btn btn-primary" type="button" data-compare-id="sparkfun-thing-plus-esp32-s2">加入对比</button>
         <a class="btn btn-quiet" href="https://www.sparkfun.com/products/17743" rel="noopener">官方页面 ↗</a>
         
+        <a class="btn btn-quiet" href="https://www.sparkfun.com/" target="_blank" rel="noopener">厂家资料库 ↗</a>
       </div>
     </div>
     <aside class="board-key" aria-label="完整规格">
@@ -150,7 +153,7 @@
 </div><div class="function-card">
   <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
   <div><h3>USB-C</h3><p>USB-C</p></div>
-</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>无</h3><p>触摸、摄像头、≥2 按键、振动马达、蓝牙、Thread·Zigbee、LoRa、以太网、蜂窝网络（Cat-M/NB-IoT）、红外、RTC、光照、激光测距、毫米波雷达、指纹识别、麦克风、喇叭、SD 卡、CAN、RS485、排针已焊、宽压输入、PoE 供电</p></div></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>无</h3><p>触摸、摄像头、≥2 按键、振动马达、蓝牙、Thread·Zigbee、LoRa、以太网、蜂窝网络（Cat-M/NB-IoT）、红外、RTC、光照、毫米波雷达、指纹识别、麦克风、喇叭、SD 卡、CAN、RS485、排针已焊、宽压输入、PoE 供电</p></div></div>
     </div>
     <p class="footnote">仅引脚可外接的功能不计入板载，也不会出现在筛选结果里。</p>
   </section>
@@ -170,16 +173,16 @@
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.sparkfun.com/products/14532" rel="noopener">官方页面 ↗</a></div>
 </article><article class="module-card">
   <div class="module-top"><span class="module-badge">需另购</span><span class="mono">Qwiic</span></div>
-  <h3>Qwiic IMU</h3>
-  <p class="module-provides">IMU</p>
-  <p class="module-note">6 轴 IMU，Qwiic 即插即用。</p>
-  <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.sparkfun.com/products/15335" rel="noopener">官方页面 ↗</a></div>
+  <h3>Qwiic OLED 1.3</h3>
+  <p class="module-provides">屏幕</p>
+  <p class="module-note">1.3 英寸 128×64 OLED，Qwiic 即插即用。</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.sparkfun.com/sparkfun-qwiic-oled-1-3in-128x64.html" rel="noopener">官方页面 ↗</a></div>
 </article><article class="module-card">
   <div class="module-top"><span class="module-badge">需另购</span><span class="mono">Qwiic</span></div>
-  <h3>Qwiic GPS</h3>
-  <p class="module-provides">GPS/GNSS</p>
-  <p class="module-note">GPS 接收模组，Qwiic 即插即用。</p>
-  <div class="module-foot"><span class="mono">¥149–199</span><a href="https://www.sparkfun.com/products/16329" rel="noopener">官方页面 ↗</a></div>
+  <h3>9DoF IMU ICM-20948</h3>
+  <p class="module-provides">IMU</p>
+  <p class="module-note">ICM-20948 九轴（加速度+陀螺+磁力计），Qwiic 输出。</p>
+  <div class="module-foot"><span class="mono">¥200–225</span><a href="https://www.sparkfun.com/sparkfun-9dof-imu-breakout-icm-20948-qwiic.html" rel="noopener">官方页面 ↗</a></div>
 </article>
     </div>
   </section>
@@ -237,7 +240,33 @@
       <p class="section-kicker">06 · NEARBY</p>
       <h2 id="related-title" class="section-title">同芯片的另外几块</h2>
     </div>
-    <div class="card-grid"><article class="card" data-id="espressif-esp32-s2-devkitm-1">
+    <div class="card-grid"><article class="card" data-id="adafruit-esp32-s2-tft-feather">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../brands/adafruit/">Adafruit</a>
+    <span class="pill status-active">在售</span>
+  </div>
+  <h3 class="card-title"><a href="../../boards/adafruit-esp32-s2-tft-feather/">ESP32-S2 TFT Feather</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
+  <p class="card-spec mono"><span>ESP32-S2</span><span class="dot">·</span><span>4 MB / 2 MB</span><span class="dot">·</span><span>¥240–265</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="adafruit-esp32-s2-tft-feather">加入对比</button>
+    <a class="card-link" href="../../boards/adafruit-esp32-s2-tft-feather/">详情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="espressif-esp32-s2-devkitc-1-n8r2">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../brands/espressif/">乐鑫</a>
+    <span class="pill status-active">在售</span>
+  </div>
+  <h3 class="card-title"><a href="../../boards/espressif-esp32-s2-devkitc-1-n8r2/">ESP32-S2-DevKitC-1-N8R2</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
+  <p class="card-spec mono"><span>ESP32-S2</span><span class="dot">·</span><span>8 MB / 2 MB</span><span class="dot">·</span><span>¥150–170</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="espressif-esp32-s2-devkitc-1-n8r2">加入对比</button>
+    <a class="card-link" href="../../boards/espressif-esp32-s2-devkitc-1-n8r2/">详情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="espressif-esp32-s2-devkitm-1">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="../../brands/espressif/">乐鑫</a>
@@ -249,32 +278,6 @@
   <div class="card-foot">
     <button class="btn btn-small" type="button" data-compare-id="espressif-esp32-s2-devkitm-1">加入对比</button>
     <a class="card-link" href="../../boards/espressif-esp32-s2-devkitm-1/">详情 <span aria-hidden="true">→</span></a>
-  </div>
-</article><article class="card" data-id="espressif-esp32-s2-wroom">
-  <div class="card-media"></div>
-  <div class="card-top">
-    <a class="card-brand" href="../../brands/espressif/">乐鑫</a>
-    <span class="pill status-active">在售</span>
-  </div>
-  <h3 class="card-title"><a href="../../boards/espressif-esp32-s2-wroom/">ESP32-S2-WROOM</a></h3>
-  <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
-  <p class="card-spec mono"><span>ESP32-S2</span><span class="dot">·</span><span>4 MB / 无 PSRAM</span><span class="dot">·</span><span>¥20–30</span></p>
-  <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="espressif-esp32-s2-wroom">加入对比</button>
-    <a class="card-link" href="../../boards/espressif-esp32-s2-wroom/">详情 <span aria-hidden="true">→</span></a>
-  </div>
-</article><article class="card" data-id="adafruit-feather-esp32-s2">
-  <div class="card-media"></div>
-  <div class="card-top">
-    <a class="card-brand" href="../../brands/adafruit/">Adafruit</a>
-    <span class="pill status-legacy">旧款</span>
-  </div>
-  <h3 class="card-title"><a href="../../boards/adafruit-feather-esp32-s2/">Feather ESP32-S2</a></h3>
-  <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
-  <p class="card-spec mono"><span>ESP32-S2</span><span class="dot">·</span><span>4 MB / 2 MB</span><span class="dot">·</span><span>¥169–189</span></p>
-  <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="adafruit-feather-esp32-s2">加入对比</button>
-    <a class="card-link" href="../../boards/adafruit-feather-esp32-s2/">详情 <span aria-hidden="true">→</span></a>
   </div>
 </article></div>
   </section>
@@ -302,7 +305,7 @@
       </div>
       <div>
         <h2>更新于</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">纯静态 · 无追踪 · 无外部请求</p>
       </div>
     </div>

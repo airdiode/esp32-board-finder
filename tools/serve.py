@@ -8,6 +8,7 @@ import os
 import socketserver
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# No path aliases: the twelve libraries now live inside this tree under libraries/.
 
 
 COMPRESS = {".html", ".css", ".js", ".json", ".xml", ".txt", ".svg"}

@@ -26,6 +26,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../../assets/style.css">
 <link rel="stylesheet" href="../../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="brand">
 <a class="skip-link" href="#main">跳到主要內容</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="選單">
       <a href="../../../">首頁</a>
       <a href="../../../modules/">模組</a>
+      <a href="../../../matrix/">資料矩陣</a>
       <a href="../../../about/">資料說明</a>
       <a href="../../../compare/" class="nav-compare">比較 <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -104,7 +106,8 @@
       <p class="lede">2019 年起在澳洲做小型 ESP32-S3 板的獨立品牌，TinyS3、FeatherS3、ProS3、NanoS3 四條線。特點是板子小、腳位全出、帶電池介面，韌體與腳位圖在官網和 GitHub 公開。</p>
       <div class="brand-actions">
         <a class="btn btn-quiet" href="https://unexpectedmaker.com/" rel="noopener">官方頁面 ↗</a>
-        <span class="pill">5 款板</span>
+        <a class="btn btn-quiet" href="https://unexpectedmaker.com/" target="_blank" rel="noopener">廠家資料庫 ↗</a>
+        <span class="pill">12 款板</span>
       </div>
     </div>
   </header>
@@ -113,7 +116,20 @@
       <p class="section-kicker">BOARDS</p>
       <h2 id="brand-boards" class="section-title">同品牌的其他板卡</h2>
     </div>
-    <div class="card-grid"><article class="card" data-id="um-feathers3">
+    <div class="card-grid"><article class="card" data-id="um-feathers2-neo">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-feathers2-neo/">FeatherS2 Neo</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32-S2</span><span class="dot">·</span><span>4 MB / 2 MB</span><span class="dot">·</span><span>¥235–260</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-feathers2-neo">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-feathers2-neo/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="um-feathers3">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
@@ -125,6 +141,19 @@
   <div class="card-foot">
     <button class="btn btn-small" type="button" data-compare-id="um-feathers3">加入比較</button>
     <a class="card-link" href="../../../zh-hant/boards/um-feathers3/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="um-feathers3-d">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-feathers3-d/">FeatherS3[D]</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥240–265</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-feathers3-d">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-feathers3-d/">詳情 <span aria-hidden="true">→</span></a>
   </div>
 </article><article class="card" data-id="um-nanos3">
   <div class="card-media"></div>
@@ -152,6 +181,58 @@
     <button class="btn btn-small" type="button" data-compare-id="um-pros3">加入比較</button>
     <a class="card-link" href="../../../zh-hant/boards/um-pros3/">詳情 <span aria-hidden="true">→</span></a>
   </div>
+</article><article class="card" data-id="um-pros3-d">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-pros3-d/">ProS3[D]</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥255–280</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-pros3-d">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-pros3-d/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="um-tinyc6-d">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-tinyc6-d/">TinyC6[D]</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32-C6</span><span class="dot">·</span><span>8 MB / 無 PSRAM</span><span class="dot">·</span><span>¥240–265</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-tinyc6-d">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-tinyc6-d/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="um-tinypico">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-tinypico/">TinyPICO</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>4 MB / 4 MB</span><span class="dot">·</span><span>¥210–235</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-tinypico">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-tinypico/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="um-tinypico-d">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-tinypico-d/">TinyPICO[D]</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>4 MB / 4 MB</span><span class="dot">·</span><span>¥270–295</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-tinypico-d">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-tinypico-d/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
 </article><article class="card" data-id="um-tinys3">
   <div class="card-media"></div>
   <div class="card-top">
@@ -164,6 +245,19 @@
   <div class="card-foot">
     <button class="btn btn-small" type="button" data-compare-id="um-tinys3">加入比較</button>
     <a class="card-link" href="../../../zh-hant/boards/um-tinys3/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="um-tinys3-d">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/unexpected-maker/">Unexpected Maker</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/um-tinys3-d/">TinyS3[D]</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>8 MB / 8 MB</span><span class="dot">·</span><span>¥205–230</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="um-tinys3-d">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/um-tinys3-d/">詳情 <span aria-hidden="true">→</span></a>
   </div>
 </article><article class="card" data-id="unexpected-maker-squixl">
   <div class="card-media"></div>
@@ -203,7 +297,7 @@
       </div>
       <div>
         <h2>更新於</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">純靜態 · 無追蹤 · 無外部請求</p>
       </div>
     </div>

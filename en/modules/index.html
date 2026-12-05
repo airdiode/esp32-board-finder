@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Expansion module catalog — ESP32 Board Finder</title>
-<meta name="description" content="This is the module layer, not onboard features. Browse 57 modules by capability, connector, compatible brand and official source.">
+<meta name="description" content="This is the module layer, not onboard features. Browse modules by capability, connector, compatible brand and official source.">
 <link rel="canonical" href="https://airdiode.github.io/esp32-board-finder/en/modules/">
 <link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/modules/">
 <link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/modules/">
@@ -15,17 +15,18 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ESP32 Board Finder">
 <meta property="og:title" content="Expansion module catalog — ESP32 Board Finder">
-<meta property="og:description" content="This is the module layer, not onboard features. Browse 57 modules by capability, connector, compatible brand and official source.">
+<meta property="og:description" content="This is the module layer, not onboard features. Browse modules by capability, connector, compatible brand and official source.">
 <meta property="og:url" content="https://airdiode.github.io/esp32-board-finder/en/modules/">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Expansion module catalog — ESP32 Board Finder">
-<meta name="twitter:description" content="This is the module layer, not onboard features. Browse 57 modules by capability, connector, compatible brand and official source.">
+<meta name="twitter:description" content="This is the module layer, not onboard features. Browse modules by capability, connector, compatible brand and official source.">
 
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/style.css">
-
+<link rel="stylesheet" href="../../assets/module-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="modules">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="Menu">
       <a href="../../">Home</a>
       <a href="../../modules/" class="active" aria-current="page">Modules</a>
+      <a href="../../matrix/">Libraries</a>
       <a href="../../about/">About the data</a>
       <a href="../../compare/" class="nav-compare">Compare <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -97,8 +99,8 @@
   <header class="modules-head">
     <p class="section-kicker">MODULES</p>
     <h1 class="display">Expansion module catalog</h1>
-    <p class="lede">This is the module layer, not onboard features. Browse 57 modules by capability, connector, compatible brand and official source.</p>
-    <p class="modules-count"><span data-module-count>57</span> <span>modules</span></p>
+    <p class="lede">This is the module layer, not onboard features. Browse modules by capability, connector, compatible brand and official source.</p>
+    <p class="modules-count"><span data-module-count>141</span> <span>modules</span></p>
   </header>
 
   <section class="module-filters" aria-labelledby="module-filter-title">
@@ -111,415 +113,1144 @@
       </form>
     </div>
     <div class="module-cat-chips" data-module-cats>
-      <button class="chip" type="button" data-module-cat="" aria-pressed="true"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">All</span><span class="chip-count">57</span></button><button class="chip" type="button" data-module-cat="display" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Display</span><span class="chip-count">15</span></button><button class="chip" type="button" data-module-cat="camera" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Camera</span><span class="chip-count">2</span></button><button class="chip" type="button" data-module-cat="wireless" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Wireless &amp; positioning</span><span class="chip-count">10</span></button><button class="chip" type="button" data-module-cat="nfc" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">NFC / RFID</span><span class="chip-count">3</span></button><button class="chip" type="button" data-module-cat="sensing" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Sensing</span><span class="chip-count">22</span></button><button class="chip" type="button" data-module-cat="audio" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Audio</span><span class="chip-count">2</span></button><button class="chip" type="button" data-module-cat="storage" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Storage</span><span class="chip-count">1</span></button><button class="chip" type="button" data-module-cat="industrial" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Industrial &amp; bus</span><span class="chip-count">1</span></button><button class="chip" type="button" data-module-cat="actuator" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Actuators</span><span class="chip-count">4</span></button>
+      <button class="chip" type="button" data-module-cat="" aria-pressed="true"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">All</span><span class="chip-count">141</span></button><button class="chip" type="button" data-module-cat="display" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Display</span><span class="chip-count">49</span></button><button class="chip" type="button" data-module-cat="camera" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Camera</span><span class="chip-count">5</span></button><button class="chip" type="button" data-module-cat="wireless" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Wireless &amp; positioning</span><span class="chip-count">15</span></button><button class="chip" type="button" data-module-cat="nfc" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">NFC / RFID</span><span class="chip-count">5</span></button><button class="chip" type="button" data-module-cat="sensing" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Sensing</span><span class="chip-count">42</span></button><button class="chip" type="button" data-module-cat="audio" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Audio</span><span class="chip-count">7</span></button><button class="chip" type="button" data-module-cat="storage" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Storage</span><span class="chip-count">3</span></button><button class="chip" type="button" data-module-cat="industrial" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Industrial &amp; bus</span><span class="chip-count">8</span></button><button class="chip" type="button" data-module-cat="actuator" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">Actuators</span><span class="chip-count">10</span></button>
     </div>
     <div class="module-filter-row">
       <label class="select-wrap"><span>Connector</span><select data-module-connector><option value="">All connectors</option><option value="crowtail">Crowtail</option><option value="featherwing">FeatherWing</option><option value="gravity">Gravity</option><option value="grove">Grove</option><option value="headers-soldered">Headers soldered</option><option value="m5bus">M-Bus</option><option value="qwiic">Qwiic</option><option value="stemma">STEMMA QT</option><option value="xiao">XIAO</option></select></label>
-      <label class="select-wrap"><span>Brand</span><select data-module-brand><option value="">All brands</option><option value="adafruit">Adafruit</option><option value="dfrobot">DFRobot</option><option value="elecrow">Elecrow</option><option value="m5stack">M5Stack</option><option value="seeed">Seeed Studio</option><option value="sparkfun">SparkFun</option></select></label>
+      <label class="select-wrap"><span>Brand</span><select data-module-brand><option value="">All brands</option><option value="adafruit">Adafruit</option><option value="dfrobot">DFRobot</option><option value="elecrow">Elecrow</option><option value="m5stack">M5Stack</option><option value="seeed">Seeed Studio</option><option value="sparkfun">SparkFun</option><option value="waveshare">Waveshare</option></select></label>
       <button class="btn btn-quiet" type="button" data-module-reset>Clear filters</button>
     </div>
     <p class="module-layer-note">Modules are sold separately; one module can belong to several capability categories. Compatibility is decided by connector, brand allow-list and board allow-list; it is not an onboard feature.</p>
   </section>
 
-  <div class="module-grid" data-module-grid><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitlcdm5stackdisplaygrove">
+  <div class="module-grid" data-module-grid><article class="module-tile" data-module-card data-module-id="m5stack-unit-lcd" data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitlcdm5stackdisplaygrove">
+  <div class="module-media" role="img" aria-label="Unit LCD"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit LCD</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">1.14-inch 135×240 colour screen over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥59–69</span><a href="https://docs.m5stack.com/en/unit/lcd" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitoled1.3m5stackdisplaygrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-oled-1-3" data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitoled1.3m5stackdisplaygrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit OLED 1.3"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit OLED 1.3</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">1.3-inch 128×64 mono OLED over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥49–59</span><a href="https://docs.m5stack.com/en/arduino/projects/unit/unit_oled" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="m5stack" data-q="unitimum5stackimugrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-imu" data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="m5stack" data-q="unitimum5stackimugrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit IMU"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit IMU</h3>
   <p class="module-provides"><span class="mono">Provides</span> IMU</p>
   <p class="module-note">6-axis IMU over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥39–49</span><a href="https://docs.m5stack.com/en/unit/imu" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitenviiim5stacktemphumiditypressuregrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-env-iii" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitenviiim5stacktemphumiditypressuregrove">
+  <div class="module-media" role="img" aria-label="Unit ENV III"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit ENV III</h3>
   <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
   <p class="module-note">Temperature, humidity and pressure in one, over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥59–69</span><a href="https://docs.m5stack.com/en/unit/envIII" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="camera" data-provides="camera" data-connector="grove" data-brand="m5stack" data-q="unitcamm5stackcameragrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-cam" data-cat="camera" data-provides="camera" data-connector="grove" data-brand="m5stack" data-q="unitcamm5stackcameragrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit CAM"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit CAM</h3>
   <p class="module-provides"><span class="mono">Provides</span> Camera</p>
   <p class="module-note">Camera unit over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://docs.m5stack.com/en/unit/Unit_CAM" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="m5stack" data-q="unitlorawan868m5stackloragrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-lora-868" data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="m5stack" data-q="unitlorawan868m5stackloragrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit LoRaWAN868"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit LoRaWAN868</h3>
   <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
   <p class="module-note">868 MHz LoRa unit over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥99–129</span><a href="https://docs.m5stack.com/en/uiflow/blockly/unit/lorawan_868" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitrfidm5stacknfcgrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rfid" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitrfidm5stacknfcgrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit RFID"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit RFID</h3>
   <p class="module-provides"><span class="mono">Provides</span> NFC</p>
   <p class="module-note">13.56 MHz RFID reader over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥59–69</span><a href="https://docs.m5stack.com/en/unit/rfid" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="audio" data-provides="mic" data-connector="grove" data-brand="m5stack" data-q="unitmicm5stackmicrophonegrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-mic" data-cat="audio" data-provides="mic" data-connector="grove" data-brand="m5stack" data-q="unitmicm5stackmicrophonegrove">
+  <div class="module-media" role="img" aria-label="Unit Mic"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Mic</h3>
   <p class="module-provides"><span class="mono">Provides</span> Microphone</p>
   <p class="module-note">Microphone unit over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥39–49</span><a href="https://docs.m5stack.com/en/unit/mic" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoled0.96seeedstudiodisplaygrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-oled-0-96" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoled0.96seeedstudiodisplaygrove">
+  <div class="module-media" role="img" aria-label="Grove OLED 0.96"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove OLED 0.96</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">0.96-inch 128×64 OLED, plug and play over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://wiki.seeedstudio.com/Grove-OLED-Display-0.96-SSD1315/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="seeed" data-q="grove6axisaccelerometer&amp;gyroscopeseeedstudioimugrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-imu-6-axis" data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="seeed" data-q="grove6axisaccelerometer&amp;gyroscopeseeedstudioimugrove">
+  <div class="module-media" role="img" aria-label="Grove 6-Axis Accelerometer &amp; Gyroscope"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove 6-Axis Accelerometer &amp; Gyroscope</h3>
   <p class="module-provides"><span class="mono">Provides</span> IMU</p>
   <p class="module-note">6-axis IMU, plug and play over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="seeed" data-q="grovetemperature&amp;humiditysensor(sht31)seeedstudiotemphumiditypressuregrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-sht31" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="seeed" data-q="grovetemperature&amp;humiditysensor(sht31)seeedstudiotemphumiditypressuregrove">
+  <div class="module-media" role="img" aria-label="Grove Temperature &amp; Humidity Sensor (SHT31)"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove Temperature &amp; Humidity Sensor (SHT31)</h3>
   <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
   <p class="module-note">Temperature and humidity sensor over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="seeed" data-q="grovelorae5seeedstudioloragrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-lora-e5" data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="seeed" data-q="grovelorae5seeedstudioloragrove">
+  <div class="module-media is-empty" role="img" aria-label="Grove LoRa-E5"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove LoRa-E5</h3>
   <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
   <p class="module-note">LoRa-E5 radio over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥129–159</span><a href="https://wiki.seeedstudio.com/Grove_LoRa_E5_New_Version/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="seeed" data-q="grovegpsseeedstudiogpsgnssgrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-gps" data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="seeed" data-q="grovegpsseeedstudiogpsgnssgrove">
+  <div class="module-media" role="img" aria-label="Grove GPS"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove GPS</h3>
   <p class="module-provides"><span class="mono">Provides</span> GPS/GNSS</p>
   <p class="module-note">GPS receiver over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥149–199</span><a href="https://wiki.seeedstudio.com/Grove-GPS/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="seeed" data-q="grovespeakerseeedstudiospeakergrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-speaker" data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="seeed" data-q="grovespeakerseeedstudiospeakergrove">
+  <div class="module-media" role="img" aria-label="Grove Speaker"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove Speaker</h3>
   <p class="module-provides"><span class="mono">Provides</span> Speaker</p>
   <p class="module-note">Speaker module over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://wiki.seeedstudio.com/Grove-Speaker/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display sensing storage" data-provides="display rtc sd_card" data-connector="xiao" data-brand="seeed" data-q="xiaoexpansionboardseeedstudiodisplay·rtc·sdcardxiao">
+</article><article class="module-tile" data-module-card data-module-id="seeed-xiao-expansion-board" data-cat="display sensing storage" data-provides="display rtc sd_card" data-connector="xiao" data-brand="seeed" data-q="xiaoexpansionboardseeedstudiodisplay·rtc·sdcardxiao">
+  <div class="module-media" role="img" aria-label="XIAO Expansion Board"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">XIAO</span></div>
   <h3>XIAO Expansion Board</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display · RTC · SD card</p>
   <p class="module-note">XIAO carrier with 0.96-inch OLED, RTC and SD slot.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Seeed Studio</p>
   <div class="module-foot"><span class="mono">¥99–129</span><a href="https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display touch" data-connector="xiao" data-brand="seeed" data-q="xiaorounddisplayseeedstudiodisplay·touchxiao">
+</article><article class="module-tile" data-module-card data-module-id="seeed-xiao-round-display" data-cat="display" data-provides="display touch" data-connector="xiao" data-brand="seeed" data-q="xiaorounddisplayseeedstudiodisplay·touchxiao">
+  <div class="module-media is-empty" role="img" aria-label="XIAO Round Display"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">XIAO</span></div>
   <h3>XIAO Round Display</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
   <p class="module-note">1.28-inch round touch display carrier.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Seeed Studio</p>
   <div class="module-foot"><span class="mono">¥129–159</span><a href="https://wiki.seeedstudio.com/get_start_round_display/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="xiao" data-brand="seeed" data-q="xiaoeinkexpansionboardseeedstudiodisplayxiao">
+</article><article class="module-tile" data-module-card data-module-id="seeed-xiao-epaper" data-cat="display" data-provides="display" data-connector="xiao" data-brand="seeed" data-q="xiaoeinkexpansionboardseeedstudiodisplayxiao">
+  <div class="module-media is-empty" role="img" aria-label="XIAO eInk Expansion Board"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">XIAO</span></div>
   <h3>XIAO eInk Expansion Board</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">2.13-inch e-paper carrier.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Seeed Studio</p>
   <div class="module-foot"><span class="mono">¥99–129</span><a href="https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtoled0.91adafruitdisplaystemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-oled" data-cat="display" data-provides="display" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtoled0.91adafruitdisplaystemmaqt">
+  <div class="module-media is-empty" role="img" aria-label="STEMMA QT OLED 0.91"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT OLED 0.91</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">0.91-inch OLED, plug and play over STEMMA QT.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.adafruit.com/product/4440" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtlis3dhadafruitimustemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-lis3dh" data-cat="sensing" data-provides="imu" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtlis3dhadafruitimustemmaqt">
+  <div class="module-media" role="img" aria-label="STEMMA QT LIS3DH"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT LIS3DH</h3>
   <p class="module-provides"><span class="mono">Provides</span> IMU</p>
   <p class="module-note">3-axis accelerometer over STEMMA QT.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.adafruit.com/product/4344" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtbme280adafruittemphumiditypressurestemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-bme280" data-cat="sensing" data-provides="environment_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtbme280adafruittemphumiditypressurestemmaqt">
+  <div class="module-media" role="img" aria-label="STEMMA QT BME280"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT BME280</h3>
   <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
   <p class="module-note">Temperature, humidity and pressure over STEMMA QT.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.adafruit.com/product/2652" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtpa1010dgpsadafruitgpsgnssstemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-gps" data-cat="wireless" data-provides="gps" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtpa1010dgpsadafruitgpsgnssstemmaqt">
+  <div class="module-media" role="img" aria-label="STEMMA QT PA1010D GPS"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT PA1010D GPS</h3>
   <p class="module-provides"><span class="mono">Provides</span> GPS/GNSS</p>
   <p class="module-note">GPS receiver over STEMMA QT.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥149–199</span><a href="https://www.adafruit.com/product/4415" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="light_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtltr329adafruitlightstemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-ltr329" data-cat="sensing" data-provides="light_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtltr329adafruitlightstemmaqt">
+  <div class="module-media is-empty" role="img" aria-label="STEMMA QT LTR329"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT LTR329</h3>
   <p class="module-provides"><span class="mono">Provides</span> Light</p>
   <p class="module-note">Light sensor over STEMMA QT.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.adafruit.com/product/5592" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="featherwingoled128x64adafruitdisplayfeatherwing">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-oled" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="featherwingoled128x64adafruitdisplayfeatherwing">
+  <div class="module-media is-empty" role="img" aria-label="FeatherWing OLED 128x64"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
   <h3>FeatherWing OLED 128x64</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">128×64 OLED FeatherWing stacked on Feather headers.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://www.adafruit.com/product/4650" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="featherwing" data-brand="adafruit" data-q="ultimategpsfeatherwingadafruitgpsgnssfeatherwing">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-gps" data-cat="wireless" data-provides="gps" data-connector="featherwing" data-brand="adafruit" data-q="ultimategpsfeatherwingadafruitgpsgnssfeatherwing">
+  <div class="module-media" role="img" aria-label="Ultimate GPS FeatherWing"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
   <h3>Ultimate GPS FeatherWing</h3>
   <p class="module-provides"><span class="mono">Provides</span> GPS/GNSS</p>
   <p class="module-note">GPS FeatherWing stacked on Feather headers.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
   <div class="module-foot"><span class="mono">¥199–249</span><a href="https://www.adafruit.com/product/3133" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicoled0.91sparkfundisplayqwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-oled" data-cat="display" data-provides="display" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicoled0.91sparkfundisplayqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic OLED 0.91"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic OLED 0.91</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">0.91-inch OLED, plug and play over Qwiic.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.sparkfun.com/products/14532" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicimusparkfunimuqwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-imu" data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicimusparkfunimuqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic IMU"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic IMU</h3>
   <p class="module-provides"><span class="mono">Provides</span> IMU</p>
   <p class="module-note">6-axis IMU over Qwiic.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.sparkfun.com/products/15335" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicbme280sparkfuntemphumiditypressureqwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-environment" data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicbme280sparkfuntemphumiditypressureqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic BME280"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic BME280</h3>
   <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
   <p class="module-note">Temperature, humidity and pressure over Qwiic.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.sparkfun.com/products/14348" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicgpssparkfungpsgnssqwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-gps" data-cat="wireless" data-provides="gps" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicgpssparkfungpsgnssqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic GPS"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic GPS</h3>
   <p class="module-provides"><span class="mono">Provides</span> GPS/GNSS</p>
   <p class="module-note">GPS receiver over Qwiic.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥149–199</span><a href="https://www.sparkfun.com/products/16329" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="gravity" data-brand="dfrobot" data-q="gravityi2coled0.96dfrobotdisplaygravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-oled" data-cat="display" data-provides="display" data-connector="gravity" data-brand="dfrobot" data-q="gravityi2coled0.96dfrobotdisplaygravity">
+  <div class="module-media" role="img" aria-label="Gravity I2C OLED 0.96"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity I2C OLED 0.96</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">0.96-inch OLED, plug and play over Gravity.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.dfrobot.com/product-1355.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="gravity" data-brand="dfrobot" data-q="gravitybmi1606axisdfrobotimugravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-imu" data-cat="sensing" data-provides="imu" data-connector="gravity" data-brand="dfrobot" data-q="gravitybmi1606axisdfrobotimugravity">
+  <div class="module-media" role="img" aria-label="Gravity BMI160 6-Axis"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity BMI160 6-Axis</h3>
   <p class="module-provides"><span class="mono">Provides</span> IMU</p>
   <p class="module-note">6-axis IMU over Gravity.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.dfrobot.com/product-1722.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="gravity" data-brand="dfrobot" data-q="gravitysht31dfrobottemphumiditypressuregravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-sht31" data-cat="sensing" data-provides="environment_sensor" data-connector="gravity" data-brand="dfrobot" data-q="gravitysht31dfrobottemphumiditypressuregravity">
+  <div class="module-media" role="img" aria-label="Gravity SHT31"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity SHT31</h3>
   <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
   <p class="module-note">Temperature and humidity over Gravity.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.dfrobot.com/product-1723.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="lora" data-connector="gravity" data-brand="dfrobot" data-q="gravityloradfrobotloragravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-lora" data-cat="wireless" data-provides="lora" data-connector="gravity" data-brand="dfrobot" data-q="gravityloradfrobotloragravity">
+  <div class="module-media" role="img" aria-label="Gravity LoRa"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity LoRa</h3>
   <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
   <p class="module-note">LoRa radio over Gravity.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥129–159</span><a href="https://www.dfrobot.com/product-1660.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="crowtail" data-brand="elecrow" data-q="crowtailoled0.96elecrowdisplaycrowtail">
+</article><article class="module-tile" data-module-card data-module-id="elecrow-crowtail-oled" data-cat="display" data-provides="display" data-connector="crowtail" data-brand="elecrow" data-q="crowtailoled0.96elecrowdisplaycrowtail">
+  <div class="module-media is-empty" role="img" aria-label="Crowtail OLED 0.96"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Elecrow</span><span class="module-conn mono">Crowtail</span></div>
   <h3>Crowtail OLED 0.96</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">0.96-inch OLED, plug and play over Crowtail.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.elecrow.com/crowtail-oled-display.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="crowtail" data-brand="elecrow" data-q="crowtailimuelecrowimucrowtail">
+</article><article class="module-tile" data-module-card data-module-id="elecrow-crowtail-imu" data-cat="sensing" data-provides="imu" data-connector="crowtail" data-brand="elecrow" data-q="crowtailimuelecrowimucrowtail">
+  <div class="module-media is-empty" role="img" aria-label="Crowtail IMU"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Elecrow</span><span class="module-conn mono">Crowtail</span></div>
   <h3>Crowtail IMU</h3>
   <p class="module-provides"><span class="mono">Provides</span> IMU</p>
   <p class="module-note">6-axis IMU over Crowtail.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.elecrow.com/crowtail-imu-sensor.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="crowtail" data-brand="elecrow" data-q="crowtailenvironmentalsensorelecrowtemphumiditypressurecrowtail">
+</article><article class="module-tile" data-module-card data-module-id="elecrow-crowtail-env" data-cat="sensing" data-provides="environment_sensor" data-connector="crowtail" data-brand="elecrow" data-q="crowtailenvironmentalsensorelecrowtemphumiditypressurecrowtail">
+  <div class="module-media is-empty" role="img" aria-label="Crowtail Environmental Sensor"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">Elecrow</span><span class="module-conn mono">Crowtail</span></div>
   <h3>Crowtail Environmental Sensor</h3>
   <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
   <p class="module-note">Temperature and humidity over Crowtail.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.elecrow.com/crowtail-temperature-humidity-sensor.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="m5stack" data-q="unitgpsv1.1m5stackgpsgnssgrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-gps-v11" data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="m5stack" data-q="unitgpsv1.1m5stackgpsgnssgrove">
+  <div class="module-media" role="img" aria-label="Unit GPS v1.1"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit GPS v1.1</h3>
   <p class="module-provides"><span class="mono">Provides</span> GPS/GNSS</p>
   <p class="module-note">AT6668 GNSS unit with ceramic antenna, over Grove.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://docs.m5stack.com/en/unit/unit-gps%20v1.1" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless sensing" data-provides="gps rtc" data-connector="gravity" data-brand="dfrobot" data-q="gravitygnssgpsbeidoumodulewithrtcdfrobotgpsgnss·rtcgravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-gnss-rtc" data-cat="wireless sensing" data-provides="gps rtc" data-connector="gravity" data-brand="dfrobot" data-q="gravitygnssgpsbeidoumodulewithrtcdfrobotgpsgnss·rtcgravity">
+  <div class="module-media" role="img" aria-label="Gravity GNSS GPS/BeiDou Module with RTC"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity GNSS GPS/BeiDou Module with RTC</h3>
   <p class="module-provides"><span class="mono">Provides</span> GPS/GNSS · RTC</p>
   <p class="module-note">L76K GNSS plus SD3031 RTC, I2C/UART, Gravity connector.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
   <div class="module-foot"><span class="mono">¥179–199</span><a href="https://www.dfrobot.com/product-2815.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="laser" data-connector="grove" data-brand="m5stack" data-q="unittofm5stacklaserranginggrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-tof" data-cat="sensing" data-provides="laser" data-connector="grove" data-brand="m5stack" data-q="unittofm5stacklaserranginggrove">
+  <div class="module-media" role="img" aria-label="Unit ToF"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit ToF</h3>
   <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
   <p class="module-note">VL53L0X laser ToF ranging over I2C for obstacle and proximity sensing.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/Unit_ToF" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="m5stack" data-q="unitfingerm5stackfingerprintgrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/unit/Unit_ToF" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-finger" data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="m5stack" data-q="unitfingerm5stackfingerprintgrove">
+  <div class="module-media" role="img" aria-label="Unit Finger"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Finger</h3>
   <p class="module-provides"><span class="mono">Provides</span> Fingerprint</p>
   <p class="module-note">FPC1020A capacitive fingerprint sensor over UART for enrolment and matching.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/Unit_Finger" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="radar" data-connector="gravity" data-brand="dfrobot" data-q="gravity:mmwavec400124ghzhumanpresencesensordfrobotmmwaveradargravity">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/unit/Unit_Finger" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-c4001" data-cat="sensing" data-provides="radar" data-connector="gravity" data-brand="dfrobot" data-q="gravity:mmwavec400124ghzhumanpresencesensordfrobotmmwaveradargravity">
+  <div class="module-media" role="img" aria-label="Gravity: mmWave C4001 24GHz Human Presence Sensor"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity: mmWave C4001 24GHz Human Presence Sensor</h3>
   <p class="module-provides"><span class="mono">Provides</span> mmWave radar</p>
   <p class="module-note">24 GHz mmWave presence sensor over I2C/UART, sensitive to breathing-level motion.</p>
   <p class="module-compat"><span class="mono">Compatible</span> DFRobot</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://www.dfrobot.com/product-2795.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="cellular" data-connector="grove" data-brand="m5stack" data-q="unitcatmm5stackcellular(catmnbiot)grove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://www.dfrobot.com/product-2795.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-catm" data-cat="wireless" data-provides="cellular" data-connector="grove" data-brand="m5stack" data-q="unitcatmm5stackcellular(catmnbiot)grove">
+  <div class="module-media" role="img" aria-label="Unit CatM"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit CatM</h3>
   <p class="module-provides"><span class="mono">Provides</span> Cellular (Cat-M/NB-IoT)</p>
   <p class="module-note">SIM7080G Cat-M / NB-IoT dual mode over UART AT commands, SMA antenna.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/cat_m" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="industrial" data-provides="rs232" data-connector="m5bus" data-brand="m5stack" data-q="module13.2rs232fm5stackrs232serialmbus">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/unit/cat_m" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-module-rs232" data-cat="industrial" data-provides="rs232" data-connector="m5bus" data-brand="m5stack" data-q="module13.2rs232fm5stackrs232serialmbus">
+  <div class="module-media" role="img" aria-label="Module13.2 RS232F"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">M-Bus</span></div>
   <h3>Module13.2 RS232F</h3>
   <p class="module-provides"><span class="mono">Provides</span> RS232 serial</p>
   <p class="module-note">RS232 serial converter for industrial and legacy serial equipment.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/module/rs232" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="m5stack" data-q="unitultrasonicm5stackultrasonicranginggrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/module/rs232" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-ultrasonic" data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="m5stack" data-q="unitultrasonicm5stackultrasonicranginggrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit Ultrasonic"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Ultrasonic</h3>
   <p class="module-provides"><span class="mono">Provides</span> Ultrasonic ranging</p>
   <p class="module-note">RCWL-9600 ultrasonic ranging over I2C, 40 kHz, for obstacle and level sensing.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/Ultrasonic" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unitrelaym5stackrelaygrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/unit/Ultrasonic" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unitrelaym5stackrelaygrove">
+  <div class="module-media" role="img" aria-label="Unit Relay"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Relay</h3>
   <p class="module-provides"><span class="mono">Provides</span> Relay</p>
   <p class="module-note">Single-channel relay, Grove-controlled, switches AC 220V/3A or DC 30V loads.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/relay" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="motor" data-connector="grove" data-brand="m5stack" data-q="unitencodermotordriverm5stackmotordrivergrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/unit/relay" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-encodermotor" data-cat="actuator" data-provides="motor" data-connector="grove" data-brand="m5stack" data-q="unitencodermotordriverm5stackmotordrivergrove">
+  <div class="module-media" role="img" aria-label="Unit EncoderMotor Driver"></div>
   <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit EncoderMotor Driver</h3>
   <p class="module-provides"><span class="mono">Provides</span> Motor driver</p>
   <p class="module-note">DC motor driver with encoder feedback over I2C; reads speed and position.</p>
   <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/protocol/U232/I2C" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="camera" data-provides="depth" data-connector="headers-soldered" data-brand="dfrobot" data-q="3dtofdepthsensorcamera(sen0581)dfrobotdepthcameraheaderssoldered">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.m5stack.com/en/protocol/U232/I2C" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-3d-tof-depth-camera" data-cat="camera" data-provides="depth" data-connector="headers-soldered" data-brand="dfrobot" data-q="3dtofdepthsensorcamera(sen0581)dfrobotdepthcameraheaderssoldered">
+  <div class="module-media" role="img" aria-label="3D ToF Depth Sensor Camera (SEN0581)"></div>
   <div class="module-top"><span class="module-brand">DFRobot</span><span class="module-conn mono">Headers soldered</span></div>
   <h3>3D ToF Depth Sensor Camera (SEN0581)</h3>
   <p class="module-provides"><span class="mono">Provides</span> Depth camera</p>
   <p class="module-note">BL702 + 100×100 ToF, 0.15–1.5 m depth maps over USB-C/UART, with a 1.14-inch preview screen.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://www.dfrobot.com/product-2741.html" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove4digitdisplayseeedstudiodisplaygrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://www.dfrobot.com/product-2741.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-4-digit-display" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove4digitdisplayseeedstudiodisplaygrove">
+  <div class="module-media" role="img" aria-label="Grove - 4-Digit Display"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - 4-Digit Display</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">TM1637 four-digit 7-segment display, 2 control pins, 8 brightness levels.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-4-Digit_Display/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grovelcdrgbbacklightseeedstudiodisplaygrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-4-Digit_Display/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-lcd-rgb-backlight" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grovelcdrgbbacklightseeedstudiodisplaygrove">
+  <div class="module-media" role="img" aria-label="Grove - LCD RGB Backlight"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - LCD RGB Backlight</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">16×2 character LCD with RGB backlight over Grove I2C.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove0.54&quot;reddualalphanumericdisplayseeedstudiodisplaygrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-0-54-red-dual-alphanumeric" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove0.54&quot;reddualalphanumericdisplayseeedstudiodisplaygrove">
+  <div class="module-media" role="img" aria-label="Grove - 0.54&quot; Red Dual Alphanumeric Display"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - 0.54&quot; Red Dual Alphanumeric Display</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">0.54-inch dual 14-segment red alphanumeric display, HT16K33 over I2C.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoleddisplay1.12&quot;seeedstudiodisplaygrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-oled-1-12" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoleddisplay1.12&quot;seeedstudiodisplaygrove">
+  <div class="module-media" role="img" aria-label="Grove - OLED Display 1.12&quot;"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - OLED Display 1.12&quot;</h3>
   <p class="module-provides"><span class="mono">Provides</span> Display</p>
   <p class="module-note">1.12-inch OLED, 96×96 (V1.0) or 128×128 (V2.1), Grove I2C.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="seeed" data-q="groverelayseeedstudiorelaygrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="seeed" data-q="groverelayseeedstudiorelaygrove">
+  <div class="module-media" role="img" aria-label="Grove - Relay"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - Relay</h3>
   <p class="module-provides"><span class="mono">Provides</span> Relay</p>
   <p class="module-note">Single-channel Grove relay for switching higher-power loads.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-Relay/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="seeed" data-q="groveultrasonicrangerseeedstudioultrasonicranginggrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-Relay/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-ultrasonic-ranger" data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="seeed" data-q="groveultrasonicrangerseeedstudioultrasonicranginggrove">
+  <div class="module-media" role="img" aria-label="Grove - Ultrasonic Ranger"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - Ultrasonic Ranger</h3>
   <p class="module-provides"><span class="mono">Provides</span> Ultrasonic ranging</p>
   <p class="module-note">Grove ultrasonic ranging for obstacle and level sensing.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="seeed" data-q="grovefingerprintsensorseeedstudiofingerprintgrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-fingerprint-sensor" data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="seeed" data-q="grovefingerprintsensorseeedstudiofingerprintgrove">
+  <div class="module-media" role="img" aria-label="Grove - Fingerprint Sensor"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - Fingerprint Sensor</h3>
   <p class="module-provides"><span class="mono">Provides</span> Fingerprint</p>
   <p class="module-note">Grove capacitive fingerprint sensor over UART.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="seeed" data-q="grovenfc(pn532)seeedstudionfcgrove">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-nfc" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="seeed" data-q="grovenfc(pn532)seeedstudionfcgrove">
+  <div class="module-media" role="img" aria-label="Grove - NFC (PN532)"></div>
   <div class="module-top"><span class="module-brand">Seeed Studio</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - NFC (PN532)</h3>
   <p class="module-provides"><span class="mono">Provides</span> NFC</p>
   <p class="module-note">PN532 NFC/RFID reader over Grove I2C/UART.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove_NFC/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="relay" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicrelaysparkfunrelayqwiic">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://wiki.seeedstudio.com/Grove_NFC/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-relay" data-cat="actuator" data-provides="relay" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicrelaysparkfunrelayqwiic">
+  <div class="module-media is-empty" role="img" aria-label="SparkFun Qwiic Relay"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>SparkFun Qwiic Relay</h3>
   <p class="module-provides"><span class="mono">Provides</span> Relay</p>
   <p class="module-note">Single-channel Qwiic relay over I2C.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.sparkfun.com/qwiic_relay_py/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="ultrasonic" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicultrasonicdistancesensorsparkfunultrasonicrangingqwiic">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.sparkfun.com/qwiic_relay_py/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-ultrasonic" data-cat="sensing" data-provides="ultrasonic" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicultrasonicdistancesensorsparkfunultrasonicrangingqwiic">
+  <div class="module-media is-empty" role="img" aria-label="SparkFun Qwiic Ultrasonic Distance Sensor"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>SparkFun Qwiic Ultrasonic Distance Sensor</h3>
   <p class="module-provides"><span class="mono">Provides</span> Ultrasonic ranging</p>
   <p class="module-note">Qwiic ultrasonic ranging, 2–400 cm.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.sparkfun.com/SparkFun_Ultrasonic_Distance_Sensor-Qwiic/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="nfc" data-provides="nfc" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicdynamicnfcrfidtagsparkfunnfcqwiic">
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.sparkfun.com/SparkFun_Ultrasonic_Distance_Sensor-Qwiic/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-nfc" data-cat="nfc" data-provides="nfc" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicdynamicnfcrfidtagsparkfunnfcqwiic">
+  <div class="module-media is-empty" role="img" aria-label="SparkFun Qwiic Dynamic NFC/RFID Tag"><span class="module-media-label mono">No product photo yet</span></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>SparkFun Qwiic Dynamic NFC/RFID Tag</h3>
   <p class="module-provides"><span class="mono">Provides</span> NFC</p>
   <p class="module-note">ST25DV64KC dynamic NFC/RFID tag over Qwiic I2C.</p>
   <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://learn.sparkfun.com/tutorials/qwiic-dynamic-nfcrfid-tag-hookup-guide" rel="noopener">Official page ↗</a></div>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://learn.sparkfun.com/tutorials/qwiic-dynamic-nfcrfid-tag-hookup-guide" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-epaper-2-13" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="2.13&quot;monochromeeinkfeatherwingadafruitdisplayfeatherwing">
+  <div class="module-media" role="img" aria-label="2.13&quot; Monochrome eInk FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>2.13&quot; Monochrome eInk FeatherWing</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">2.13in monochrome e-paper that stacks on Feather headers and keeps the image with no power.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥205–230</span><a href="https://www.adafruit.com/product/4195" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-epaper-2-9" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="2.9&quot;grayscaleeinkfeatherwingadafruitdisplayfeatherwing">
+  <div class="module-media" role="img" aria-label="2.9&quot; Grayscale eInk FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>2.9&quot; Grayscale eInk FeatherWing</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">2.9in grayscale e-paper for info boards and labels.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥205–230</span><a href="https://www.adafruit.com/product/4777" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-tft-3-5-touch" data-cat="display" data-provides="display touch" data-connector="featherwing" data-brand="adafruit" data-q="tftfeatherwing3.5&quot;480x320touchadafruitdisplay·touchfeatherwing">
+  <div class="module-media" role="img" aria-label="TFT FeatherWing 3.5&quot; 480x320 Touch"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>TFT FeatherWing 3.5&quot; 480x320 Touch</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">3.5in 480x320 colour touch screen with a microSD slot.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥390–435</span><a href="https://www.adafruit.com/product/5872" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-mini-tft-joystick" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="minicolortftwithjoystickfeatherwingadafruitdisplayfeatherwing">
+  <div class="module-media" role="img" aria-label="Mini Color TFT with Joystick FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>Mini Color TFT with Joystick FeatherWing</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">0.96in 160x80 colour TFT plus a 5-way joystick for small UIs.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥230–255</span><a href="https://www.adafruit.com/product/3321" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-i2s-mic-ics43434" data-cat="audio" data-provides="mic" data-connector="headers-soldered" data-brand="adafruit" data-q="i2smemsmicrophoneics43434adafruitmicrophoneheaderssoldered">
+  <div class="module-media" role="img" aria-label="I2S MEMS Microphone ICS-43434"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>I2S MEMS Microphone ICS-43434</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Microphone</p>
+  <p class="module-note">Digital I2S MEMS microphone breakout for the S3 I2S bus.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥80–90</span><a href="https://www.adafruit.com/product/6049" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-ov5640-camera" data-cat="camera" data-provides="camera" data-connector="headers-soldered" data-brand="adafruit" data-q="ov5640camerabreakout120°adafruitcameraheaderssoldered">
+  <div class="module-media" role="img" aria-label="OV5640 Camera Breakout 120°"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>OV5640 Camera Breakout 120°</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Camera</p>
+  <p class="module-note">5MP DVP camera with a 120-degree lens, aimed at ESP32-S3 boards.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/5673" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-lora-433" data-cat="wireless" data-provides="lora" data-connector="featherwing" data-brand="adafruit" data-q="loraradiofeatherwingrfm95w433mhzadafruitlorafeatherwing">
+  <div class="module-media" role="img" aria-label="LoRa Radio FeatherWing RFM95W 433MHz"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>LoRa Radio FeatherWing RFM95W 433MHz</h3>
+  <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
+  <p class="module-note">RFM95W 433MHz LoRa radio that stacks on a Feather.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/3232" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-lora-900" data-cat="wireless" data-provides="lora" data-connector="featherwing" data-brand="adafruit" data-q="loraradiofeatherwingrfm95w900mhzadafruitlorafeatherwing">
+  <div class="module-media" role="img" aria-label="LoRa Radio FeatherWing RFM95W 900MHz"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>LoRa Radio FeatherWing RFM95W 900MHz</h3>
+  <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
+  <p class="module-note">RFM95W 900MHz LoRa radio for 915MHz regions.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/3231" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-music-maker-amp" data-cat="audio" data-provides="speaker" data-connector="featherwing" data-brand="adafruit" data-q="musicmakerfeatherwingwampadafruitspeakerfeatherwing">
+  <div class="module-media" role="img" aria-label="Music Maker FeatherWing w/ Amp"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>Music Maker FeatherWing w/ Amp</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Speaker</p>
+  <p class="module-note">VS1053 decoder with a 3W amp for MP3, OGG and WAV playback.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥230–255</span><a href="https://www.adafruit.com/product/3436" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-prop-maker" data-cat="actuator" data-provides="motor" data-connector="featherwing" data-brand="adafruit" data-q="propmakerfeatherwingadafruitmotordriverfeatherwing">
+  <div class="module-media" role="img" aria-label="Prop-Maker FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>Prop-Maker FeatherWing</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Motor driver</p>
+  <p class="module-note">Prop add-on with high-current outputs and audio triggering for sabers and toys.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://www.adafruit.com/product/3988" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-nfc" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitnfcm5stacknfcgrove">
+  <div class="module-media" role="img" aria-label="Unit NFC"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit NFC</h3>
+  <p class="module-provides"><span class="mono">Provides</span> NFC</p>
+  <p class="module-note">ST25R3916 NFC unit at 13.56MHz over I2C.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥65–70</span><a href="https://docs.m5stack.com/en/unit/nfc" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rfid2" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitrfid2m5stacknfcgrove">
+  <div class="module-media" role="img" aria-label="Unit RFID2"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RFID2</h3>
+  <p class="module-provides"><span class="mono">Provides</span> NFC</p>
+  <p class="module-note">WS1850S reader/writer unit with ISO14443 A/B support.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://docs.m5stack.com/en/unit/rfid2" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-co2" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitco2m5stacktemphumiditypressuregrove">
+  <div class="module-media" role="img" aria-label="Unit CO2"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit CO2</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
+  <p class="module-note">CO2 sensor covering 400-2000ppm, with temperature and humidity.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥310–345</span><a href="https://docs.m5stack.com/en/unit/co2" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-env-pro" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitenvprom5stacktemphumiditypressuregrove">
+  <div class="module-media" role="img" aria-label="Unit ENV Pro"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit ENV Pro</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
+  <p class="module-note">Pressure plus temperature and humidity in one unit for weather stations.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://docs.m5stack.com/en/unit/env-pro" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-thermal2" data-cat="camera" data-provides="camera" data-connector="grove" data-brand="m5stack" data-q="unitthermal2m5stackcameragrove">
+  <div class="module-media" role="img" aria-label="Unit Thermal2"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Thermal2</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Camera</p>
+  <p class="module-note">MLX90640 thermal camera unit with a 110x75 degree FOV and its own ESP32-PICO-D4.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥645–715</span><a href="https://docs.m5stack.com/en/unit/thermal2" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-mini-tof-90" data-cat="sensing" data-provides="laser" data-connector="grove" data-brand="m5stack" data-q="unitminitof90m5stacklaserranginggrove">
+  <div class="module-media" role="img" aria-label="Unit Mini ToF-90"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Mini ToF-90</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">VL53L0X distance unit ranging 3-200cm with a 90-degree orientation.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥55–60</span><a href="https://docs.m5stack.com/en/unit/minitof90" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-4relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unit4relaym5stackrelaygrove">
+  <div class="module-media" role="img" aria-label="Unit 4Relay"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit 4Relay</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Relay</p>
+  <p class="module-note">Four relays rated 10A, driven by an STM32F030.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥120–130</span><a href="https://docs.m5stack.com/en/unit/4relay" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-2relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unit2relaym5stackrelaygrove">
+  <div class="module-media" role="img" aria-label="Unit 2Relay"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit 2Relay</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Relay</p>
+  <p class="module-note">Two 8A relays for small switching loads.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥60–65</span><a href="https://docs.m5stack.com/en/unit/2relay" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-audioplayer" data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="m5stack" data-q="unitaudioplayerm5stackspeakergrove">
+  <div class="module-media" role="img" aria-label="Unit AudioPlayer"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit AudioPlayer</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Speaker</p>
+  <p class="module-note">N9301 decoder with a microSD slot, controlled over UART.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥35–40</span><a href="https://docs.m5stack.com/en/unit/audioplayer" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-synth" data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="m5stack" data-q="unitsynthm5stackspeakergrove">
+  <div class="module-media" role="img" aria-label="Unit Synth"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Synth</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Speaker</p>
+  <p class="module-note">SAM2695 synth with a 1W speaker, driven over MIDI.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://docs.m5stack.com/en/unit/synth" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-lorae220-920" data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="m5stack" data-q="unitlorae220920m5stackloragrove">
+  <div class="module-media" role="img" aria-label="Unit LoRaE220-920"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit LoRaE220-920</h3>
+  <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
+  <p class="module-note">E220-900T22S (LLCC68) LoRa unit tuned for the 920MHz band.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥305–335</span><a href="https://docs.m5stack.com/en/unit/lorae220-920" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-catm-gnss" data-cat="wireless" data-provides="cellular gps" data-connector="grove" data-brand="m5stack" data-q="unitcatmgnssm5stackcellular(catmnbiot)·gpsgnssgrove">
+  <div class="module-media" role="img" aria-label="Unit CatM GNSS"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit CatM GNSS</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Cellular (Cat-M/NB-IoT) · GPS/GNSS</p>
+  <p class="module-note">SIM7080G cellular and GNSS unit supporting Cat-M and NB-IoT.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥445–495</span><a href="https://docs.m5stack.com/en/unit/catm-gnss" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rtc" data-cat="sensing" data-provides="rtc" data-connector="grove" data-brand="m5stack" data-q="unitrtcm5stackrtcgrove">
+  <div class="module-media" role="img" aria-label="Unit RTC"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RTC</h3>
+  <p class="module-provides"><span class="mono">Provides</span> RTC</p>
+  <p class="module-note">HYM8563 real-time clock unit on I2C 0x51 with a backup cell.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://docs.m5stack.com/en/unit/rtc" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-8servos" data-cat="actuator" data-provides="motor" data-connector="grove" data-brand="m5stack" data-q="unit8servosm5stackmotordrivergrove">
+  <div class="module-media" role="img" aria-label="Unit 8Servos"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit 8Servos</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Motor driver</p>
+  <p class="module-note">Eight-channel servo driver unit with current sensing.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥65–70</span><a href="https://docs.m5stack.com/en/unit/8servos" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-oled-1-3" data-cat="display" data-provides="display" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicoled1.3sparkfundisplayqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic OLED 1.3"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic OLED 1.3</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.3in 128x64 OLED over Qwiic.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.sparkfun.com/sparkfun-qwiic-oled-1-3in-128x64.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-dtof-tmf8821" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicdtofimagertmf8821sparkfunlaserrangingqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic dToF Imager TMF8821"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic dToF Imager TMF8821</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">TMF8821 direct time-of-flight imager with depth output.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥145–165</span><a href="https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8821.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-mini-tof-vl53l5cx" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicminitofimagervl53l5cxsparkfunlaserrangingqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic Mini ToF Imager VL53L5CX"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic Mini ToF Imager VL53L5CX</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">Compact VL53L5CX module with 8x8 multi-zone ranging.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥240–265</span><a href="https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-tof-imager-vl53l5cx" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="qwiictofimagervl53l5cxsparkfunlaserrangingqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic ToF Imager VL53L5CX"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic ToF Imager VL53L5CX</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">Standard-size VL53L5CX 8x8 ranging module with mounting holes.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥300–330</span><a href="https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-imu-9dof" data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="9dofimuicm20948sparkfunimuqwiic">
+  <div class="module-media" role="img" aria-label="9DoF IMU ICM-20948"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>9DoF IMU ICM-20948</h3>
+  <p class="module-provides"><span class="mono">Provides</span> IMU</p>
+  <p class="module-note">ICM-20948 nine-axis IMU with magnetometer over Qwiic.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥200–225</span><a href="https://www.sparkfun.com/sparkfun-9dof-imu-breakout-icm-20948-qwiic.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-vr-imu-bno086" data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="vrimubno086sparkfunimuqwiic">
+  <div class="module-media" role="img" aria-label="VR IMU BNO086"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>VR IMU BNO086</h3>
+  <p class="module-provides"><span class="mono">Provides</span> IMU</p>
+  <p class="module-note">BNO086 nine-axis IMU with on-chip sensor fusion for orientation work.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥320–355</span><a href="https://www.sparkfun.com/sparkfun-vr-imu-breakout-bno086-qwiic.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-air-quality-bmv080" data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="airqualitybmv080sparkfuntemphumiditypressureqwiic">
+  <div class="module-media" role="img" aria-label="Air Quality BMV080"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Air Quality BMV080</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
+  <p class="module-note">BMV080 particulate sensor reporting PM1, PM2.5 and PM10.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥550–610</span><a href="https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-co2-stc31" data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="co2sensorstc31sparkfuntemphumiditypressureqwiic">
+  <div class="module-media" role="img" aria-label="CO2 Sensor STC31"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>CO2 Sensor STC31</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Temp/humidity/pressure</p>
+  <p class="module-note">STC31 NDIR CO2 sensor with a range up to 100 percent.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥830–915</span><a href="https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-ov5640-camera-fisheye" data-cat="camera" data-provides="camera" data-connector="headers-soldered" data-brand="sparkfun" data-q="ov5640cameraboard5mpfisheyesparkfuncameraheaderssoldered">
+  <div class="module-media" role="img" aria-label="OV5640 Camera Board 5MP Fisheye"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>OV5640 Camera Board 5MP Fisheye</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Camera</p>
+  <p class="module-note">5MP DVP camera with a fisheye lens; it needs a direct ribbon connection rather than a Qwiic port.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥195–215</span><a href="https://www.sparkfun.com/ov5640-camera-board-5-megapixel-2592x1944-fisheye-lens.html" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-22inch-epaper" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.22inchepaperwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.22inch e-Paper"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.22inch e-Paper</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.22in 192x176 mono e-paper module over 3 or 4-wire SPI with 0.6s partial refresh.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.22inch_e-Paper/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-54inch-epaper-e6" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.54inchepaper(e)wavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.54inch e-Paper (E)"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.54inch e-Paper (E)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.54in 240x240 E6 full-colour e-paper module, roughly 27 seconds for a full refresh.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.54inch_e-Paper_E/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-5inch-epaper" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="5inchepaperwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="5inch e-Paper"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>5inch e-Paper</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">5in 960x552 mono e-paper module with 0.7s partial and 1.8s full refresh.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/5inch_e-Paper/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-7-5inch-epaper-e6" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="7.5inchepaper(e)wavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="7.5inch e-Paper (E)"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>7.5inch e-Paper (E)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">7.5in 1024x600 E6 full-colour e-paper module, about 23 seconds per full refresh.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/7.5inch_e-Paper_E/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-46inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.46inchtouchlcdmodulewavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.46inch Touch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.46inch Touch LCD Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">1.46in 412x412 round IPS touch module with QSPI display and I2C touch.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.46inch_Touch_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-85inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.85inchtouchlcdmodulewavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.85inch Touch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.85inch Touch LCD Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">1.85in 360x360 IPS touch module built on an ST77916 with a CST816S controller.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.85inch_Touch_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-0-71inch-dualeye-lcd" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="0.71inchdualeyelcdmodulewavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="0.71inch DualEye LCD Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>0.71inch DualEye LCD Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">0.71in dual-eye 160x160 IPS module using a GC9D01 over 4-wire SPI.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/0.71inch_DualEye_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-83inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.83inchtouchlcdmodulewavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.83inch Touch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.83inch Touch LCD Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">1.83in 240x284 IPS touch module with an ST7789P panel and CST816D controller.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.83inch_Touch_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-42inch-oled" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.42incholedmodulewavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="2.42inch OLED Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>2.42inch OLED Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">2.42in 128x64 white OLED module on an SSD1309 with SPI or I2C wiring.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/2.42inch_OLED_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-54inch-oled" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.54incholedmodulewavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.54inch OLED Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.54inch OLED Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.54in 128x64 white OLED module on an SSD1309 with SPI or I2C wiring.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.54inch_OLED_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-13inch-touch-epaper-hat" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="2.13inchtouchepaperhatwavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="2.13inch Touch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>2.13inch Touch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">2.13in 250x122 e-paper with capacitive touch over SPI at 3.3 or 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/2.13inch_Touch_e-Paper_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-9inch-touch-epaper-hat" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="2.9inchtouchepaperhatwavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="2.9inch Touch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>2.9inch Touch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">2.9in 296x128 e-paper with capacitive touch, four greys, over SPI.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/2.9inch_Touch_e-Paper_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-3-97inch-epaper-hat-plus" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="3.97inchepaperhat+wavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="3.97inch e-Paper HAT+"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>3.97inch e-Paper HAT+</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">3.97in 800x480 mono e-paper with four greys over SPI on a 99.5x60mm driver board.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/3.97inch_e-Paper_HAT+/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-7-5inch-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="7.5inchepaperhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="7.5inch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>7.5inch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">7.5in 800x480 mono e-paper with a 163.2x97.92mm active area.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/7.5inch_e-Paper_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-3inch-lcd-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.3inchlcdhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.3inch LCD HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.3inch LCD HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.3in 240x240 IPS panel on an ST7789VM over SPI at 3.3V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.3inch_LCD_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-23inch-oled-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.23incholedhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="2.23inch OLED HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>2.23inch OLED HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">2.23in 128x32 white OLED on an SSD1305, usable over I2C or SPI, rated -40 to 70C.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/2.23inch_OLED_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-lcd1602-i2c-module" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="lcd1602i2cmodulewavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="LCD1602 I2C Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>LCD1602 I2C Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">16x2 character LCD driven by an AiP31068L over I2C at address 0x7C, 3.3 or 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/LCD1602_I2C_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-tof-mini-range-sensor" data-cat="sensing" data-provides="laser" data-connector="headers-soldered" data-brand="waveshare" data-q="tofminirangesensorwavesharelaserrangingheaderssoldered">
+  <div class="module-media" role="img" aria-label="TOF MINI Range Sensor"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>TOF MINI Range Sensor</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">940nm VCSEL laser ranging over 0.02-4m with a 25-30 degree field and up to 90Hz.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/TOF-MINI-Range-Sensor/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-uart-fingerprint-f" data-cat="sensing" data-provides="fingerprint" data-connector="headers-soldered" data-brand="waveshare" data-q="uartfingerprintsensor(f)wavesharefingerprintheaderssoldered">
+  <div class="module-media" role="img" aria-label="UART Fingerprint Sensor (F)"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>UART Fingerprint Sensor (F)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Fingerprint</p>
+  <p class="module-note">Capacitive fingerprint module at 508 DPI holding 1000 templates with sub-0.5s 1:N matching over UART.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/UART_Fingerprint_Sensor_F/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-modulino-latch-relay" data-cat="actuator" data-provides="relay" data-connector="qwiic" data-brand="waveshare" data-q="modulinolatchrelaywavesharerelayqwiic">
+  <div class="module-media" role="img" aria-label="Modulino Latch Relay"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Modulino Latch Relay</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Relay</p>
+  <p class="module-note">Qwiic latching relay that keeps its contact state when unpowered, up to 30V DC, at I2C 0x15.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/Modulino-Latch-Relay/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-modulino-motors" data-cat="actuator" data-provides="motor" data-connector="qwiic" data-brand="waveshare" data-q="modulinomotorswavesharemotordriverqwiic">
+  <div class="module-media" role="img" aria-label="Modulino Motors"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Modulino Motors</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Motor driver</p>
+  <p class="module-note">Qwiic dual H-bridge driver on a MAX22211 taking 5-24V and rated 3.8A per channel.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/Modulino-Motors/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rs485" data-cat="industrial" data-provides="rs485" data-connector="grove" data-brand="m5stack" data-q="unitrs485m5stackrs485grove">
+  <div class="module-media" role="img" aria-label="Unit RS485"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RS485</h3>
+  <p class="module-provides"><span class="mono">Provides</span> RS485</p>
+  <p class="module-note">RS485-to-TTL unit that plugs into a Grove port, 32x24x10.2mm.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥50–55</span><a href="https://docs.m5stack.com/en/unit/rs485" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rs485-iso" data-cat="industrial" data-provides="rs485" data-connector="grove" data-brand="m5stack" data-q="unitrs485isom5stackrs485grove">
+  <div class="module-media" role="img" aria-label="Unit RS485-ISO"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RS485-ISO</h3>
+  <p class="module-provides"><span class="mono">Provides</span> RS485</p>
+  <p class="module-note">Isolated RS485 unit rated to 1000V with up to 256 nodes and +/-15kV ESD protection.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://docs.m5stack.com/en/unit/rs485_iso" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-can" data-cat="industrial" data-provides="can" data-connector="grove" data-brand="m5stack" data-q="unitcanm5stackcangrove">
+  <div class="module-media" role="img" aria-label="Unit CAN"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit CAN</h3>
+  <p class="module-provides"><span class="mono">Provides</span> CAN</p>
+  <p class="module-note">Isolated CAN unit on a CA-IS3050G, 1000V isolation, up to 1Mbps and 110 nodes.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥110–120</span><a href="https://docs.m5stack.com/en/unit/can" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-mini-can" data-cat="industrial" data-provides="can" data-connector="grove" data-brand="m5stack" data-q="unitminicanm5stackcangrove">
+  <div class="module-media" role="img" aria-label="Unit Mini CAN"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Mini CAN</h3>
+  <p class="module-provides"><span class="mono">Provides</span> CAN</p>
+  <p class="module-note">Compact CAN unit on a TJA1051T/3, up to 1Mbit/s with a 9-24V HT3.96 terminal.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://docs.m5stack.com/en/unit/mini_can" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-atomic-tfcard-base" data-cat="storage" data-provides="sd_card" data-connector="m5bus" data-brand="m5stack" data-q="atomictfcardbasem5stacksdcardmbus">
+  <div class="module-media" role="img" aria-label="Atomic TFCard Base"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">M-Bus</span></div>
+  <h3>Atomic TFCard Base</h3>
+  <p class="module-provides"><span class="mono">Provides</span> SD card</p>
+  <p class="module-note">microSD base for the Atom family, FAT/FAT32 up to 16GB, 48x24x18mm.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥40–45</span><a href="https://docs.m5stack.com/en/atom/tfcard_base" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-atomic-rs485-base" data-cat="industrial" data-provides="rs485" data-connector="m5bus" data-brand="m5stack" data-q="atomicrs485basem5stackrs485mbus">
+  <div class="module-media" role="img" aria-label="Atomic RS485 Base"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">M-Bus</span></div>
+  <h3>Atomic RS485 Base</h3>
+  <p class="module-provides"><span class="mono">Provides</span> RS485</p>
+  <p class="module-note">RS485 base for Atom with an SP3485EE and a 6-24V to 5V DC-DC on a VH-3.96 port.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://docs.m5stack.com/en/atom/rs485_base" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-atomic-can-base" data-cat="industrial" data-provides="can" data-connector="m5bus" data-brand="m5stack" data-q="atomiccanbasem5stackcanmbus">
+  <div class="module-media" role="img" aria-label="Atomic CAN Base"></div>
+  <div class="module-top"><span class="module-brand">M5Stack</span><span class="module-conn mono">M-Bus</span></div>
+  <h3>Atomic CAN Base</h3>
+  <p class="module-provides"><span class="mono">Provides</span> CAN</p>
+  <p class="module-note">Isolated CAN base for Atom on a CA-IS3050G at 1Mbps and 110 nodes via HT3.96.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> M5Stack</p>
+  <div class="module-foot"><span class="mono">¥70–75</span><a href="https://docs.m5stack.com/en/atom/can_base" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-0-96inch-transparent-oled" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="0.96inchtransparentoledwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="0.96inch Transparent OLED"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>0.96inch Transparent OLED</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">0.96in 128x64 transparent OLED on an SSD1312, 4-wire SPI by default with a solder jumper for I2C.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/0.96inch_Transparent_OLED/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-47inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.47inchtouchlcdwavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.47inch Touch LCD"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.47inch Touch LCD</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">1.47in 172x320 IPS module pairing a JD9853 panel with an AXS5106L touch controller at 3.3 or 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.47inch_Touch_LCD/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-9inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.9inchtouchlcdwavesharedisplay·touchheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.9inch Touch LCD"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.9inch Touch LCD</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display · Touch</p>
+  <p class="module-note">1.9in 170x320 IPS module with an ST7789V2 panel and a CST816 touch controller at 3.3 or 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.9inch_Touch_LCD/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-0-85inch-lcd-module" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="0.85inchlcdmodulewavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="0.85inch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>0.85inch LCD Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">0.85in 128x128 IPS panel on a GC9107 over SPI at 3.3V, with supply and logic levels that must match.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/0.85inch_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-83inch-lcd-module" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.83inchlcdmodulewavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.83inch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.83inch LCD Module</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.83in IPS module where Rev1 uses an NV3030B at 240x280 and Rev2 an ST7789P at 240x284, at 3.3 or 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.83inch_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-44inch-lcd-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.44inchlcdhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="1.44inch LCD HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>1.44inch LCD HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">1.44in 128x128 TFT HAT on an ST7735S over SPI at 3.3V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/1.44inch_LCD_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-esp32-s3-lr1121-xf" data-cat="wireless" data-provides="lora" data-connector="headers-soldered" data-brand="waveshare" data-q="esp32s3lr1121xfwaveshareloraheaderssoldered">
+  <div class="module-media" role="img" aria-label="ESP32-S3-LR1121-XF"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>ESP32-S3-LR1121-XF</h3>
+  <p class="module-provides"><span class="mono">Provides</span> LoRa</p>
+  <p class="module-note">LR1121 stamp-hole module covering 850-930MHz, 1.9-2.1GHz and 2.4-2.5GHz at up to 22dBm in 19x22mm with an IPEX-1 antenna.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/ESP32-S3-LR1121-XF/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-can-pal" data-cat="industrial" data-provides="can" data-connector="headers-soldered" data-brand="adafruit" data-q="adafruitcanpalcanbustransceiveradafruitcanheaderssoldered">
+  <div class="module-media" role="img" aria-label="Adafruit CAN Pal - CAN Bus Transceiver"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>Adafruit CAN Pal - CAN Bus Transceiver</h3>
+  <p class="module-provides"><span class="mono">Provides</span> CAN</p>
+  <p class="module-note">CAN transceiver breakout with 3.3V logic that adds one CAN bus to an ESP32 over header pins.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥35–40</span><a href="https://www.adafruit.com/product/5708" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-drv2605l-haptic" data-cat="storage" data-provides="haptic" data-connector="stemma" data-brand="adafruit" data-q="adafruitdrv2605lhapticmotorcontrolleradafruithapticstemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit DRV2605L Haptic Motor Controller"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit DRV2605L Haptic Motor Controller</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Haptic</p>
+  <p class="module-note">DRV2605L haptic driver over STEMMA QT or Qwiic for ERM and LRA motors.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥75–80</span><a href="https://www.adafruit.com/product/2305" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-max98357-amp" data-cat="audio" data-provides="speaker" data-connector="headers-soldered" data-brand="adafruit" data-q="adafruitstereoi2s3wamplifier(max98357)adafruitspeakerheaderssoldered">
+  <div class="module-media" role="img" aria-label="Adafruit Stereo I2S 3W Amplifier (MAX98357)"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>Adafruit Stereo I2S 3W Amplifier (MAX98357)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Speaker</p>
+  <p class="module-note">Stereo I2S 3W amplifier built on two MAX98357s that drives small speakers from header pins.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://www.adafruit.com/product/6513" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-veml7700-lux" data-cat="sensing" data-provides="light_sensor" data-connector="stemma" data-brand="adafruit" data-q="adafruitveml7700luxsensoradafruitlightstemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit VEML7700 Lux Sensor"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit VEML7700 Lux Sensor</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Light</p>
+  <p class="module-note">I2C ambient light sensor reading up to roughly 120 klux over STEMMA QT.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://www.adafruit.com/product/4162" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-vl53l5cx-tof" data-cat="sensing" data-provides="laser" data-connector="stemma" data-brand="adafruit" data-q="adafruitvl53l5cxtof8x8adafruitlaserrangingstemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit VL53L5CX ToF 8x8"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit VL53L5CX ToF 8x8</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">8x8 multizone time-of-flight ranging to about 4m over I2C on STEMMA QT.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/6503" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-vl53l7cx-tof" data-cat="sensing" data-provides="laser" data-connector="stemma" data-brand="adafruit" data-q="adafruitvl53l7cxtof8x8widefovadafruitlaserrangingstemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit VL53L7CX ToF 8x8 Wide FOV"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit VL53L7CX ToF 8x8 Wide FOV</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">8x8 time-of-flight sensor with a 90-degree field of view, wider than the L5CX, over STEMMA QT.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/6574" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-adxl343" data-cat="sensing" data-provides="imu" data-connector="stemma" data-brand="adafruit" data-q="adxl343tripleaxisaccelerometeradafruitimustemmaqt">
+  <div class="module-media" role="img" aria-label="ADXL343 Triple-Axis Accelerometer"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>ADXL343 Triple-Axis Accelerometer</h3>
+  <p class="module-provides"><span class="mono">Provides</span> IMU</p>
+  <p class="module-note">Three-axis accelerometer selectable from 2g to 16g over I2C or SPI with STEMMA QT.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥55–60</span><a href="https://www.adafruit.com/product/4097" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-chronodot-rtc" data-cat="sensing" data-provides="rtc" data-connector="headers-soldered" data-brand="adafruit" data-q="chronodotultraprecisertc(ds3231)adafruitrtcheaderssoldered">
+  <div class="module-media" role="img" aria-label="ChronoDot - Ultra-precise RTC (DS3231)"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>ChronoDot - Ultra-precise RTC (DS3231)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> RTC</p>
+  <p class="module-note">DS3231 real-time clock module with a temperature-compensated crystal and battery backup over I2C.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥160–180</span><a href="https://www.adafruit.com/product/255" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-mini-dtof-tmf8820" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicminidtofimagertmf8820sparkfunlaserrangingqwiic">
+  <div class="module-media" role="img" aria-label="SparkFun Qwiic Mini dToF Imager - TMF8820"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>SparkFun Qwiic Mini dToF Imager - TMF8820</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">Mini dToF module on a TMF8820 with 3x3 zones over Qwiic.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥145–160</span><a href="https://www.sparkfun.com/products/SEN-19218" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-mini-dtof-tmf8821" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicminidtofimagertmf8821sparkfunlaserrangingqwiic">
+  <div class="module-media" role="img" aria-label="SparkFun Qwiic Mini dToF Imager - TMF8821"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>SparkFun Qwiic Mini dToF Imager - TMF8821</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Laser ranging</p>
+  <p class="module-note">Mini dToF module on a TMF8821 with finer zones over Qwiic.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">¥150–170</span><a href="https://www.sparkfun.com/products/SEN-19451" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-13inch-epaper-hat-b" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.13inchepaperhat(b)wavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="2.13inch e-Paper HAT (B)"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>2.13inch e-Paper HAT (B)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">2.13in 250x122 black/white/red e-paper HAT over SPI at 3.3 or 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/2.13inch_e-Paper_HAT_B/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-15inch-epaper-hat-plus-g" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.15inchepaperhat+(g)wavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="2.15inch e-Paper HAT+ (G)"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>2.15inch e-Paper HAT+ (G)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">2.15in 296x160 four-colour (black/white/red/yellow) e-paper HAT over SPI.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/2.15inch_e-Paper_HAT+_G/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-3-6inch-epaper-hat-plus-e" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="3.6inchepaperhat+(e)wavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="3.6inch e-Paper HAT+ (E)"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>3.6inch e-Paper HAT+ (E)</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">3.6in 600x400 E6 full-colour e-paper HAT over 3 or 4-wire SPI, roughly 15 seconds per full refresh.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/3.6inch_e-Paper_HAT+_E/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-4-26inch-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="4.26inchepaperhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="4.26inch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>4.26inch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">4.26in 800x480 mono e-paper HAT over SPI on a 107x64mm driver board.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/4.26inch_e-Paper_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-6inch-hd-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="6inchhdepaperhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="6inch HD e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>6inch HD e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">6in 1448x1072 high-resolution e-paper supporting USB, SPI, I80 or I2C and running from 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/6inch_HD_e-Paper_HAT/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-7-8inch-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="7.8inchepaperhatwavesharedisplayheaderssoldered">
+  <div class="module-media" role="img" aria-label="7.8inch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">Waveshare</span><span class="module-conn mono">Headers soldered</span></div>
+  <h3>7.8inch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">Provides</span> Display</p>
+  <p class="module-note">7.8in 1872x1404 large-format e-paper with USB, SPI or I80 input at 5V.</p>
+  <p class="module-compat"><span class="mono">Compatible</span> Any board</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/7.8inch_e-Paper_HAT/" rel="noopener">Official page ↗</a></div>
 </article></div>
   <div class="empty-state" data-module-empty hidden>
     <p class="empty-mark" aria-hidden="true">∅</p>
@@ -549,7 +1280,7 @@
       </div>
       <div>
         <h2>Updated</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">Static · no tracking · no external requests</p>
       </div>
     </div>

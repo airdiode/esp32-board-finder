@@ -6,9 +6,9 @@
 
 ## 现在有什么
 
-- 12 个品牌、100 款开发板、8 款裸模组、57 件扩展模组（共 108 条板卡记录）。
+- 12 个品牌、313 款开发板、11 款裸模组、141 件扩展模组（共 324 条板卡记录）。
 - 六组功能筛选（35 个 chip，AND 组合）、扩展模组开关、facet 计数、搜索、8 种排序。
-- 独立 `/modules/` 扩展模组目录：57 件模组，按能力、连接器、品牌筛选，标注兼容板与官方来源。
+- 独立 `/modules/` 扩展模组目录：90 件模组，按能力、连接器、品牌筛选，标注兼容板与官方来源。
 - 官方产品覆盖清单：`docs/COVERAGE.md`（按品牌记录盘点入口）；未收型号与下一轮优先级见 `docs/COVERAGE-GAPS.md`。
 - 交接与继续开发：`docs/HANDOFF.md`（当前状态、数据规则、下一批步骤）。
 - 每块板卡配本地 WebP 产品图（用户提供，来源记录在 `data/board-images.json`）；说明见 `docs/IMAGE-NOTES.md`。
@@ -110,10 +110,10 @@ python3 tools/serve.py 8765          # 指定端口
 
 ## 已知边界
 
-- 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 108 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
+- 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 324 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 99 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈173 KB，gzip ≈19.2 KB。
+- Lighthouse（移动端，gzip）：Performance 99 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈445 KB，gzip ≈37.5 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可

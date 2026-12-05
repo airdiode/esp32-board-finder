@@ -1,0 +1,208 @@
+{
+  "version": "1.0",
+  "generated_from": "/Users/jianghui/Documents/GitHub 管家/esp32-board-finder/libraries",
+  "libraries": [
+    {
+      "id": "zephyr_catalog",
+      "name": "Zephyr 支持硬件",
+      "title": "Zephyr 支持硬件目录 · 1215 块板卡",
+      "entry": "libraries/zephyr_catalog/index.html",
+      "count": 1215,
+      "unit": "块板卡",
+      "unit_key": "boards",
+      "scope": "跨厂商板级索引：SoC / 架构 / Flash / RAM / 功能矩阵，含 1215 板与 234 shield。",
+      "size_mb": 98,
+      "cover": "assets/img/matrix/zephyr_catalog.webp",
+      "brands": [],
+      "home": "https://docs.zephyrproject.org/latest/boards/index.html",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "m5stack_product_library",
+      "name": "M5Stack 产品资料库",
+      "title": "M5Stack 产品资料库 · 523 款产品 / 2026 官方画册",
+      "entry": "libraries/m5stack_product_library/index.html",
+      "count": 523,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "M5Stack 全系产品，含 ESP32 板卡与大量 Unit/Module 配件。",
+      "size_mb": 238,
+      "cover": "assets/img/matrix/m5stack_product_library.webp",
+      "brands": [
+        "m5stack"
+      ],
+      "home": "https://docs.m5stack.com/en/products",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "waveshare_catalog",
+      "name": "Waveshare 产品目录",
+      "title": "Waveshare 产品目录 · 网页版",
+      "entry": "libraries/waveshare_catalog/网页版/index.html",
+      "count": 574,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "微雪/微雪 Waveshare 全系，ESP32 与 RP2040/RP2350 等混合。",
+      "size_mb": 67,
+      "cover": "assets/img/matrix/waveshare_catalog.webp",
+      "brands": [
+        "waveshare"
+      ],
+      "home": "https://www.waveshare.com/product/esp32.htm",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "elecrow_catalog",
+      "name": "Elecrow 产品目录",
+      "title": "Elecrow 产品目录 · 2026",
+      "entry": "libraries/elecrow_catalog/build/index.html",
+      "count": 517,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "Elecrow 全系，含 CrowPanel 显示与工业模块。",
+      "size_mb": 51,
+      "cover": "assets/img/matrix/elecrow_catalog.webp",
+      "brands": [
+        "elecrow"
+      ],
+      "home": "https://www.elecrow.com/",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "lilygo_catalog",
+      "name": "LILYGO 产品资料库",
+      "title": "LILYGO 产品资料库",
+      "entry": "libraries/lilygo_catalog/library/index.html",
+      "count": 115,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "LilyGO 全系（ESP32 为主，另有 nRF/K210/SF32 型号）。",
+      "size_mb": 65,
+      "cover": "assets/img/matrix/lilygo_catalog.webp",
+      "brands": [
+        "lilygo"
+      ],
+      "home": "https://www.lilygo.cc/",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "heltec_library",
+      "name": "Heltec 开源硬件资料库",
+      "title": "Heltec 开源硬件产品资料库",
+      "entry": "libraries/heltec_library/index.html",
+      "count": 85,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "Heltec 全系（ESP32 与 nRF52 双线）。",
+      "size_mb": 259,
+      "cover": "assets/img/matrix/heltec_library.webp",
+      "brands": [
+        "heltec"
+      ],
+      "home": "https://heltec.org/products",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "heltec_product_library",
+      "name": "Heltec 产品资料库",
+      "title": "Heltec 产品资料库",
+      "entry": "libraries/heltec_product_library/index.html",
+      "count": 85,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "Heltec 产品册版本，含产品页与参数。",
+      "size_mb": 234,
+      "cover": "assets/img/matrix/heltec_product_library.webp",
+      "brands": [
+        "heltec"
+      ],
+      "home": "https://heltec.org/products",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "dfrobot_catalog",
+      "name": "DFRobot 开发板产品目录",
+      "title": "DFRobot 开发板产品目录 · 134 款",
+      "entry": "libraries/dfrobot_catalog/index.html",
+      "count": 134,
+      "unit": "款",
+      "unit_key": "items",
+      "scope": "DFRobot 开发板与 Gravity 模组，含 AVR/K210/x86。",
+      "size_mb": 103,
+      "cover": "assets/img/matrix/dfrobot_catalog.webp",
+      "brands": [
+        "dfrobot"
+      ],
+      "home": "https://www.dfrobot.com/",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "seeed_xiao_catalog",
+      "name": "Seeed XIAO 系列",
+      "title": "Seeed Studio XIAO 系列产品目录 · 2026",
+      "entry": "libraries/seeed_xiao_catalog/index.html",
+      "count": 23,
+      "unit": "款板卡",
+      "unit_key": "boards",
+      "scope": "XIAO 系列：SAMD21 / RP2040 / RP2350 / nRF52840 / ESP32 多家族。",
+      "size_mb": 6,
+      "cover": "assets/img/matrix/seeed_xiao_catalog.webp",
+      "brands": [
+        "seeed"
+      ],
+      "home": "https://www.seeedstudio.com/catalogsearch/result/?q=XIAO",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "sparkfun_esp32_library",
+      "name": "SparkFun ESP32 资料库",
+      "title": "SparkFun ESP32 产品资料库",
+      "entry": "libraries/sparkfun_esp32_library/index.html",
+      "count": 92,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "SparkFun ESP32 相关板卡与 Qwiic 模组。",
+      "size_mb": 159,
+      "cover": "assets/img/matrix/sparkfun_esp32_library.webp",
+      "brands": [
+        "sparkfun"
+      ],
+      "home": "https://www.sparkfun.com/categories/305",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "um_library",
+      "name": "Unexpected Maker 产品目录",
+      "title": "Unexpected Maker 产品目录 2026",
+      "entry": "libraries/um_library/catalog/catalog.html",
+      "count": 39,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "Unexpected Maker 全系（ESP32 为主）。",
+      "size_mb": 58,
+      "cover": "assets/img/matrix/um_library.webp",
+      "brands": [
+        "unexpected-maker"
+      ],
+      "home": "https://www.unexpectedmaker.com/",
+      "updated": "2026-12-05"
+    },
+    {
+      "id": "adafruit_esp32_library",
+      "name": "Adafruit ESP32 产品目录",
+      "title": "Adafruit ESP32 产品目录",
+      "entry": "libraries/adafruit_esp32_library/build/catalog.html",
+      "count": 209,
+      "unit": "款产品",
+      "unit_key": "products",
+      "scope": "Adafruit ESP32 相关板卡与 STEMMA QT 模组。",
+      "size_mb": 87,
+      "cover": "assets/img/matrix/adafruit_esp32_library.webp",
+      "brands": [
+        "adafruit"
+      ],
+      "home": "https://www.adafruit.com/category/845",
+      "updated": "2026-12-05"
+    }
+  ]
+}

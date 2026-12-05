@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>扩展模组目录 — ESP32 选板器</title>
-<meta name="description" content="这里是模组层，不是板载功能。按能力分类浏览 57 件模组，确认连接器、兼容品牌和官方来源。">
+<meta name="description" content="这里是模组层，不是板载功能。按能力分类浏览模组，确认连接器、兼容品牌和官方来源。">
 <link rel="canonical" href="https://airdiode.github.io/esp32-board-finder/modules/">
 <link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/modules/">
 <link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/modules/">
@@ -15,17 +15,18 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ESP32 选板器">
 <meta property="og:title" content="扩展模组目录 — ESP32 选板器">
-<meta property="og:description" content="这里是模组层，不是板载功能。按能力分类浏览 57 件模组，确认连接器、兼容品牌和官方来源。">
+<meta property="og:description" content="这里是模组层，不是板载功能。按能力分类浏览模组，确认连接器、兼容品牌和官方来源。">
 <meta property="og:url" content="https://airdiode.github.io/esp32-board-finder/modules/">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="扩展模组目录 — ESP32 选板器">
-<meta name="twitter:description" content="这里是模组层，不是板载功能。按能力分类浏览 57 件模组，确认连接器、兼容品牌和官方来源。">
+<meta name="twitter:description" content="这里是模组层，不是板载功能。按能力分类浏览模组，确认连接器、兼容品牌和官方来源。">
 
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/style.css">
-
+<link rel="stylesheet" href="../assets/module-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="modules">
 <a class="skip-link" href="#main">跳到主要内容</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="菜单">
       <a href="../">首页</a>
       <a href="../modules/" class="active" aria-current="page">模组</a>
+      <a href="../matrix/">资料矩阵</a>
       <a href="../about/">数据说明</a>
       <a href="../compare/" class="nav-compare">对比 <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -97,8 +99,8 @@
   <header class="modules-head">
     <p class="section-kicker">MODULES</p>
     <h1 class="display">扩展模组目录</h1>
-    <p class="lede">这里是模组层，不是板载功能。按能力分类浏览 57 件模组，确认连接器、兼容品牌和官方来源。</p>
-    <p class="modules-count"><span data-module-count>57</span> <span>件模组</span></p>
+    <p class="lede">这里是模组层，不是板载功能。按能力分类浏览模组，确认连接器、兼容品牌和官方来源。</p>
+    <p class="modules-count"><span data-module-count>141</span> <span>件模组</span></p>
   </header>
 
   <section class="module-filters" aria-labelledby="module-filter-title">
@@ -111,415 +113,1144 @@
       </form>
     </div>
     <div class="module-cat-chips" data-module-cats>
-      <button class="chip" type="button" data-module-cat="" aria-pressed="true"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">全部</span><span class="chip-count">57</span></button><button class="chip" type="button" data-module-cat="display" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">显示</span><span class="chip-count">15</span></button><button class="chip" type="button" data-module-cat="camera" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">摄像</span><span class="chip-count">2</span></button><button class="chip" type="button" data-module-cat="wireless" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">无线与定位</span><span class="chip-count">10</span></button><button class="chip" type="button" data-module-cat="nfc" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">NFC / RFID</span><span class="chip-count">3</span></button><button class="chip" type="button" data-module-cat="sensing" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">传感</span><span class="chip-count">22</span></button><button class="chip" type="button" data-module-cat="audio" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">音频</span><span class="chip-count">2</span></button><button class="chip" type="button" data-module-cat="storage" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">存储</span><span class="chip-count">1</span></button><button class="chip" type="button" data-module-cat="industrial" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">工业与总线</span><span class="chip-count">1</span></button><button class="chip" type="button" data-module-cat="actuator" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">执行器</span><span class="chip-count">4</span></button>
+      <button class="chip" type="button" data-module-cat="" aria-pressed="true"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">全部</span><span class="chip-count">141</span></button><button class="chip" type="button" data-module-cat="display" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">显示</span><span class="chip-count">49</span></button><button class="chip" type="button" data-module-cat="camera" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">摄像</span><span class="chip-count">5</span></button><button class="chip" type="button" data-module-cat="wireless" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">无线与定位</span><span class="chip-count">15</span></button><button class="chip" type="button" data-module-cat="nfc" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">NFC / RFID</span><span class="chip-count">5</span></button><button class="chip" type="button" data-module-cat="sensing" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">传感</span><span class="chip-count">42</span></button><button class="chip" type="button" data-module-cat="audio" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">音频</span><span class="chip-count">7</span></button><button class="chip" type="button" data-module-cat="storage" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">存储</span><span class="chip-count">3</span></button><button class="chip" type="button" data-module-cat="industrial" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">工业与总线</span><span class="chip-count">8</span></button><button class="chip" type="button" data-module-cat="actuator" aria-pressed="false"><span class="chip-box" aria-hidden="true"></span><span class="chip-label">执行器</span><span class="chip-count">10</span></button>
     </div>
     <div class="module-filter-row">
       <label class="select-wrap"><span>连接器</span><select data-module-connector><option value="">全部连接器</option><option value="crowtail">Crowtail</option><option value="featherwing">FeatherWing</option><option value="gravity">Gravity</option><option value="grove">Grove</option><option value="headers-soldered">排针已焊</option><option value="m5bus">M-Bus</option><option value="qwiic">Qwiic</option><option value="stemma">STEMMA QT</option><option value="xiao">XIAO</option></select></label>
-      <label class="select-wrap"><span>品牌</span><select data-module-brand><option value="">全部品牌</option><option value="adafruit">Adafruit</option><option value="elecrow">Elecrow</option><option value="sparkfun">SparkFun</option><option value="m5stack">明栈 M5Stack</option><option value="seeed">矽递 Seeed</option><option value="dfrobot">达尔闻 DFRobot</option></select></label>
+      <label class="select-wrap"><span>品牌</span><select data-module-brand><option value="">全部品牌</option><option value="adafruit">Adafruit</option><option value="elecrow">Elecrow</option><option value="sparkfun">SparkFun</option><option value="waveshare">微雪 Waveshare</option><option value="m5stack">明栈 M5Stack</option><option value="seeed">矽递 Seeed</option><option value="dfrobot">达尔闻 DFRobot</option></select></label>
       <button class="btn btn-quiet" type="button" data-module-reset>清空条件</button>
     </div>
     <p class="module-layer-note">模组需要另购；同一模组可属于多个能力分类。兼容性按连接器、品牌白名单和具体板白名单判断，不等同于板载。</p>
   </section>
 
-  <div class="module-grid" data-module-grid><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitlcd明栈m5stack屏幕grove">
+  <div class="module-grid" data-module-grid><article class="module-tile" data-module-card data-module-id="m5stack-unit-lcd" data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitlcd明栈m5stack屏幕grove">
+  <div class="module-media" role="img" aria-label="Unit LCD"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit LCD</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">1.14 英寸 135×240 彩色屏，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥59–69</span><a href="https://docs.m5stack.com/en/unit/lcd" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitoled1.3明栈m5stack屏幕grove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-oled-1-3" data-cat="display" data-provides="display" data-connector="grove" data-brand="m5stack" data-q="unitoled1.3明栈m5stack屏幕grove">
+  <div class="module-media is-empty" role="img" aria-label="Unit OLED 1.3"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit OLED 1.3</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">1.3 英寸 128×64 单色 OLED，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥49–59</span><a href="https://docs.m5stack.com/en/arduino/projects/unit/unit_oled" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="m5stack" data-q="unitimu明栈m5stackimugrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-imu" data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="m5stack" data-q="unitimu明栈m5stackimugrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit IMU"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit IMU</h3>
   <p class="module-provides"><span class="mono">提供</span> IMU</p>
   <p class="module-note">6 轴 IMU，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥39–49</span><a href="https://docs.m5stack.com/en/unit/imu" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitenviii明栈m5stack温湿度气压grove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-env-iii" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitenviii明栈m5stack温湿度气压grove">
+  <div class="module-media" role="img" aria-label="Unit ENV III"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit ENV III</h3>
   <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
   <p class="module-note">温湿度与气压三合一，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥59–69</span><a href="https://docs.m5stack.com/en/unit/envIII" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="camera" data-provides="camera" data-connector="grove" data-brand="m5stack" data-q="unitcam明栈m5stack摄像头grove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-cam" data-cat="camera" data-provides="camera" data-connector="grove" data-brand="m5stack" data-q="unitcam明栈m5stack摄像头grove">
+  <div class="module-media is-empty" role="img" aria-label="Unit CAM"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit CAM</h3>
   <p class="module-provides"><span class="mono">提供</span> 摄像头</p>
   <p class="module-note">摄像头单元，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://docs.m5stack.com/en/unit/Unit_CAM" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="m5stack" data-q="unitlorawan868明栈m5stackloragrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-lora-868" data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="m5stack" data-q="unitlorawan868明栈m5stackloragrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit LoRaWAN868"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit LoRaWAN868</h3>
   <p class="module-provides"><span class="mono">提供</span> LoRa</p>
   <p class="module-note">868 MHz LoRa 收发单元，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥99–129</span><a href="https://docs.m5stack.com/en/uiflow/blockly/unit/lorawan_868" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitrfid明栈m5stacknfcgrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rfid" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitrfid明栈m5stacknfcgrove">
+  <div class="module-media is-empty" role="img" aria-label="Unit RFID"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit RFID</h3>
   <p class="module-provides"><span class="mono">提供</span> NFC</p>
   <p class="module-note">13.56 MHz 读卡单元，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥59–69</span><a href="https://docs.m5stack.com/en/unit/rfid" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="audio" data-provides="mic" data-connector="grove" data-brand="m5stack" data-q="unitmic明栈m5stack麦克风grove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-mic" data-cat="audio" data-provides="mic" data-connector="grove" data-brand="m5stack" data-q="unitmic明栈m5stack麦克风grove">
+  <div class="module-media" role="img" aria-label="Unit Mic"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Mic</h3>
   <p class="module-provides"><span class="mono">提供</span> 麦克风</p>
   <p class="module-note">麦克风单元，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥39–49</span><a href="https://docs.m5stack.com/en/unit/mic" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoled0.96矽递seeed屏幕grove">
+</article><article class="module-tile" data-module-card data-module-id="grove-oled-0-96" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoled0.96矽递seeed屏幕grove">
+  <div class="module-media" role="img" aria-label="Grove OLED 0.96"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove OLED 0.96</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">0.96 英寸 128×64 OLED，Grove 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://wiki.seeedstudio.com/Grove-OLED-Display-0.96-SSD1315/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="seeed" data-q="grove6axisaccelerometer&amp;gyroscope矽递seeedimugrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-imu-6-axis" data-cat="sensing" data-provides="imu" data-connector="grove" data-brand="seeed" data-q="grove6axisaccelerometer&amp;gyroscope矽递seeedimugrove">
+  <div class="module-media" role="img" aria-label="Grove 6-Axis Accelerometer &amp; Gyroscope"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove 6-Axis Accelerometer &amp; Gyroscope</h3>
   <p class="module-provides"><span class="mono">提供</span> IMU</p>
   <p class="module-note">6 轴 IMU，Grove 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="seeed" data-q="grovetemperature&amp;humiditysensor(sht31)矽递seeed温湿度气压grove">
+</article><article class="module-tile" data-module-card data-module-id="grove-sht31" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="seeed" data-q="grovetemperature&amp;humiditysensor(sht31)矽递seeed温湿度气压grove">
+  <div class="module-media" role="img" aria-label="Grove Temperature &amp; Humidity Sensor (SHT31)"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove Temperature &amp; Humidity Sensor (SHT31)</h3>
   <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
   <p class="module-note">温湿度传感器，Grove 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="seeed" data-q="grovelorae5矽递seeedloragrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-lora-e5" data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="seeed" data-q="grovelorae5矽递seeedloragrove">
+  <div class="module-media is-empty" role="img" aria-label="Grove LoRa-E5"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove LoRa-E5</h3>
   <p class="module-provides"><span class="mono">提供</span> LoRa</p>
   <p class="module-note">LoRa-E5 收发模组，Grove 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥129–159</span><a href="https://wiki.seeedstudio.com/Grove_LoRa_E5_New_Version/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="seeed" data-q="grovegps矽递seeedgpsgnssgrove">
+</article><article class="module-tile" data-module-card data-module-id="grove-gps" data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="seeed" data-q="grovegps矽递seeedgpsgnssgrove">
+  <div class="module-media" role="img" aria-label="Grove GPS"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove GPS</h3>
   <p class="module-provides"><span class="mono">提供</span> GPS/GNSS</p>
   <p class="module-note">GPS 接收模组，Grove 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥149–199</span><a href="https://wiki.seeedstudio.com/Grove-GPS/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="seeed" data-q="grovespeaker矽递seeed喇叭grove">
+</article><article class="module-tile" data-module-card data-module-id="grove-speaker" data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="seeed" data-q="grovespeaker矽递seeed喇叭grove">
+  <div class="module-media" role="img" aria-label="Grove Speaker"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove Speaker</h3>
   <p class="module-provides"><span class="mono">提供</span> 喇叭</p>
   <p class="module-note">扬声器模组，Grove 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://wiki.seeedstudio.com/Grove-Speaker/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display sensing storage" data-provides="display rtc sd_card" data-connector="xiao" data-brand="seeed" data-q="xiaoexpansionboard矽递seeed屏幕·rtc·sd卡xiao">
+</article><article class="module-tile" data-module-card data-module-id="seeed-xiao-expansion-board" data-cat="display sensing storage" data-provides="display rtc sd_card" data-connector="xiao" data-brand="seeed" data-q="xiaoexpansionboard矽递seeed屏幕·rtc·sd卡xiao">
+  <div class="module-media" role="img" aria-label="XIAO Expansion Board"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">XIAO</span></div>
   <h3>XIAO Expansion Board</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕 · RTC · SD 卡</p>
   <p class="module-note">XIAO 底板，带 0.96 英寸 OLED、RTC 与 SD 卡槽。</p>
   <p class="module-compat"><span class="mono">兼容</span> 矽递 Seeed</p>
   <div class="module-foot"><span class="mono">¥99–129</span><a href="https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display touch" data-connector="xiao" data-brand="seeed" data-q="xiaorounddisplay矽递seeed屏幕·触摸xiao">
+</article><article class="module-tile" data-module-card data-module-id="seeed-xiao-round-display" data-cat="display" data-provides="display touch" data-connector="xiao" data-brand="seeed" data-q="xiaorounddisplay矽递seeed屏幕·触摸xiao">
+  <div class="module-media is-empty" role="img" aria-label="XIAO Round Display"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">XIAO</span></div>
   <h3>XIAO Round Display</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
   <p class="module-note">1.28 英寸圆形触摸屏底板。</p>
   <p class="module-compat"><span class="mono">兼容</span> 矽递 Seeed</p>
   <div class="module-foot"><span class="mono">¥129–159</span><a href="https://wiki.seeedstudio.com/get_start_round_display/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="xiao" data-brand="seeed" data-q="xiaoeinkexpansionboard矽递seeed屏幕xiao">
+</article><article class="module-tile" data-module-card data-module-id="seeed-xiao-epaper" data-cat="display" data-provides="display" data-connector="xiao" data-brand="seeed" data-q="xiaoeinkexpansionboard矽递seeed屏幕xiao">
+  <div class="module-media is-empty" role="img" aria-label="XIAO eInk Expansion Board"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">XIAO</span></div>
   <h3>XIAO eInk Expansion Board</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">2.13 英寸电子纸底板。</p>
   <p class="module-compat"><span class="mono">兼容</span> 矽递 Seeed</p>
   <div class="module-foot"><span class="mono">¥99–129</span><a href="https://wiki.seeedstudio.com/XIAO-eInk-Expansion-Board/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtoled0.91adafruit屏幕stemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-oled" data-cat="display" data-provides="display" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtoled0.91adafruit屏幕stemmaqt">
+  <div class="module-media is-empty" role="img" aria-label="STEMMA QT OLED 0.91"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT OLED 0.91</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">0.91 英寸 OLED，STEMMA QT 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.adafruit.com/product/4440" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtlis3dhadafruitimustemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-lis3dh" data-cat="sensing" data-provides="imu" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtlis3dhadafruitimustemmaqt">
+  <div class="module-media" role="img" aria-label="STEMMA QT LIS3DH"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT LIS3DH</h3>
   <p class="module-provides"><span class="mono">提供</span> IMU</p>
   <p class="module-note">三轴加速度计，STEMMA QT 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.adafruit.com/product/4344" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtbme280adafruit温湿度气压stemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-bme280" data-cat="sensing" data-provides="environment_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtbme280adafruit温湿度气压stemmaqt">
+  <div class="module-media" role="img" aria-label="STEMMA QT BME280"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT BME280</h3>
   <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
   <p class="module-note">温湿度气压传感器，STEMMA QT 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.adafruit.com/product/2652" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtpa1010dgpsadafruitgpsgnssstemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-gps" data-cat="wireless" data-provides="gps" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtpa1010dgpsadafruitgpsgnssstemmaqt">
+  <div class="module-media" role="img" aria-label="STEMMA QT PA1010D GPS"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT PA1010D GPS</h3>
   <p class="module-provides"><span class="mono">提供</span> GPS/GNSS</p>
   <p class="module-note">GPS 接收模组，STEMMA QT 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥149–199</span><a href="https://www.adafruit.com/product/4415" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="light_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtltr329adafruit光照stemmaqt">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-stemma-qt-ltr329" data-cat="sensing" data-provides="light_sensor" data-connector="stemma" data-brand="adafruit" data-q="stemmaqtltr329adafruit光照stemmaqt">
+  <div class="module-media is-empty" role="img" aria-label="STEMMA QT LTR329"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
   <h3>STEMMA QT LTR329</h3>
   <p class="module-provides"><span class="mono">提供</span> 光照</p>
   <p class="module-note">光照传感器，STEMMA QT 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.adafruit.com/product/5592" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="featherwingoled128x64adafruit屏幕featherwing">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-oled" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="featherwingoled128x64adafruit屏幕featherwing">
+  <div class="module-media is-empty" role="img" aria-label="FeatherWing OLED 128x64"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
   <h3>FeatherWing OLED 128x64</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">128×64 OLED FeatherWing，叠在 Feather 排针上。</p>
   <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://www.adafruit.com/product/4650" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="featherwing" data-brand="adafruit" data-q="ultimategpsfeatherwingadafruitgpsgnssfeatherwing">
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-gps" data-cat="wireless" data-provides="gps" data-connector="featherwing" data-brand="adafruit" data-q="ultimategpsfeatherwingadafruitgpsgnssfeatherwing">
+  <div class="module-media" role="img" aria-label="Ultimate GPS FeatherWing"></div>
   <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
   <h3>Ultimate GPS FeatherWing</h3>
   <p class="module-provides"><span class="mono">提供</span> GPS/GNSS</p>
   <p class="module-note">GPS FeatherWing，叠在 Feather 排针上。</p>
   <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
   <div class="module-foot"><span class="mono">¥199–249</span><a href="https://www.adafruit.com/product/3133" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicoled0.91sparkfun屏幕qwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-oled" data-cat="display" data-provides="display" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicoled0.91sparkfun屏幕qwiic">
+  <div class="module-media" role="img" aria-label="Qwiic OLED 0.91"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic OLED 0.91</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">0.91 英寸 OLED，Qwiic 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.sparkfun.com/products/14532" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicimusparkfunimuqwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-imu" data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicimusparkfunimuqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic IMU"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic IMU</h3>
   <p class="module-provides"><span class="mono">提供</span> IMU</p>
   <p class="module-note">6 轴 IMU，Qwiic 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.sparkfun.com/products/15335" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicbme280sparkfun温湿度气压qwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-environment" data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicbme280sparkfun温湿度气压qwiic">
+  <div class="module-media" role="img" aria-label="Qwiic BME280"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic BME280</h3>
   <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
   <p class="module-note">温湿度气压传感器，Qwiic 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.sparkfun.com/products/14348" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicgpssparkfungpsgnssqwiic">
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-gps" data-cat="wireless" data-provides="gps" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicgpssparkfungpsgnssqwiic">
+  <div class="module-media" role="img" aria-label="Qwiic GPS"></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>Qwiic GPS</h3>
   <p class="module-provides"><span class="mono">提供</span> GPS/GNSS</p>
   <p class="module-note">GPS 接收模组，Qwiic 即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥149–199</span><a href="https://www.sparkfun.com/products/16329" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="gravity" data-brand="dfrobot" data-q="gravityi2coled0.96达尔闻dfrobot屏幕gravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-oled" data-cat="display" data-provides="display" data-connector="gravity" data-brand="dfrobot" data-q="gravityi2coled0.96达尔闻dfrobot屏幕gravity">
+  <div class="module-media" role="img" aria-label="Gravity I2C OLED 0.96"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity I2C OLED 0.96</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">0.96 英寸 OLED，Gravity 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.dfrobot.com/product-1355.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="gravity" data-brand="dfrobot" data-q="gravitybmi1606axis达尔闻dfrobotimugravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-imu" data-cat="sensing" data-provides="imu" data-connector="gravity" data-brand="dfrobot" data-q="gravitybmi1606axis达尔闻dfrobotimugravity">
+  <div class="module-media" role="img" aria-label="Gravity BMI160 6-Axis"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity BMI160 6-Axis</h3>
   <p class="module-provides"><span class="mono">提供</span> IMU</p>
   <p class="module-note">6 轴 IMU，Gravity 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.dfrobot.com/product-1722.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="gravity" data-brand="dfrobot" data-q="gravitysht31达尔闻dfrobot温湿度气压gravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-sht31" data-cat="sensing" data-provides="environment_sensor" data-connector="gravity" data-brand="dfrobot" data-q="gravitysht31达尔闻dfrobot温湿度气压gravity">
+  <div class="module-media" role="img" aria-label="Gravity SHT31"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity SHT31</h3>
   <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
   <p class="module-note">温湿度传感器，Gravity 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.dfrobot.com/product-1723.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="lora" data-connector="gravity" data-brand="dfrobot" data-q="gravitylora达尔闻dfrobotloragravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-lora" data-cat="wireless" data-provides="lora" data-connector="gravity" data-brand="dfrobot" data-q="gravitylora达尔闻dfrobotloragravity">
+  <div class="module-media" role="img" aria-label="Gravity LoRa"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity LoRa</h3>
   <p class="module-provides"><span class="mono">提供</span> LoRa</p>
   <p class="module-note">LoRa 收发模组，Gravity 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥129–159</span><a href="https://www.dfrobot.com/product-1660.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="crowtail" data-brand="elecrow" data-q="crowtailoled0.96elecrow屏幕crowtail">
+</article><article class="module-tile" data-module-card data-module-id="elecrow-crowtail-oled" data-cat="display" data-provides="display" data-connector="crowtail" data-brand="elecrow" data-q="crowtailoled0.96elecrow屏幕crowtail">
+  <div class="module-media is-empty" role="img" aria-label="Crowtail OLED 0.96"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">Elecrow</span><span class="module-conn mono">Crowtail</span></div>
   <h3>Crowtail OLED 0.96</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">0.96 英寸 OLED，Crowtail 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥49–69</span><a href="https://www.elecrow.com/crowtail-oled-display.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="imu" data-connector="crowtail" data-brand="elecrow" data-q="crowtailimuelecrowimucrowtail">
+</article><article class="module-tile" data-module-card data-module-id="elecrow-crowtail-imu" data-cat="sensing" data-provides="imu" data-connector="crowtail" data-brand="elecrow" data-q="crowtailimuelecrowimucrowtail">
+  <div class="module-media is-empty" role="img" aria-label="Crowtail IMU"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">Elecrow</span><span class="module-conn mono">Crowtail</span></div>
   <h3>Crowtail IMU</h3>
   <p class="module-provides"><span class="mono">提供</span> IMU</p>
   <p class="module-note">6 轴 IMU，Crowtail 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.elecrow.com/crowtail-imu-sensor.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="environment_sensor" data-connector="crowtail" data-brand="elecrow" data-q="crowtailenvironmentalsensorelecrow温湿度气压crowtail">
+</article><article class="module-tile" data-module-card data-module-id="elecrow-crowtail-env" data-cat="sensing" data-provides="environment_sensor" data-connector="crowtail" data-brand="elecrow" data-q="crowtailenvironmentalsensorelecrow温湿度气压crowtail">
+  <div class="module-media is-empty" role="img" aria-label="Crowtail Environmental Sensor"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">Elecrow</span><span class="module-conn mono">Crowtail</span></div>
   <h3>Crowtail Environmental Sensor</h3>
   <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
   <p class="module-note">温湿度传感器，Crowtail 口即插即用。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.elecrow.com/crowtail-temperature-humidity-sensor.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="m5stack" data-q="unitgpsv1.1明栈m5stackgpsgnssgrove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-gps-v11" data-cat="wireless" data-provides="gps" data-connector="grove" data-brand="m5stack" data-q="unitgpsv1.1明栈m5stackgpsgnssgrove">
+  <div class="module-media" role="img" aria-label="Unit GPS v1.1"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit GPS v1.1</h3>
   <p class="module-provides"><span class="mono">提供</span> GPS/GNSS</p>
   <p class="module-note">AT6668 GNSS 单元，陶瓷天线，经 Grove 口连接。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://docs.m5stack.com/en/unit/unit-gps%20v1.1" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless sensing" data-provides="gps rtc" data-connector="gravity" data-brand="dfrobot" data-q="gravitygnssgpsbeidoumodulewithrtc达尔闻dfrobotgpsgnss·rtcgravity">
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-gnss-rtc" data-cat="wireless sensing" data-provides="gps rtc" data-connector="gravity" data-brand="dfrobot" data-q="gravitygnssgpsbeidoumodulewithrtc达尔闻dfrobotgpsgnss·rtcgravity">
+  <div class="module-media" role="img" aria-label="Gravity GNSS GPS/BeiDou Module with RTC"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity GNSS GPS/BeiDou Module with RTC</h3>
   <p class="module-provides"><span class="mono">提供</span> GPS/GNSS · RTC</p>
   <p class="module-note">L76K GNSS + SD3031 RTC，I2C/UART，Gravity 接口。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
   <div class="module-foot"><span class="mono">¥179–199</span><a href="https://www.dfrobot.com/product-2815.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="laser" data-connector="grove" data-brand="m5stack" data-q="unittof明栈m5stack激光测距grove">
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-tof" data-cat="sensing" data-provides="laser" data-connector="grove" data-brand="m5stack" data-q="unittof明栈m5stack激光测距grove">
+  <div class="module-media" role="img" aria-label="Unit ToF"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit ToF</h3>
   <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
   <p class="module-note">VL53L0X 激光 ToF 测距，I2C，适合避障和接近检测。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/Unit_ToF" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="m5stack" data-q="unitfinger明栈m5stack指纹识别grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/unit/Unit_ToF" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-finger" data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="m5stack" data-q="unitfinger明栈m5stack指纹识别grove">
+  <div class="module-media" role="img" aria-label="Unit Finger"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Finger</h3>
   <p class="module-provides"><span class="mono">提供</span> 指纹识别</p>
   <p class="module-note">FPC1020A 电容式指纹识别，UART，可注册与比对。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/Unit_Finger" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="radar" data-connector="gravity" data-brand="dfrobot" data-q="gravity:mmwavec400124ghzhumanpresencesensor达尔闻dfrobot毫米波雷达gravity">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/unit/Unit_Finger" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-gravity-c4001" data-cat="sensing" data-provides="radar" data-connector="gravity" data-brand="dfrobot" data-q="gravity:mmwavec400124ghzhumanpresencesensor达尔闻dfrobot毫米波雷达gravity">
+  <div class="module-media" role="img" aria-label="Gravity: mmWave C4001 24GHz Human Presence Sensor"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">Gravity</span></div>
   <h3>Gravity: mmWave C4001 24GHz Human Presence Sensor</h3>
   <p class="module-provides"><span class="mono">提供</span> 毫米波雷达</p>
   <p class="module-note">24 GHz 毫米波存在检测，I2C/UART，可测呼吸级微动。</p>
   <p class="module-compat"><span class="mono">兼容</span> 达尔闻 DFRobot</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://www.dfrobot.com/product-2795.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="wireless" data-provides="cellular" data-connector="grove" data-brand="m5stack" data-q="unitcatm明栈m5stack蜂窝网络（catmnbiot）grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://www.dfrobot.com/product-2795.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-catm" data-cat="wireless" data-provides="cellular" data-connector="grove" data-brand="m5stack" data-q="unitcatm明栈m5stack蜂窝网络（catmnbiot）grove">
+  <div class="module-media" role="img" aria-label="Unit CatM"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit CatM</h3>
   <p class="module-provides"><span class="mono">提供</span> 蜂窝网络（Cat-M/NB-IoT）</p>
   <p class="module-note">SIM7080G Cat-M / NB-IoT 双模，串口 AT 指令，SMA 外接天线。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/cat_m" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="industrial" data-provides="rs232" data-connector="m5bus" data-brand="m5stack" data-q="module13.2rs232f明栈m5stackrs232串口mbus">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/unit/cat_m" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-module-rs232" data-cat="industrial" data-provides="rs232" data-connector="m5bus" data-brand="m5stack" data-q="module13.2rs232f明栈m5stackrs232串口mbus">
+  <div class="module-media" role="img" aria-label="Module13.2 RS232F"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">M-Bus</span></div>
   <h3>Module13.2 RS232F</h3>
   <p class="module-provides"><span class="mono">提供</span> RS232 串口</p>
   <p class="module-note">RS232 串口转换模块，适合工业设备与老式串口设备。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/module/rs232" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="m5stack" data-q="unitultrasonic明栈m5stack超声波测距grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/module/rs232" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-ultrasonic" data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="m5stack" data-q="unitultrasonic明栈m5stack超声波测距grove">
+  <div class="module-media is-empty" role="img" aria-label="Unit Ultrasonic"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Ultrasonic</h3>
   <p class="module-provides"><span class="mono">提供</span> 超声波测距</p>
   <p class="module-note">RCWL-9600 超声波测距，I2C，40 kHz，适合避障与液位。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/Ultrasonic" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unitrelay明栈m5stack继电器grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/unit/Ultrasonic" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unitrelay明栈m5stack继电器grove">
+  <div class="module-media" role="img" aria-label="Unit Relay"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit Relay</h3>
   <p class="module-provides"><span class="mono">提供</span> 继电器</p>
   <p class="module-note">单路继电器，Grove 控制，可切换 AC 220V/3A 或 DC 30V 负载。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/unit/relay" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="motor" data-connector="grove" data-brand="m5stack" data-q="unitencodermotordriver明栈m5stack电机驱动grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/unit/relay" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-encodermotor" data-cat="actuator" data-provides="motor" data-connector="grove" data-brand="m5stack" data-q="unitencodermotordriver明栈m5stack电机驱动grove">
+  <div class="module-media" role="img" aria-label="Unit EncoderMotor Driver"></div>
   <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
   <h3>Unit EncoderMotor Driver</h3>
   <p class="module-provides"><span class="mono">提供</span> 电机驱动</p>
   <p class="module-note">带编码器的直流电机驱动，I2C 控制，可读转速/位置。</p>
   <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.m5stack.com/en/protocol/U232/I2C" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="camera" data-provides="depth" data-connector="headers-soldered" data-brand="dfrobot" data-q="3dtofdepthsensorcamera(sen0581)达尔闻dfrobot深度相机排针已焊">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.m5stack.com/en/protocol/U232/I2C" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="dfrobot-3d-tof-depth-camera" data-cat="camera" data-provides="depth" data-connector="headers-soldered" data-brand="dfrobot" data-q="3dtofdepthsensorcamera(sen0581)达尔闻dfrobot深度相机排针已焊">
+  <div class="module-media" role="img" aria-label="3D ToF Depth Sensor Camera (SEN0581)"></div>
   <div class="module-top"><span class="module-brand">达尔闻 DFRobot</span><span class="module-conn mono">排针已焊</span></div>
   <h3>3D ToF Depth Sensor Camera (SEN0581)</h3>
   <p class="module-provides"><span class="mono">提供</span> 深度相机</p>
   <p class="module-note">BL702 + 100×100 ToF，0.15–1.5 m 深度图，USB-C/UART，带 1.14 英寸预览屏。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://www.dfrobot.com/product-2741.html" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove4digitdisplay矽递seeed屏幕grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://www.dfrobot.com/product-2741.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-4-digit-display" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove4digitdisplay矽递seeed屏幕grove">
+  <div class="module-media" role="img" aria-label="Grove - 4-Digit Display"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - 4-Digit Display</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">TM1637 四位七段数码管，2 根控制线，8 级亮度。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-4-Digit_Display/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grovelcdrgbbacklight矽递seeed屏幕grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-4-Digit_Display/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-lcd-rgb-backlight" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grovelcdrgbbacklight矽递seeed屏幕grove">
+  <div class="module-media" role="img" aria-label="Grove - LCD RGB Backlight"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - LCD RGB Backlight</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">16×2 字符 LCD，RGB 背光，Grove I2C 控制。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove0.54&quot;reddualalphanumericdisplay矽递seeed屏幕grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-0-54-red-dual-alphanumeric" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="grove0.54&quot;reddualalphanumericdisplay矽递seeed屏幕grove">
+  <div class="module-media" role="img" aria-label="Grove - 0.54&quot; Red Dual Alphanumeric Display"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - 0.54&quot; Red Dual Alphanumeric Display</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">0.54 英寸双位 14 段红色字母数字显示，HT16K33，I2C。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoleddisplay1.12&quot;矽递seeed屏幕grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-oled-1-12" data-cat="display" data-provides="display" data-connector="grove" data-brand="seeed" data-q="groveoleddisplay1.12&quot;矽递seeed屏幕grove">
+  <div class="module-media" role="img" aria-label="Grove - OLED Display 1.12&quot;"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - OLED Display 1.12&quot;</h3>
   <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
   <p class="module-note">1.12 英寸 OLED，96×96（V1.0）或 128×128（V2.1），Grove I2C。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="seeed" data-q="groverelay矽递seeed继电器grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="seeed" data-q="groverelay矽递seeed继电器grove">
+  <div class="module-media" role="img" aria-label="Grove - Relay"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - Relay</h3>
   <p class="module-provides"><span class="mono">提供</span> 继电器</p>
   <p class="module-note">单路 Grove 继电器，控制大功率负载。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-Relay/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="seeed" data-q="groveultrasonicranger矽递seeed超声波测距grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-Relay/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-ultrasonic-ranger" data-cat="sensing" data-provides="ultrasonic" data-connector="grove" data-brand="seeed" data-q="groveultrasonicranger矽递seeed超声波测距grove">
+  <div class="module-media" role="img" aria-label="Grove - Ultrasonic Ranger"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - Ultrasonic Ranger</h3>
   <p class="module-provides"><span class="mono">提供</span> 超声波测距</p>
   <p class="module-note">Grove 超声波测距，适合避障与液位。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="seeed" data-q="grovefingerprintsensor矽递seeed指纹识别grove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-fingerprint-sensor" data-cat="sensing" data-provides="fingerprint" data-connector="grove" data-brand="seeed" data-q="grovefingerprintsensor矽递seeed指纹识别grove">
+  <div class="module-media" role="img" aria-label="Grove - Fingerprint Sensor"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - Fingerprint Sensor</h3>
   <p class="module-provides"><span class="mono">提供</span> 指纹识别</p>
   <p class="module-note">Grove 电容式指纹识别，UART。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="seeed" data-q="grovenfc(pn532)矽递seeednfcgrove">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="grove-nfc" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="seeed" data-q="grovenfc(pn532)矽递seeednfcgrove">
+  <div class="module-media" role="img" aria-label="Grove - NFC (PN532)"></div>
   <div class="module-top"><span class="module-brand">矽递 Seeed</span><span class="module-conn mono">Grove</span></div>
   <h3>Grove - NFC (PN532)</h3>
   <p class="module-provides"><span class="mono">提供</span> NFC</p>
   <p class="module-note">PN532 NFC/RFID 读卡，Grove I2C/UART。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://wiki.seeedstudio.com/Grove_NFC/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="actuator" data-provides="relay" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicrelaysparkfun继电器qwiic">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://wiki.seeedstudio.com/Grove_NFC/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-relay" data-cat="actuator" data-provides="relay" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicrelaysparkfun继电器qwiic">
+  <div class="module-media is-empty" role="img" aria-label="SparkFun Qwiic Relay"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>SparkFun Qwiic Relay</h3>
   <p class="module-provides"><span class="mono">提供</span> 继电器</p>
   <p class="module-note">Qwiic 单路继电器，I2C 控制。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.sparkfun.com/qwiic_relay_py/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="sensing" data-provides="ultrasonic" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicultrasonicdistancesensorsparkfun超声波测距qwiic">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.sparkfun.com/qwiic_relay_py/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-ultrasonic" data-cat="sensing" data-provides="ultrasonic" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicultrasonicdistancesensorsparkfun超声波测距qwiic">
+  <div class="module-media is-empty" role="img" aria-label="SparkFun Qwiic Ultrasonic Distance Sensor"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>SparkFun Qwiic Ultrasonic Distance Sensor</h3>
   <p class="module-provides"><span class="mono">提供</span> 超声波测距</p>
   <p class="module-note">Qwiic 超声波测距，2–400 cm。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://docs.sparkfun.com/SparkFun_Ultrasonic_Distance_Sensor-Qwiic/" rel="noopener">官方页 ↗</a></div>
-</article><article class="module-tile" data-module-card data-cat="nfc" data-provides="nfc" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicdynamicnfcrfidtagsparkfunnfcqwiic">
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.sparkfun.com/SparkFun_Ultrasonic_Distance_Sensor-Qwiic/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-nfc" data-cat="nfc" data-provides="nfc" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicdynamicnfcrfidtagsparkfunnfcqwiic">
+  <div class="module-media is-empty" role="img" aria-label="SparkFun Qwiic Dynamic NFC/RFID Tag"><span class="module-media-label mono">暂无产品图</span></div>
   <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
   <h3>SparkFun Qwiic Dynamic NFC/RFID Tag</h3>
   <p class="module-provides"><span class="mono">提供</span> NFC</p>
   <p class="module-note">ST25DV64KC 动态 NFC/RFID 标签，Qwiic I2C。</p>
   <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://learn.sparkfun.com/tutorials/qwiic-dynamic-nfcrfid-tag-hookup-guide" rel="noopener">官方页 ↗</a></div>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://learn.sparkfun.com/tutorials/qwiic-dynamic-nfcrfid-tag-hookup-guide" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-epaper-2-13" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="2.13&quot;monochromeeinkfeatherwingadafruit屏幕featherwing">
+  <div class="module-media" role="img" aria-label="2.13&quot; Monochrome eInk FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>2.13&quot; Monochrome eInk FeatherWing</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">2.13 英寸黑白墨水屏，叠在 Feather 排针上，断电极省电。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥205–230</span><a href="https://www.adafruit.com/product/4195" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-epaper-2-9" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="2.9&quot;grayscaleeinkfeatherwingadafruit屏幕featherwing">
+  <div class="module-media" role="img" aria-label="2.9&quot; Grayscale eInk FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>2.9&quot; Grayscale eInk FeatherWing</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">2.9 英寸灰度墨水屏，适合做信息牌或价签。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥205–230</span><a href="https://www.adafruit.com/product/4777" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-tft-3-5-touch" data-cat="display" data-provides="display touch" data-connector="featherwing" data-brand="adafruit" data-q="tftfeatherwing3.5&quot;480x320touchadafruit屏幕·触摸featherwing">
+  <div class="module-media" role="img" aria-label="TFT FeatherWing 3.5&quot; 480x320 Touch"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>TFT FeatherWing 3.5&quot; 480x320 Touch</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">3.5 英寸 480×320 彩色触摸屏，带 microSD 卡槽。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥390–435</span><a href="https://www.adafruit.com/product/5872" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-mini-tft-joystick" data-cat="display" data-provides="display" data-connector="featherwing" data-brand="adafruit" data-q="minicolortftwithjoystickfeatherwingadafruit屏幕featherwing">
+  <div class="module-media" role="img" aria-label="Mini Color TFT with Joystick FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>Mini Color TFT with Joystick FeatherWing</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">0.96 英寸 160×80 彩屏 + 五向摇杆，做小面板 UI。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥230–255</span><a href="https://www.adafruit.com/product/3321" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-i2s-mic-ics43434" data-cat="audio" data-provides="mic" data-connector="headers-soldered" data-brand="adafruit" data-q="i2smemsmicrophoneics43434adafruit麦克风排针已焊">
+  <div class="module-media" role="img" aria-label="I2S MEMS Microphone ICS-43434"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>I2S MEMS Microphone ICS-43434</h3>
+  <p class="module-provides"><span class="mono">提供</span> 麦克风</p>
+  <p class="module-note">数字 I2S 麦克风小板，直接接 S3 的 I2S 口。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥80–90</span><a href="https://www.adafruit.com/product/6049" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-ov5640-camera" data-cat="camera" data-provides="camera" data-connector="headers-soldered" data-brand="adafruit" data-q="ov5640camerabreakout120°adafruit摄像头排针已焊">
+  <div class="module-media" role="img" aria-label="OV5640 Camera Breakout 120°"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>OV5640 Camera Breakout 120°</h3>
+  <p class="module-provides"><span class="mono">提供</span> 摄像头</p>
+  <p class="module-note">500 万像素 DVP 摄像头，120° 视角，适合 ESP32-S3。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/5673" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-lora-433" data-cat="wireless" data-provides="lora" data-connector="featherwing" data-brand="adafruit" data-q="loraradiofeatherwingrfm95w433mhzadafruitlorafeatherwing">
+  <div class="module-media" role="img" aria-label="LoRa Radio FeatherWing RFM95W 433MHz"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>LoRa Radio FeatherWing RFM95W 433MHz</h3>
+  <p class="module-provides"><span class="mono">提供</span> LoRa</p>
+  <p class="module-note">RFM95W 433MHz LoRa 收发，叠在 Feather 上做远距离节点。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/3232" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-lora-900" data-cat="wireless" data-provides="lora" data-connector="featherwing" data-brand="adafruit" data-q="loraradiofeatherwingrfm95w900mhzadafruitlorafeatherwing">
+  <div class="module-media" role="img" aria-label="LoRa Radio FeatherWing RFM95W 900MHz"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>LoRa Radio FeatherWing RFM95W 900MHz</h3>
+  <p class="module-provides"><span class="mono">提供</span> LoRa</p>
+  <p class="module-note">RFM95W 900MHz LoRa 收发，适合 915MHz 地区。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/3231" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-music-maker-amp" data-cat="audio" data-provides="speaker" data-connector="featherwing" data-brand="adafruit" data-q="musicmakerfeatherwingwampadafruit喇叭featherwing">
+  <div class="module-media" role="img" aria-label="Music Maker FeatherWing w/ Amp"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>Music Maker FeatherWing w/ Amp</h3>
+  <p class="module-provides"><span class="mono">提供</span> 喇叭</p>
+  <p class="module-note">VS1053 音频解码 + 3W 功放，可播 MP3/OGG/WAV。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥230–255</span><a href="https://www.adafruit.com/product/3436" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-featherwing-prop-maker" data-cat="actuator" data-provides="motor" data-connector="featherwing" data-brand="adafruit" data-q="propmakerfeatherwingadafruit电机驱动featherwing">
+  <div class="module-media" role="img" aria-label="Prop-Maker FeatherWing"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">FeatherWing</span></div>
+  <h3>Prop-Maker FeatherWing</h3>
+  <p class="module-provides"><span class="mono">提供</span> 电机驱动</p>
+  <p class="module-note">带大电流输出与音频触发的道具扩展板，做光剑/玩具。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://www.adafruit.com/product/3988" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-nfc" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitnfc明栈m5stacknfcgrove">
+  <div class="module-media" role="img" aria-label="Unit NFC"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit NFC</h3>
+  <p class="module-provides"><span class="mono">提供</span> NFC</p>
+  <p class="module-note">ST25R3916 近场通信单元，13.56MHz，I2C 接口。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥65–70</span><a href="https://docs.m5stack.com/en/unit/nfc" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rfid2" data-cat="nfc" data-provides="nfc" data-connector="grove" data-brand="m5stack" data-q="unitrfid2明栈m5stacknfcgrove">
+  <div class="module-media" role="img" aria-label="Unit RFID2"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RFID2</h3>
+  <p class="module-provides"><span class="mono">提供</span> NFC</p>
+  <p class="module-note">WS1850S 读写单元，支持 ISO14443 A/B。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://docs.m5stack.com/en/unit/rfid2" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-co2" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitco2明栈m5stack温湿度气压grove">
+  <div class="module-media" role="img" aria-label="Unit CO2"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit CO2</h3>
+  <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
+  <p class="module-note">CO2 传感器，400~2000ppm，附带温湿度。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥310–345</span><a href="https://docs.m5stack.com/en/unit/co2" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-env-pro" data-cat="sensing" data-provides="environment_sensor" data-connector="grove" data-brand="m5stack" data-q="unitenvpro明栈m5stack温湿度气压grove">
+  <div class="module-media" role="img" aria-label="Unit ENV Pro"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit ENV Pro</h3>
+  <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
+  <p class="module-note">气压 + 温湿度组合单元，做气象站常用。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://docs.m5stack.com/en/unit/env-pro" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-thermal2" data-cat="camera" data-provides="camera" data-connector="grove" data-brand="m5stack" data-q="unitthermal2明栈m5stack摄像头grove">
+  <div class="module-media" role="img" aria-label="Unit Thermal2"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Thermal2</h3>
+  <p class="module-provides"><span class="mono">提供</span> 摄像头</p>
+  <p class="module-note">MLX90640 热成像单元，110°×75° 视场，内置 ESP32-PICO-D4。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥645–715</span><a href="https://docs.m5stack.com/en/unit/thermal2" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-mini-tof-90" data-cat="sensing" data-provides="laser" data-connector="grove" data-brand="m5stack" data-q="unitminitof90明栈m5stack激光测距grove">
+  <div class="module-media" role="img" aria-label="Unit Mini ToF-90"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Mini ToF-90</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">VL53L0X 测距单元，3–200cm，90° 朝向。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥55–60</span><a href="https://docs.m5stack.com/en/unit/minitof90" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-4relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unit4relay明栈m5stack继电器grove">
+  <div class="module-media" role="img" aria-label="Unit 4Relay"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit 4Relay</h3>
+  <p class="module-provides"><span class="mono">提供</span> 继电器</p>
+  <p class="module-note">4 路继电器，10A 触点，STM32F030 控制。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥120–130</span><a href="https://docs.m5stack.com/en/unit/4relay" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-2relay" data-cat="actuator" data-provides="relay" data-connector="grove" data-brand="m5stack" data-q="unit2relay明栈m5stack继电器grove">
+  <div class="module-media" role="img" aria-label="Unit 2Relay"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit 2Relay</h3>
+  <p class="module-provides"><span class="mono">提供</span> 继电器</p>
+  <p class="module-note">2 路继电器，8A 触点，适合小功率开关。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥60–65</span><a href="https://docs.m5stack.com/en/unit/2relay" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-audioplayer" data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="m5stack" data-q="unitaudioplayer明栈m5stack喇叭grove">
+  <div class="module-media" role="img" aria-label="Unit AudioPlayer"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit AudioPlayer</h3>
+  <p class="module-provides"><span class="mono">提供</span> 喇叭</p>
+  <p class="module-note">N9301 解码 + microSD 卡槽，UART 控制的语音播放单元。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥35–40</span><a href="https://docs.m5stack.com/en/unit/audioplayer" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-synth" data-cat="audio" data-provides="speaker" data-connector="grove" data-brand="m5stack" data-q="unitsynth明栈m5stack喇叭grove">
+  <div class="module-media" role="img" aria-label="Unit Synth"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Synth</h3>
+  <p class="module-provides"><span class="mono">提供</span> 喇叭</p>
+  <p class="module-note">SAM2695 合成器 + 1W 喇叭，走 MIDI。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://docs.m5stack.com/en/unit/synth" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-lorae220-920" data-cat="wireless" data-provides="lora" data-connector="grove" data-brand="m5stack" data-q="unitlorae220920明栈m5stackloragrove">
+  <div class="module-media" role="img" aria-label="Unit LoRaE220-920"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit LoRaE220-920</h3>
+  <p class="module-provides"><span class="mono">提供</span> LoRa</p>
+  <p class="module-note">E220-900T22S（LLCC68）LoRa 单元，920MHz 频段。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥305–335</span><a href="https://docs.m5stack.com/en/unit/lorae220-920" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-catm-gnss" data-cat="wireless" data-provides="cellular gps" data-connector="grove" data-brand="m5stack" data-q="unitcatmgnss明栈m5stack蜂窝网络（catmnbiot）·gpsgnssgrove">
+  <div class="module-media" role="img" aria-label="Unit CatM GNSS"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit CatM GNSS</h3>
+  <p class="module-provides"><span class="mono">提供</span> 蜂窝网络（Cat-M/NB-IoT） · GPS/GNSS</p>
+  <p class="module-note">SIM7080G 蜂窝 + GNSS 单元，Cat-M/NB-IoT。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥445–495</span><a href="https://docs.m5stack.com/en/unit/catm-gnss" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rtc" data-cat="sensing" data-provides="rtc" data-connector="grove" data-brand="m5stack" data-q="unitrtc明栈m5stackrtcgrove">
+  <div class="module-media" role="img" aria-label="Unit RTC"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RTC</h3>
+  <p class="module-provides"><span class="mono">提供</span> RTC</p>
+  <p class="module-note">HYM8563 实时时钟单元，I2C 0x51，带备用电池。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://docs.m5stack.com/en/unit/rtc" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-8servos" data-cat="actuator" data-provides="motor" data-connector="grove" data-brand="m5stack" data-q="unit8servos明栈m5stack电机驱动grove">
+  <div class="module-media" role="img" aria-label="Unit 8Servos"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit 8Servos</h3>
+  <p class="module-provides"><span class="mono">提供</span> 电机驱动</p>
+  <p class="module-note">8 路舵机驱动单元，带电流采集。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥65–70</span><a href="https://docs.m5stack.com/en/unit/8servos" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-oled-1-3" data-cat="display" data-provides="display" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicoled1.3sparkfun屏幕qwiic">
+  <div class="module-media" role="img" aria-label="Qwiic OLED 1.3"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic OLED 1.3</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.3 英寸 128×64 OLED，Qwiic 即插即用。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.sparkfun.com/sparkfun-qwiic-oled-1-3in-128x64.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-dtof-tmf8821" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicdtofimagertmf8821sparkfun激光测距qwiic">
+  <div class="module-media" role="img" aria-label="Qwiic dToF Imager TMF8821"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic dToF Imager TMF8821</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">TMF8821 直接飞行时间传感器，可输出深度图。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥145–165</span><a href="https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8821.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-mini-tof-vl53l5cx" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="qwiicminitofimagervl53l5cxsparkfun激光测距qwiic">
+  <div class="module-media" role="img" aria-label="Qwiic Mini ToF Imager VL53L5CX"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic Mini ToF Imager VL53L5CX</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">VL53L5CX 8×8 多区测距，小尺寸版。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥240–265</span><a href="https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-tof-imager-vl53l5cx" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="qwiictofimagervl53l5cxsparkfun激光测距qwiic">
+  <div class="module-media" role="img" aria-label="Qwiic ToF Imager VL53L5CX"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Qwiic ToF Imager VL53L5CX</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">VL53L5CX 8×8 多区测距，标准尺寸带安装孔。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥300–330</span><a href="https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-imu-9dof" data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="9dofimuicm20948sparkfunimuqwiic">
+  <div class="module-media" role="img" aria-label="9DoF IMU ICM-20948"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>9DoF IMU ICM-20948</h3>
+  <p class="module-provides"><span class="mono">提供</span> IMU</p>
+  <p class="module-note">ICM-20948 九轴（加速度+陀螺+磁力计），Qwiic 输出。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥200–225</span><a href="https://www.sparkfun.com/sparkfun-9dof-imu-breakout-icm-20948-qwiic.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-vr-imu-bno086" data-cat="sensing" data-provides="imu" data-connector="qwiic" data-brand="sparkfun" data-q="vrimubno086sparkfunimuqwiic">
+  <div class="module-media" role="img" aria-label="VR IMU BNO086"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>VR IMU BNO086</h3>
+  <p class="module-provides"><span class="mono">提供</span> IMU</p>
+  <p class="module-note">BNO086 带传感器融合的九轴 IMU，适合姿态与 VR。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥320–355</span><a href="https://www.sparkfun.com/sparkfun-vr-imu-breakout-bno086-qwiic.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-air-quality-bmv080" data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="airqualitybmv080sparkfun温湿度气压qwiic">
+  <div class="module-media" role="img" aria-label="Air Quality BMV080"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Air Quality BMV080</h3>
+  <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
+  <p class="module-note">BMV080 颗粒物传感器，输出 PM1/PM2.5/PM10。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥550–610</span><a href="https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-co2-stc31" data-cat="sensing" data-provides="environment_sensor" data-connector="qwiic" data-brand="sparkfun" data-q="co2sensorstc31sparkfun温湿度气压qwiic">
+  <div class="module-media" role="img" aria-label="CO2 Sensor STC31"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>CO2 Sensor STC31</h3>
+  <p class="module-provides"><span class="mono">提供</span> 温湿度气压</p>
+  <p class="module-note">STC31 二氧化碳传感器，NDIR 原理，量程到 100%。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥830–915</span><a href="https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-ov5640-camera-fisheye" data-cat="camera" data-provides="camera" data-connector="headers-soldered" data-brand="sparkfun" data-q="ov5640cameraboard5mpfisheyesparkfun摄像头排针已焊">
+  <div class="module-media" role="img" aria-label="OV5640 Camera Board 5MP Fisheye"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>OV5640 Camera Board 5MP Fisheye</h3>
+  <p class="module-provides"><span class="mono">提供</span> 摄像头</p>
+  <p class="module-note">500 万像素 DVP 摄像头，鱼眼镜头，需直接接排线。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥195–215</span><a href="https://www.sparkfun.com/ov5640-camera-board-5-megapixel-2592x1944-fisheye-lens.html" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-22inch-epaper" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.22inchepaper微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="1.22inch e-Paper"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.22inch e-Paper</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.22 英寸 192×176 黑白墨水屏模块，3/4 线 SPI，局部刷新 0.6s。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.22inch_e-Paper/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-54inch-epaper-e6" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.54inchepaper(e)微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="1.54inch e-Paper (E)"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.54inch e-Paper (E)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.54 英寸 240×240 **E6 全彩**墨水屏模块，整屏刷新约 27 秒。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.54inch_e-Paper_E/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-5inch-epaper" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="5inchepaper微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="5inch e-Paper"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>5inch e-Paper</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">5 英寸 960×552 黑白墨水屏模块，局部刷新 0.7s、整屏 1.8s。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/5inch_e-Paper/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-7-5inch-epaper-e6" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="7.5inchepaper(e)微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="7.5inch e-Paper (E)"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>7.5inch e-Paper (E)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">7.5 英寸 1024×600 **E6 全彩**墨水屏模块，整屏刷新约 23 秒。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/7.5inch_e-Paper_E/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-46inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.46inchtouchlcdmodule微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="1.46inch Touch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.46inch Touch LCD Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">1.46 英寸 412×412 圆形 IPS 触摸屏模块，QSPI 显示 + I2C 触摸。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.46inch_Touch_LCD_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-85inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.85inchtouchlcdmodule微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="1.85inch Touch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.85inch Touch LCD Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">1.85 英寸 360×360 IPS 触摸屏模块，ST77916 + CST816S。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.85inch_Touch_LCD_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-0-71inch-dualeye-lcd" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="0.71inchdualeyelcdmodule微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="0.71inch DualEye LCD Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>0.71inch DualEye LCD Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">0.71 英寸双圆眼 160×160 IPS 模块，GC9D01 + 4 线 SPI。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/0.71inch_DualEye_LCD_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-83inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.83inchtouchlcdmodule微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="1.83inch Touch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.83inch Touch LCD Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">1.83 英寸 240×284 IPS 触摸屏模块，ST7789P + CST816D。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.83inch_Touch_LCD_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-42inch-oled" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.42incholedmodule微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="2.42inch OLED Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>2.42inch OLED Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">2.42 英寸 128×64 白光 OLED 模块，SSD1309，SPI/I2C 双接口。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/2.42inch_OLED_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-54inch-oled" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.54incholedmodule微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="1.54inch OLED Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.54inch OLED Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.54 英寸 128×64 白光 OLED 模块，SSD1309，SPI/I2C 双接口。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.54inch_OLED_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-13inch-touch-epaper-hat" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="2.13inchtouchepaperhat微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="2.13inch Touch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>2.13inch Touch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">2.13 英寸 250×122 墨水屏 + 电容触摸，SPI 接口，3.3/5V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/2.13inch_Touch_e-Paper_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-9inch-touch-epaper-hat" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="2.9inchtouchepaperhat微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="2.9inch Touch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>2.9inch Touch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">2.9 英寸 296×128 墨水屏 + 电容触摸，4 级灰度，SPI 接口。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/2.9inch_Touch_e-Paper_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-3-97inch-epaper-hat-plus" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="3.97inchepaperhat+微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="3.97inch e-Paper HAT+"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>3.97inch e-Paper HAT+</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">3.97 英寸 800×480 黑白墨水屏，4 级灰度，SPI，驱动板 99.5×60mm。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/3.97inch_e-Paper_HAT+/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-7-5inch-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="7.5inchepaperhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="7.5inch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>7.5inch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">7.5 英寸 800×480 黑白墨水屏，显示区 163.2×97.92mm。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/7.5inch_e-Paper_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-3inch-lcd-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.3inchlcdhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="1.3inch LCD HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.3inch LCD HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.3 英寸 240×240 IPS 小屏，ST7789VM，SPI，3.3V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.3inch_LCD_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-23inch-oled-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.23incholedhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="2.23inch OLED HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>2.23inch OLED HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">2.23 英寸 128×32 白光 OLED，SSD1305，I2C/SPI 均可，−40~70℃。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/2.23inch_OLED_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-lcd1602-i2c-module" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="lcd1602i2cmodule微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="LCD1602 I2C Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>LCD1602 I2C Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">16×2 字符液晶，AiP31068L + I2C（地址 0x7C），3.3/5V，5V 时约 26mA。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/LCD1602_I2C_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-tof-mini-range-sensor" data-cat="sensing" data-provides="laser" data-connector="headers-soldered" data-brand="waveshare" data-q="tofminirangesensor微雪waveshare激光测距排针已焊">
+  <div class="module-media" role="img" aria-label="TOF MINI Range Sensor"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>TOF MINI Range Sensor</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">VCSEL 940nm 激光测距，0.02–4 m，25–30° 视场，最高 90Hz。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/TOF-MINI-Range-Sensor/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-uart-fingerprint-f" data-cat="sensing" data-provides="fingerprint" data-connector="headers-soldered" data-brand="waveshare" data-q="uartfingerprintsensor(f)微雪waveshare指纹识别排针已焊">
+  <div class="module-media" role="img" aria-label="UART Fingerprint Sensor (F)"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>UART Fingerprint Sensor (F)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 指纹识别</p>
+  <p class="module-note">电容指纹模块，508 DPI、1000 枚容量、1:N 比对 &lt;0.5s，UART 3.3V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/UART_Fingerprint_Sensor_F/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-modulino-latch-relay" data-cat="actuator" data-provides="relay" data-connector="qwiic" data-brand="waveshare" data-q="modulinolatchrelay微雪waveshare继电器qwiic">
+  <div class="module-media" role="img" aria-label="Modulino Latch Relay"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Modulino Latch Relay</h3>
+  <p class="module-provides"><span class="mono">提供</span> 继电器</p>
+  <p class="module-note">Qwiic 双稳态锁存继电器，掉电保持状态，触点最高 30V DC，I2C 0x15。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/Modulino-Latch-Relay/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-modulino-motors" data-cat="actuator" data-provides="motor" data-connector="qwiic" data-brand="waveshare" data-q="modulinomotors微雪waveshare电机驱动qwiic">
+  <div class="module-media" role="img" aria-label="Modulino Motors"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>Modulino Motors</h3>
+  <p class="module-provides"><span class="mono">提供</span> 电机驱动</p>
+  <p class="module-note">Qwiic 双 H 桥电机驱动，MAX22211，VM 5–24V，每通道标称 3.8A。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/Modulino-Motors/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rs485" data-cat="industrial" data-provides="rs485" data-connector="grove" data-brand="m5stack" data-q="unitrs485明栈m5stackrs485grove">
+  <div class="module-media" role="img" aria-label="Unit RS485"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RS485</h3>
+  <p class="module-provides"><span class="mono">提供</span> RS485</p>
+  <p class="module-note">RS485 转 TTL 单元，Grove 口接入，32×24×10.2mm。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥50–55</span><a href="https://docs.m5stack.com/en/unit/rs485" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-rs485-iso" data-cat="industrial" data-provides="rs485" data-connector="grove" data-brand="m5stack" data-q="unitrs485iso明栈m5stackrs485grove">
+  <div class="module-media" role="img" aria-label="Unit RS485-ISO"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit RS485-ISO</h3>
+  <p class="module-provides"><span class="mono">提供</span> RS485</p>
+  <p class="module-note">隔离型 RS485 单元，耐压 1000V、最多 256 节点、±15KV ESD 保护。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://docs.m5stack.com/en/unit/rs485_iso" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-can" data-cat="industrial" data-provides="can" data-connector="grove" data-brand="m5stack" data-q="unitcan明栈m5stackcangrove">
+  <div class="module-media" role="img" aria-label="Unit CAN"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit CAN</h3>
+  <p class="module-provides"><span class="mono">提供</span> CAN</p>
+  <p class="module-note">隔离 CAN 单元（CA-IS3050G），隔离 1000V、最高 1Mbps、110 节点。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥110–120</span><a href="https://docs.m5stack.com/en/unit/can" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-unit-mini-can" data-cat="industrial" data-provides="can" data-connector="grove" data-brand="m5stack" data-q="unitminican明栈m5stackcangrove">
+  <div class="module-media" role="img" aria-label="Unit Mini CAN"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">Grove</span></div>
+  <h3>Unit Mini CAN</h3>
+  <p class="module-provides"><span class="mono">提供</span> CAN</p>
+  <p class="module-note">小型 CAN 单元（TJA1051T/3），最高 1Mbit/s，HT3.96 端子可接 9–24V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://docs.m5stack.com/en/unit/mini_can" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-atomic-tfcard-base" data-cat="storage" data-provides="sd_card" data-connector="m5bus" data-brand="m5stack" data-q="atomictfcardbase明栈m5stacksd卡mbus">
+  <div class="module-media" role="img" aria-label="Atomic TFCard Base"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">M-Bus</span></div>
+  <h3>Atomic TFCard Base</h3>
+  <p class="module-provides"><span class="mono">提供</span> SD 卡</p>
+  <p class="module-note">给 Atom 系列用的 microSD 底座，支持 16GB FAT/FAT32，48×24×18mm。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥40–45</span><a href="https://docs.m5stack.com/en/atom/tfcard_base" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-atomic-rs485-base" data-cat="industrial" data-provides="rs485" data-connector="m5bus" data-brand="m5stack" data-q="atomicrs485base明栈m5stackrs485mbus">
+  <div class="module-media" role="img" aria-label="Atomic RS485 Base"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">M-Bus</span></div>
+  <h3>Atomic RS485 Base</h3>
+  <p class="module-provides"><span class="mono">提供</span> RS485</p>
+  <p class="module-note">Atom 用 RS485 底座，SP3485EE + 6–24V 转 5V DC-DC，VH-3.96 接口。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://docs.m5stack.com/en/atom/rs485_base" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="m5stack-atomic-can-base" data-cat="industrial" data-provides="can" data-connector="m5bus" data-brand="m5stack" data-q="atomiccanbase明栈m5stackcanmbus">
+  <div class="module-media" role="img" aria-label="Atomic CAN Base"></div>
+  <div class="module-top"><span class="module-brand">明栈 M5Stack</span><span class="module-conn mono">M-Bus</span></div>
+  <h3>Atomic CAN Base</h3>
+  <p class="module-provides"><span class="mono">提供</span> CAN</p>
+  <p class="module-note">Atom 用隔离 CAN 底座（CA-IS3050G），1Mbps、110 节点，HT3.96 端子。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 明栈 M5Stack</p>
+  <div class="module-foot"><span class="mono">¥70–75</span><a href="https://docs.m5stack.com/en/atom/can_base" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-0-96inch-transparent-oled" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="0.96inchtransparentoled微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="0.96inch Transparent OLED"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>0.96inch Transparent OLED</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">0.96 英寸 128×64 透明 OLED，SSD1312，默认 4 线 SPI、可焊点切 I2C。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/0.96inch_Transparent_OLED/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-47inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.47inchtouchlcd微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="1.47inch Touch LCD"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.47inch Touch LCD</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">1.47 英寸 172×320 IPS 触摸屏，JD9853 显示 + AXS5106L 触摸，3.3/5V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.47inch_Touch_LCD/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-9inch-touch-lcd" data-cat="display" data-provides="display touch" data-connector="headers-soldered" data-brand="waveshare" data-q="1.9inchtouchlcd微雪waveshare屏幕·触摸排针已焊">
+  <div class="module-media" role="img" aria-label="1.9inch Touch LCD"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.9inch Touch LCD</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕 · 触摸</p>
+  <p class="module-note">1.9 英寸 170×320 IPS 触摸屏，ST7789V2 + CST816，3.3/5V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.9inch_Touch_LCD/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-0-85inch-lcd-module" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="0.85inchlcdmodule微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="0.85inch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>0.85inch LCD Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">0.85 英寸 128×128 IPS 小屏，GC9107，SPI，3.3V（供电与逻辑电压必须一致）。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/0.85inch_LCD_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-83inch-lcd-module" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.83inchlcdmodule微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="1.83inch LCD Module"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.83inch LCD Module</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.83 英寸 IPS 模块，Rev1 是 NV3030B（240×280）、Rev2 是 ST7789P（240×284），3.3/5V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.83inch_LCD_Module/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-1-44inch-lcd-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="1.44inchlcdhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="1.44inch LCD HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>1.44inch LCD HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">1.44 英寸 128×128 TFT HAT，ST7735S，SPI，3.3V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/1.44inch_LCD_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-esp32-s3-lr1121-xf" data-cat="wireless" data-provides="lora" data-connector="headers-soldered" data-brand="waveshare" data-q="esp32s3lr1121xf微雪wavesharelora排针已焊">
+  <div class="module-media" role="img" aria-label="ESP32-S3-LR1121-XF"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>ESP32-S3-LR1121-XF</h3>
+  <p class="module-provides"><span class="mono">提供</span> LoRa</p>
+  <p class="module-note">LR1121 邮票孔模组，850–930MHz / 1.9–2.1GHz / 2.4–2.5GHz，22dBm，19×22mm，IPEX-1 天线。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/ESP32-S3-LR1121-XF/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-can-pal" data-cat="industrial" data-provides="can" data-connector="headers-soldered" data-brand="adafruit" data-q="adafruitcanpalcanbustransceiveradafruitcan排针已焊">
+  <div class="module-media" role="img" aria-label="Adafruit CAN Pal - CAN Bus Transceiver"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>Adafruit CAN Pal - CAN Bus Transceiver</h3>
+  <p class="module-provides"><span class="mono">提供</span> CAN</p>
+  <p class="module-note">CAN 收发器小板（3.3V 逻辑），排针接入，给 ESP32 加一路 CAN。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥35–40</span><a href="https://www.adafruit.com/product/5708" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-drv2605l-haptic" data-cat="storage" data-provides="haptic" data-connector="stemma" data-brand="adafruit" data-q="adafruitdrv2605lhapticmotorcontrolleradafruit振动马达stemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit DRV2605L Haptic Motor Controller"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit DRV2605L Haptic Motor Controller</h3>
+  <p class="module-provides"><span class="mono">提供</span> 振动马达</p>
+  <p class="module-note">触觉驱动（DRV2605L），STEMMA QT/Qwiic 接入，可驱动 ERM/LRA 马达。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥75–80</span><a href="https://www.adafruit.com/product/2305" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-max98357-amp" data-cat="audio" data-provides="speaker" data-connector="headers-soldered" data-brand="adafruit" data-q="adafruitstereoi2s3wamplifier(max98357)adafruit喇叭排针已焊">
+  <div class="module-media" role="img" aria-label="Adafruit Stereo I2S 3W Amplifier (MAX98357)"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>Adafruit Stereo I2S 3W Amplifier (MAX98357)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 喇叭</p>
+  <p class="module-note">I2S 立体声 3W 功放（双 MAX98357），排针接入，直接推小喇叭。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥90–100</span><a href="https://www.adafruit.com/product/6513" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-veml7700-lux" data-cat="sensing" data-provides="light_sensor" data-connector="stemma" data-brand="adafruit" data-q="adafruitveml7700luxsensoradafruit光照stemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit VEML7700 Lux Sensor"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit VEML7700 Lux Sensor</h3>
+  <p class="module-provides"><span class="mono">提供</span> 光照</p>
+  <p class="module-note">I2C 环境光传感器，最高约 120 klux，STEMMA QT 接入。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥45–50</span><a href="https://www.adafruit.com/product/4162" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-vl53l5cx-tof" data-cat="sensing" data-provides="laser" data-connector="stemma" data-brand="adafruit" data-q="adafruitvl53l5cxtof8x8adafruit激光测距stemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit VL53L5CX ToF 8x8"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit VL53L5CX ToF 8x8</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">8×8 多区 ToF 测距，最远约 4 m，I2C 接 STEMMA QT。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/6503" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-vl53l7cx-tof" data-cat="sensing" data-provides="laser" data-connector="stemma" data-brand="adafruit" data-q="adafruitvl53l7cxtof8x8widefovadafruit激光测距stemmaqt">
+  <div class="module-media" role="img" aria-label="Adafruit VL53L7CX ToF 8x8 Wide FOV"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>Adafruit VL53L7CX ToF 8x8 Wide FOV</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">8×8 广角 ToF（90° FoV），比 L5CX 视野更宽，STEMMA QT 接入。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥185–205</span><a href="https://www.adafruit.com/product/6574" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-adxl343" data-cat="sensing" data-provides="imu" data-connector="stemma" data-brand="adafruit" data-q="adxl343tripleaxisaccelerometeradafruitimustemmaqt">
+  <div class="module-media" role="img" aria-label="ADXL343 Triple-Axis Accelerometer"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">STEMMA QT</span></div>
+  <h3>ADXL343 Triple-Axis Accelerometer</h3>
+  <p class="module-provides"><span class="mono">提供</span> IMU</p>
+  <p class="module-note">三轴加速度计（±2/4/8/16g），I2C/SPI，STEMMA QT 接入。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥55–60</span><a href="https://www.adafruit.com/product/4097" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="adafruit-chronodot-rtc" data-cat="sensing" data-provides="rtc" data-connector="headers-soldered" data-brand="adafruit" data-q="chronodotultraprecisertc(ds3231)adafruitrtc排针已焊">
+  <div class="module-media" role="img" aria-label="ChronoDot - Ultra-precise RTC (DS3231)"></div>
+  <div class="module-top"><span class="module-brand">Adafruit</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>ChronoDot - Ultra-precise RTC (DS3231)</h3>
+  <p class="module-provides"><span class="mono">提供</span> RTC</p>
+  <p class="module-note">DS3231 高精度 RTC 模块，带温补晶振与电池座，I2C 接入。</p>
+  <p class="module-compat"><span class="mono">兼容</span> Adafruit</p>
+  <div class="module-foot"><span class="mono">¥160–180</span><a href="https://www.adafruit.com/product/255" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-mini-dtof-tmf8820" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicminidtofimagertmf8820sparkfun激光测距qwiic">
+  <div class="module-media" role="img" aria-label="SparkFun Qwiic Mini dToF Imager - TMF8820"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>SparkFun Qwiic Mini dToF Imager - TMF8820</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">迷你 dToF 测距模块（TMF8820），3×3 分区、Qwiic 接入。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥145–160</span><a href="https://www.sparkfun.com/products/SEN-19218" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="sparkfun-qwiic-mini-dtof-tmf8821" data-cat="sensing" data-provides="laser" data-connector="qwiic" data-brand="sparkfun" data-q="sparkfunqwiicminidtofimagertmf8821sparkfun激光测距qwiic">
+  <div class="module-media" role="img" aria-label="SparkFun Qwiic Mini dToF Imager - TMF8821"></div>
+  <div class="module-top"><span class="module-brand">SparkFun</span><span class="module-conn mono">Qwiic</span></div>
+  <h3>SparkFun Qwiic Mini dToF Imager - TMF8821</h3>
+  <p class="module-provides"><span class="mono">提供</span> 激光测距</p>
+  <p class="module-note">迷你 dToF 测距模块（TMF8821），分区更细、Qwiic 接入。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">¥150–170</span><a href="https://www.sparkfun.com/products/SEN-19451" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-13inch-epaper-hat-b" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.13inchepaperhat(b)微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="2.13inch e-Paper HAT (B)"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>2.13inch e-Paper HAT (B)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">2.13 英寸 250×122 **黑白红**三色墨水屏 HAT，SPI，3.3/5V。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/2.13inch_e-Paper_HAT_B/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-2-15inch-epaper-hat-plus-g" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="2.15inchepaperhat+(g)微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="2.15inch e-Paper HAT+ (G)"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>2.15inch e-Paper HAT+ (G)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">2.15 英寸 296×160 **黑白红黄**四色墨水屏 HAT，SPI。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/2.15inch_e-Paper_HAT+_G/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-3-6inch-epaper-hat-plus-e" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="3.6inchepaperhat+(e)微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="3.6inch e-Paper HAT+ (E)"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>3.6inch e-Paper HAT+ (E)</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">3.6 英寸 600×400 **E6 全彩**墨水屏 HAT，3/4 线 SPI，整刷约 15 秒。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/3.6inch_e-Paper_HAT+_E/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-4-26inch-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="4.26inchepaperhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="4.26inch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>4.26inch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">4.26 英寸 800×480 黑白墨水屏 HAT，SPI，驱动板 107×64mm。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/4.26inch_e-Paper_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-6inch-hd-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="6inchhdepaperhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="6inch HD e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>6inch HD e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">6 英寸 1448×1072 高分辨率墨水屏，USB/SPI/I80/I2C，5V 供电。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/6inch_HD_e-Paper_HAT/" rel="noopener">官方页 ↗</a></div>
+</article><article class="module-tile" data-module-card data-module-id="waveshare-7-8inch-epaper-hat" data-cat="display" data-provides="display" data-connector="headers-soldered" data-brand="waveshare" data-q="7.8inchepaperhat微雪waveshare屏幕排针已焊">
+  <div class="module-media" role="img" aria-label="7.8inch e-Paper HAT"></div>
+  <div class="module-top"><span class="module-brand">微雪 Waveshare</span><span class="module-conn mono">排针已焊</span></div>
+  <h3>7.8inch e-Paper HAT</h3>
+  <p class="module-provides"><span class="mono">提供</span> 屏幕</p>
+  <p class="module-note">7.8 英寸 1872×1404 大尺寸墨水屏，USB/SPI/I80，5V 供电。</p>
+  <p class="module-compat"><span class="mono">兼容</span> 不限具体板</p>
+  <div class="module-foot"><span class="mono">未标价</span><a href="https://docs.waveshare.net/7.8inch_e-Paper_HAT/" rel="noopener">官方页 ↗</a></div>
 </article></div>
   <div class="empty-state" data-module-empty hidden>
     <p class="empty-mark" aria-hidden="true">∅</p>
@@ -549,7 +1280,7 @@
       </div>
       <div>
         <h2>更新于</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">纯静态 · 无追踪 · 无外部请求</p>
       </div>
     </div>

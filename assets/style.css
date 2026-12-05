@@ -904,8 +904,14 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.05em; }
 .module-filter-row .select-wrap { margin: 0; }
 .module-filter-row .btn { margin-left: auto; }
 .module-layer-note { color: var(--muted); font-size: 0.72rem; margin-top: 0.7rem; }
-.module-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; margin-top: 1.2rem; }
+.module-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; margin-top: 1.2rem; align-items: start; }
 .module-tile { border: 1px solid var(--line); background: var(--surface); padding: 0.85rem; display: flex; flex-direction: column; min-width: 0; }
+.module-media { aspect-ratio: 4 / 3; margin: -0.85rem -0.85rem 0.7rem; background-color: var(--surface-2); background-size: cover; background-position: center; border-bottom: 1px solid var(--line); }
+.module-tile:hover .module-media { filter: saturate(1.04); }
+.module-media.is-empty { display: flex; align-items: flex-end; justify-content: flex-end; padding: 0.5rem 0.6rem;
+  background-image: repeating-linear-gradient(135deg, transparent 0 10px, color-mix(in srgb, var(--line) 45%, transparent) 10px 11px); }
+.module-media.is-empty .module-media-label { font-size: 0.6rem; letter-spacing: 0.06em; color: var(--muted);
+  background: var(--surface); border: 1px solid var(--line); padding: 0.1rem 0.35rem; }
 .module-top { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; }
 .module-brand { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .module-conn { font-size: 0.6rem; color: var(--muted); border: 1px solid var(--line); padding: 0.05rem 0.3rem; white-space: nowrap; }
@@ -927,3 +933,25 @@ mark { background: var(--accent-soft); color: inherit; padding: 0 0.05em; }
 .board-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); background: var(--surface-2); }
 .board-figure figcaption { font-family: var(--font-mono); font-size: 0.62rem; color: var(--muted); margin-top: 0.35rem; }
 .field-hint { color: var(--muted); font-size: 0.68rem; line-height: 1.4; margin-top: 0.35rem; }
+
+/* ---------- library matrix ---------- */
+.matrix-head { padding-block: 2.2rem 1.2rem; }
+.matrix-head h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: 1.05; margin-top: 0.5rem; }
+.matrix-total { font-size: 0.8rem; color: var(--muted); margin-top: 0.6rem; }
+.matrix-total .mono { color: var(--ink); margin-right: 0.35rem; }
+.matrix-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.9rem; margin-top: 1rem; align-items: start; }
+.matrix-card { border: 1px solid var(--line); background: var(--surface); }
+.matrix-link { display: block; color: inherit; text-decoration: none; height: 100%; }
+.matrix-media { aspect-ratio: 16 / 10; background-color: var(--surface-2); background-size: cover; background-position: top center; border-bottom: 1px solid var(--line); }
+.matrix-media.is-empty { background-image: repeating-linear-gradient(135deg, transparent 0 10px, color-mix(in srgb, var(--line) 45%, transparent) 10px 11px); }
+.matrix-body { padding: 0.8rem 0.9rem 0.9rem; }
+.matrix-top { display: flex; justify-content: space-between; gap: 0.6rem; align-items: center; }
+.matrix-brand { font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); padding: 0.05rem 0.3rem; }
+.matrix-count { font-size: 0.66rem; color: var(--muted); }
+.matrix-body h2 { font-family: var(--font-display); font-weight: 500; font-size: 1.15rem; line-height: 1.2; margin-top: 0.45rem; }
+.matrix-scope { font-size: 0.78rem; line-height: 1.5; color: var(--muted); margin-top: 0.4rem; }
+.matrix-meta { font-size: 0.64rem; color: var(--muted); margin-top: 0.45rem; }
+.matrix-open { display: inline-block; margin-top: 0.6rem; font-size: 0.72rem; color: var(--accent); }
+.matrix-link:hover .matrix-open { text-decoration: underline; }
+@media (max-width: 1024px) { .matrix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .matrix-grid { grid-template-columns: 1fr; } }

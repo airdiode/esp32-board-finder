@@ -1,0 +1,1235 @@
+{
+  "version": "1.0",
+  "images": [
+    {
+      "id": "m5stack-unit-lcd",
+      "file": "assets/img/modules/m5stack-unit-lcd.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_LCD",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-env-iii",
+      "file": "assets/img/modules/m5stack-unit-env-iii.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_ENV-III",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-mic",
+      "file": "assets/img/modules/m5stack-unit-mic.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_MIC",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-gps",
+      "file": "assets/img/modules/adafruit-featherwing-gps.webp",
+      "source_page": "https://www.adafruit.com/product/3133",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-gps-v11",
+      "file": "assets/img/modules/m5stack-unit-gps-v11.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_GPS_v1.1",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-tof",
+      "file": "assets/img/modules/m5stack-unit-tof.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_ToF",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-finger",
+      "file": "assets/img/modules/m5stack-unit-finger.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_Finger",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-catm",
+      "file": "assets/img/modules/m5stack-unit-catm.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_CatM",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-module-rs232",
+      "file": "assets/img/modules/m5stack-module-rs232.webp",
+      "source_page": "https://docs.m5stack.com/en/module/Module13.2_RS232F",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-relay",
+      "file": "assets/img/modules/m5stack-unit-relay.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_Relay",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-encodermotor",
+      "file": "assets/img/modules/m5stack-unit-encodermotor.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_EncoderMotor_Driver",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-epaper-2-13",
+      "file": "assets/img/modules/adafruit-featherwing-epaper-2-13.webp",
+      "source_page": "https://www.adafruit.com/product/4195",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-epaper-2-9",
+      "file": "assets/img/modules/adafruit-featherwing-epaper-2-9.webp",
+      "source_page": "https://www.adafruit.com/product/4777",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-tft-3-5-touch",
+      "file": "assets/img/modules/adafruit-featherwing-tft-3-5-touch.webp",
+      "source_page": "https://www.adafruit.com/product/5872",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-mini-tft-joystick",
+      "file": "assets/img/modules/adafruit-featherwing-mini-tft-joystick.webp",
+      "source_page": "https://www.adafruit.com/product/3321",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-i2s-mic-ics43434",
+      "file": "assets/img/modules/adafruit-i2s-mic-ics43434.webp",
+      "source_page": "https://www.adafruit.com/product/6049",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-ov5640-camera",
+      "file": "assets/img/modules/adafruit-ov5640-camera.webp",
+      "source_page": "https://www.adafruit.com/product/5673",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-lora-433",
+      "file": "assets/img/modules/adafruit-featherwing-lora-433.webp",
+      "source_page": "https://www.adafruit.com/product/3232",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-lora-900",
+      "file": "assets/img/modules/adafruit-featherwing-lora-900.webp",
+      "source_page": "https://www.adafruit.com/product/3231",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-music-maker-amp",
+      "file": "assets/img/modules/adafruit-featherwing-music-maker-amp.webp",
+      "source_page": "https://www.adafruit.com/product/3436",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-featherwing-prop-maker",
+      "file": "assets/img/modules/adafruit-featherwing-prop-maker.webp",
+      "source_page": "https://www.adafruit.com/product/3988",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-nfc",
+      "file": "assets/img/modules/m5stack-unit-nfc.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_NFC",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-rfid2",
+      "file": "assets/img/modules/m5stack-unit-rfid2.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_RFID2",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-co2",
+      "file": "assets/img/modules/m5stack-unit-co2.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_CO2",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-env-pro",
+      "file": "assets/img/modules/m5stack-unit-env-pro.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_ENV-Pro",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-thermal2",
+      "file": "assets/img/modules/m5stack-unit-thermal2.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_Thermal2",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-mini-tof-90",
+      "file": "assets/img/modules/m5stack-unit-mini-tof-90.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_Mini_ToF-90",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-4relay",
+      "file": "assets/img/modules/m5stack-unit-4relay.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_4Relay",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-2relay",
+      "file": "assets/img/modules/m5stack-unit-2relay.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_2Relay",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-audioplayer",
+      "file": "assets/img/modules/m5stack-unit-audioplayer.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_AudioPlayer",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-synth",
+      "file": "assets/img/modules/m5stack-unit-synth.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_Synth",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-lorae220-920",
+      "file": "assets/img/modules/m5stack-unit-lorae220-920.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_LoRaE220-920",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-catm-gnss",
+      "file": "assets/img/modules/m5stack-unit-catm-gnss.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_CatM_GNSS",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-rtc",
+      "file": "assets/img/modules/m5stack-unit-rtc.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_RTC",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-8servos",
+      "file": "assets/img/modules/m5stack-unit-8servos.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_8Servos",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-22inch-epaper",
+      "file": "assets/img/modules/waveshare-1-22inch-epaper.webp",
+      "source_page": "https://docs.waveshare.net/1.22inch_e-Paper/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-54inch-epaper-e6",
+      "file": "assets/img/modules/waveshare-1-54inch-epaper-e6.webp",
+      "source_page": "https://docs.waveshare.net/1.54inch_e-Paper_E/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-5inch-epaper",
+      "file": "assets/img/modules/waveshare-5inch-epaper.webp",
+      "source_page": "https://docs.waveshare.net/5inch_e-Paper/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-7-5inch-epaper-e6",
+      "file": "assets/img/modules/waveshare-7-5inch-epaper-e6.webp",
+      "source_page": "https://docs.waveshare.net/7.5inch_e-Paper_E/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-46inch-touch-lcd",
+      "file": "assets/img/modules/waveshare-1-46inch-touch-lcd.webp",
+      "source_page": "https://docs.waveshare.net/1.46inch_Touch_LCD_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-85inch-touch-lcd",
+      "file": "assets/img/modules/waveshare-1-85inch-touch-lcd.webp",
+      "source_page": "https://docs.waveshare.net/1.85inch_Touch_LCD_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-0-71inch-dualeye-lcd",
+      "file": "assets/img/modules/waveshare-0-71inch-dualeye-lcd.webp",
+      "source_page": "https://docs.waveshare.net/0.71inch_DualEye_LCD_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-83inch-touch-lcd",
+      "file": "assets/img/modules/waveshare-1-83inch-touch-lcd.webp",
+      "source_page": "https://docs.waveshare.net/1.83inch_Touch_LCD_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-2-42inch-oled",
+      "file": "assets/img/modules/waveshare-2-42inch-oled.webp",
+      "source_page": "https://docs.waveshare.net/2.42inch_OLED_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-54inch-oled",
+      "file": "assets/img/modules/waveshare-1-54inch-oled.webp",
+      "source_page": "https://docs.waveshare.net/1.54inch_OLED_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-2-13inch-touch-epaper-hat",
+      "file": "assets/img/modules/waveshare-2-13inch-touch-epaper-hat.webp",
+      "source_page": "https://docs.waveshare.net/2.13inch_Touch_e-Paper_HAT/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-2-9inch-touch-epaper-hat",
+      "file": "assets/img/modules/waveshare-2-9inch-touch-epaper-hat.webp",
+      "source_page": "https://docs.waveshare.net/2.9inch_Touch_e-Paper_HAT/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-3-97inch-epaper-hat-plus",
+      "file": "assets/img/modules/waveshare-3-97inch-epaper-hat-plus.webp",
+      "source_page": "https://docs.waveshare.net/3.97inch_e-Paper_HAT+/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-7-5inch-epaper-hat",
+      "file": "assets/img/modules/waveshare-7-5inch-epaper-hat.webp",
+      "source_page": "https://docs.waveshare.net/7.5inch_e-Paper_HAT/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-3inch-lcd-hat",
+      "file": "assets/img/modules/waveshare-1-3inch-lcd-hat.webp",
+      "source_page": "https://docs.waveshare.net/1.3inch_LCD_HAT/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-2-23inch-oled-hat",
+      "file": "assets/img/modules/waveshare-2-23inch-oled-hat.webp",
+      "source_page": "https://docs.waveshare.net/2.23inch_OLED_HAT/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-lcd1602-i2c-module",
+      "file": "assets/img/modules/waveshare-lcd1602-i2c-module.webp",
+      "source_page": "https://docs.waveshare.net/LCD1602_I2C_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-tof-mini-range-sensor",
+      "file": "assets/img/modules/waveshare-tof-mini-range-sensor.webp",
+      "source_page": "https://docs.waveshare.net/TOF-MINI-Range-Sensor/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-uart-fingerprint-f",
+      "file": "assets/img/modules/waveshare-uart-fingerprint-f.webp",
+      "source_page": "https://docs.waveshare.net/UART_Fingerprint_Sensor_F/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-modulino-latch-relay",
+      "file": "assets/img/modules/waveshare-modulino-latch-relay.webp",
+      "source_page": "https://docs.waveshare.net/Modulino-Latch-Relay/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-modulino-motors",
+      "file": "assets/img/modules/waveshare-modulino-motors.webp",
+      "source_page": "https://docs.waveshare.net/Modulino-Motors/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-rs485",
+      "file": "assets/img/modules/m5stack-unit-rs485.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_RS485",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-rs485-iso",
+      "file": "assets/img/modules/m5stack-unit-rs485-iso.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_RS485-ISO",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-can",
+      "file": "assets/img/modules/m5stack-unit-can.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_CAN",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-unit-mini-can",
+      "file": "assets/img/modules/m5stack-unit-mini-can.webp",
+      "source_page": "https://docs.m5stack.com/en/unit/Unit_Mini_CAN",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atomic-tfcard-base",
+      "file": "assets/img/modules/m5stack-atomic-tfcard-base.webp",
+      "source_page": "https://docs.m5stack.com/en/atom/Atomic_TFCard_Base",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atomic-rs485-base",
+      "file": "assets/img/modules/m5stack-atomic-rs485-base.webp",
+      "source_page": "https://docs.m5stack.com/en/atom/Atomic_RS485_Base",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atomic-can-base",
+      "file": "assets/img/modules/m5stack-atomic-can-base.webp",
+      "source_page": "https://docs.m5stack.com/en/atom/Atomic_CAN_Base",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-0-96inch-transparent-oled",
+      "file": "assets/img/modules/waveshare-0-96inch-transparent-oled.webp",
+      "source_page": "https://docs.waveshare.net/0.96inch_Transparent_OLED/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-47inch-touch-lcd",
+      "file": "assets/img/modules/waveshare-1-47inch-touch-lcd.webp",
+      "source_page": "https://docs.waveshare.net/1.47inch_Touch_LCD/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-9inch-touch-lcd",
+      "file": "assets/img/modules/waveshare-1-9inch-touch-lcd.webp",
+      "source_page": "https://docs.waveshare.net/1.9inch_Touch_LCD/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-0-85inch-lcd-module",
+      "file": "assets/img/modules/waveshare-0-85inch-lcd-module.webp",
+      "source_page": "https://docs.waveshare.net/0.85inch_LCD_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-83inch-lcd-module",
+      "file": "assets/img/modules/waveshare-1-83inch-lcd-module.webp",
+      "source_page": "https://docs.waveshare.net/1.83inch_LCD_Module/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-1-44inch-lcd-hat",
+      "file": "assets/img/modules/waveshare-1-44inch-lcd-hat.webp",
+      "source_page": "https://docs.waveshare.net/1.44inch_LCD_HAT/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lr1121-xf",
+      "file": "assets/img/modules/waveshare-esp32-s3-lr1121-xf.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LR1121-XF/",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-can-pal",
+      "file": "assets/img/modules/adafruit-can-pal.webp",
+      "source_page": "https://www.adafruit.com/product/5708",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-drv2605l-haptic",
+      "file": "assets/img/modules/adafruit-drv2605l-haptic.webp",
+      "source_page": "https://www.adafruit.com/product/2305",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-max98357-amp",
+      "file": "assets/img/modules/adafruit-max98357-amp.webp",
+      "source_page": "https://www.adafruit.com/product/6513",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-veml7700-lux",
+      "file": "assets/img/modules/adafruit-veml7700-lux.webp",
+      "source_page": "https://www.adafruit.com/product/4162",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-vl53l5cx-tof",
+      "file": "assets/img/modules/adafruit-vl53l5cx-tof.webp",
+      "source_page": "https://www.adafruit.com/product/6503",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-vl53l7cx-tof",
+      "file": "assets/img/modules/adafruit-vl53l7cx-tof.webp",
+      "source_page": "https://www.adafruit.com/product/6574",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-adxl343",
+      "file": "assets/img/modules/adafruit-adxl343.webp",
+      "source_page": "https://www.adafruit.com/product/4097",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-chronodot-rtc",
+      "file": "assets/img/modules/adafruit-chronodot-rtc.webp",
+      "source_page": "https://www.adafruit.com/product/255",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-mini-dtof-tmf8820",
+      "file": "assets/img/modules/sparkfun-qwiic-mini-dtof-tmf8820.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-mini-dtof-imager-tmf8820.html",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-mini-dtof-tmf8821",
+      "file": "assets/img/modules/sparkfun-qwiic-mini-dtof-tmf8821.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-mini-dtof-imager-tmf8821.html",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "brand catalog product photo",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-oled-0-96",
+      "file": "assets/img/modules/grove-oled-0-96.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-OLED-Display-0.96-SSD1315/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-OLED-Display-0.96-SSD1315-/img/Grove-OLED-Displey-0.96-SSD1315-thumbnail.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-imu-6-axis",
+      "file": "assets/img/modules/grove-imu-6-axis.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-6-Axis_AccelerometerAndGyroscope/img/Grove-6-Axis_AccelerometerAndGyroscope_product_view_1200_s.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-sht31",
+      "file": "assets/img/modules/grove-sht31.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-TempAndHumi_Sensor-SHT31/img/thumbnail.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-gps",
+      "file": "assets/img/modules/grove-gps.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-GPS/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-GPS/img/Grove-GPS.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-speaker",
+      "file": "assets/img/modules/grove-speaker.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-Speaker/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-Speaker/img/Grove_Speaker_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "seeed-xiao-expansion-board",
+      "file": "assets/img/modules/seeed-xiao-expansion-board.webp",
+      "source_page": "https://wiki.seeedstudio.com/Seeeduino-XIAO-Expansion-Board/",
+      "image_url": "https://files.seeedstudio.com/wiki/Seeeduino-XIAO-Expansion-Board/Update_pic/zheng1.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-stemma-qt-lis3dh",
+      "file": "assets/img/modules/adafruit-stemma-qt-lis3dh.webp",
+      "source_page": "https://www.adafruit.com/product/4344",
+      "image_url": "https://www.adafruit.com/images/480x360/4344-04.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-stemma-qt-bme280",
+      "file": "assets/img/modules/adafruit-stemma-qt-bme280.webp",
+      "source_page": "https://www.adafruit.com/product/2652",
+      "image_url": "https://www.adafruit.com/images/480x360/2652-04.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "adafruit-stemma-qt-gps",
+      "file": "assets/img/modules/adafruit-stemma-qt-gps.webp",
+      "source_page": "https://www.adafruit.com/product/4415",
+      "image_url": "https://www.adafruit.com/images/480x360/4415-05.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-oled",
+      "file": "assets/img/modules/sparkfun-qwiic-oled.webp",
+      "source_page": "https://www.sparkfun.com/products/14532",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/2/22495-OLED-front.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-imu",
+      "file": "assets/img/modules/sparkfun-qwiic-imu.webp",
+      "source_page": "https://www.sparkfun.com/products/15335",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/5/15335-SparkFun_9DoF_IMU_Breakout_-_ICM-20948__Qwiic_-01b.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-environment",
+      "file": "assets/img/modules/sparkfun-qwiic-environment.webp",
+      "source_page": "https://www.sparkfun.com/products/14348",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/2/22858-_SEN_SparkFun_Environmental_Combo_Breakout-_01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-gps",
+      "file": "assets/img/modules/sparkfun-qwiic-gps.webp",
+      "source_page": "https://www.sparkfun.com/products/16329",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/6/16329-SparkFun_GPS_Dead_Reckoning_Breakout_-_NEO-M8U__Qwiic_-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-gravity-oled",
+      "file": "assets/img/modules/dfrobot-gravity-oled.webp",
+      "source_page": "https://www.dfrobot.com/product-1355.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/FIT0452/FIT0452_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-gravity-imu",
+      "file": "assets/img/modules/dfrobot-gravity-imu.webp",
+      "source_page": "https://www.dfrobot.com/product-1722.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0557/DFR0557_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-gravity-sht31",
+      "file": "assets/img/modules/dfrobot-gravity-sht31.webp",
+      "source_page": "https://www.dfrobot.com/product-1723.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR0556/DFR0556_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-gravity-lora",
+      "file": "assets/img/modules/dfrobot-gravity-lora.webp",
+      "source_page": "https://www.dfrobot.com/product-1660.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR0491/DFR0491_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-gravity-gnss-rtc",
+      "file": "assets/img/modules/dfrobot-gravity-gnss-rtc.webp",
+      "source_page": "https://www.dfrobot.com/product-2815.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/DFR1103/DFR1103_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-gravity-c4001",
+      "file": "assets/img/modules/dfrobot-gravity-c4001.webp",
+      "source_page": "https://www.dfrobot.com/product-2795.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/SEN0610/SEN0610_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-3d-tof-depth-camera",
+      "file": "assets/img/modules/dfrobot-3d-tof-depth-camera.webp",
+      "source_page": "https://www.dfrobot.com/product-2741.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/SEN0581/SEN0581_Main_01.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-4-digit-display",
+      "file": "assets/img/modules/grove-4-digit-display.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-4-Digit_Display/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-4-Digit_Display/img/Grove-4_digit_display.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-lcd-rgb-backlight",
+      "file": "assets/img/modules/grove-lcd-rgb-backlight.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove_LCD_RGB_Backlight/images/intro.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-0-54-red-dual-alphanumeric",
+      "file": "assets/img/modules/grove-0-54-red-dual-alphanumeric.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-0.54_inch_Red_Dual_Alphanumeric_Display/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-0.54-Red-Dual-Alphanumeric-Display/img/front.png",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-oled-1-12",
+      "file": "assets/img/modules/grove-oled-1-12.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-OLED_Display_1.12inch/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove_OLED_1.12/images/main.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-relay",
+      "file": "assets/img/modules/grove-relay.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-Relay/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-Relay/img/Thumbnail.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-ultrasonic-ranger",
+      "file": "assets/img/modules/grove-ultrasonic-ranger.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-Ultrasonic_Ranger/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove_Ultrasonic_Ranger/V2.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-fingerprint-sensor",
+      "file": "assets/img/modules/grove-fingerprint-sensor.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove-Fingerprint_Sensor/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-Fingerprint_Sensor/img/Print_Sensor.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "grove-nfc",
+      "file": "assets/img/modules/grove-nfc.webp",
+      "source_page": "https://wiki.seeedstudio.com/Grove_NFC/",
+      "image_url": "https://files.seeedstudio.com/wiki/Grove-NFC/img/thumbnail.jpg",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-oled-1-3",
+      "file": "assets/img/modules/sparkfun-qwiic-oled-1-3.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-oled-1-3in-128x64.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/3/23453-Qwiic-OLED-Feature-WithDisplay.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-dtof-tmf8821",
+      "file": "assets/img/modules/sparkfun-qwiic-dtof-tmf8821.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8821.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/9/19037-SparkFun_Qwiic_dToF_Imager_-_TMF8821-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-mini-tof-vl53l5cx",
+      "file": "assets/img/modules/sparkfun-qwiic-mini-tof-vl53l5cx.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/9/19013-SparkFun_Qwiic_Mini_ToF_Imager_-_VL53L5CX-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-tof-imager-vl53l5cx",
+      "file": "assets/img/modules/sparkfun-qwiic-tof-imager-vl53l5cx.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/8/18642-SparkFun_Qwiic_ToF_Imager_-_VL53L5CX-01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-imu-9dof",
+      "file": "assets/img/modules/sparkfun-qwiic-imu-9dof.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-9dof-imu-breakout-icm-20948-qwiic.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/1/5/15335-SparkFun_9DoF_IMU_Breakout_-_ICM-20948__Qwiic_-01b.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-vr-imu-bno086",
+      "file": "assets/img/modules/sparkfun-qwiic-vr-imu-bno086.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-vr-imu-breakout-bno086-qwiic.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/2/22857-SEN_SparkFun_VR_IMU_Breakout-BNO086_Qwiic-_01.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-air-quality-bmv080",
+      "file": "assets/img/modules/sparkfun-qwiic-air-quality-bmv080.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/6/5/6554-BMV-Particulate-Matter-Sensor-Board-Feature.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-qwiic-co2-stc31",
+      "file": "assets/img/modules/sparkfun-qwiic-co2-stc31.webp",
+      "source_page": "https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/2/9/29260-CO2-Sensor-STC31-Feature-Corrected.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "sparkfun-ov5640-camera-fisheye",
+      "file": "assets/img/modules/sparkfun-ov5640-camera-fisheye.webp",
+      "source_page": "https://www.sparkfun.com/ov5640-camera-board-5-megapixel-2592x1944-fisheye-lens.html",
+      "image_url": "https://www.sparkfun.com/media/catalog/product/S/E/SEN-27317-OV5640-Camera-Board-Feature.jpg?optimize=low&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "kind": "photo",
+      "notes": "official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-2-13inch-epaper-hat-b",
+      "file": "assets/img/modules/waveshare-2-13inch-epaper-hat-b.webp",
+      "source_page": "https://docs.waveshare.net/2.13inch_e-Paper_HAT_B/",
+      "image_url": "https://www.waveshare.net/photo/development-board/2.13inch_e-Paper_HAT_B/2.13inch_e-Paper_HAT_B-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (2.13inch_e-Paper_HAT_B)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-2-15inch-epaper-hat-plus-g",
+      "file": "assets/img/modules/waveshare-2-15inch-epaper-hat-plus-g.webp",
+      "source_page": "https://docs.waveshare.net/2.15inch_e-Paper_HAT+_G/",
+      "image_url": "https://www.waveshare.net/photo/development-board/2.15inch_e-Paper_HAT+_G/2.15inch_e-Paper_HAT+_G-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (2.15inch_e-Paper_HAT+_G)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-3-6inch-epaper-hat-plus-e",
+      "file": "assets/img/modules/waveshare-3-6inch-epaper-hat-plus-e.webp",
+      "source_page": "https://docs.waveshare.net/3.6inch_e-Paper_HAT+_E/",
+      "image_url": "https://www.waveshare.net/photo/development-board/3.6inch_e-Paper_HAT+_E/3.6inch_e-Paper_HAT+_E-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (3.6inch_e-Paper_HAT+_E)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-4-26inch-epaper-hat",
+      "file": "assets/img/modules/waveshare-4-26inch-epaper-hat.webp",
+      "source_page": "https://docs.waveshare.net/4.26inch_e-Paper_HAT/",
+      "image_url": "https://www.waveshare.net/photo/development-board/4.26inch_e-Paper_HAT/4.26inch_e-Paper_HAT-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (4.26inch_e-Paper_HAT)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-6inch-hd-epaper-hat",
+      "file": "assets/img/modules/waveshare-6inch-hd-epaper-hat.webp",
+      "source_page": "https://docs.waveshare.net/6inch_HD_e-Paper_HAT/",
+      "image_url": "https://www.waveshare.net/photo/development-board/6inch_HD_e-Paper_HAT/6inch_HD_e-Paper_HAT-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (6inch_HD_e-Paper_HAT)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-7-8inch-epaper-hat",
+      "file": "assets/img/modules/waveshare-7-8inch-epaper-hat.webp",
+      "source_page": "https://docs.waveshare.net/7.8inch_e-Paper_HAT/",
+      "image_url": "https://www.waveshare.net/photo/development-board/7.8inch_e-Paper_HAT/7.8inch_e-Paper_HAT-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (7.8inch_e-Paper_HAT)",
+      "width": 1000,
+      "height": 750
+    }
+  ]
+}

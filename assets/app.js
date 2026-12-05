@@ -20,7 +20,7 @@ loadI18n()
     if (page === 'home') {
       import('./filter.js').then((m) => m.init());
       import('./thumbs.js');
-    } else if (page === 'brand') {
+    } else if (page === 'brand' || page === 'board') {
       import('./thumbs.js');
     } else if (page === 'modules') {
       import('./modules-page.js').then((m) => m.init());

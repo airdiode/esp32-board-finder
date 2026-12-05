@@ -8,28 +8,28 @@
 
 ## 当前规模
 
-- 108 条板卡 = 100 款开发板 + 8 款裸模组
-- 57 件扩展模组
+- 324 条板卡 = 313 款开发板 + 11 款裸模组
+- 141 件扩展模组
 - 12 个品牌
 
 | 品牌 | 开发板记录 | 官方盘点入口 |
 |---|---:|---|
-| Espressif | 15 | https://www.espressif.com/en/products/devkits |
-| M5Stack | 18 | https://shop.m5stack.com/collections/all |
-| Seeed Studio | 8 | https://www.seeedstudio.com/Seeed-Studio-XIAO-c-2428.html |
-| LilyGO | 11 | https://lilygo.cc/collections/all |
-| DFRobot | 6 | https://www.dfrobot.com/ |
-| Adafruit | 7 | https://www.adafruit.com/ |
-| Waveshare | 16 | https://www.waveshare.com/product/esp32.htm |
-| SparkFun | 6 | https://www.sparkfun.com/ |
-| WeAct | 5 | https://github.com/WeActStudio |
-| Heltec | 6 | https://heltec.org/products/ |
-| Unexpected Maker | 5 | https://www.unexpectedmaker.com/ |
-| Elecrow | 5 | https://www.elecrow.com/ |
+| Espressif | 10 | https://www.espressif.com/en/products/devkits |
+| M5Stack | 30 | https://shop.m5stack.com/collections/all |
+| Seeed Studio | 9 | https://www.seeedstudio.com/Seeed-Studio-XIAO-c-2428.html |
+| LilyGO | 92 | https://lilygo.cc/collections/all |
+| DFRobot | 18 | https://www.dfrobot.com/ |
+| Adafruit | 28 | https://www.adafruit.com/ |
+| Waveshare | 66 | https://www.waveshare.com/product/esp32.htm |
+| SparkFun | 14 | https://www.sparkfun.com/ |
+| WeAct | 7 | https://github.com/WeActStudio |
+| Heltec | 14 | https://heltec.org/products/ |
+| Unexpected Maker | 12 | https://www.unexpectedmaker.com/ |
+| Elecrow | 13 | https://www.elecrow.com/ |
 
-模组记录按品牌：M5Stack 16、Seeed 17、DFRobot 7、Adafruit 7、SparkFun 7、Elecrow 3。
+模组记录按品牌：M5Stack 30、Seeed 17、Adafruit 17、SparkFun 16、DFRobot 7、Elecrow 3。
 
-## 本轮补入：Seeed XIAO Display Gadgets
+## 补入：Seeed XIAO Display Gadgets
 
 来源：[Seeed XIAO Display Gadgets](https://wiki.seeedstudio.com/cn/display_gadgets/) 与官方商品页。
 
@@ -42,6 +42,46 @@
 共同规格：ESP32-S3R8、16 MB Flash、8 MB PSRAM、Wi-Fi 2.4 GHz、BLE 5.0、LSM6DS3 六轴 IMU、PDM 麦克风、JST 2-pin 电池口；1.47 为 2 键，1.14 为 3 键，0.96 为 2 键。
 
 同页的 3 款 **XIAO nRF52840 Plus** 显示套件**未入库**，因为主控不是 ESP32。
+
+## 补入：Heltec WiFi LoRa 32 V2（2026-12-05）
+
+来源：官方数据手册 `WiFi LoRa 32 (V2)` Rev 1.1（14 页，2020-05）+ 官方 `WIFI LoRa 32 (V2.1)` 引脚图 PDF。
+
+| 项 | 值 |
+|---|---|
+| 主控 | ESP32 双核 240 MHz（Xtensa LX6）+ ULP |
+| LoRa | SX1276/SX1278；V2-L 470–510 MHz（EU433/CN470）、V2-F 863–928 MHz |
+| 存储 | 8 MB SPI Flash，520 KB SRAM，无 PSRAM |
+| 显示 | 板载 0.96" OLED 128×64（I²C） |
+| 供电 | Micro-USB（CP2102）或 SH1.25-2P 锂电池，带充放电管理；休眠 800 µA |
+| 接口 | GPIO 22、18 路 ADC、2 路 DAC、10 路触摸、I²C×2 / SPI×2 / UART×3 / I²S×1 |
+| 尺寸 | 51 × 25.5 × 10.6 mm；-20…70 ℃ |
+
+未收录的 Heltec 型号仍在 [COVERAGE-GAPS.md](COVERAGE-GAPS.md) 中；本板官网商品页只剩家族页（`/project/wifi-lora-32/`），无独立报价，故 `price` 留空、`data_status` 记 `partial`。
+
+## 补入：DFRobot 开发板目录（2026-12-05）
+
+来源：DFRobot 官网 Development Boards 分类（134 款）整理出的产品资料库，逐款取 `data/catalog.json` 的参数表 + 官方 wiki。
+
+| 型号 | 主控 | Flash / PSRAM | 关键特性 | 价格（USD） |
+|---|---|---|---|---|
+| FireBeetle 2 ESP32-S3 (N4) | ESP32-S3 | 4 / 0 | GDI 屏口，无摄像头 | 9.9 |
+| FireBeetle 2 ESP32-S3-U (N16R8) | ESP32-S3 | 16 / 8 | 可拆 GC2145 摄像头、外置天线 | 20.9 |
+| FireBeetle 2 ESP32-E (N16R2) | ESP32（LX6） | 16 / 2 | 2×DAC、7 路触摸、GDI | 12.9 |
+| FireBeetle 2 ESP32-UE (N16R2) | ESP32（LX6） | 16 / 2 | 同 E 版 + IPEX 天线座 | 12.9 |
+| FireBeetle 2 ESP32-P4 | ESP32-P4 | 16 / 32 | MIPI CSI/DSI、Wi-Fi 6、麦克风 | 16.5（预售） |
+| ESP32-S3 Round Touch Display 1.85" | ESP32-S3 | 16 / 8 | 1.85" 360×360 圆屏、触摸、Qi 充电、SD | 32.9 |
+| LoRaWAN ESP32-S3 with Display | ESP32-S3 | 4 / 0 | SX1262 850–930MHz、0.96" 屏、电池 | 18.5 |
+| Romeo ESP32-S3 | ESP32-S3 | 16 / 8 | 2.5A 电机驱动、OV3660、7–24V 输入 | 46.9 |
+| Romeo Mini ESP32-C3 | ESP32-C3 | 4 / 0 | 双路电机 + 舵机、47×38.5mm | 19.9 |
+| Beetle ESP32 | ESP32 | 2 / 0 | 35×34mm 可穿戴、4 数字 IO | 9.9 |
+| FireBeetle ESP32 | ESP32 | 16 / 0 | 低功耗老款、安装孔、-40~85℃ | 8.9 |
+| FireBeetle 2 ESP32-C5-U (N4) | ESP32-C5 | 4 / 0 | 双频 Wi-Fi 6、Thread/Zigbee、太阳能 | 8.4 |
+
+同批还补了两块 Espressif 官方板与一颗裸模组（均经 DFRobot 页取数、来源指向 Espressif 文档）：
+`ESP32-C6-DevKitM-1`、`ESP32-S2-DevKitC-1-N8R2`、裸模组 `ESP32-S2-MINI-1`。
+
+未单列的 SKU：`DFR0654-F`（FireBeetle 2 ESP32-E 带排针版）、`DFR1236`/`DFR1284`（C5 / C5-U 的 IO 扩展套件）、`DFR1096`（Arduino Nano ESP32，品牌不在本库 12 个之列）。
 
 ## 下一批
 

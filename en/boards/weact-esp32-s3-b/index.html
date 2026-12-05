@@ -25,7 +25,8 @@
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../../assets/style.css">
-
+<link rel="stylesheet" href="../../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="board">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="Menu">
       <a href="../../../">Home</a>
       <a href="../../../modules/">Modules</a>
+      <a href="../../../matrix/">Libraries</a>
       <a href="../../../about/">About the data</a>
       <a href="../../../compare/" class="nav-compare">Compare <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -107,12 +109,13 @@
       <div class="board-pills">
         <span class="pill status-active">On sale</span>
         <span class="pill">¥89–109</span>
-        <span class="pill mono">2026-12-04</span>
+        <span class="pill mono">2026-12-05</span>
       </div>
       <div class="board-actions">
         <button class="btn btn-primary" type="button" data-compare-id="weact-esp32-s3-b">Add to comparison</button>
         <a class="btn btn-quiet" href="https://github.com/WeActStudio/WeActStudio.ESP32S3_B" rel="noopener">Official page ↗</a>
         <a class="btn btn-quiet" href="https://docs.zephyrproject.org/4.4.2/boards/weact/esp32s3_b/doc/index.html" rel="noopener">Official docs ↗</a>
+        
       </div>
     </div>
     <aside class="board-key" aria-label="Full specifications">
@@ -147,7 +150,7 @@
 </div><div class="function-card">
   <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
   <div><h3>USB-C</h3><p>USB-C</p></div>
-</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>None</h3><p>Display、Touch、Camera、2+ buttons、Haptic、Thread·Zigbee、LoRa、Ethernet、Cellular (Cat-M/NB-IoT)、GPS/GNSS、NFC、IR、RTC、Temp/humidity/pressure、Light、Laser ranging、mmWave radar、Fingerprint、Microphone、Speaker、SD card、CAN、RS485、Grove·Qwiic·STEMMA、Battery connector、Charging、Wide input、PoE power</p></div></div><div class="function-card muted"><span class="function-icon unknown">?</span><div><h3>Not stated</h3><p>IMU</p></div></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>None</h3><p>2+ buttons、Haptic、Thread·Zigbee、Ethernet、Cellular (Cat-M/NB-IoT)、GPS/GNSS、NFC、IR、RTC、Temp/humidity/pressure、Light、mmWave radar、Microphone、Speaker、SD card、CAN、RS485、Grove·Qwiic·STEMMA、Battery connector、Charging、Wide input、PoE power</p></div></div><div class="function-card muted"><span class="function-icon unknown">?</span><div><h3>Not stated</h3><p>IMU</p></div></div>
     </div>
     <p class="footnote">Features available only through pins are not counted as on-board and never appear in filter results.</p>
   </section>
@@ -161,10 +164,22 @@
     <div class="module-grid">
       <article class="module-card">
   <div class="module-top"><span class="module-badge">Sold separately</span><span class="mono">Headers soldered</span></div>
-  <h3>3D ToF Depth Sensor Camera (SEN0581)</h3>
-  <p class="module-provides">Depth camera</p>
-  <p class="module-note">BL702 + 100×100 ToF, 0.15–1.5 m depth maps over USB-C/UART, with a 1.14-inch preview screen.</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://www.dfrobot.com/product-2741.html" rel="noopener">Official page ↗</a></div>
+  <h3>0.71inch DualEye LCD Module</h3>
+  <p class="module-provides">Display</p>
+  <p class="module-note">0.71in dual-eye 160x160 IPS module using a GC9D01 over 4-wire SPI.</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/0.71inch_DualEye_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-card">
+  <div class="module-top"><span class="module-badge">Sold separately</span><span class="mono">Headers soldered</span></div>
+  <h3>0.85inch LCD Module</h3>
+  <p class="module-provides">Display</p>
+  <p class="module-note">0.85in 128x128 IPS panel on a GC9107 over SPI at 3.3V, with supply and logic levels that must match.</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/0.85inch_LCD_Module/" rel="noopener">Official page ↗</a></div>
+</article><article class="module-card">
+  <div class="module-top"><span class="module-badge">Sold separately</span><span class="mono">Headers soldered</span></div>
+  <h3>0.96inch Transparent OLED</h3>
+  <p class="module-provides">Display</p>
+  <p class="module-note">0.96in 128x64 transparent OLED on an SSD1312, 4-wire SPI by default with a solder jumper for I2C.</p>
+  <div class="module-foot"><span class="mono">No price</span><a href="https://docs.waveshare.net/0.96inch_Transparent_OLED/" rel="noopener">Official page ↗</a></div>
 </article>
     </div>
   </section>
@@ -235,31 +250,31 @@
     <button class="btn btn-small" type="button" data-compare-id="adafruit-esp32s3-reverse-tft-feather">Compare</button>
     <a class="card-link" href="../../../en/boards/adafruit-esp32s3-reverse-tft-feather/">Details <span aria-hidden="true">→</span></a>
   </div>
-</article><article class="card" data-id="crowpanel-2-8-inch-esp32-s3-ips-display">
+</article><article class="card" data-id="heltec-capsule-sensor-v3">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../en/brands/heltec/">Heltec</a>
+    <span class="pill status-active">On sale</span>
+  </div>
+  <h3 class="card-title"><a href="../../../en/boards/heltec-capsule-sensor-v3/">Capsule Sensor V3</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>8 MB / no PSRAM</span><span class="dot">·</span><span>¥250–275</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="heltec-capsule-sensor-v3">Compare</button>
+    <a class="card-link" href="../../../en/boards/heltec-capsule-sensor-v3/">Details <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="elecrow-crowpanel-2-1-rotary">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="../../../en/brands/elecrow/">Elecrow</a>
     <span class="pill status-active">On sale</span>
   </div>
-  <h3 class="card-title"><a href="../../../en/boards/crowpanel-2-8-inch-esp32-s3-ips-display/">CrowPanel 2.8&quot; ESP32-S3</a></h3>
+  <h3 class="card-title"><a href="../../../en/boards/elecrow-crowpanel-2-1-rotary/">CrowPanel 2.1&quot; Rotary</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
-  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥199–249</span></p>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥330–365</span></p>
   <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="crowpanel-2-8-inch-esp32-s3-ips-display">Compare</button>
-    <a class="card-link" href="../../../en/boards/crowpanel-2-8-inch-esp32-s3-ips-display/">Details <span aria-hidden="true">→</span></a>
-  </div>
-</article><article class="card" data-id="crowpanel-3-5-inch-esp32-s3-ips-display">
-  <div class="card-media"></div>
-  <div class="card-top">
-    <a class="card-brand" href="../../../en/brands/elecrow/">Elecrow</a>
-    <span class="pill status-active">On sale</span>
-  </div>
-  <h3 class="card-title"><a href="../../../en/boards/crowpanel-3-5-inch-esp32-s3-ips-display/">CrowPanel 3.5&quot; ESP32-S3</a></h3>
-  <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
-  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥249–299</span></p>
-  <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="crowpanel-3-5-inch-esp32-s3-ips-display">Compare</button>
-    <a class="card-link" href="../../../en/boards/crowpanel-3-5-inch-esp32-s3-ips-display/">Details <span aria-hidden="true">→</span></a>
+    <button class="btn btn-small" type="button" data-compare-id="elecrow-crowpanel-2-1-rotary">Compare</button>
+    <a class="card-link" href="../../../en/boards/elecrow-crowpanel-2-1-rotary/">Details <span aria-hidden="true">→</span></a>
   </div>
 </article></div>
   </section>
@@ -287,7 +302,7 @@
       </div>
       <div>
         <h2>Updated</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">Static · no tracking · no external requests</p>
       </div>
     </div>

@@ -25,7 +25,8 @@
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/style.css">
-
+<link rel="stylesheet" href="../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="board">
 <a class="skip-link" href="#main">跳到主要内容</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="菜单">
       <a href="../../">首页</a>
       <a href="../../modules/">模组</a>
+      <a href="../../matrix/">资料矩阵</a>
       <a href="../../about/">数据说明</a>
       <a href="../../compare/" class="nav-compare">对比 <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -107,12 +109,13 @@
       <div class="board-pills">
         <span class="pill status-active">在售</span>
         <span class="pill">¥149–169</span>
-        <span class="pill mono">2026-12-04</span>
+        <span class="pill mono">2026-12-05</span>
       </div>
       <div class="board-actions">
         <button class="btn btn-primary" type="button" data-compare-id="adafruit-qt-py-esp32-s3">加入对比</button>
         <a class="btn btn-quiet" href="https://www.adafruit.com/product/5426" rel="noopener">官方页面 ↗</a>
         <a class="btn btn-quiet" href="https://learn.adafruit.com/adafruit-qt-py-esp32-s3" rel="noopener">官方文档 ↗</a>
+        <a class="btn btn-quiet" href="https://www.adafruit.com/" target="_blank" rel="noopener">厂家资料库 ↗</a>
       </div>
     </div>
     <aside class="board-key" aria-label="完整规格">
@@ -153,7 +156,7 @@
 </div><div class="function-card">
   <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
   <div><h3>USB-C</h3><p>USB-C</p></div>
-</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>无</h3><p>触摸、摄像头、≥2 按键、振动马达、Thread·Zigbee、LoRa、以太网、蜂窝网络（Cat-M/NB-IoT）、NFC、红外、RTC、激光测距、毫米波雷达、指纹识别、麦克风、喇叭、SD 卡、CAN、RS485、排针已焊、宽压输入、PoE 供电</p></div></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>无</h3><p>触摸、摄像头、≥2 按键、Thread·Zigbee、LoRa、以太网、蜂窝网络（Cat-M/NB-IoT）、NFC、红外、RTC、毫米波雷达、指纹识别、麦克风、喇叭、SD 卡、CAN、RS485、排针已焊、宽压输入、PoE 供电</p></div></div>
     </div>
     <p class="footnote">仅引脚可外接的功能不计入板载，也不会出现在筛选结果里。</p>
   </section>
@@ -173,16 +176,16 @@
   <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.adafruit.com/product/4440" rel="noopener">官方页面 ↗</a></div>
 </article><article class="module-card">
   <div class="module-top"><span class="module-badge">需另购</span><span class="mono">STEMMA QT</span></div>
+  <h3>ADXL343 Triple-Axis Accelerometer</h3>
+  <p class="module-provides">IMU</p>
+  <p class="module-note">三轴加速度计（±2/4/8/16g），I2C/SPI，STEMMA QT 接入。</p>
+  <div class="module-foot"><span class="mono">¥55–60</span><a href="https://www.adafruit.com/product/4097" rel="noopener">官方页面 ↗</a></div>
+</article><article class="module-card">
+  <div class="module-top"><span class="module-badge">需另购</span><span class="mono">STEMMA QT</span></div>
   <h3>STEMMA QT LIS3DH</h3>
   <p class="module-provides">IMU</p>
   <p class="module-note">三轴加速度计，STEMMA QT 即插即用。</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.adafruit.com/product/4344" rel="noopener">官方页面 ↗</a></div>
-</article><article class="module-card">
-  <div class="module-top"><span class="module-badge">需另购</span><span class="mono">STEMMA QT</span></div>
-  <h3>STEMMA QT PA1010D GPS</h3>
-  <p class="module-provides">GPS/GNSS</p>
-  <p class="module-note">GPS 接收模组，STEMMA QT 即插即用。</p>
-  <div class="module-foot"><span class="mono">¥149–199</span><a href="https://www.adafruit.com/product/4415" rel="noopener">官方页面 ↗</a></div>
 </article>
     </div>
   </section>
@@ -253,31 +256,31 @@
     <button class="btn btn-small" type="button" data-compare-id="adafruit-esp32s3-reverse-tft-feather">加入对比</button>
     <a class="card-link" href="../../boards/adafruit-esp32s3-reverse-tft-feather/">详情 <span aria-hidden="true">→</span></a>
   </div>
-</article><article class="card" data-id="crowpanel-2-8-inch-esp32-s3-ips-display">
+</article><article class="card" data-id="heltec-capsule-sensor-v3">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../brands/heltec/">海特 Heltec</a>
+    <span class="pill status-active">在售</span>
+  </div>
+  <h3 class="card-title"><a href="../../boards/heltec-capsule-sensor-v3/">Capsule Sensor V3</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>8 MB / 无 PSRAM</span><span class="dot">·</span><span>¥250–275</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="heltec-capsule-sensor-v3">加入对比</button>
+    <a class="card-link" href="../../boards/heltec-capsule-sensor-v3/">详情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="elecrow-crowpanel-2-1-rotary">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="../../brands/elecrow/">Elecrow</a>
     <span class="pill status-active">在售</span>
   </div>
-  <h3 class="card-title"><a href="../../boards/crowpanel-2-8-inch-esp32-s3-ips-display/">CrowPanel 2.8&quot; ESP32-S3</a></h3>
+  <h3 class="card-title"><a href="../../boards/elecrow-crowpanel-2-1-rotary/">CrowPanel 2.1&quot; Rotary</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
-  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥199–249</span></p>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥330–365</span></p>
   <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="crowpanel-2-8-inch-esp32-s3-ips-display">加入对比</button>
-    <a class="card-link" href="../../boards/crowpanel-2-8-inch-esp32-s3-ips-display/">详情 <span aria-hidden="true">→</span></a>
-  </div>
-</article><article class="card" data-id="crowpanel-3-5-inch-esp32-s3-ips-display">
-  <div class="card-media"></div>
-  <div class="card-top">
-    <a class="card-brand" href="../../brands/elecrow/">Elecrow</a>
-    <span class="pill status-active">在售</span>
-  </div>
-  <h3 class="card-title"><a href="../../boards/crowpanel-3-5-inch-esp32-s3-ips-display/">CrowPanel 3.5&quot; ESP32-S3</a></h3>
-  <div class="ficons" data-card-features role="group" aria-label="板载功能"></div>
-  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥249–299</span></p>
-  <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="crowpanel-3-5-inch-esp32-s3-ips-display">加入对比</button>
-    <a class="card-link" href="../../boards/crowpanel-3-5-inch-esp32-s3-ips-display/">详情 <span aria-hidden="true">→</span></a>
+    <button class="btn btn-small" type="button" data-compare-id="elecrow-crowpanel-2-1-rotary">加入对比</button>
+    <a class="card-link" href="../../boards/elecrow-crowpanel-2-1-rotary/">详情 <span aria-hidden="true">→</span></a>
   </div>
 </article></div>
   </section>
@@ -305,7 +308,7 @@
       </div>
       <div>
         <h2>更新于</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">纯静态 · 无追踪 · 无外部请求</p>
       </div>
     </div>

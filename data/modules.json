@@ -34,7 +34,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-lcd.webp"
     },
     {
       "id": "m5stack-unit-oled-1-3",
@@ -139,7 +140,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-env-iii.webp"
     },
     {
       "id": "m5stack-unit-cam",
@@ -279,7 +281,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-mic.webp"
     },
     {
       "id": "grove-oled-0-96",
@@ -312,7 +315,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-oled-0-96.webp"
     },
     {
       "id": "grove-imu-6-axis",
@@ -345,7 +349,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-imu-6-axis.webp"
     },
     {
       "id": "grove-sht31",
@@ -378,7 +383,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-sht31.webp"
     },
     {
       "id": "grove-lora-e5",
@@ -444,7 +450,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-gps.webp"
     },
     {
       "id": "grove-speaker",
@@ -477,7 +484,8 @@
             "speaker"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-speaker.webp"
     },
     {
       "id": "seeed-xiao-expansion-board",
@@ -516,7 +524,8 @@
             "sd_card"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/seeed-xiao-expansion-board.webp"
     },
     {
       "id": "seeed-xiao-round-display",
@@ -654,7 +663,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/adafruit-stemma-qt-lis3dh.webp"
     },
     {
       "id": "adafruit-stemma-qt-bme280",
@@ -687,7 +697,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/adafruit-stemma-qt-bme280.webp"
     },
     {
       "id": "adafruit-stemma-qt-gps",
@@ -720,7 +731,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/adafruit-stemma-qt-gps.webp"
     },
     {
       "id": "adafruit-stemma-qt-ltr329",
@@ -823,7 +835,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-gps.webp"
     },
     {
       "id": "sparkfun-qwiic-oled",
@@ -856,7 +869,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-oled.webp"
     },
     {
       "id": "sparkfun-qwiic-imu",
@@ -889,7 +903,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-imu.webp"
     },
     {
       "id": "sparkfun-qwiic-environment",
@@ -922,7 +937,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-environment.webp"
     },
     {
       "id": "sparkfun-qwiic-gps",
@@ -955,7 +971,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-gps.webp"
     },
     {
       "id": "dfrobot-gravity-oled",
@@ -988,7 +1005,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-gravity-oled.webp"
     },
     {
       "id": "dfrobot-gravity-imu",
@@ -1021,7 +1039,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-gravity-imu.webp"
     },
     {
       "id": "dfrobot-gravity-sht31",
@@ -1054,7 +1073,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-gravity-sht31.webp"
     },
     {
       "id": "dfrobot-gravity-lora",
@@ -1087,7 +1107,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-gravity-lora.webp"
     },
     {
       "id": "elecrow-crowtail-oled",
@@ -1221,7 +1242,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-gps-v11.webp"
     },
     {
       "id": "dfrobot-gravity-gnss-rtc",
@@ -1256,7 +1278,8 @@
             "price"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-gravity-gnss-rtc.webp"
     },
     {
       "id": "m5stack-unit-tof",
@@ -1284,7 +1307,8 @@
             "laser"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-tof.webp"
     },
     {
       "id": "m5stack-unit-finger",
@@ -1312,7 +1336,8 @@
             "fingerprint"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-finger.webp"
     },
     {
       "id": "dfrobot-gravity-c4001",
@@ -1340,7 +1365,8 @@
             "radar"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-gravity-c4001.webp"
     },
     {
       "id": "m5stack-unit-catm",
@@ -1368,7 +1394,8 @@
             "cellular"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-catm.webp"
     },
     {
       "id": "m5stack-module-rs232",
@@ -1396,7 +1423,8 @@
             "rs232"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-module-rs232.webp"
     },
     {
       "id": "m5stack-unit-ultrasonic",
@@ -1452,7 +1480,8 @@
             "relay"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-relay.webp"
     },
     {
       "id": "m5stack-unit-encodermotor",
@@ -1480,7 +1509,8 @@
             "motor"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/m5stack-unit-encodermotor.webp"
     },
     {
       "id": "dfrobot-3d-tof-depth-camera",
@@ -1506,7 +1536,8 @@
             "depth"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/dfrobot-3d-tof-depth-camera.webp"
     },
     {
       "id": "grove-4-digit-display",
@@ -1532,7 +1563,8 @@
             "display"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-4-digit-display.webp"
     },
     {
       "id": "grove-lcd-rgb-backlight",
@@ -1558,7 +1590,8 @@
             "display"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-lcd-rgb-backlight.webp"
     },
     {
       "id": "grove-0-54-red-dual-alphanumeric",
@@ -1584,7 +1617,8 @@
             "display"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-0-54-red-dual-alphanumeric.webp"
     },
     {
       "id": "grove-oled-1-12",
@@ -1610,7 +1644,8 @@
             "display"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-oled-1-12.webp"
     },
     {
       "id": "grove-relay",
@@ -1636,7 +1671,8 @@
             "relay"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-relay.webp"
     },
     {
       "id": "grove-ultrasonic-ranger",
@@ -1662,7 +1698,8 @@
             "ultrasonic"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-ultrasonic-ranger.webp"
     },
     {
       "id": "grove-fingerprint-sensor",
@@ -1688,7 +1725,8 @@
             "fingerprint"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-fingerprint-sensor.webp"
     },
     {
       "id": "grove-nfc",
@@ -1714,7 +1752,8 @@
             "nfc"
           ]
         }
-      ]
+      ],
+      "image": "assets/img/modules/grove-nfc.webp"
     },
     {
       "id": "sparkfun-qwiic-relay",
@@ -1793,6 +1832,2839 @@
           ]
         }
       ]
+    },
+    {
+      "id": "adafruit-featherwing-epaper-2-13",
+      "brand_id": "adafruit",
+      "name": "2.13\" Monochrome eInk FeatherWing",
+      "provides": [
+        "display"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4195",
+      "price": {
+        "min": 205,
+        "max": 230,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "2.13 英寸黑白墨水屏，叠在 Feather 排针上，断电极省电。",
+      "note_hant": "2.13 吋黑白墨水螢幕，疊在 Feather 排針上，斷電極省電。",
+      "note_en": "2.13in monochrome e-paper that stacks on Feather headers and keeps the image with no power.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4195",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-epaper-2-13.webp"
+    },
+    {
+      "id": "adafruit-featherwing-epaper-2-9",
+      "brand_id": "adafruit",
+      "name": "2.9\" Grayscale eInk FeatherWing",
+      "provides": [
+        "display"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4777",
+      "price": {
+        "min": 205,
+        "max": 230,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "2.9 英寸灰度墨水屏，适合做信息牌或价签。",
+      "note_hant": "2.9 吋灰階墨水螢幕，適合做資訊牌或價標。",
+      "note_en": "2.9in grayscale e-paper for info boards and labels.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4777",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-epaper-2-9.webp"
+    },
+    {
+      "id": "adafruit-featherwing-tft-3-5-touch",
+      "brand_id": "adafruit",
+      "name": "TFT FeatherWing 3.5\" 480x320 Touch",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/5872",
+      "price": {
+        "min": 390,
+        "max": 435,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "3.5 英寸 480×320 彩色触摸屏，带 microSD 卡槽。",
+      "note_hant": "3.5 吋 480×320 彩色觸控螢幕，帶 microSD 卡槽。",
+      "note_en": "3.5in 480x320 colour touch screen with a microSD slot.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/5872",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "price",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-tft-3-5-touch.webp"
+    },
+    {
+      "id": "adafruit-featherwing-mini-tft-joystick",
+      "brand_id": "adafruit",
+      "name": "Mini Color TFT with Joystick FeatherWing",
+      "provides": [
+        "display"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/3321",
+      "price": {
+        "min": 230,
+        "max": 255,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "0.96 英寸 160×80 彩屏 + 五向摇杆，做小面板 UI。",
+      "note_hant": "0.96 吋 160×80 彩色螢幕 + 五向搖桿，做小面板 UI。",
+      "note_en": "0.96in 160x80 colour TFT plus a 5-way joystick for small UIs.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/3321",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-mini-tft-joystick.webp"
+    },
+    {
+      "id": "adafruit-i2s-mic-ics43434",
+      "brand_id": "adafruit",
+      "name": "I2S MEMS Microphone ICS-43434",
+      "provides": [
+        "mic"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/6049",
+      "price": {
+        "min": 80,
+        "max": 90,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "数字 I2S 麦克风小板，直接接 S3 的 I2S 口。",
+      "note_hant": "數位 I2S 麥克風小板，直接接 S3 的 I2S 埠。",
+      "note_en": "Digital I2S MEMS microphone breakout for the S3 I2S bus.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/6049",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "mic",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-i2s-mic-ics43434.webp"
+    },
+    {
+      "id": "adafruit-ov5640-camera",
+      "brand_id": "adafruit",
+      "name": "OV5640 Camera Breakout 120°",
+      "provides": [
+        "camera"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/5673",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "500 万像素 DVP 摄像头，120° 视角，适合 ESP32-S3。",
+      "note_hant": "500 萬像素 DVP 攝影機，120° 視角，適合 ESP32-S3。",
+      "note_en": "5MP DVP camera with a 120-degree lens, aimed at ESP32-S3 boards.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/5673",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "camera",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-ov5640-camera.webp"
+    },
+    {
+      "id": "adafruit-featherwing-lora-433",
+      "brand_id": "adafruit",
+      "name": "LoRa Radio FeatherWing RFM95W 433MHz",
+      "provides": [
+        "lora"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/3232",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "RFM95W 433MHz LoRa 收发，叠在 Feather 上做远距离节点。",
+      "note_hant": "RFM95W 433MHz LoRa 收發，疊在 Feather 上做遠距離節點。",
+      "note_en": "RFM95W 433MHz LoRa radio that stacks on a Feather.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/3232",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "lora",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-lora-433.webp"
+    },
+    {
+      "id": "adafruit-featherwing-lora-900",
+      "brand_id": "adafruit",
+      "name": "LoRa Radio FeatherWing RFM95W 900MHz",
+      "provides": [
+        "lora"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/3231",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "RFM95W 900MHz LoRa 收发，适合 915MHz 地区。",
+      "note_hant": "RFM95W 900MHz LoRa 收發，適合 915MHz 地區。",
+      "note_en": "RFM95W 900MHz LoRa radio for 915MHz regions.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/3231",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "lora",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-lora-900.webp"
+    },
+    {
+      "id": "adafruit-featherwing-music-maker-amp",
+      "brand_id": "adafruit",
+      "name": "Music Maker FeatherWing w/ Amp",
+      "provides": [
+        "speaker"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/3436",
+      "price": {
+        "min": 230,
+        "max": 255,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "VS1053 音频解码 + 3W 功放，可播 MP3/OGG/WAV。",
+      "note_hant": "VS1053 音訊解碼 + 3W 功放，可播 MP3/OGG/WAV。",
+      "note_en": "VS1053 decoder with a 3W amp for MP3, OGG and WAV playback.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/3436",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "speaker"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-music-maker-amp.webp"
+    },
+    {
+      "id": "adafruit-featherwing-prop-maker",
+      "brand_id": "adafruit",
+      "name": "Prop-Maker FeatherWing",
+      "provides": [
+        "motor"
+      ],
+      "connector": "featherwing",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/3988",
+      "price": {
+        "min": 90,
+        "max": 100,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "带大电流输出与音频触发的道具扩展板，做光剑/玩具。",
+      "note_hant": "帶大電流輸出與音訊觸發的道具擴充板，做光劍/玩具。",
+      "note_en": "Prop add-on with high-current outputs and audio triggering for sabers and toys.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/3988",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "motor",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-featherwing-prop-maker.webp"
+    },
+    {
+      "id": "m5stack-unit-nfc",
+      "brand_id": "m5stack",
+      "name": "Unit NFC",
+      "provides": [
+        "nfc"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/nfc",
+      "price": {
+        "min": 65,
+        "max": 70,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "ST25R3916 近场通信单元，13.56MHz，I2C 接口。",
+      "note_hant": "ST25R3916 近場通訊單元，13.56MHz，I2C 介面。",
+      "note_en": "ST25R3916 NFC unit at 13.56MHz over I2C.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/nfc",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "nfc",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-nfc.webp"
+    },
+    {
+      "id": "m5stack-unit-rfid2",
+      "brand_id": "m5stack",
+      "name": "Unit RFID2",
+      "provides": [
+        "nfc"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/rfid2",
+      "price": {
+        "min": 45,
+        "max": 50,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "WS1850S 读写单元，支持 ISO14443 A/B。",
+      "note_hant": "WS1850S 讀寫單元，支援 ISO14443 A/B。",
+      "note_en": "WS1850S reader/writer unit with ISO14443 A/B support.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/rfid2",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "nfc",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-rfid2.webp"
+    },
+    {
+      "id": "m5stack-unit-co2",
+      "brand_id": "m5stack",
+      "name": "Unit CO2",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/co2",
+      "price": {
+        "min": 310,
+        "max": 345,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "CO2 传感器，400~2000ppm，附带温湿度。",
+      "note_hant": "CO2 感測器，400~2000ppm，附帶溫濕度。",
+      "note_en": "CO2 sensor covering 400-2000ppm, with temperature and humidity.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/co2",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-co2.webp"
+    },
+    {
+      "id": "m5stack-unit-env-pro",
+      "brand_id": "m5stack",
+      "name": "Unit ENV Pro",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/env-pro",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "气压 + 温湿度组合单元，做气象站常用。",
+      "note_hant": "氣壓 + 溫濕度組合單元，做氣象站常用。",
+      "note_en": "Pressure plus temperature and humidity in one unit for weather stations.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/env-pro",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-env-pro.webp"
+    },
+    {
+      "id": "m5stack-unit-thermal2",
+      "brand_id": "m5stack",
+      "name": "Unit Thermal2",
+      "provides": [
+        "camera"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/thermal2",
+      "price": {
+        "min": 645,
+        "max": 715,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "MLX90640 热成像单元，110°×75° 视场，内置 ESP32-PICO-D4。",
+      "note_hant": "MLX90640 熱成像單元，110°×75° 視場，內建 ESP32-PICO-D4。",
+      "note_en": "MLX90640 thermal camera unit with a 110x75 degree FOV and its own ESP32-PICO-D4.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/thermal2",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "camera",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-thermal2.webp"
+    },
+    {
+      "id": "m5stack-unit-mini-tof-90",
+      "brand_id": "m5stack",
+      "name": "Unit Mini ToF-90",
+      "provides": [
+        "laser"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/minitof90",
+      "price": {
+        "min": 55,
+        "max": 60,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "VL53L0X 测距单元，3–200cm，90° 朝向。",
+      "note_hant": "VL53L0X 測距單元，3–200cm，90° 朝向。",
+      "note_en": "VL53L0X distance unit ranging 3-200cm with a 90-degree orientation.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/minitof90",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-mini-tof-90.webp"
+    },
+    {
+      "id": "m5stack-unit-4relay",
+      "brand_id": "m5stack",
+      "name": "Unit 4Relay",
+      "provides": [
+        "relay"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/4relay",
+      "price": {
+        "min": 120,
+        "max": 130,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "4 路继电器，10A 触点，STM32F030 控制。",
+      "note_hant": "4 路繼電器，10A 觸點，STM32F030 控制。",
+      "note_en": "Four relays rated 10A, driven by an STM32F030.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/4relay",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "relay"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-4relay.webp"
+    },
+    {
+      "id": "m5stack-unit-2relay",
+      "brand_id": "m5stack",
+      "name": "Unit 2Relay",
+      "provides": [
+        "relay"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/2relay",
+      "price": {
+        "min": 60,
+        "max": 65,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "2 路继电器，8A 触点，适合小功率开关。",
+      "note_hant": "2 路繼電器，8A 觸點，適合小功率開關。",
+      "note_en": "Two 8A relays for small switching loads.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/2relay",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "relay"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-2relay.webp"
+    },
+    {
+      "id": "m5stack-unit-audioplayer",
+      "brand_id": "m5stack",
+      "name": "Unit AudioPlayer",
+      "provides": [
+        "speaker"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/audioplayer",
+      "price": {
+        "min": 35,
+        "max": 40,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "N9301 解码 + microSD 卡槽，UART 控制的语音播放单元。",
+      "note_hant": "N9301 解碼 + microSD 卡槽，UART 控制的語音播放單元。",
+      "note_en": "N9301 decoder with a microSD slot, controlled over UART.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/audioplayer",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "speaker"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-audioplayer.webp"
+    },
+    {
+      "id": "m5stack-unit-synth",
+      "brand_id": "m5stack",
+      "name": "Unit Synth",
+      "provides": [
+        "speaker"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/synth",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "SAM2695 合成器 + 1W 喇叭，走 MIDI。",
+      "note_hant": "SAM2695 合成器 + 1W 喇叭，走 MIDI。",
+      "note_en": "SAM2695 synth with a 1W speaker, driven over MIDI.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/synth",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "speaker"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-synth.webp"
+    },
+    {
+      "id": "m5stack-unit-lorae220-920",
+      "brand_id": "m5stack",
+      "name": "Unit LoRaE220-920",
+      "provides": [
+        "lora"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/lorae220-920",
+      "price": {
+        "min": 305,
+        "max": 335,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "E220-900T22S（LLCC68）LoRa 单元，920MHz 频段。",
+      "note_hant": "E220-900T22S（LLCC68）LoRa 單元，920MHz 頻段。",
+      "note_en": "E220-900T22S (LLCC68) LoRa unit tuned for the 920MHz band.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/lorae220-920",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "lora",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-lorae220-920.webp"
+    },
+    {
+      "id": "m5stack-unit-catm-gnss",
+      "brand_id": "m5stack",
+      "name": "Unit CatM GNSS",
+      "provides": [
+        "cellular",
+        "gps"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/catm-gnss",
+      "price": {
+        "min": 445,
+        "max": 495,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "SIM7080G 蜂窝 + GNSS 单元，Cat-M/NB-IoT。",
+      "note_hant": "SIM7080G 蜂巢 + GNSS 單元，Cat-M/NB-IoT。",
+      "note_en": "SIM7080G cellular and GNSS unit supporting Cat-M and NB-IoT.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/catm-gnss",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "cellular",
+            "gps",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-catm-gnss.webp"
+    },
+    {
+      "id": "m5stack-unit-rtc",
+      "brand_id": "m5stack",
+      "name": "Unit RTC",
+      "provides": [
+        "rtc"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/rtc",
+      "price": {
+        "min": 45,
+        "max": 50,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "HYM8563 实时时钟单元，I2C 0x51，带备用电池。",
+      "note_hant": "HYM8563 即時時鐘單元，I2C 0x51，帶備用電池。",
+      "note_en": "HYM8563 real-time clock unit on I2C 0x51 with a backup cell.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/rtc",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price",
+            "rtc"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-rtc.webp"
+    },
+    {
+      "id": "m5stack-unit-8servos",
+      "brand_id": "m5stack",
+      "name": "Unit 8Servos",
+      "provides": [
+        "motor"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/8servos",
+      "price": {
+        "min": 65,
+        "max": 70,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "8 路舵机驱动单元，带电流采集。",
+      "note_hant": "8 路伺服驅動單元，帶電流採集。",
+      "note_en": "Eight-channel servo driver unit with current sensing.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/8servos",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "motor",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-8servos.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-oled-1-3",
+      "brand_id": "sparkfun",
+      "name": "Qwiic OLED 1.3",
+      "provides": [
+        "display"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-qwiic-oled-1-3in-128x64.html",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "1.3 英寸 128×64 OLED，Qwiic 即插即用。",
+      "note_hant": "1.3 吋 128×64 OLED，Qwiic 隨插即用。",
+      "note_en": "1.3in 128x64 OLED over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-qwiic-oled-1-3in-128x64.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-oled-1-3.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-dtof-tmf8821",
+      "brand_id": "sparkfun",
+      "name": "Qwiic dToF Imager TMF8821",
+      "provides": [
+        "laser"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8821.html",
+      "price": {
+        "min": 145,
+        "max": 165,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "TMF8821 直接飞行时间传感器，可输出深度图。",
+      "note_hant": "TMF8821 直接飛行時間感測器，可輸出深度圖。",
+      "note_en": "TMF8821 direct time-of-flight imager with depth output.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-qwiic-dtof-imager-tmf8821.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-dtof-tmf8821.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-mini-tof-vl53l5cx",
+      "brand_id": "sparkfun",
+      "name": "Qwiic Mini ToF Imager VL53L5CX",
+      "provides": [
+        "laser"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html",
+      "price": {
+        "min": 240,
+        "max": 265,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "VL53L5CX 8×8 多区测距，小尺寸版。",
+      "note_hant": "VL53L5CX 8×8 多區測距，小尺寸版。",
+      "note_en": "Compact VL53L5CX module with 8x8 multi-zone ranging.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-qwiic-mini-tof-imager-vl53l5cx.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-mini-tof-vl53l5cx.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-tof-imager-vl53l5cx",
+      "brand_id": "sparkfun",
+      "name": "Qwiic ToF Imager VL53L5CX",
+      "provides": [
+        "laser"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html",
+      "price": {
+        "min": 300,
+        "max": 330,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "VL53L5CX 8×8 多区测距，标准尺寸带安装孔。",
+      "note_hant": "VL53L5CX 8×8 多區測距，標準尺寸帶安裝孔。",
+      "note_en": "Standard-size VL53L5CX 8x8 ranging module with mounting holes.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-qwiic-tof-imager-vl53l5cx.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-tof-imager-vl53l5cx.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-imu-9dof",
+      "brand_id": "sparkfun",
+      "name": "9DoF IMU ICM-20948",
+      "provides": [
+        "imu"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-9dof-imu-breakout-icm-20948-qwiic.html",
+      "price": {
+        "min": 200,
+        "max": 225,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "ICM-20948 九轴（加速度+陀螺+磁力计），Qwiic 输出。",
+      "note_hant": "ICM-20948 九軸（加速度+陀螺+磁力計），Qwiic 輸出。",
+      "note_en": "ICM-20948 nine-axis IMU with magnetometer over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-9dof-imu-breakout-icm-20948-qwiic.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-imu-9dof.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-vr-imu-bno086",
+      "brand_id": "sparkfun",
+      "name": "VR IMU BNO086",
+      "provides": [
+        "imu"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-vr-imu-breakout-bno086-qwiic.html",
+      "price": {
+        "min": 320,
+        "max": 355,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "BNO086 带传感器融合的九轴 IMU，适合姿态与 VR。",
+      "note_hant": "BNO086 帶感測器融合的九軸 IMU，適合姿態與 VR。",
+      "note_en": "BNO086 nine-axis IMU with on-chip sensor fusion for orientation work.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-vr-imu-breakout-bno086-qwiic.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "imu",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-vr-imu-bno086.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-air-quality-bmv080",
+      "brand_id": "sparkfun",
+      "name": "Air Quality BMV080",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html",
+      "price": {
+        "min": 550,
+        "max": 610,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "BMV080 颗粒物传感器，输出 PM1/PM2.5/PM10。",
+      "note_hant": "BMV080 懸浮微粒感測器，輸出 PM1/PM2.5/PM10。",
+      "note_en": "BMV080 particulate sensor reporting PM1, PM2.5 and PM10.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-air-quality-pm1-pm2-5-pm10-sensor-bmv080-qwiic.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-air-quality-bmv080.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-co2-stc31",
+      "brand_id": "sparkfun",
+      "name": "CO2 Sensor STC31",
+      "provides": [
+        "environment_sensor"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html",
+      "price": {
+        "min": 830,
+        "max": 915,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "STC31 二氧化碳传感器，NDIR 原理，量程到 100%。",
+      "note_hant": "STC31 二氧化碳感測器，NDIR 原理，量程到 100%。",
+      "note_en": "STC31 NDIR CO2 sensor with a range up to 100 percent.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/sparkfun-co2-sensor-stc31-qwiic.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "environment_sensor",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-co2-stc31.webp"
+    },
+    {
+      "id": "sparkfun-ov5640-camera-fisheye",
+      "brand_id": "sparkfun",
+      "name": "OV5640 Camera Board 5MP Fisheye",
+      "provides": [
+        "camera"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/ov5640-camera-board-5-megapixel-2592x1944-fisheye-lens.html",
+      "price": {
+        "min": 195,
+        "max": 215,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "500 万像素 DVP 摄像头，鱼眼镜头，需直接接排线。",
+      "note_hant": "500 萬像素 DVP 攝影機，魚眼鏡頭，需直接接排線。",
+      "note_en": "5MP DVP camera with a fisheye lens; it needs a direct ribbon connection rather than a Qwiic port.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/ov5640-camera-board-5-megapixel-2592x1944-fisheye-lens.html",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "camera",
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-ov5640-camera-fisheye.webp"
+    },
+    {
+      "id": "waveshare-1-22inch-epaper",
+      "brand_id": "waveshare",
+      "name": "1.22inch e-Paper",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.22inch_e-Paper/",
+      "price": null,
+      "note_zh": "1.22 英寸 192×176 黑白墨水屏模块，3/4 线 SPI，局部刷新 0.6s。",
+      "note_hant": "1.22 吋 192×176 黑白墨水螢幕模組，3/4 線 SPI，局部刷新 0.6s。",
+      "note_en": "1.22in 192x176 mono e-paper module over 3 or 4-wire SPI with 0.6s partial refresh.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.22inch_e-Paper/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-22inch-epaper.webp"
+    },
+    {
+      "id": "waveshare-1-54inch-epaper-e6",
+      "brand_id": "waveshare",
+      "name": "1.54inch e-Paper (E)",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.54inch_e-Paper_E/",
+      "price": null,
+      "note_zh": "1.54 英寸 240×240 **E6 全彩**墨水屏模块，整屏刷新约 27 秒。",
+      "note_hant": "1.54 吋 240×240 **E6 全彩**墨水螢幕模組，整屏刷新約 27 秒。",
+      "note_en": "1.54in 240x240 E6 full-colour e-paper module, roughly 27 seconds for a full refresh.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.54inch_e-Paper_E/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-54inch-epaper-e6.webp"
+    },
+    {
+      "id": "waveshare-5inch-epaper",
+      "brand_id": "waveshare",
+      "name": "5inch e-Paper",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/5inch_e-Paper/",
+      "price": null,
+      "note_zh": "5 英寸 960×552 黑白墨水屏模块，局部刷新 0.7s、整屏 1.8s。",
+      "note_hant": "5 吋 960×552 黑白墨水螢幕模組，局部刷新 0.7s、整屏 1.8s。",
+      "note_en": "5in 960x552 mono e-paper module with 0.7s partial and 1.8s full refresh.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/5inch_e-Paper/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-5inch-epaper.webp"
+    },
+    {
+      "id": "waveshare-7-5inch-epaper-e6",
+      "brand_id": "waveshare",
+      "name": "7.5inch e-Paper (E)",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/7.5inch_e-Paper_E/",
+      "price": null,
+      "note_zh": "7.5 英寸 1024×600 **E6 全彩**墨水屏模块，整屏刷新约 23 秒。",
+      "note_hant": "7.5 吋 1024×600 **E6 全彩**墨水螢幕模組，整屏刷新約 23 秒。",
+      "note_en": "7.5in 1024x600 E6 full-colour e-paper module, about 23 seconds per full refresh.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/7.5inch_e-Paper_E/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-7-5inch-epaper-e6.webp"
+    },
+    {
+      "id": "waveshare-1-46inch-touch-lcd",
+      "brand_id": "waveshare",
+      "name": "1.46inch Touch LCD Module",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.46inch_Touch_LCD_Module/",
+      "price": null,
+      "note_zh": "1.46 英寸 412×412 圆形 IPS 触摸屏模块，QSPI 显示 + I2C 触摸。",
+      "note_hant": "1.46 吋 412×412 圓形 IPS 觸控螢幕模組，QSPI 顯示 + I2C 觸控。",
+      "note_en": "1.46in 412x412 round IPS touch module with QSPI display and I2C touch.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.46inch_Touch_LCD_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-46inch-touch-lcd.webp"
+    },
+    {
+      "id": "waveshare-1-85inch-touch-lcd",
+      "brand_id": "waveshare",
+      "name": "1.85inch Touch LCD Module",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.85inch_Touch_LCD_Module/",
+      "price": null,
+      "note_zh": "1.85 英寸 360×360 IPS 触摸屏模块，ST77916 + CST816S。",
+      "note_hant": "1.85 吋 360×360 IPS 觸控螢幕模組，ST77916 + CST816S。",
+      "note_en": "1.85in 360x360 IPS touch module built on an ST77916 with a CST816S controller.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.85inch_Touch_LCD_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-85inch-touch-lcd.webp"
+    },
+    {
+      "id": "waveshare-0-71inch-dualeye-lcd",
+      "brand_id": "waveshare",
+      "name": "0.71inch DualEye LCD Module",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/0.71inch_DualEye_LCD_Module/",
+      "price": null,
+      "note_zh": "0.71 英寸双圆眼 160×160 IPS 模块，GC9D01 + 4 线 SPI。",
+      "note_hant": "0.71 吋雙圓眼 160×160 IPS 模組，GC9D01 + 4 線 SPI。",
+      "note_en": "0.71in dual-eye 160x160 IPS module using a GC9D01 over 4-wire SPI.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/0.71inch_DualEye_LCD_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-0-71inch-dualeye-lcd.webp"
+    },
+    {
+      "id": "waveshare-1-83inch-touch-lcd",
+      "brand_id": "waveshare",
+      "name": "1.83inch Touch LCD Module",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.83inch_Touch_LCD_Module/",
+      "price": null,
+      "note_zh": "1.83 英寸 240×284 IPS 触摸屏模块，ST7789P + CST816D。",
+      "note_hant": "1.83 吋 240×284 IPS 觸控螢幕模組，ST7789P + CST816D。",
+      "note_en": "1.83in 240x284 IPS touch module with an ST7789P panel and CST816D controller.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.83inch_Touch_LCD_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-83inch-touch-lcd.webp"
+    },
+    {
+      "id": "waveshare-2-42inch-oled",
+      "brand_id": "waveshare",
+      "name": "2.42inch OLED Module",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/2.42inch_OLED_Module/",
+      "price": null,
+      "note_zh": "2.42 英寸 128×64 白光 OLED 模块，SSD1309，SPI/I2C 双接口。",
+      "note_hant": "2.42 吋 128×64 白光 OLED 模組，SSD1309，SPI/I2C 雙介面。",
+      "note_en": "2.42in 128x64 white OLED module on an SSD1309 with SPI or I2C wiring.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/2.42inch_OLED_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-2-42inch-oled.webp"
+    },
+    {
+      "id": "waveshare-1-54inch-oled",
+      "brand_id": "waveshare",
+      "name": "1.54inch OLED Module",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.54inch_OLED_Module/",
+      "price": null,
+      "note_zh": "1.54 英寸 128×64 白光 OLED 模块，SSD1309，SPI/I2C 双接口。",
+      "note_hant": "1.54 吋 128×64 白光 OLED 模組，SSD1309，SPI/I2C 雙介面。",
+      "note_en": "1.54in 128x64 white OLED module on an SSD1309 with SPI or I2C wiring.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.54inch_OLED_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-54inch-oled.webp"
+    },
+    {
+      "id": "waveshare-2-13inch-touch-epaper-hat",
+      "brand_id": "waveshare",
+      "name": "2.13inch Touch e-Paper HAT",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/2.13inch_Touch_e-Paper_HAT/",
+      "price": null,
+      "note_zh": "2.13 英寸 250×122 墨水屏 + 电容触摸，SPI 接口，3.3/5V。",
+      "note_hant": "2.13 吋 250×122 墨水螢幕 + 電容觸控，SPI 介面，3.3/5V。",
+      "note_en": "2.13in 250x122 e-paper with capacitive touch over SPI at 3.3 or 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/2.13inch_Touch_e-Paper_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-2-13inch-touch-epaper-hat.webp"
+    },
+    {
+      "id": "waveshare-2-9inch-touch-epaper-hat",
+      "brand_id": "waveshare",
+      "name": "2.9inch Touch e-Paper HAT",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/2.9inch_Touch_e-Paper_HAT/",
+      "price": null,
+      "note_zh": "2.9 英寸 296×128 墨水屏 + 电容触摸，4 级灰度，SPI 接口。",
+      "note_hant": "2.9 吋 296×128 墨水螢幕 + 電容觸控，4 級灰階，SPI 介面。",
+      "note_en": "2.9in 296x128 e-paper with capacitive touch, four greys, over SPI.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/2.9inch_Touch_e-Paper_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-2-9inch-touch-epaper-hat.webp"
+    },
+    {
+      "id": "waveshare-3-97inch-epaper-hat-plus",
+      "brand_id": "waveshare",
+      "name": "3.97inch e-Paper HAT+",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/3.97inch_e-Paper_HAT+/",
+      "price": null,
+      "note_zh": "3.97 英寸 800×480 黑白墨水屏，4 级灰度，SPI，驱动板 99.5×60mm。",
+      "note_hant": "3.97 吋 800×480 黑白墨水螢幕，4 級灰階，SPI，驅動板 99.5×60mm。",
+      "note_en": "3.97in 800x480 mono e-paper with four greys over SPI on a 99.5x60mm driver board.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/3.97inch_e-Paper_HAT+/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-3-97inch-epaper-hat-plus.webp"
+    },
+    {
+      "id": "waveshare-7-5inch-epaper-hat",
+      "brand_id": "waveshare",
+      "name": "7.5inch e-Paper HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/7.5inch_e-Paper_HAT/",
+      "price": null,
+      "note_zh": "7.5 英寸 800×480 黑白墨水屏，显示区 163.2×97.92mm。",
+      "note_hant": "7.5 吋 800×480 黑白墨水螢幕，顯示區 163.2×97.92mm。",
+      "note_en": "7.5in 800x480 mono e-paper with a 163.2x97.92mm active area.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/7.5inch_e-Paper_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-7-5inch-epaper-hat.webp"
+    },
+    {
+      "id": "waveshare-1-3inch-lcd-hat",
+      "brand_id": "waveshare",
+      "name": "1.3inch LCD HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.3inch_LCD_HAT/",
+      "price": null,
+      "note_zh": "1.3 英寸 240×240 IPS 小屏，ST7789VM，SPI，3.3V。",
+      "note_hant": "1.3 吋 240×240 IPS 小螢幕，ST7789VM，SPI，3.3V。",
+      "note_en": "1.3in 240x240 IPS panel on an ST7789VM over SPI at 3.3V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.3inch_LCD_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-3inch-lcd-hat.webp"
+    },
+    {
+      "id": "waveshare-2-23inch-oled-hat",
+      "brand_id": "waveshare",
+      "name": "2.23inch OLED HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/2.23inch_OLED_HAT/",
+      "price": null,
+      "note_zh": "2.23 英寸 128×32 白光 OLED，SSD1305，I2C/SPI 均可，−40~70℃。",
+      "note_hant": "2.23 吋 128×32 白光 OLED，SSD1305，I2C/SPI 均可，−40~70℃。",
+      "note_en": "2.23in 128x32 white OLED on an SSD1305, usable over I2C or SPI, rated -40 to 70C.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/2.23inch_OLED_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-2-23inch-oled-hat.webp"
+    },
+    {
+      "id": "waveshare-lcd1602-i2c-module",
+      "brand_id": "waveshare",
+      "name": "LCD1602 I2C Module",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/LCD1602_I2C_Module/",
+      "price": null,
+      "note_zh": "16×2 字符液晶，AiP31068L + I2C（地址 0x7C），3.3/5V，5V 时约 26mA。",
+      "note_hant": "16×2 字元液晶，AiP31068L + I2C（位址 0x7C），3.3/5V，5V 時約 26mA。",
+      "note_en": "16x2 character LCD driven by an AiP31068L over I2C at address 0x7C, 3.3 or 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/LCD1602_I2C_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-lcd1602-i2c-module.webp"
+    },
+    {
+      "id": "waveshare-tof-mini-range-sensor",
+      "brand_id": "waveshare",
+      "name": "TOF MINI Range Sensor",
+      "provides": [
+        "laser"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/TOF-MINI-Range-Sensor/",
+      "price": null,
+      "note_zh": "VCSEL 940nm 激光测距，0.02–4 m，25–30° 视场，最高 90Hz。",
+      "note_hant": "VCSEL 940nm 雷射測距，0.02–4 m，25–30° 視場，最高 90Hz。",
+      "note_en": "940nm VCSEL laser ranging over 0.02-4m with a 25-30 degree field and up to 90Hz.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/TOF-MINI-Range-Sensor/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-tof-mini-range-sensor.webp"
+    },
+    {
+      "id": "waveshare-uart-fingerprint-f",
+      "brand_id": "waveshare",
+      "name": "UART Fingerprint Sensor (F)",
+      "provides": [
+        "fingerprint"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/UART_Fingerprint_Sensor_F/",
+      "price": null,
+      "note_zh": "电容指纹模块，508 DPI、1000 枚容量、1:N 比对 <0.5s，UART 3.3V。",
+      "note_hant": "電容指紋模組，508 DPI、1000 枚容量、1:N 比對 <0.5s，UART 3.3V。",
+      "note_en": "Capacitive fingerprint module at 508 DPI holding 1000 templates with sub-0.5s 1:N matching over UART.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/UART_Fingerprint_Sensor_F/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "fingerprint"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-uart-fingerprint-f.webp"
+    },
+    {
+      "id": "waveshare-modulino-latch-relay",
+      "brand_id": "waveshare",
+      "name": "Modulino Latch Relay",
+      "provides": [
+        "relay"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/Modulino-Latch-Relay/",
+      "price": null,
+      "note_zh": "Qwiic 双稳态锁存继电器，掉电保持状态，触点最高 30V DC，I2C 0x15。",
+      "note_hant": "Qwiic 雙穩態鎖存繼電器，掉電保持狀態，觸點最高 30V DC，I2C 0x15。",
+      "note_en": "Qwiic latching relay that keeps its contact state when unpowered, up to 30V DC, at I2C 0x15.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/Modulino-Latch-Relay/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "relay"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-modulino-latch-relay.webp"
+    },
+    {
+      "id": "waveshare-modulino-motors",
+      "brand_id": "waveshare",
+      "name": "Modulino Motors",
+      "provides": [
+        "motor"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/Modulino-Motors/",
+      "price": null,
+      "note_zh": "Qwiic 双 H 桥电机驱动，MAX22211，VM 5–24V，每通道标称 3.8A。",
+      "note_hant": "Qwiic 雙 H 橋馬達驅動，MAX22211，VM 5–24V，每通道標稱 3.8A。",
+      "note_en": "Qwiic dual H-bridge driver on a MAX22211 taking 5-24V and rated 3.8A per channel.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/Modulino-Motors/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "motor"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-modulino-motors.webp"
+    },
+    {
+      "id": "m5stack-unit-rs485",
+      "brand_id": "m5stack",
+      "name": "Unit RS485",
+      "provides": [
+        "rs485"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/rs485",
+      "price": {
+        "min": 50,
+        "max": 55,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "RS485 转 TTL 单元，Grove 口接入，32×24×10.2mm。",
+      "note_hant": "RS485 轉 TTL 單元，Grove 埠接入，32×24×10.2mm。",
+      "note_en": "RS485-to-TTL unit that plugs into a Grove port, 32x24x10.2mm.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/rs485",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "rs485"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/rs485-module",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-rs485.webp"
+    },
+    {
+      "id": "m5stack-unit-rs485-iso",
+      "brand_id": "m5stack",
+      "name": "Unit RS485-ISO",
+      "provides": [
+        "rs485"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/rs485_iso",
+      "price": {
+        "min": 90,
+        "max": 100,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "隔离型 RS485 单元，耐压 1000V、最多 256 节点、±15KV ESD 保护。",
+      "note_hant": "隔離型 RS485 單元，耐壓 1000V、最多 256 節點、±15KV ESD 保護。",
+      "note_en": "Isolated RS485 unit rated to 1000V with up to 256 nodes and +/-15kV ESD protection.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/rs485_iso",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "rs485"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/isolated-rs485-unit",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-rs485-iso.webp"
+    },
+    {
+      "id": "m5stack-unit-can",
+      "brand_id": "m5stack",
+      "name": "Unit CAN",
+      "provides": [
+        "can"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/can",
+      "price": {
+        "min": 110,
+        "max": 120,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "隔离 CAN 单元（CA-IS3050G），隔离 1000V、最高 1Mbps、110 节点。",
+      "note_hant": "隔離 CAN 單元（CA-IS3050G），隔離 1000V、最高 1Mbps、110 節點。",
+      "note_en": "Isolated CAN unit on a CA-IS3050G, 1000V isolation, up to 1Mbps and 110 nodes.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/can",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "can"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/canbus-unitca-is3050g",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-can.webp"
+    },
+    {
+      "id": "m5stack-unit-mini-can",
+      "brand_id": "m5stack",
+      "name": "Unit Mini CAN",
+      "provides": [
+        "can"
+      ],
+      "connector": "grove",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/unit/mini_can",
+      "price": {
+        "min": 45,
+        "max": 50,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "小型 CAN 单元（TJA1051T/3），最高 1Mbit/s，HT3.96 端子可接 9–24V。",
+      "note_hant": "小型 CAN 單元（TJA1051T/3），最高 1Mbit/s，HT3.96 端子可接 9–24V。",
+      "note_en": "Compact CAN unit on a TJA1051T/3, up to 1Mbit/s with a 9-24V HT3.96 terminal.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/unit/mini_can",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "can"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/mini-can-unit-tja1051t-3",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-unit-mini-can.webp"
+    },
+    {
+      "id": "m5stack-atomic-tfcard-base",
+      "brand_id": "m5stack",
+      "name": "Atomic TFCard Base",
+      "provides": [
+        "sd_card"
+      ],
+      "connector": "m5bus",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/atom/tfcard_base",
+      "price": {
+        "min": 40,
+        "max": 45,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "给 Atom 系列用的 microSD 底座，支持 16GB FAT/FAT32，48×24×18mm。",
+      "note_hant": "給 Atom 系列用的 microSD 底座，支援 16GB FAT/FAT32，48×24×18mm。",
+      "note_en": "microSD base for the Atom family, FAT/FAT32 up to 16GB, 48x24x18mm.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/atom/tfcard_base",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "sd_card"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/atomic-tf-card-reader",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-atomic-tfcard-base.webp"
+    },
+    {
+      "id": "m5stack-atomic-rs485-base",
+      "brand_id": "m5stack",
+      "name": "Atomic RS485 Base",
+      "provides": [
+        "rs485"
+      ],
+      "connector": "m5bus",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/atom/rs485_base",
+      "price": {
+        "min": 90,
+        "max": 100,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "Atom 用 RS485 底座，SP3485EE + 6–24V 转 5V DC-DC，VH-3.96 接口。",
+      "note_hant": "Atom 用 RS485 底座，SP3485EE + 6–24V 轉 5V DC-DC，VH-3.96 介面。",
+      "note_en": "RS485 base for Atom with an SP3485EE and a 6-24V to 5V DC-DC on a VH-3.96 port.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/atom/rs485_base",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "rs485"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/atomic-rs485-base",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-atomic-rs485-base.webp"
+    },
+    {
+      "id": "m5stack-atomic-can-base",
+      "brand_id": "m5stack",
+      "name": "Atomic CAN Base",
+      "provides": [
+        "can"
+      ],
+      "connector": "m5bus",
+      "compatible_brands": [
+        "m5stack"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://docs.m5stack.com/en/atom/can_base",
+      "price": {
+        "min": 70,
+        "max": 75,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "Atom 用隔离 CAN 底座（CA-IS3050G），1Mbps、110 节点，HT3.96 端子。",
+      "note_hant": "Atom 用隔離 CAN 底座（CA-IS3050G），1Mbps、110 節點，HT3.96 端子。",
+      "note_en": "Isolated CAN base for Atom on a CA-IS3050G at 1Mbps and 110 nodes via HT3.96.",
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/atom/can_base",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "can"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/atomic-canbus-base-ca-is3050g",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/m5stack-atomic-can-base.webp"
+    },
+    {
+      "id": "waveshare-0-96inch-transparent-oled",
+      "brand_id": "waveshare",
+      "name": "0.96inch Transparent OLED",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/0.96inch_Transparent_OLED/",
+      "price": null,
+      "note_zh": "0.96 英寸 128×64 透明 OLED，SSD1312，默认 4 线 SPI、可焊点切 I2C。",
+      "note_hant": "0.96 吋 128×64 透明 OLED，SSD1312，預設 4 線 SPI、可焊點切 I2C。",
+      "note_en": "0.96in 128x64 transparent OLED on an SSD1312, 4-wire SPI by default with a solder jumper for I2C.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/0.96inch_Transparent_OLED/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-0-96inch-transparent-oled.webp"
+    },
+    {
+      "id": "waveshare-1-47inch-touch-lcd",
+      "brand_id": "waveshare",
+      "name": "1.47inch Touch LCD",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.47inch_Touch_LCD/",
+      "price": null,
+      "note_zh": "1.47 英寸 172×320 IPS 触摸屏，JD9853 显示 + AXS5106L 触摸，3.3/5V。",
+      "note_hant": "1.47 吋 172×320 IPS 觸控螢幕，JD9853 顯示 + AXS5106L 觸控，3.3/5V。",
+      "note_en": "1.47in 172x320 IPS module pairing a JD9853 panel with an AXS5106L touch controller at 3.3 or 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.47inch_Touch_LCD/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-47inch-touch-lcd.webp"
+    },
+    {
+      "id": "waveshare-1-9inch-touch-lcd",
+      "brand_id": "waveshare",
+      "name": "1.9inch Touch LCD",
+      "provides": [
+        "display",
+        "touch"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.9inch_Touch_LCD/",
+      "price": null,
+      "note_zh": "1.9 英寸 170×320 IPS 触摸屏，ST7789V2 + CST816，3.3/5V。",
+      "note_hant": "1.9 吋 170×320 IPS 觸控螢幕，ST7789V2 + CST816，3.3/5V。",
+      "note_en": "1.9in 170x320 IPS module with an ST7789V2 panel and a CST816 touch controller at 3.3 or 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.9inch_Touch_LCD/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display",
+            "touch"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-9inch-touch-lcd.webp"
+    },
+    {
+      "id": "waveshare-0-85inch-lcd-module",
+      "brand_id": "waveshare",
+      "name": "0.85inch LCD Module",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/0.85inch_LCD_Module/",
+      "price": null,
+      "note_zh": "0.85 英寸 128×128 IPS 小屏，GC9107，SPI，3.3V（供电与逻辑电压必须一致）。",
+      "note_hant": "0.85 吋 128×128 IPS 小螢幕，GC9107，SPI，3.3V（供電與邏輯電壓必須一致）。",
+      "note_en": "0.85in 128x128 IPS panel on a GC9107 over SPI at 3.3V, with supply and logic levels that must match.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/0.85inch_LCD_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-0-85inch-lcd-module.webp"
+    },
+    {
+      "id": "waveshare-1-83inch-lcd-module",
+      "brand_id": "waveshare",
+      "name": "1.83inch LCD Module",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.83inch_LCD_Module/",
+      "price": null,
+      "note_zh": "1.83 英寸 IPS 模块，Rev1 是 NV3030B（240×280）、Rev2 是 ST7789P（240×284），3.3/5V。",
+      "note_hant": "1.83 吋 IPS 模組，Rev1 是 NV3030B（240×280）、Rev2 是 ST7789P（240×284），3.3/5V。",
+      "note_en": "1.83in IPS module where Rev1 uses an NV3030B at 240x280 and Rev2 an ST7789P at 240x284, at 3.3 or 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.83inch_LCD_Module/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-83inch-lcd-module.webp"
+    },
+    {
+      "id": "waveshare-1-44inch-lcd-hat",
+      "brand_id": "waveshare",
+      "name": "1.44inch LCD HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/1.44inch_LCD_HAT/",
+      "price": null,
+      "note_zh": "1.44 英寸 128×128 TFT HAT，ST7735S，SPI，3.3V。",
+      "note_hant": "1.44 吋 128×128 TFT HAT，ST7735S，SPI，3.3V。",
+      "note_en": "1.44in 128x128 TFT HAT on an ST7735S over SPI at 3.3V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/1.44inch_LCD_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-1-44inch-lcd-hat.webp"
+    },
+    {
+      "id": "waveshare-esp32-s3-lr1121-xf",
+      "brand_id": "waveshare",
+      "name": "ESP32-S3-LR1121-XF",
+      "provides": [
+        "lora"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/ESP32-S3-LR1121-XF/",
+      "price": null,
+      "note_zh": "LR1121 邮票孔模组，850–930MHz / 1.9–2.1GHz / 2.4–2.5GHz，22dBm，19×22mm，IPEX-1 天线。",
+      "note_hant": "LR1121 郵票孔模組，850–930MHz / 1.9–2.1GHz / 2.4–2.5GHz，22dBm，19×22mm，IPEX-1 天線。",
+      "note_en": "LR1121 stamp-hole module covering 850-930MHz, 1.9-2.1GHz and 2.4-2.5GHz at up to 22dBm in 19x22mm with an IPEX-1 antenna.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S3-LR1121-XF/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "lora"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-esp32-s3-lr1121-xf.webp"
+    },
+    {
+      "id": "adafruit-can-pal",
+      "brand_id": "adafruit",
+      "name": "Adafruit CAN Pal - CAN Bus Transceiver",
+      "provides": [
+        "can"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/5708",
+      "price": {
+        "min": 35,
+        "max": 40,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "CAN 收发器小板（3.3V 逻辑），排针接入，给 ESP32 加一路 CAN。",
+      "note_hant": "CAN 收發器小板（3.3V 邏輯），排針接入，給 ESP32 加一路 CAN。",
+      "note_en": "CAN transceiver breakout with 3.3V logic that adds one CAN bus to an ESP32 over header pins.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/5708",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "can"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/5708",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-can-pal.webp"
+    },
+    {
+      "id": "adafruit-drv2605l-haptic",
+      "brand_id": "adafruit",
+      "name": "Adafruit DRV2605L Haptic Motor Controller",
+      "provides": [
+        "haptic"
+      ],
+      "connector": "stemma",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/2305",
+      "price": {
+        "min": 75,
+        "max": 80,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "触觉驱动（DRV2605L），STEMMA QT/Qwiic 接入，可驱动 ERM/LRA 马达。",
+      "note_hant": "觸覺驅動（DRV2605L），STEMMA QT/Qwiic 接入，可驅動 ERM/LRA 馬達。",
+      "note_en": "DRV2605L haptic driver over STEMMA QT or Qwiic for ERM and LRA motors.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/2305",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "haptic"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/2305",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-drv2605l-haptic.webp"
+    },
+    {
+      "id": "adafruit-max98357-amp",
+      "brand_id": "adafruit",
+      "name": "Adafruit Stereo I2S 3W Amplifier (MAX98357)",
+      "provides": [
+        "speaker"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/6513",
+      "price": {
+        "min": 90,
+        "max": 100,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "I2S 立体声 3W 功放（双 MAX98357），排针接入，直接推小喇叭。",
+      "note_hant": "I2S 立體聲 3W 功放（雙 MAX98357），排針接入，直接推小喇叭。",
+      "note_en": "Stereo I2S 3W amplifier built on two MAX98357s that drives small speakers from header pins.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/6513",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "speaker"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/6513",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-max98357-amp.webp"
+    },
+    {
+      "id": "adafruit-veml7700-lux",
+      "brand_id": "adafruit",
+      "name": "Adafruit VEML7700 Lux Sensor",
+      "provides": [
+        "light_sensor"
+      ],
+      "connector": "stemma",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4162",
+      "price": {
+        "min": 45,
+        "max": 50,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "I2C 环境光传感器，最高约 120 klux，STEMMA QT 接入。",
+      "note_hant": "I2C 環境光感測器，最高約 120 klux，STEMMA QT 接入。",
+      "note_en": "I2C ambient light sensor reading up to roughly 120 klux over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4162",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "light_sensor"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/4162",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-veml7700-lux.webp"
+    },
+    {
+      "id": "adafruit-vl53l5cx-tof",
+      "brand_id": "adafruit",
+      "name": "Adafruit VL53L5CX ToF 8x8",
+      "provides": [
+        "laser"
+      ],
+      "connector": "stemma",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/6503",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "8×8 多区 ToF 测距，最远约 4 m，I2C 接 STEMMA QT。",
+      "note_hant": "8×8 多區 ToF 測距，最遠約 4 m，I2C 接 STEMMA QT。",
+      "note_en": "8x8 multizone time-of-flight ranging to about 4m over I2C on STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/6503",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/6503",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-vl53l5cx-tof.webp"
+    },
+    {
+      "id": "adafruit-vl53l7cx-tof",
+      "brand_id": "adafruit",
+      "name": "Adafruit VL53L7CX ToF 8x8 Wide FOV",
+      "provides": [
+        "laser"
+      ],
+      "connector": "stemma",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/6574",
+      "price": {
+        "min": 185,
+        "max": 205,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "8×8 广角 ToF（90° FoV），比 L5CX 视野更宽，STEMMA QT 接入。",
+      "note_hant": "8×8 廣角 ToF（90° FoV），比 L5CX 視野更寬，STEMMA QT 接入。",
+      "note_en": "8x8 time-of-flight sensor with a 90-degree field of view, wider than the L5CX, over STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/6574",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/6574",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-vl53l7cx-tof.webp"
+    },
+    {
+      "id": "adafruit-adxl343",
+      "brand_id": "adafruit",
+      "name": "ADXL343 Triple-Axis Accelerometer",
+      "provides": [
+        "imu"
+      ],
+      "connector": "stemma",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/4097",
+      "price": {
+        "min": 55,
+        "max": 60,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "三轴加速度计（±2/4/8/16g），I2C/SPI，STEMMA QT 接入。",
+      "note_hant": "三軸加速度計（±2/4/8/16g），I2C/SPI，STEMMA QT 接入。",
+      "note_en": "Three-axis accelerometer selectable from 2g to 16g over I2C or SPI with STEMMA QT.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/4097",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "imu"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/4097",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-adxl343.webp"
+    },
+    {
+      "id": "adafruit-chronodot-rtc",
+      "brand_id": "adafruit",
+      "name": "ChronoDot - Ultra-precise RTC (DS3231)",
+      "provides": [
+        "rtc"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": [
+        "adafruit"
+      ],
+      "compatible_boards": null,
+      "url_official": "https://www.adafruit.com/product/255",
+      "price": {
+        "min": 160,
+        "max": 180,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "DS3231 高精度 RTC 模块，带温补晶振与电池座，I2C 接入。",
+      "note_hant": "DS3231 高精度 RTC 模組，帶溫補晶振與電池座，I2C 接入。",
+      "note_en": "DS3231 real-time clock module with a temperature-compensated crystal and battery backup over I2C.",
+      "sources": [
+        {
+          "url": "https://www.adafruit.com/product/255",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "rtc"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/255",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/adafruit-chronodot-rtc.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-mini-dtof-tmf8820",
+      "brand_id": "sparkfun",
+      "name": "SparkFun Qwiic Mini dToF Imager - TMF8820",
+      "provides": [
+        "laser"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/products/SEN-19218",
+      "price": {
+        "min": 145,
+        "max": 160,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "迷你 dToF 测距模块（TMF8820），3×3 分区、Qwiic 接入。",
+      "note_hant": "迷你 dToF 測距模組（TMF8820），3×3 分區、Qwiic 接入。",
+      "note_en": "Mini dToF module on a TMF8820 with 3x3 zones over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/products/SEN-19218",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser"
+          ]
+        },
+        {
+          "url": "https://www.sparkfun.com/products/SEN-19218",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-mini-dtof-tmf8820.webp"
+    },
+    {
+      "id": "sparkfun-qwiic-mini-dtof-tmf8821",
+      "brand_id": "sparkfun",
+      "name": "SparkFun Qwiic Mini dToF Imager - TMF8821",
+      "provides": [
+        "laser"
+      ],
+      "connector": "qwiic",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://www.sparkfun.com/products/SEN-19451",
+      "price": {
+        "min": 150,
+        "max": 170,
+        "currency": "CNY",
+        "channel": "SparkFun 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "note_zh": "迷你 dToF 测距模块（TMF8821），分区更细、Qwiic 接入。",
+      "note_hant": "迷你 dToF 測距模組（TMF8821），分區更細、Qwiic 接入。",
+      "note_en": "Mini dToF module on a TMF8821 with finer zones over Qwiic.",
+      "sources": [
+        {
+          "url": "https://www.sparkfun.com/products/SEN-19451",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "laser"
+          ]
+        },
+        {
+          "url": "https://www.sparkfun.com/products/SEN-19451",
+          "type": "official-store",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "price"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/sparkfun-qwiic-mini-dtof-tmf8821.webp"
+    },
+    {
+      "id": "waveshare-2-13inch-epaper-hat-b",
+      "brand_id": "waveshare",
+      "name": "2.13inch e-Paper HAT (B)",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/2.13inch_e-Paper_HAT_B/",
+      "price": null,
+      "note_zh": "2.13 英寸 250×122 **黑白红**三色墨水屏 HAT，SPI，3.3/5V。",
+      "note_hant": "2.13 吋 250×122 **黑白紅**三色墨水螢幕 HAT，SPI，3.3/5V。",
+      "note_en": "2.13in 250x122 black/white/red e-paper HAT over SPI at 3.3 or 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/2.13inch_e-Paper_HAT_B/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-2-13inch-epaper-hat-b.webp"
+    },
+    {
+      "id": "waveshare-2-15inch-epaper-hat-plus-g",
+      "brand_id": "waveshare",
+      "name": "2.15inch e-Paper HAT+ (G)",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/2.15inch_e-Paper_HAT+_G/",
+      "price": null,
+      "note_zh": "2.15 英寸 296×160 **黑白红黄**四色墨水屏 HAT，SPI。",
+      "note_hant": "2.15 吋 296×160 **黑白紅黃**四色墨水螢幕 HAT，SPI。",
+      "note_en": "2.15in 296x160 four-colour (black/white/red/yellow) e-paper HAT over SPI.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/2.15inch_e-Paper_HAT+_G/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-2-15inch-epaper-hat-plus-g.webp"
+    },
+    {
+      "id": "waveshare-3-6inch-epaper-hat-plus-e",
+      "brand_id": "waveshare",
+      "name": "3.6inch e-Paper HAT+ (E)",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/3.6inch_e-Paper_HAT+_E/",
+      "price": null,
+      "note_zh": "3.6 英寸 600×400 **E6 全彩**墨水屏 HAT，3/4 线 SPI，整刷约 15 秒。",
+      "note_hant": "3.6 吋 600×400 **E6 全彩**墨水螢幕 HAT，3/4 線 SPI，整刷約 15 秒。",
+      "note_en": "3.6in 600x400 E6 full-colour e-paper HAT over 3 or 4-wire SPI, roughly 15 seconds per full refresh.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/3.6inch_e-Paper_HAT+_E/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-3-6inch-epaper-hat-plus-e.webp"
+    },
+    {
+      "id": "waveshare-4-26inch-epaper-hat",
+      "brand_id": "waveshare",
+      "name": "4.26inch e-Paper HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/4.26inch_e-Paper_HAT/",
+      "price": null,
+      "note_zh": "4.26 英寸 800×480 黑白墨水屏 HAT，SPI，驱动板 107×64mm。",
+      "note_hant": "4.26 吋 800×480 黑白墨水螢幕 HAT，SPI，驅動板 107×64mm。",
+      "note_en": "4.26in 800x480 mono e-paper HAT over SPI on a 107x64mm driver board.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/4.26inch_e-Paper_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-4-26inch-epaper-hat.webp"
+    },
+    {
+      "id": "waveshare-6inch-hd-epaper-hat",
+      "brand_id": "waveshare",
+      "name": "6inch HD e-Paper HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/6inch_HD_e-Paper_HAT/",
+      "price": null,
+      "note_zh": "6 英寸 1448×1072 高分辨率墨水屏，USB/SPI/I80/I2C，5V 供电。",
+      "note_hant": "6 吋 1448×1072 高解析度墨水螢幕，USB/SPI/I80/I2C，5V 供電。",
+      "note_en": "6in 1448x1072 high-resolution e-paper supporting USB, SPI, I80 or I2C and running from 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/6inch_HD_e-Paper_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-6inch-hd-epaper-hat.webp"
+    },
+    {
+      "id": "waveshare-7-8inch-epaper-hat",
+      "brand_id": "waveshare",
+      "name": "7.8inch e-Paper HAT",
+      "provides": [
+        "display"
+      ],
+      "connector": "headers-soldered",
+      "compatible_brands": null,
+      "compatible_boards": null,
+      "url_official": "https://docs.waveshare.net/7.8inch_e-Paper_HAT/",
+      "price": null,
+      "note_zh": "7.8 英寸 1872×1404 大尺寸墨水屏，USB/SPI/I80，5V 供电。",
+      "note_hant": "7.8 吋 1872×1404 大尺寸墨水螢幕，USB/SPI/I80，5V 供電。",
+      "note_en": "7.8in 1872x1404 large-format e-paper with USB, SPI or I80 input at 5V.",
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/7.8inch_e-Paper_HAT/",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "display"
+          ]
+        }
+      ],
+      "image": "assets/img/modules/waveshare-7-8inch-epaper-hat.webp"
     }
   ]
 }

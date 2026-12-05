@@ -4,3 +4,6 @@ __pycache__/
 /scratch/
 .chrome*/
 docs/screenshots/*.tmp
+
+# The twelve product libraries (≈4.8 GB) live in-tree for serving but are not versioned.
+/libraries/

@@ -25,7 +25,8 @@
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../../assets/style.css">
-
+<link rel="stylesheet" href="../../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="board">
 <a class="skip-link" href="#main">跳到主要內容</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="選單">
       <a href="../../../">首頁</a>
       <a href="../../../modules/">模組</a>
+      <a href="../../../matrix/">資料矩陣</a>
       <a href="../../../about/">資料說明</a>
       <a href="../../../compare/" class="nav-compare">比較 <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -107,12 +109,13 @@
       <div class="board-pills">
         <span class="pill status-active">販售中</span>
         <span class="pill">¥199–249</span>
-        <span class="pill mono">2026-12-04</span>
+        <span class="pill mono">2026-12-05</span>
       </div>
       <div class="board-actions">
         <button class="btn btn-primary" type="button" data-compare-id="crowpanel-2-8-inch-esp32-s3-ips-display">加入比較</button>
         <a class="btn btn-quiet" href="https://www.elecrow.com/crowpanel-2-8-inch-esp32-s3-ips-display.html" rel="noopener">官方頁面 ↗</a>
         <a class="btn btn-quiet" href="https://www.elecrow.com/wiki/index.php?title=CrowPanel_ESP32-S3" rel="noopener">官方文件 ↗</a>
+        <a class="btn btn-quiet" href="https://www.elecrow.com/" target="_blank" rel="noopener">廠家資料庫 ↗</a>
       </div>
     </div>
     <aside class="board-key" aria-label="完整規格">
@@ -159,7 +162,7 @@
 </div><div class="function-card">
   <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
   <div><h3>USB-C</h3><p>USB-C</p></div>
-</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>無</h3><p>攝影機、≥2 按鍵、震動馬達、Thread·Zigbee、LoRa、乙太網路、蜂窩網路（Cat-M/NB-IoT）、GPS/GNSS、NFC、紅外、RTC、光照、雷射測距、毫米波雷達、指紋辨識、麥克風、喇叭、CAN、RS485、原生 USB、Grove·Qwiic·STEMMA、寬壓輸入、PoE 供電</p></div></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>無</h3><p>≥2 按鍵、震動馬達、Thread·Zigbee、乙太網路、蜂窩網路（Cat-M/NB-IoT）、GPS/GNSS、NFC、紅外、RTC、光照、毫米波雷達、麥克風、喇叭、CAN、RS485、原生 USB、Grove·Qwiic·STEMMA、寬壓輸入、PoE 供電</p></div></div>
     </div>
     <p class="footnote">僅腳位可外接的功能不計入板載，也不會出現在篩選結果裡。</p>
   </section>
@@ -172,6 +175,12 @@
     </div>
     <div class="module-grid">
       <article class="module-card">
+  <div class="module-top"><span class="module-badge">需另購</span><span class="mono">排針已焊</span></div>
+  <h3>OV5640 Camera Board 5MP Fisheye</h3>
+  <p class="module-provides">攝影機</p>
+  <p class="module-note">500 萬像素 DVP 攝影機，魚眼鏡頭，需直接接排線。</p>
+  <div class="module-foot"><span class="mono">¥195–215</span><a href="https://www.sparkfun.com/ov5640-camera-board-5-megapixel-2592x1944-fisheye-lens.html" rel="noopener">官方頁面 ↗</a></div>
+</article><article class="module-card">
   <div class="module-top"><span class="module-badge">需另購</span><span class="mono">Crowtail</span></div>
   <h3>Crowtail IMU</h3>
   <p class="module-provides">IMU</p>
@@ -179,16 +188,10 @@
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://www.elecrow.com/crowtail-imu-sensor.html" rel="noopener">官方頁面 ↗</a></div>
 </article><article class="module-card">
   <div class="module-top"><span class="module-badge">需另購</span><span class="mono">排針已焊</span></div>
-  <h3>3D ToF Depth Sensor Camera (SEN0581)</h3>
-  <p class="module-provides">深度相機</p>
-  <p class="module-note">BL702 + 100×100 ToF，0.15–1.5 m 深度圖，USB-C/UART，附 1.14 吋預覽螢幕。</p>
-  <div class="module-foot"><span class="mono">common.no_price</span><a href="https://www.dfrobot.com/product-2741.html" rel="noopener">官方頁面 ↗</a></div>
-</article><article class="module-card">
-  <div class="module-top"><span class="module-badge">需另購</span><span class="mono">Crowtail</span></div>
-  <h3>Crowtail Environmental Sensor</h3>
-  <p class="module-provides">溫濕度氣壓</p>
-  <p class="module-note">溫濕度感測器，Crowtail 埠隨插即用。</p>
-  <div class="module-foot"><span class="mono">¥59–79</span><a href="https://www.elecrow.com/crowtail-temperature-humidity-sensor.html" rel="noopener">官方頁面 ↗</a></div>
+  <h3>ESP32-S3-LR1121-XF</h3>
+  <p class="module-provides">LoRa</p>
+  <p class="module-note">LR1121 郵票孔模組，850–930MHz / 1.9–2.1GHz / 2.4–2.5GHz，22dBm，19×22mm，IPEX-1 天線。</p>
+  <div class="module-foot"><span class="mono">未標價</span><a href="https://docs.waveshare.net/ESP32-S3-LR1121-XF/" rel="noopener">官方頁面 ↗</a></div>
 </article>
     </div>
   </section>
@@ -259,31 +262,31 @@
     <button class="btn btn-small" type="button" data-compare-id="adafruit-esp32s3-reverse-tft-feather">加入比較</button>
     <a class="card-link" href="../../../zh-hant/boards/adafruit-esp32s3-reverse-tft-feather/">詳情 <span aria-hidden="true">→</span></a>
   </div>
-</article><article class="card" data-id="crowpanel-3-5-inch-esp32-s3-ips-display">
+</article><article class="card" data-id="heltec-capsule-sensor-v3">
+  <div class="card-media"></div>
+  <div class="card-top">
+    <a class="card-brand" href="../../../zh-hant/brands/heltec/">海特 Heltec</a>
+    <span class="pill status-active">販售中</span>
+  </div>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/heltec-capsule-sensor-v3/">Capsule Sensor V3</a></h3>
+  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>8 MB / 無 PSRAM</span><span class="dot">·</span><span>¥250–275</span></p>
+  <div class="card-foot">
+    <button class="btn btn-small" type="button" data-compare-id="heltec-capsule-sensor-v3">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/heltec-capsule-sensor-v3/">詳情 <span aria-hidden="true">→</span></a>
+  </div>
+</article><article class="card" data-id="elecrow-crowpanel-2-1-rotary">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="../../../zh-hant/brands/elecrow/">Elecrow</a>
     <span class="pill status-active">販售中</span>
   </div>
-  <h3 class="card-title"><a href="../../../zh-hant/boards/crowpanel-3-5-inch-esp32-s3-ips-display/">CrowPanel 3.5&quot; ESP32-S3</a></h3>
+  <h3 class="card-title"><a href="../../../zh-hant/boards/elecrow-crowpanel-2-1-rotary/">CrowPanel 2.1&quot; Rotary</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
-  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥249–299</span></p>
+  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥330–365</span></p>
   <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="crowpanel-3-5-inch-esp32-s3-ips-display">加入比較</button>
-    <a class="card-link" href="../../../zh-hant/boards/crowpanel-3-5-inch-esp32-s3-ips-display/">詳情 <span aria-hidden="true">→</span></a>
-  </div>
-</article><article class="card" data-id="crowpanel-4-3-inch-esp32-s3-ips-display">
-  <div class="card-media"></div>
-  <div class="card-top">
-    <a class="card-brand" href="../../../zh-hant/brands/elecrow/">Elecrow</a>
-    <span class="pill status-active">販售中</span>
-  </div>
-  <h3 class="card-title"><a href="../../../zh-hant/boards/crowpanel-4-3-inch-esp32-s3-ips-display/">CrowPanel 4.3&quot; ESP32-S3</a></h3>
-  <div class="ficons" data-card-features role="group" aria-label="板載功能"></div>
-  <p class="card-spec mono"><span>ESP32-S3</span><span class="dot">·</span><span>16 MB / 8 MB</span><span class="dot">·</span><span>¥299–349</span></p>
-  <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="crowpanel-4-3-inch-esp32-s3-ips-display">加入比較</button>
-    <a class="card-link" href="../../../zh-hant/boards/crowpanel-4-3-inch-esp32-s3-ips-display/">詳情 <span aria-hidden="true">→</span></a>
+    <button class="btn btn-small" type="button" data-compare-id="elecrow-crowpanel-2-1-rotary">加入比較</button>
+    <a class="card-link" href="../../../zh-hant/boards/elecrow-crowpanel-2-1-rotary/">詳情 <span aria-hidden="true">→</span></a>
   </div>
 </article></div>
   </section>
@@ -311,7 +314,7 @@
       </div>
       <div>
         <h2>更新於</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">純靜態 · 無追蹤 · 無外部請求</p>
       </div>
     </div>

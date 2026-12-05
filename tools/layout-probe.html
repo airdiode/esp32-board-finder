@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>probe</title>
+<body style="margin:0"><pre id="out">measuring…</pre>
+<script>
+const pages=['/','/modules/','/compare/?ids=lilygo-t-deck-max,m5stack-cores3','/boards/waveshare-esp32-s3-touch-lcd-5/','/en/','/zh-hant/','/about/'];
+const widths=[390,360,768];
+const out=[];
+(async()=>{
+ for(const w of widths){ for(const p of pages){
+  await new Promise(res=>{
+   const f=document.createElement('iframe');
+   f.style.cssText=`width:${w}px;height:800px;border:0`;
+   f.src=p;
+   f.addEventListener('load',()=>{
+     setTimeout(()=>{
+       const d=f.contentDocument, de=d.documentElement;
+       const bad=[...d.querySelectorAll('*')].filter(el=>{
+         const r=el.getBoundingClientRect();
+         if(r.width<=0) return false;
+         const cs=f.contentWindow.getComputedStyle(el);
+         if(cs.position==='fixed') return false;
+         return r.right > w+1;
+       });
+       const scroller=bad.filter(el=>el.closest('.chips, [data-module-cats], .dock-items'));
+       const real=bad.filter(el=>!el.closest('.chips, [data-module-cats], .dock-items'));
+       out.push(`${w}px ${p} scroll=${de.scrollWidth}/${de.clientWidth} realOverflow=${real.length} inScroller=${scroller.length}` +
+                (real.length? '  e.g. '+real.slice(0,3).map(e=>e.tagName.toLowerCase()+'.'+(e.className||'').toString().split(' ')[0]).join(', '):''));
+       f.remove(); res();
+     },400);
+   },{once:true});
+   document.body.appendChild(f);
+  });
+ }}
+ document.getElementById('out').textContent=out.join('\n');
+})();
+</script>

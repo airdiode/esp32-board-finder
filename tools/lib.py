@@ -7,7 +7,7 @@ DATA = os.path.join(ROOT, "data")
 
 BRANDS = ["espressif", "m5stack", "seeed", "lilygo", "dfrobot", "adafruit",
           "waveshare", "sparkfun", "weact", "heltec", "unexpected-maker", "elecrow"]
-SOCS = ["esp32", "esp32-s2", "esp32-s3", "esp32-c3", "esp32-c5", "esp32-c6", "esp32-h2", "esp32-p4"]
+SOCS = ["esp32", "esp32-s2", "esp32-s3", "esp32-c3", "esp32-c5", "esp32-c6", "esp32-c61", "esp32-h2", "esp32-p4"]
 TYPES = ["devkit", "module", "kit", "enclosed"]
 STATUSES = ["active", "legacy", "discontinued"]
 USB_TYPES = ["usb-c", "micro-usb", "usb-a"]
@@ -24,6 +24,11 @@ TAGS = ["beginner-friendly", "docs-complete", "interface-rich", "best-value", "c
 SOURCE_TYPES = ["official-product", "official-doc", "official-store", "distributor"]
 IMU_VALUES = ["none", "6-axis", "9-axis"]
 CONNECTORS = ["m5bus", "grove", "qwiic", "stemma", "xiao", "featherwing", "crowtail", "gravity", "headers-soldered"]
+COVER_LABEL_KEYS = {
+    "display": "display_type", "dimensions_mm": "dimensions", "operating_temp_c": "operating_temp",
+    "operating_temp": "operating_temp", "dimensions": "dimensions", "price": "__common_price__",
+}
+
 PROVIDES = ["display", "touch", "camera", "mic", "speaker", "sd_card", "imu", "rtc",
             "environment_sensor", "light_sensor", "gps", "nfc", "ir", "haptic", "lora",
             "ethernet", "can", "rs485", "psram", "laser", "radar", "fingerprint", "cellular",

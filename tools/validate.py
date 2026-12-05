@@ -3,6 +3,7 @@
 import argparse
 import datetime
 import json
+import hashlib
 import os
 import re
 import sys
@@ -28,7 +29,7 @@ BOARD_KEYS = ["id", "brand_id", "name", "name_zh", "type", "status", "released_y
               "data_status"]
 MODULE_KEYS = ["id", "brand_id", "name", "provides", "connector", "compatible_brands",
                "compatible_boards", "url_official", "price", "note_zh", "note_hant", "note_en",
-               "sources"]
+               "sources", "image"]
 COVER_FIELDS = ["soc", "cores", "clock_mhz", "flash_mb", "psram_mb", "wifi", "ble", "thread",
                 "zigbee", "lora", "lora_band", "ethernet", "usb_ports", "usb_types", "usb_native",
                 "usb_bridge", "battery_connector", "battery_charger", "vin_range", "usb_pd", "solar",
@@ -39,7 +40,7 @@ COVER_FIELDS = ["soc", "cores", "clock_mhz", "flash_mb", "psram_mb", "wifi", "bl
                 "price"]
 INT_RANGES = {"gpio": (0, 60), "flash_mb": (0, 64), "psram_mb": (0, 32), "clock_mhz": (40, 400),
               "cores": (1, 4), "usb_ports": (0, 4), "adc_channels": (0, 40),
-              "touch_pads": (0, 40), "i2c": (0, 4), "spi": (0, 6), "uart": (0, 4), "buttons": (0, 12),
+              "touch_pads": (0, 40), "i2c": (0, 4), "spi": (0, 6), "uart": (0, 6), "buttons": (0, 12),
               "released_year": (2000, 2030)}
 
 class Report:
@@ -323,10 +324,33 @@ def main():
     if len(set(ids)) != len(ids):
         r.err("boards", "duplicate ids: " + str([k for k, v in Counter(ids).items() if v > 1]))
 
+    # same product recorded twice under different ids (brand + normalised name)
+    def _name_key(b):
+        nm = (b.get("name") or "").lower()
+        nm = re.sub(r"^(lilygo|m5stack|waveshare|seeed|adafruit|dfrobot|sparkfun|heltec|elecrow|"
+                    r"weact|unexpected maker|espressif)\s*", "", nm)
+        return (b.get("brand_id"), re.sub(r"[^a-z0-9]+", "", nm))
+    names = Counter(_name_key(b) for b in boards)
+    for (bid, nm), n in names.items():
+        if n > 1 and nm:
+            r.err("boards", f"{bid}: {n} boards share the normalised name '{nm}'")
+
+    # identical product photos reused by different boards
+    hashes = {}
+    for b in boards:
+        img = os.path.join(ROOT, "assets", "img", "boards", f"{b.get('id')}.webp")
+        if not os.path.exists(img):
+            continue
+        h = hashlib.md5(open(img, "rb").read()).hexdigest()
+        hashes.setdefault(h, []).append(b.get("id"))
+    for h, group in hashes.items():
+        if len(group) > 1:
+            r.err("boards", f"identical product image reused: {group}")
+
     dev = [b for b in boards if b.get("type") != "module"]
     bare = [b for b in boards if b.get("type") == "module"]
-    if not 60 <= len(dev) <= 100:
-        r.err("boards", f"expected 60-100 dev boards, got {len(dev)}")
+    if not 60 <= len(dev) <= 340:
+        r.err("boards", f"expected 60-340 dev boards, got {len(dev)}")
     if not 8 <= len(bare) <= 12:
         r.err("boards", f"expected 8-12 bare modules, got {len(bare)}")
     per_brand = Counter(b["brand_id"] for b in dev)
@@ -337,12 +361,34 @@ def main():
     if boards and two_src / len(boards) < 0.8:
         r.err("boards", f"only {two_src}/{len(boards)} boards have >=2 sources")
 
+    # every cover value must have a label in all three i18n bundles
+    i18n_fields = {}
+    for lang in ("zh-Hans", "zh-Hant", "en"):
+        path = os.path.join(ROOT, "assets", "i18n", f"{lang}.json")
+        if os.path.exists(path):
+            data = json.load(open(path, encoding="utf-8"))
+            i18n_fields[lang] = set((data.get("board") or {}).get("field") or {})
+    cover_values = set()
+    for b in boards:
+        for s in b.get("sources") or []:
+            cover_values.update(s.get("covers") or [])
+    for m in modules:
+        for s in m.get("sources") or []:
+            cover_values.update(s.get("covers") or [])
+    for c in sorted(cover_values):
+        if lib.COVER_LABEL_KEYS.get(c) == "__common_price__":
+            continue
+        key = lib.COVER_LABEL_KEYS.get(c, c)
+        for lang, keys in i18n_fields.items():
+            if key not in keys:
+                r.err("i18n", f"cover '{c}' has no label in {lang} (board.field.{key})")
+
     # modules
     mids = []
     for m in modules:
         mid = m.get("id", "?")
         where = f"module {mid}"
-        missing = [k for k in MODULE_KEYS if k not in m]
+        missing = [k for k in MODULE_KEYS if k not in m and k != "image"]
         extra = [k for k in m if k not in MODULE_KEYS]
         if missing:
             r.err(where, f"missing keys: {missing}")
@@ -391,8 +437,8 @@ def main():
             r.warn(where, "matches no board")
     if len(set(mids)) != len(mids):
         r.err("modules", "duplicate ids")
-    if not 25 <= len(modules) <= 60:
-        r.err("modules", f"expected 25-60 modules, got {len(modules)}")
+    if not 25 <= len(modules) <= 170:
+        r.err("modules", f"expected 25-170 modules, got {len(modules)}")
 
     # scenarios
     for s in scenarios.get("scenarios", []):

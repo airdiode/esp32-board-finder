@@ -20,7 +20,7 @@
   "issues": "https://github.com/airdiode/esp32-board-finder/issues/new?template=data-correction.md",
   "email": "contact@airdiode.com",
   "version": "1.0.0",
-  "dataset_updated": "2026-12-04",
+  "dataset_updated": "2026-12-05",
   "languages": [
     "zh-Hans",
     "zh-Hant",

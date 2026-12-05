@@ -25,7 +25,8 @@
 <script>(function(){try{var m=localStorage.getItem('ebf.theme')||'system';var d=m==='dark'||(m==='system'&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.themeMode=m;}catch(e){document.documentElement.dataset.theme='light';document.documentElement.dataset.themeMode='system';}})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4F1E8'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23171A16' stroke-width='2'/%3E%3Cpath d='M16 3v4M16 25v4M3 16h4M25 16h4' stroke='%23171A16' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../../assets/style.css">
-
+<link rel="stylesheet" href="../../../assets/board-thumbs.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body data-page="board">
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -74,6 +75,7 @@
     <nav class="site-nav" aria-label="Menu">
       <a href="../../../">Home</a>
       <a href="../../../modules/">Modules</a>
+      <a href="../../../matrix/">Libraries</a>
       <a href="../../../about/">About the data</a>
       <a href="../../../compare/" class="nav-compare">Compare <span class="count-pill" data-compare-count>0</span></a>
     </nav>
@@ -107,12 +109,13 @@
       <div class="board-pills">
         <span class="pill status-active">On sale</span>
         <span class="pill">¥219–249</span>
-        <span class="pill mono">2026-12-04</span>
+        <span class="pill mono">2026-12-05</span>
       </div>
       <div class="board-actions">
         <button class="btn btn-primary" type="button" data-compare-id="m5stack-coreink">Add to comparison</button>
         <a class="btn btn-quiet" href="https://docs.m5stack.com/en/core/CoreInk" rel="noopener">Official page ↗</a>
         <a class="btn btn-quiet" href="https://docs.m5stack.com/en/core/CoreInk" rel="noopener">Official docs ↗</a>
+        <a class="btn btn-quiet" href="https://m5stack.com/" target="_blank" rel="noopener">Brand library ↗</a>
       </div>
     </div>
     <aside class="board-key" aria-label="Full specifications">
@@ -153,7 +156,7 @@
 </div><div class="function-card">
   <span class="function-icon on"><svg class="icon" aria-hidden="true"><use href="#i-usbc"/></svg></span>
   <div><h3>USB-C</h3><p>USB-C</p></div>
-</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>None</h3><p>Touch、Haptic、Thread·Zigbee、Ethernet、IR、Light、mmWave radar、SD card、PSRAM、CAN、RS485、Native USB、Headers soldered、Battery connector、Wide input、PoE power</p></div></div>
+</div><div class="function-card muted"><span class="function-icon off"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></span><div><h3>None</h3><p>Touch、Haptic、Thread·Zigbee、Ethernet、IR、Light、mmWave radar、PSRAM、Native USB、Headers soldered、Battery connector、Wide input、PoE power</p></div></div>
     </div>
     <p class="footnote">Features available only through pins are not counted as on-board and never appear in filter results.</p>
   </section>
@@ -173,16 +176,16 @@
   <div class="module-foot"><span class="mono">¥79–99</span><a href="https://docs.m5stack.com/en/unit/Unit_CAM" rel="noopener">Official page ↗</a></div>
 </article><article class="module-card">
   <div class="module-top"><span class="module-badge">Sold separately</span><span class="mono">Grove</span></div>
+  <h3>Unit Thermal2</h3>
+  <p class="module-provides">Camera</p>
+  <p class="module-note">MLX90640 thermal camera unit with a 110x75 degree FOV and its own ESP32-PICO-D4.</p>
+  <div class="module-foot"><span class="mono">¥645–715</span><a href="https://docs.m5stack.com/en/unit/thermal2" rel="noopener">Official page ↗</a></div>
+</article><article class="module-card">
+  <div class="module-top"><span class="module-badge">Sold separately</span><span class="mono">Grove</span></div>
   <h3>Grove 6-Axis Accelerometer &amp; Gyroscope</h3>
   <p class="module-provides">IMU</p>
   <p class="module-note">6-axis IMU, plug and play over Grove.</p>
   <div class="module-foot"><span class="mono">¥39–59</span><a href="https://wiki.seeedstudio.com/Grove-6-Axis_AccelerometerAndGyroscope/" rel="noopener">Official page ↗</a></div>
-</article><article class="module-card">
-  <div class="module-top"><span class="module-badge">Sold separately</span><span class="mono">Grove</span></div>
-  <h3>Unit IMU</h3>
-  <p class="module-provides">IMU</p>
-  <p class="module-note">6-axis IMU over Grove.</p>
-  <div class="module-foot"><span class="mono">¥39–49</span><a href="https://docs.m5stack.com/en/unit/imu" rel="noopener">Official page ↗</a></div>
 </article>
     </div>
   </section>
@@ -240,44 +243,44 @@
       <p class="section-kicker">06 · NEARBY</p>
       <h2 id="related-title" class="section-title">Other boards with the same chip</h2>
     </div>
-    <div class="card-grid"><article class="card" data-id="espressif-esp32-devkitc-v4">
+    <div class="card-grid"><article class="card" data-id="dfrobot-beetle-esp32">
   <div class="card-media"></div>
   <div class="card-top">
-    <a class="card-brand" href="../../../en/brands/espressif/">Espressif</a>
+    <a class="card-brand" href="../../../en/brands/dfrobot/">DFRobot</a>
     <span class="pill status-active">On sale</span>
   </div>
-  <h3 class="card-title"><a href="../../../en/boards/espressif-esp32-devkitc-v4/">ESP32-DevKitC V4</a></h3>
+  <h3 class="card-title"><a href="../../../en/boards/dfrobot-beetle-esp32/">Beetle ESP32</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
-  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>4 MB / no PSRAM</span><span class="dot">·</span><span>¥45–55</span></p>
+  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>2 MB / no PSRAM</span><span class="dot">·</span><span>¥80–95</span></p>
   <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="espressif-esp32-devkitc-v4">Compare</button>
-    <a class="card-link" href="../../../en/boards/espressif-esp32-devkitc-v4/">Details <span aria-hidden="true">→</span></a>
+    <button class="btn btn-small" type="button" data-compare-id="dfrobot-beetle-esp32">Compare</button>
+    <a class="card-link" href="../../../en/boards/dfrobot-beetle-esp32/">Details <span aria-hidden="true">→</span></a>
   </div>
-</article><article class="card" data-id="espressif-esp32-wroom-32e">
+</article><article class="card" data-id="adafruit-esp32-feather-v2">
   <div class="card-media"></div>
   <div class="card-top">
-    <a class="card-brand" href="../../../en/brands/espressif/">Espressif</a>
+    <a class="card-brand" href="../../../en/brands/adafruit/">Adafruit</a>
     <span class="pill status-active">On sale</span>
   </div>
-  <h3 class="card-title"><a href="../../../en/boards/espressif-esp32-wroom-32e/">ESP32-WROOM-32E</a></h3>
+  <h3 class="card-title"><a href="../../../en/boards/adafruit-esp32-feather-v2/">ESP32 Feather V2</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
-  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>4 MB / no PSRAM</span><span class="dot">·</span><span>¥18–28</span></p>
+  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>8 MB / 2 MB</span><span class="dot">·</span><span>¥190–210</span></p>
   <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="espressif-esp32-wroom-32e">Compare</button>
-    <a class="card-link" href="../../../en/boards/espressif-esp32-wroom-32e/">Details <span aria-hidden="true">→</span></a>
+    <button class="btn btn-small" type="button" data-compare-id="adafruit-esp32-feather-v2">Compare</button>
+    <a class="card-link" href="../../../en/boards/adafruit-esp32-feather-v2/">Details <span aria-hidden="true">→</span></a>
   </div>
-</article><article class="card" data-id="espressif-esp32-wrover-e">
+</article><article class="card" data-id="adafruit-esp32-feather-v2-wfl">
   <div class="card-media"></div>
   <div class="card-top">
-    <a class="card-brand" href="../../../en/brands/espressif/">Espressif</a>
+    <a class="card-brand" href="../../../en/brands/adafruit/">Adafruit</a>
     <span class="pill status-active">On sale</span>
   </div>
-  <h3 class="card-title"><a href="../../../en/boards/espressif-esp32-wrover-e/">ESP32-WROVER-E</a></h3>
+  <h3 class="card-title"><a href="../../../en/boards/adafruit-esp32-feather-v2-wfl/">ESP32 Feather V2 w.FL</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="On-board features"></div>
-  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>8 MB / 8 MB</span><span class="dot">·</span><span>¥35–50</span></p>
+  <p class="card-spec mono"><span>ESP32</span><span class="dot">·</span><span>8 MB / 2 MB</span><span class="dot">·</span><span>¥190–210</span></p>
   <div class="card-foot">
-    <button class="btn btn-small" type="button" data-compare-id="espressif-esp32-wrover-e">Compare</button>
-    <a class="card-link" href="../../../en/boards/espressif-esp32-wrover-e/">Details <span aria-hidden="true">→</span></a>
+    <button class="btn btn-small" type="button" data-compare-id="adafruit-esp32-feather-v2-wfl">Compare</button>
+    <a class="card-link" href="../../../en/boards/adafruit-esp32-feather-v2-wfl/">Details <span aria-hidden="true">→</span></a>
   </div>
 </article></div>
   </section>
@@ -305,7 +308,7 @@
       </div>
       <div>
         <h2>Updated</h2>
-        <p class="mono">2026-12-04</p>
+        <p class="mono">2026-12-05</p>
         <p class="footer-built">Static · no tracking · no external requests</p>
       </div>
     </div>
