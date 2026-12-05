@@ -21,7 +21,7 @@
 | Waveshare | 16 | 0 | 1.46/1.54/1.85B/1.85C、2.1、3.49、4/5/7 寸等大量 LCD/AMOLED 变体 |
 | SparkFun | 6 | 7 | 更多 Thing Plus / RedBoard / Qwiic 型号 |
 | WeAct | 5 | 0 | ESP32-S3-Mini、C3/C6/H2 的更多版本 |
-| Heltec | 6 | 0 | WiFi Kit 32 V3、WiFi LoRa 32 V2（旧款）、Wireless Stick Lite |
+| Heltec | 6 | 0 | WiFi Kit 32 V3、WiFi LoRa 32 V2（旧款）、Wireless Stick Lite V2 |
 | Unexpected Maker | 5 | 0 | Series[D]（FeatherS3[D]/TinyS3[D]/ProS3[D]/EdgeS3[D]）、TinyWATCH S3、BLING |
 | Elecrow | 5 | 3 | CrowPanel 其余尺寸、Advance 系列、Crowtail 更多模组 |
 

@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.0.46（文档）
+
+### 交接整理
+
+- 新增 `docs/HANDOFF.md`：当前规模、目录地图、数据规则、上限、下一批步骤。
+- 新增 `docs/COLLECT-URLS.md`：待补官方资料 URL 清单。
+- 新增 `docs/COVERAGE-GAPS.md`：明确未完成全量盘点及缺口。
+- 未改数据，未推送。
+
 ## 2026-12-05 · v1.0.45（本地）
 
 ### Waveshare 1.85 touch LCD
