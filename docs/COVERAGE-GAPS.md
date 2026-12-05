@@ -33,6 +33,10 @@
 4. 当前价格多为官方美元价折算的人民币参考区间，不是实时人民币售价。
 5. 部分新产品图片来自厂商官方文档 CDN，已记录 `source_page` 与 `image_url`；仍需在上线前做商标/图片授权确认。
 
+## 资料收集入口
+
+可直接打开 [COLLECT-URLS.md](COLLECT-URLS.md) 按品牌取规格页和产品图。
+
 ## 下一轮优先级
 
 1. Heltec：WiFi Kit 32 V3、WiFi LoRa 32 V2、Wireless Stick Lite，先解决官方图源。
