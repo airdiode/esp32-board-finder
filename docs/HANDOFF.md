@@ -1,8 +1,9 @@
 # 交接与继续开发
 
 > 给下一个对话/下一个接手的人。  
-> 最后核对：2026-12-05  
-> 分支：`main`；**没有 GitHub remote，没有推送，没有部署**。
+> 最后核对：2026-12-05（收口）  
+> 分支：`main`，已推送 **https://github.com/airdiode/esp32-board-finder**，线上 **https://airdiode.github.io/esp32-board-finder/**。  
+> 资料矩阵与 12 个离线库的来龙去脉见 [MATRIX-AND-LIBRARIES.md](MATRIX-AND-LIBRARIES.md)。
 
 ## 1. 当前状态
 
@@ -15,6 +16,9 @@
 - Lighthouse：**99 / 100 / 96 / 100**。
 - 数据校验：`validate.py` **0 error / 0 warning**。
 - 重复构建：`build.py --check` **1026 文件逐字节一致**。
+- 线上：GitHub Pages（`main` 根目录），**构建时必须 `DEPLOY_LIBRARIES=0`**，否则 960 个库链接指向本机路径。
+- 资料矩阵：`/matrix/` 三语索引 12 个厂商资料库（合计 3,611 条记录）。
+- 离线库：`libraries/` 12 个库、≈1.4 GB、12,609 个文件，**已 `.gitignore`，不上线**；原件在 `~/Downloads/板子`（4.9 GB，用户将移到移动硬盘）。
 
 ### 这不是“全量产品库”
 
@@ -36,6 +40,8 @@ data/
   tools/inject_matrix_backlink.py  给每个库页面插入「← 资料矩阵」返回按钮（按深度算相对路径）
   tools/audit_libraries.py  审计库内「大但无人引用」的文件：删下载缓存 + 无引用大图（--apply）
   tools/flatten_libraries.py 把库改成纯索引：卡片改指官网、删产品详情页与 documents/
+  assets/img/matrix/     12 张库封面（720×452 WebP）
+  docs/MATRIX-AND-LIBRARIES.md  矩阵与 12 个离线库的完整记录
   tools/layout-probe.html  开发用：同源 iframe 量各页在 360/390/768px 下的 scrollWidth 与越界元素（不参与构建）
   brands.json          12 品牌
   scenarios.json       8 个场景排序
@@ -135,12 +141,14 @@ python3 tools/serve.py 8000   # http://127.0.0.1:8000/
 - 部分第二条 source 是为了满足来源数量补的同一官方入口，后续应补成独立规格页。
 - 部分新产品的图片来自厂商文档 CDN，商用发布前需确认商标/图片授权。
 - 部分价格是估算区间，不是实时报价。
-- 站点尚未推送/部署；`https://airdiode.github.io/esp32-board-finder/` 只是预留地址。
+- **线上与本地构建产物不同**：线上是 `DEPLOY_LIBRARIES=0`（库链接指官网），本地默认 `=1`（指 `libraries/`）。提交前务必用线上口径重建并跑上面的 grep 复查，否则会把本机链接推上线。
+- `libraries/` 不在版本库里，只有本地一份网页版；原件若被移动或删除，网页版就没有第二份备份了。
 
 ## 7. 新对话开场建议
 
 ```text
 先读 esp32-board-finder/docs/HANDOFF.md、
-docs/COVERAGE-GAPS.md、docs/COLLECT-URLS.md。
-不要推送 GitHub。下面是新收集的官方资料，按批次补数据。
+docs/MATRIX-AND-LIBRARIES.md、docs/COVERAGE-GAPS.md、docs/COLLECT-URLS.md。
+仓库已推送到 GitHub 并部署在 https://airdiode.github.io/esp32-board-finder/；
+线上构建用 DEPLOY_LIBRARIES=0（libraries/ 不进仓库）。下面是新一批官方资料，按批次补数据。
 ```

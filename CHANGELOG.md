@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.1.0（收口）
+
+### 推送、部署、文档定稿
+
+- 仓库上线：https://github.com/airdiode/esp32-board-finder（public）。
+- GitHub Pages 发布：https://airdiode.github.io/esp32-board-finder/ ，`main` 根目录，`.nojekyll` 已加。
+- 新增 [docs/MATRIX-AND-LIBRARIES.md](docs/MATRIX-AND-LIBRARIES.md)：12 个离线库的清单、体积、处理流水线（scan → prune → audit → flatten → backlink）、上线策略、恢复方法、已知问题。
+- `docs/HANDOFF.md` 更新为「已推送、已部署」口径，并写明**线上构建必须 `DEPLOY_LIBRARIES=0`**、本地与线上产物不同这一坑。
+- README 补上线上地址、资料矩阵条目与 `DEPLOY_LIBRARIES` 规则。
+- 收口状态：324 条板卡 / 141 件模组 / 1,026 个产物 / 12 个库（1.4 GB，不入库）/ 13 个品牌映射到 10 个库。
+- 校验：`validate.py` 0 error、`build.py --check` 1026 文件一致、`check-docs.py` docs OK、线上 13 个关键页面全 200。
+
 ## 2026-12-05 · v1.0.99（本地）
 
 ### 准备上 GitHub：站点与 1.4 GB 资料库分离

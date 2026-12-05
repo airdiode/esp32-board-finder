@@ -9,6 +9,7 @@
 - 12 个品牌、313 款开发板、11 款裸模组、141 件扩展模组（共 324 条板卡记录）。
 - 六组功能筛选（35 个 chip，AND 组合）、扩展模组开关、facet 计数、搜索、8 种排序。
 - 独立 `/modules/` 扩展模组目录：90 件模组，按能力、连接器、品牌筛选，标注兼容板与官方来源。
+- 资料矩阵 `/matrix/`（三语）：索引 12 个厂商资料库，合计 3,611 条记录；离线库本体在 `libraries/`（1.4 GB，不进仓库）。说明见 `docs/MATRIX-AND-LIBRARIES.md`。
 - 官方产品覆盖清单：`docs/COVERAGE.md`（按品牌记录盘点入口）；未收型号与下一轮优先级见 `docs/COVERAGE-GAPS.md`。
 - 交接与继续开发：`docs/HANDOFF.md`（当前状态、数据规则、下一批步骤）。
 - 每块板卡配本地 WebP 产品图（用户提供，来源记录在 `data/board-images.json`）；说明见 `docs/IMAGE-NOTES.md`。
