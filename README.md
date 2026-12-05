@@ -2,7 +2,7 @@
 
 按**板载功能**筛、按场景问、并排对比的 ESP32 开发板选型站。纯静态、无后端、无追踪。
 
-> 本地实现版本，**尚未推送、尚未部署**。站点地址预留为 `https://airdiode.github.io/esp32-board-finder/`。
+> 线上站点：**https://airdiode.github.io/esp32-board-finder/**（GitHub Pages，仓库根目录发布）。
 
 ## 现在有什么
 
@@ -68,17 +68,32 @@ python3 tools/serve.py 8765          # 指定端口
 
 ## 部署到 GitHub Pages
 
-仓库根目录发布（classic Pages），站点位于子路径 `/esp32-board-finder/`：
+线上地址 **https://airdiode.github.io/esp32-board-finder/**，仓库根目录发布（classic Pages，`main` / `/`）。
 
-1. 在 GitHub 新建公开仓库 `airdiode/esp32-board-finder`（不要勾选 README）。
-2. 本地 `git init` 后提交全部内容，`git branch -M main`。
-3. `git remote add origin https://github.com/airdiode/esp32-board-finder.git`。
-4. `git push -u origin main`。
-5. 仓库 Settings → Pages → Source 选 `Deploy from a branch`，Branch 选 `main` / `/ (root)`。
-6. 等 30–60 秒，访问 `https://airdiode.github.io/esp32-board-finder/`。
-7. 上线后复查：首页、随机 3 个详情页、1 个品牌页、对比页、about、404。
+### 12 个独立资料站不上线
 
-> 本站所有站内链接都是相对路径，换到子路径不需要改代码。若要换自定义域名，只改 `data/site.json` 的 `url` 与 `base_path`，再全站重跑构建。
+`libraries/` 是 12 个厂商资料库的站点本体，约 **1.4 GB / 12,609 个文件**，超过 GitHub 仓库与 Pages 的建议上限，已写进 `.gitignore`。
+
+因此**线上版本必须这样构建**（否则矩阵页与「厂家资料库」按钮会指向本机路径）：
+
+```sh
+DEPLOY_LIBRARIES=0 python3 tools/build.py
+DEPLOY_LIBRARIES=0 python3 tools/build.py --check
+```
+
+`DEPLOY_LIBRARIES=0` 时，矩阵页 12 张卡片与板卡/品牌页的「厂家资料库」按钮都指向各厂商官网（地址来自 `data/matrix.json` 的 `home` 字段）。
+
+本地预览想看离线库时，不带这个变量重新构建即可：
+
+```sh
+python3 tools/build.py && python3 tools/serve.py
+```
+
+提交前复查（应输出 0）：
+
+```sh
+grep -rho 'href="[^"]*libraries/[^"]*"' --include="*.html" . | grep -v '^./libraries' | wc -l
+```
 
 ## 新增一块板（7 步）
 
