@@ -49,18 +49,46 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+def lan_addresses():
+    """Best-effort list of this machine's LAN IPv4 addresses (for the banner only)."""
+    found = []
+    try:
+        import socket
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        try:
+            s.connect(("192.0.2.1", 80))  # no packets are sent; picks the default route
+            found.append(s.getsockname()[0])
+        finally:
+            s.close()
+        for info in socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET):
+            ip = info[4][0]
+            if not ip.startswith("127.") and ip not in found:
+                found.append(ip)
+    except OSError:
+        pass
+    return found
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("port", nargs="?", type=int, default=8000)
+    ap.add_argument("--host", default="127.0.0.1",
+                    help="bind address (default 127.0.0.1). Use 0.0.0.0 to serve the LAN.")
     args = ap.parse_args()
     handler = functools.partial(Handler, directory=ROOT)
-    with socketserver.ThreadingTCPServer(("127.0.0.1", args.port), handler) as httpd:
-        httpd.allow_reuse_address = True
-        print(f"serving {ROOT} at http://127.0.0.1:{args.port}/")
+    socketserver.ThreadingTCPServer.allow_reuse_address = True
+    with socketserver.ThreadingTCPServer((args.host, args.port), handler) as httpd:
+        print(f"serving {ROOT}")
+        print(f"  local: http://127.0.0.1:{args.port}/")
+        if args.host in ("0.0.0.0", "::", ""):
+            for ip in lan_addresses():
+                print(f"  LAN:   http://{ip}:{args.port}/")
+        else:
+            print(f"  bound to {args.host} only; add --host 0.0.0.0 for LAN access")
         try:
             httpd.serve_forever()
         except KeyboardInterrupt:
-            pass
+            print("\nstopped")
 
 
 if __name__ == "__main__":
