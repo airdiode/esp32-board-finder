@@ -6,7 +6,7 @@
 
 ## 当前规模
 
-- 324 条板卡 = 313 款开发板 + 11 款裸模组
+- 335 条板卡 = 324 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 12 个品牌
 
@@ -21,8 +21,8 @@
 | Waveshare | 66 | 34 | Zephyr 交叉核对后又补 5 款；仍有 ~25 款无参数表的型号（P4-ETH、7C-BOX 等）；**50+ 款裸屏/OLED/e-Paper 模组**可进 modules.json；9 款价格拿不到 |
 | SparkFun | 14 | 18 | MicroMod ESP32、DataLogger IoT、ESP32 Thing 扩展板、RTK 系列（GNSS 整机，另行评估） |
 | WeAct | 7 | 0 | Zephyr 目录里 WeAct 的 ESP32 板已全部收录；仓库里可能还有未进 Zephyr 的版本 |
-| Heltec | 14 | 0 | 只剩配件与 V4 扩展套件（Expansion Kit）未单列 |
-| Unexpected Maker | 12 | 0 | EdgeS3[D]、TinyWATCH S3、BLING（`um_library` 下一步核对） |
+| Heltec | 18 | 0 | RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板、HT-M01S 网关未收 |
+| Unexpected Maker | 19 | 0 | Series[D] 已全收；余 RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、RGB Laser & Galvo、Smart USB Hub 等屏/套件 |
 | Elecrow | 13 | 3 | CrowPanel Advance 2.4–7.0、P4 系列 5/7/9/10.1、ThinkNode LoRa 五款、机械键盘（下一组） |
 
 ## 来源目录对照（12 个目录 → 品牌）
@@ -59,10 +59,10 @@
 
 ## 下一轮优先级
 
-1. Heltec：WiFi Kit 32 V3、Wireless Stick Lite；WiFi LoRa 32 V2 已于 2026-12-05 按官方 PDF 入库（无报价，`partial`）。
-2. Unexpected Maker：Series[D] 四款、TinyWATCH S3、BLING。
-3. Waveshare：按尺寸系列补 1.46 / 1.54 / 1.85B / 1.85C / 2.1 / 3.49，不重复已有型号。
-4. LilyGO：T-Deck、T-Watch 2019、T-Display S3 Long、T-Beam 1W。
+1. Heltec：Wireless Stick Lite V3 已于批次 83 入库；剩下的 ESP32 机型是 RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板与 HT-M01S 网关。这些多需要先确认「是不是独立板卡」再收。
+2. Unexpected Maker：Series[D] 与 TinyWATCH S3、BLING!、OMGS3、FeatherS3 Neo、TinyS2、TinyPICO Nano V4 已于批次 83 入库；余下多为显示屏/套件（RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、Smart USB Hub）。
+3. Waveshare：按尺寸系列补 1.54 / 1.85C / 2.1，不重复已有型号（1.46 / 1.85B / 3.49 已入库）。
+4. LilyGO：T-Watch 2019、T-Display S3 Long、T-Beam 1W、T-Camera S3 已入库；按 `lilygo_catalog` 继续核对变体。
 5. 其余品牌做一次“官网在售列表 vs 本地记录”的差集审计，补图片与来源后再入库。
 
 > 不会为了数量把非 ESP32 产品、只有电商标题的产品或未核实的克隆板塞进数据。

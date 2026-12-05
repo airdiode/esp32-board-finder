@@ -78,7 +78,7 @@ for path, pat, key in CHECKS:
         continue
     text = open(path, encoding='utf-8').read()
     for m in re.finditer(pat, text):
-        got = int(float(m.group(1)))
+        got = float(m.group(1)) if key == 'gzip_kb' else int(float(m.group(1)))
         if key == 'pair':
             want = [n for n in (REAL['boards'], REAL['dev']) ]
             if (got, int(m.group(2))) != tuple(want):

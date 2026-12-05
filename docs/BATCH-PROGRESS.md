@@ -11,13 +11,13 @@
 | `adafruit_esp32_library` | 117 MB / 771 文件 | xlsx + catalog.json（209 款）+ images/（640×480）+ `_raw` 产品页 | ✅ 已完成 28 条 |
 | `dfrobot_catalog` | 217 MB / 1277 文件 | catalog.json（134 款）+ images/<pid>/ + wiki 链接 | ✅ 批次 30（15 条） |
 | `elecrow_catalog` | 519 MB / 8078 文件 | xlsx + catalog.json（517 款）+ wiki 规格表 | 进行中（8 条） |
-| `heltec_library` | 1.0 GB / 2189 文件 | catalog.json + wiki 镜像 + products/ | ✅ 批次 35（9 条） |
+| `heltec_library` | 1.0 GB / 2189 文件 | catalog.json + wiki 镜像 + products/ | ✅ 批次 35（9 条）+ 83（4 条）；余为 nRF / HaLow 网关 / 配件 |
 | `heltec_product_library` | 752 MB / 1358 文件 | 与上一个同源（85 款），未重复处理 | 跳过（同源） |
 | `lilygo_catalog` | 121 MB / 973 文件 | catalog.json（115 款、参数表完整）+ images/ | ✅ ESP32 系列 92 款全收 |
 | `m5stack_product_library` | 271 MB / 3198 文件 | catalog.json（523 款、参数表）+ 商店 Shopify 价格 | 进行中（8 条） |
 | `seeed_xiao_catalog` | 135 MB / 235 文件 | data/products.json（23 款 XIAO）+ images/<SKU>/ | ✅ 已收全 6 款 ESP32 |
 | `sparkfun_esp32_library` | 1.1 GB / 2313 文件 | catalog.json（92 款）+ products/<slug>/ | 进行中（8 条） |
-| `um_library` | 266 MB / 3338 文件 | xlsx 总表 + catalog/ + images/ | 进行中（先用 Adafruit 数据补了 7 条） |
+| `um_library` | 266 MB / 3338 文件 | xlsx 总表 + catalog/ + 精选 `products.json` + images/ | ✅ 批次 34（7 条）+ 83（7 条）；ESP32 开发板基本收全 |
 | `waveshare_catalog` | 146 MB / 2030 文件 | catalog.json（574 款，74 款 ESP32 有参数表）+ images/ | 进行中（12 条） |
 | `zephyr_catalog` | 272 MB / 4545 文件 | 1215 块板 + 234 Shields + 本地图 | ✅ 取出 WeAct 2 条 |
 | `vendor` | 50 MB / 966 文件 | 打包的 Python 依赖库，**不是产品资料** | 跳过 |
@@ -81,6 +81,7 @@
 | 80 | 2026-12-05 | 子站收缩为纯索引 | 卡片改指官网 861 条、删 838 详情页 | ✅ 1.4 GB |
 | 81 | 2026-12-05 | 修 Heltec 失效 .md 链接 | wikiPages 改指官网，删 wiki/ 13 MB | ✅ 0 死链 |
 | 82 | 2026-12-05 | **收口：推送 + 部署 + 文档** | `DEPLOY_LIBRARIES=0` 把库链接改指官网；新增 `docs/MATRIX-AND-LIBRARIES.md`；仓库 public + Pages 上线；HANDOFF/README/CHANGELOG 定稿 | ✅ 线上 13 页全 200 |
+| 83 | 2026-12-05 | heltec_library（RadioCore / WSL / HaLow）+ um_library 精选数据 | 11 款开发板：Wireless Stick Lite V3、RadioCore RC32 / RCC6、HT-HC33 V2；EdgeS3[D]、OMGS3、FeatherS3 Neo、TinyWATCH S3、BLING!、TinyS2、TinyPICO Nano V4。板卡 324 → **335**，产物 1026 → **1059** | ✅ 0 error
 
 ### 批次 31 剩余清单（Adafruit）
 

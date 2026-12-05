@@ -323,3 +323,14 @@ html:not(.js) .card[data-id="waveshare-esp32-p4-wifi6-dev-kit"] .card-media,.car
 html:not(.js) .card[data-id="waveshare-esp32-s3-matrix"] .card-media,.card[data-id="waveshare-esp32-s3-matrix"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-s3-matrix.webp")}
 html:not(.js) .card[data-id="waveshare-esp32-s3-rlcd-4-2"] .card-media,.card[data-id="waveshare-esp32-s3-rlcd-4-2"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-s3-rlcd-4-2.webp")}
 html:not(.js) .card[data-id="waveshare-esp32-s3-touch-lcd-2-8b"] .card-media,.card[data-id="waveshare-esp32-s3-touch-lcd-2-8b"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-s3-touch-lcd-2-8b.webp")}
+html:not(.js) .card[data-id="heltec-wireless-stick-lite-v3"] .card-media,.card[data-id="heltec-wireless-stick-lite-v3"].in-view .card-media{background-image:url("img/boards/heltec-wireless-stick-lite-v3.webp")}
+html:not(.js) .card[data-id="heltec-rc32"] .card-media,.card[data-id="heltec-rc32"].in-view .card-media{background-image:url("img/boards/heltec-rc32.webp")}
+html:not(.js) .card[data-id="heltec-rcc6"] .card-media,.card[data-id="heltec-rcc6"].in-view .card-media{background-image:url("img/boards/heltec-rcc6.webp")}
+html:not(.js) .card[data-id="heltec-ht-hc33-v2"] .card-media,.card[data-id="heltec-ht-hc33-v2"].in-view .card-media{background-image:url("img/boards/heltec-ht-hc33-v2.webp")}
+html:not(.js) .card[data-id="um-edges3-d"] .card-media,.card[data-id="um-edges3-d"].in-view .card-media{background-image:url("img/boards/um-edges3-d.webp")}
+html:not(.js) .card[data-id="um-omgs3"] .card-media,.card[data-id="um-omgs3"].in-view .card-media{background-image:url("img/boards/um-omgs3.webp")}
+html:not(.js) .card[data-id="um-feathers3-neo"] .card-media,.card[data-id="um-feathers3-neo"].in-view .card-media{background-image:url("img/boards/um-feathers3-neo.webp")}
+html:not(.js) .card[data-id="um-tinywatch-s3"] .card-media,.card[data-id="um-tinywatch-s3"].in-view .card-media{background-image:url("img/boards/um-tinywatch-s3.webp")}
+html:not(.js) .card[data-id="um-bling"] .card-media,.card[data-id="um-bling"].in-view .card-media{background-image:url("img/boards/um-bling.webp")}
+html:not(.js) .card[data-id="um-tinys2"] .card-media,.card[data-id="um-tinys2"].in-view .card-media{background-image:url("img/boards/um-tinys2.webp")}
+html:not(.js) .card[data-id="um-tinypico-nano-v4"] .card-media,.card[data-id="um-tinypico-nano-v4"].in-view .card-media{background-image:url("img/boards/um-tinypico-nano-v4.webp")}

@@ -3240,6 +3240,116 @@
       "notes": "Waveshare official product image (ESP32-S3-Touch-LCD-2.8B)",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "heltec-wireless-stick-lite-v3",
+      "file": "assets/img/boards/heltec-wireless-stick-lite-v3.webp",
+      "source_page": "https://heltec.org/project/wireless-stick-lite-v2",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Heltec 官方产品图（catalog 图库 01）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-rc32",
+      "file": "assets/img/boards/heltec-rc32.webp",
+      "source_page": "https://heltec.org/project/rc32",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Heltec 官方产品图（catalog 图库 01）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-rcc6",
+      "file": "assets/img/boards/heltec-rcc6.webp",
+      "source_page": "https://heltec.org/project/rcc6",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Heltec 官方产品图（catalog 图库 01）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "heltec-ht-hc33-v2",
+      "file": "assets/img/boards/heltec-ht-hc33-v2.webp",
+      "source_page": "https://heltec.org/project/ht-hc33",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Heltec 官方产品图（catalog 图库 01）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-edges3-d",
+      "file": "assets/img/boards/um-edges3-d.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/EdgeS3-D/p/763138502",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-omgs3",
+      "file": "assets/img/boards/um-omgs3.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/OMGS3/p/687192227",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-feathers3-neo",
+      "file": "assets/img/boards/um-feathers3-neo.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/FeatherS3-Neo/p/662377927",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinywatch-s3",
+      "file": "assets/img/boards/um-tinywatch-s3.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/TinyWATCH-S3-P10/p/597047015",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-bling",
+      "file": "assets/img/boards/um-bling.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/BLING/p/596946493",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinys2",
+      "file": "assets/img/boards/um-tinys2.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/TinyS2/p/578869046",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-tinypico-nano-v4",
+      "file": "assets/img/boards/um-tinypico-nano-v4.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop.html#!/TinyPICO-Nano-V4/p/865917837",
+      "image_url": null,
+      "kind": "photo",
+      "notes": "Unexpected Maker 官方店产品图",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

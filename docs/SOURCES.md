@@ -86,9 +86,10 @@
 | 73 | 2026-12-05 | 模组无图占位（纯前端） | 0 | 0 | 0 error |
 | 74 | 2026-12-05 | 资料矩阵索引（不并入数据） | 0 | 0 | 0 error |
 | 75 | 2026-12-05 | 12 个库移入 libraries/（仅文件归位，数据不合并） | 0 | 0 | 0 error |
+| 83 | 2026-12-05 | heltec_library（RadioCore / WSL / HaLow）+ um_library 精选数据 | 11 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：313 款开发板 + 11 款裸模组 + 141 件扩展模组。
+合计：324 款开发板 + 11 款裸模组 + 141 件扩展模组。
 
 ## 3. 链接核对
 
@@ -118,6 +119,11 @@
 | M5Stack Core2 的麦克风 | 官方文档对麦克风描述不够明确，字段留 `null`，通过 Unit Mic 模组补齐，不冒充板载 |
 | Heltec Wireless Tracker 的 IMU | 未找到明确的 IMU 型号，`imu` 留 `null` |
 | M5Stack Unit Speaker | 官方文档页不可用，未收录该模组；M5Stack 生态仍有 8 件 Unit |
+| FeatherS3 Neo 的 GPIO | 产品页写 22、esp32s3.com 对比表写 21；按产品页取 22，并在 `editorial.note` 里写明两处不一致 |
+| TinyWATCH S3 的厚度/尺寸 | 官方没有给出壳体三维，`dimensions_mm` 三项留 `null`；屏幕按 240×280 ST7789 记为 1.7 英寸矩形 TFT |
+| Heltec 1.25 mm 电池座 | 官方文案写 `SH1.25-2` / `2 * 1.25`，归入 `jst-gh1.25`（1.25 mm 2-pin）；与同品牌旧记录用的 `jst-ph2.0` 不同，按本批官方文案取 1.25 |
+| EdgeS3[D] / OMGS3 的天线 | 两款都是「板载 + u.FL 可切换」，`antenna` 只能填一个值，取 `pcb`，u.FL 写在 `editorial.note` |
+| RadioCore RC32 / RCC6 的 LoRa | 产品页写的是「Compatible RF」「Integrated SX1262」且有 LoRa 版本 SKU；按「买 LoRa 版本即带」记 `lora=true`，并在 note 里写明要选 LoRa SKU、HaLow 版不行 |
 | Waveshare / LilyGO / M5Stack 商店 | 脚本 GET 返回 403，人工在浏览器确认页面存在；不把 403 记为死链 |
 | 海外品牌价格 | Adafruit / SparkFun / Unexpected Maker 用官方美元价按约 7.2 折算人民币，渠道写「USD 折算」；不是官方人民币定价 |
 | `gravity` 连接器 | 提示词 A7 枚举漏了 DFRobot Gravity，但附录 B 要求覆盖；在数据与校验器中补 `gravity`，见 `DATA.md` §6 |

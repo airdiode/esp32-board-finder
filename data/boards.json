@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-05",
-  "count": 324,
+  "count": 335,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -47591,6 +47591,1699 @@
         }
       ],
       "data_status": "partial",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "heltec-wireless-stick-lite-v3",
+      "brand_id": "heltec",
+      "name": "Wireless Stick Lite V3",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://heltec.org/project/wireless-stick-lite-v2",
+      "url_docs": "https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/lora-32/wireless-stick-lite/",
+      "price": {
+        "min": 145,
+        "max": 165,
+        "currency": "CNY",
+        "channel": "Heltec 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": true,
+      "lora_band": "433-510/863-928MHz",
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2102",
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": 8,
+      "i2c": 2,
+      "spi": 2,
+      "uart": 3,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 58.1,
+        "w": 22.6,
+        "h": 8.2
+      },
+      "antenna": "pcb",
+      "operating_temp_c": {
+        "min": -20,
+        "max": 70
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "lora-builtin",
+        "compact",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要便宜、带 LoRa 又不需要屏幕的电池供电节点。",
+          "bad": "需要板载屏幕看状态，或预算够上带 OLED 的型号。",
+          "note": "没有 OLED；LoRa 走 U.FL 外接天线，电池座是 1.25 mm 2-pin。"
+        },
+        "zh-Hant": {
+          "good": "要便宜、帶 LoRa 又不需要螢幕的電池供電節點。",
+          "bad": "需要板載螢幕看狀態，或預算夠上帶 OLED 的型號。",
+          "note": "沒有 OLED；LoRa 走 U.FL 外接天線，電池座是 1.25 mm 2-pin。"
+        },
+        "en": {
+          "good": "Battery LoRa nodes that do not need a screen.",
+          "bad": "Checking status without a screen, or paying for the OLED model.",
+          "note": "No OLED here; LoRa uses a u.FL antenna and the battery connector is 1.25mm 2-pin."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://heltec.org/project/wireless-stick-lite-v2",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "i2c",
+            "lora",
+            "lora_band",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "soc",
+            "spi",
+            "tags",
+            "touch_pads",
+            "uart",
+            "usb_bridge",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://wiki.heltec.org/docs/devices/open-source-hardware/esp32-series/lora-32/wireless-stick-lite/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "dimensions_mm",
+            "flash_mb",
+            "lora_band",
+            "operating_temp_c",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "heltec-rc32",
+      "brand_id": "heltec",
+      "name": "RadioCore RC32",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://heltec.org/project/rc32",
+      "url_docs": "https://wiki.heltec.org/docs/devices/open-source-hardware/radio_core_series/rc32/rc3262/",
+      "price": {
+        "min": 95,
+        "max": 115,
+        "currency": "CNY",
+        "channel": "Heltec 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": true,
+      "lora_band": "863-928MHz",
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 2,
+      "spi": 2,
+      "uart": 3,
+      "can": true,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 0,
+      "dimensions_mm": {
+        "l": 40.1,
+        "w": 23.8,
+        "h": 12.5
+      },
+      "antenna": "ipex",
+      "operating_temp_c": {
+        "min": -30,
+        "max": 80
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "lora-builtin",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要在 40 mm 板子上换装 LoRa 或 HaLow 射频模块的 Mesh 节点。",
+          "bad": "开箱即用，不想自己挑模块、配天线。",
+          "note": "LoRa 与 HaLow 都是可选模块，买前先确认 SKU；板载无屏幕。"
+        },
+        "zh-Hant": {
+          "good": "要在 40 mm 板子上換裝 LoRa 或 HaLow 射頻模組的 Mesh 節點。",
+          "bad": "開箱即用，不想自己挑模組、配天線。",
+          "note": "LoRa 與 HaLow 都是可選模組，買前先確認 SKU；板載無螢幕。"
+        },
+        "en": {
+          "good": "Mesh nodes that swap LoRa or HaLow radio modules on a 40mm board.",
+          "bad": "Something usable straight out of the box without picking a radio.",
+          "note": "LoRa and HaLow ship as optional modules, so check the SKU; there is no display."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://heltec.org/project/rc32",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "can",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "i2c",
+            "i2s",
+            "lora",
+            "lora_band",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "soc",
+            "spi",
+            "tags",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://wiki.heltec.org/docs/devices/open-source-hardware/radio_core_series/rc32/rc3262/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "dimensions_mm",
+            "flash_mb",
+            "lora_band",
+            "operating_temp_c",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "heltec-rcc6",
+      "brand_id": "heltec",
+      "name": "RadioCore RCC6",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://heltec.org/project/rcc6",
+      "url_docs": "https://wiki.heltec.org/docs/devices/open-source-hardware/radio_core_series/rcc6/",
+      "price": {
+        "min": 85,
+        "max": 105,
+        "currency": "CNY",
+        "channel": "Heltec 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-c6",
+      "cores": 1,
+      "clock_mhz": 160,
+      "flash_mb": 16,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": true,
+      "lora_band": "863-928MHz",
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": 3,
+      "uart": 2,
+      "can": true,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 0,
+      "dimensions_mm": {
+        "l": 40.1,
+        "w": 23.8,
+        "h": 12.5
+      },
+      "antenna": "ipex",
+      "operating_temp_c": {
+        "min": -30,
+        "max": 80
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "lora-builtin",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要用 RISC-V 的 C6 做低功耗 LoRa 节点，顺带 2.4G Wi-Fi。",
+          "bad": "需要双核性能或大 PSRAM 跑图形界面的项目。",
+          "note": "16MB Flash 但没有 PSRAM；LoRa 是可选模块，电池座 1.25 mm。"
+        },
+        "zh-Hant": {
+          "good": "要用 RISC-V 的 C6 做低功耗 LoRa 節點，順帶 2.4G Wi-Fi。",
+          "bad": "需要雙核效能或大 PSRAM 跑圖形介面的專案。",
+          "note": "16MB Flash 但沒有 PSRAM；LoRa 是可選模組，電池座 1.25 mm。"
+        },
+        "en": {
+          "good": "Low-power ESP32-C6 LoRa nodes that also want 2.4GHz Wi-Fi.",
+          "bad": "Graphics work that expects two cores and PSRAM.",
+          "note": "16MB flash but no PSRAM; the radio is an optional module."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://heltec.org/project/rcc6",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "can",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "i2c",
+            "i2s",
+            "lora",
+            "lora_band",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "soc",
+            "spi",
+            "tags",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://wiki.heltec.org/docs/devices/open-source-hardware/radio_core_series/rcc6/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "dimensions_mm",
+            "flash_mb",
+            "lora_band",
+            "operating_temp_c",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "heltec-ht-hc33-v2",
+      "brand_id": "heltec",
+      "name": "HT-HC33 V2",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://heltec.org/project/ht-hc33",
+      "url_docs": "https://wiki.heltec.org/docs/devices/wifi-halow/ht-hc32/usage-guide/",
+      "price": {
+        "min": 235,
+        "max": 255,
+        "currency": "CNY",
+        "channel": "Heltec 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n",
+        "802.11ah"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CP2102",
+      "battery_connector": "jst-gh1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": true,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 60,
+        "w": 33.5,
+        "h": 7.1
+      },
+      "antenna": "ipex",
+      "operating_temp_c": {
+        "min": -30,
+        "max": 85
+      },
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "camera-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "用 Wi-Fi HaLow 做 1 km 级远距离、偶发抓拍的监控节点。",
+          "bad": "需要实时视频，或想并入 LoRa 组网的项目。",
+          "note": "HaLow 不是 LoRa；官方说明视频受 ESP32 算力限制，更适合静态照片。"
+        },
+        "zh-Hant": {
+          "good": "用 Wi-Fi HaLow 做 1 km 級遠距離、偶發抓拍的監控節點。",
+          "bad": "需要即時視訊，或想併入 LoRa 組網的專案。",
+          "note": "HaLow 不是 LoRa；官方說明視訊受 ESP32 算力限制，更適合靜態照片。"
+        },
+        "en": {
+          "good": "Long-range Wi-Fi HaLow camera nodes that mostly take still photos.",
+          "bad": "Real-time video, or joining a LoRa mesh.",
+          "note": "This is HaLow, not LoRa; Heltec says live video is limited, so stills are the fit."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://heltec.org/project/ht-hc33",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "tags",
+            "usb_bridge",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://wiki.heltec.org/docs/devices/wifi-halow/ht-hc32/usage-guide/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "camera",
+            "dimensions_mm",
+            "flash_mb",
+            "operating_temp_c",
+            "psram_mb",
+            "sd_card"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-edges3-d",
+      "brand_id": "unexpected-maker",
+      "name": "EdgeS3[D]",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/EdgeS3-D/p/763138502",
+      "url_docs": "https://esp32s3.com/edges3d.html",
+      "price": {
+        "min": 190,
+        "max": 210,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 0,
+      "usb_types": [],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 29,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 0,
+      "dimensions_mm": {
+        "l": 22,
+        "w": 23,
+        "h": 2
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "compact",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要把同一块 S3 在多个载板之间插拔复用。",
+          "bad": "开箱即用，或需要面包板排针。",
+          "note": "只有 M.2 B-Key 边缘触点，载板、USB 与按键都要自备；不能插电脑 M.2。"
+        },
+        "zh-Hant": {
+          "good": "要把同一塊 S3 在多個載板之間插拔複用。",
+          "bad": "開箱即用，或需要麵包板排針。",
+          "note": "只有 M.2 B-Key 邊緣觸點，載板、USB 與按鍵都要自備；不能插電腦 M.2。"
+        },
+        "en": {
+          "good": "Moving one ESP32-S3 between carrier boards across projects.",
+          "bad": "Plug-and-play use, or breadboard headers.",
+          "note": "Edge pads only, so bring a carrier plus USB and buttons; it does not fit a PC M.2 slot."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/EdgeS3-D/p/763138502",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://esp32s3.com/edges3d.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_connector",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-omgs3",
+      "brand_id": "unexpected-maker",
+      "name": "OMGS3",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/OMGS3/p/687192227",
+      "url_docs": "https://esp32s3.com/omgs3.html",
+      "price": {
+        "min": 180,
+        "max": 200,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 0,
+      "usb_types": [],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 17,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 0,
+      "dimensions_mm": {
+        "l": 25,
+        "w": 10,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "compact",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 25×10 mm 的微型电池产品，焊到自己的板上。",
+          "bad": "需要排针、屏幕或大量 GPIO 的原型。",
+          "note": "1.27 mm 焊盘，USB 与按键都要自己引出；只有 17 个 GPIO。"
+        },
+        "zh-Hant": {
+          "good": "做 25×10 mm 的微型電池產品，焊到自己的板上。",
+          "bad": "需要排針、螢幕或大量 GPIO 的原型。",
+          "note": "1.27 mm 焊盤，USB 與按鍵都要自己引出；只有 17 個 GPIO。"
+        },
+        "en": {
+          "good": "Tiny battery products that solder a 25x10mm module onto their own PCB.",
+          "bad": "Prototypes that want headers, a screen or many GPIO.",
+          "note": "Castellated 1.27mm pads; USB and buttons must come from your carrier."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/OMGS3/p/687192227",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://esp32s3.com/omgs3.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-feathers3-neo",
+      "brand_id": "unexpected-maker",
+      "name": "FeatherS3 Neo",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/FeatherS3-Neo/p/662377927",
+      "url_docs": "https://esp32s3.com/feathers3neo.html",
+      "price": {
+        "min": 250,
+        "max": 270,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 22,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 52.3,
+        "w": 22.9,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "featherwing",
+        "stemma"
+      ],
+      "tags": [
+        "ecosystem-rich",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 Feather 生态 + 7×7 RGB 阵列的桌面小玩意。",
+          "bad": "需要真正的显示屏或摄像头。",
+          "note": "矩阵由独立 LDO 供电，深度休眠自动断电；GPIO 产品页写 22、对比表写 21。"
+        },
+        "zh-Hant": {
+          "good": "要 Feather 生態 + 7×7 RGB 陣列的桌面小玩意。",
+          "bad": "需要真正的顯示螢幕或攝影機。",
+          "note": "矩陣由獨立 LDO 供電，深度休眠自動斷電；GPIO 產品頁寫 22、對照表寫 21。"
+        },
+        "en": {
+          "good": "Feather projects that want a 7x7 RGB matrix for small desk gadgets.",
+          "bad": "A real display, or a camera.",
+          "note": "The matrix runs on its own LDO and shuts off in deep sleep; GPIO is 22 on the page, 21 in the table."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/FeatherS3-Neo/p/662377927",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://esp32s3.com/feathers3neo.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_connector",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-tinywatch-s3",
+      "brand_id": "unexpected-maker",
+      "name": "TinyWATCH S3",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/TinyWATCH-S3-P10/p/597047015",
+      "url_docs": "https://help.unexpectedmaker.com/docs/products/tinywatch-s3/",
+      "price": {
+        "min": 490,
+        "max": 510,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "tft",
+        "size_in": null,
+        "resolution": "240x280",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": true,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要在手腕上折腾 ESP32-S3 固件，还要屏幕与一堆传感器。",
+          "bad": "当成品手表用，或完全不想自己焊电池。",
+          "note": "P10 是第三版硬件；表带与电池不含，固件仍是 alpha。"
+        },
+        "zh-Hant": {
+          "good": "要在手腕上折騰 ESP32-S3 韌體，還要螢幕與一堆感測器。",
+          "bad": "當成品手錶用，或完全不想自己焊電池。",
+          "note": "P10 是第三版硬體；錶帶與電池不含，韌體仍是 alpha。"
+        },
+        "en": {
+          "good": "Wrist-mounted ESP32-S3 firmware work with a screen and sensors.",
+          "bad": "A finished consumer watch, or soldering-free assembly.",
+          "note": "P10 is the third hardware revision; battery and strap are not included and firmware is alpha."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/TinyWATCH-S3-P10/p/597047015",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "haptic",
+            "imu",
+            "mic",
+            "price",
+            "psram_mb",
+            "rtc",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://help.unexpectedmaker.com/docs/products/tinywatch-s3/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "battery_connector",
+            "display",
+            "flash_mb",
+            "haptic",
+            "imu",
+            "mic",
+            "psram_mb",
+            "rtc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-bling",
+      "brand_id": "unexpected-maker",
+      "name": "BLING!",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/BLING/p/596946493",
+      "url_docs": "https://help.unexpectedmaker.com/docs/products/bling/",
+      "price": {
+        "min": 470,
+        "max": 490,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 4,
+      "dimensions_mm": {
+        "l": 99,
+        "w": 22,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "stemma"
+      ],
+      "tags": [
+        "audio-ready",
+        "ecosystem-rich"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "做 RGB 时钟、网络收音机或音频电平墙。",
+          "bad": "需要图形界面，或想留很多空闲 GPIO。",
+          "note": "40×8 阵列是灯不是屏；只有 Full 版带 ESP32-S3，另有 Tiny/Solo 版本。"
+        },
+        "zh-Hant": {
+          "good": "做 RGB 時鐘、網路收音機或音訊電平牆。",
+          "bad": "需要圖形介面，或想留很多空閒 GPIO。",
+          "note": "40×8 陣列是燈不是螢幕；只有 Full 版帶 ESP32-S3，另有 Tiny/Solo 版本。"
+        },
+        "en": {
+          "good": "RGB clocks, web radios and audio level displays.",
+          "bad": "Graphical UIs, or boards with many spare GPIO.",
+          "note": "The 40x8 matrix is LEDs, not a display; only the Full version has the ESP32-S3."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/BLING/p/596946493",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "mic",
+            "price",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://help.unexpectedmaker.com/docs/products/bling/",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "buttons",
+            "flash_mb",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "speaker"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-tinys2",
+      "brand_id": "unexpected-maker",
+      "name": "TinyS2",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/TinyS2/p/578869046",
+      "url_docs": "https://tinys2.io",
+      "price": {
+        "min": 170,
+        "max": 190,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32-s2",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 2,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": null,
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 17,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 35,
+        "w": 17.8,
+        "h": 4.3
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "低成本的 Wi-Fi 教学项目，用 TinyPICO 外形和电池管理。",
+          "bad": "需要蓝牙，或需要双核性能的项目。",
+          "note": "ESP32-S2 没有蓝牙；预装 CircuitPython，JST 电池座要自己焊。"
+        },
+        "zh-Hant": {
+          "good": "低成本的 Wi-Fi 教學專案，用 TinyPICO 外形和電池管理。",
+          "bad": "需要藍牙，或需要雙核效能的專案。",
+          "note": "ESP32-S2 沒有藍牙；預裝 CircuitPython，JST 電池座要自己焊。"
+        },
+        "en": {
+          "good": "Low-cost Wi-Fi teaching boards in the familiar TinyPICO footprint.",
+          "bad": "Bluetooth, or workloads that need two cores.",
+          "note": "The ESP32-S2 has no Bluetooth; the JST battery connector ships unsoldered."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/TinyS2/p/578869046",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://tinys2.io",
+          "type": "official-doc",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false
+    },
+    {
+      "id": "um-tinypico-nano-v4",
+      "brand_id": "unexpected-maker",
+      "name": "TinyPICO Nano V4",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop.html#!/TinyPICO-Nano-V4/p/865917837",
+      "url_docs": "https://shop.pimoroni.com/products/tinypico-nano",
+      "price": {
+        "min": 195,
+        "max": 215,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-05"
+      },
+      "soc": "esp32",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 4,
+      "psram_mb": 4,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 0,
+      "usb_types": [],
+      "usb_native": false,
+      "usb_bridge": "CH9102F",
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 27,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 27,
+        "w": 13,
+        "h": 1
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "compact",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要把 27×13 mm 的 ESP32 模块塞进电池产品。",
+          "bad": "直接插线开发，或必须用原生 USB 的项目。",
+          "note": "V4 换了新 3D 天线和 CH9102F 串口芯片；没有 USB 口，只能走焊盘。"
+        },
+        "zh-Hant": {
+          "good": "要把 27×13 mm 的 ESP32 模組塞進電池產品。",
+          "bad": "直接插線開發，或必須用原生 USB 的專案。",
+          "note": "V4 換了新 3D 天線和 CH9102F 序列埠晶片；沒有 USB 口，只能走焊盤。"
+        },
+        "en": {
+          "good": "Battery products that need a 27x13mm ESP32 module.",
+          "bad": "Plug-and-play development, or native USB.",
+          "note": "V4 moves to a new 3D antenna and a CH9102F serial chip; USB is pads only."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop.html#!/TinyPICO-Nano-V4/p/865917837",
+          "type": "official-product",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_bridge",
+            "usb_ports",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://shop.pimoroni.com/products/tinypico-nano",
+          "type": "distributor",
+          "checked_at": "2026-12-05",
+          "covers": [
+            "ble",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "psram_mb",
+            "usb_bridge"
+          ]
+        }
+      ],
+      "data_status": "complete",
       "poe": false,
       "cellular": false
     }

@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## 2026-12-05 · v1.2.0（本地，未推送）
+
+### 批次 83：Heltec 4 款 + Unexpected Maker 7 款
+
+- 板卡 324 → **335**（开发板 313 → 324，裸模组仍 11）；产物 1026 → **1059**；首页 445 → 458 KB（gzip 37.5 → 38.7 KB）。
+- Heltec（`heltec_library` 的 catalog 与面板正文）：Wireless Stick Lite V3（S3 + SX1262，无 OLED）、RadioCore RC32（S3R8 + 可选 LoRa/HaLow 模块）、RadioCore RCC6（C6 + SX1262）、HT-HC33 V2（S3R8 + MM6108Q 的 Wi-Fi HaLow 摄像头板）。
+- Unexpected Maker（`um_library` 精选 `products.json` + 官方店/文档页）：EdgeS3[D]、OMGS3、FeatherS3 Neo、TinyWATCH S3（P10）、BLING!（Full 版）、TinyS2（`legacy`）、TinyPICO Nano V4。
+- 每条都带 2 条来源（官方产品/商店页 + esp32s3.com、help.unexpectedmaker.com、tinys2.io 或 Pimoroni 经销商页），价格按官方 USD 折人民币参考区间。
+- 图片：11 张 1000×750 WebP（原图取自两个本地库；带 alpha 的按内容裁边，避免卡片里图案过小）；`board-images.json` 与 `board-thumbs.css` 同步 +11。
+- 数据口径写进 `docs/SOURCES.md` 第 4 节：FeatherS3 Neo 的 GPIO 22/21 冲突、TinyWATCH 无官方三维、Heltec 1.25 mm 电池座归 `jst-gh1.25`、EdgeS3[D]/OMGS3 双天线只能记 `pcb`。
+- 文档同步：HANDOFF / COVERAGE / COVERAGE-GAPS / SOURCES / BATCH-PROGRESS / 验收记录 / README 的数字与优先级。
+- 校验（`DEPLOY_LIBRARIES=0`）：`validate.py` 0 error / 0 warning、`build.py --check` 1059 文件逐字节一致、`check-docs.py` docs OK。
+- 仍未推送 GitHub。
+
 ## 2026-12-05 · v1.1.0（收口）
 
 ### 推送、部署、文档定稿

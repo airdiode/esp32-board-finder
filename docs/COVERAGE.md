@@ -8,7 +8,7 @@
 
 ## 当前规模
 
-- 324 条板卡 = 313 款开发板 + 11 款裸模组
+- 335 条板卡 = 324 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 12 个品牌
 
@@ -23,8 +23,8 @@
 | Waveshare | 66 | https://www.waveshare.com/product/esp32.htm |
 | SparkFun | 14 | https://www.sparkfun.com/ |
 | WeAct | 7 | https://github.com/WeActStudio |
-| Heltec | 14 | https://heltec.org/products/ |
-| Unexpected Maker | 12 | https://www.unexpectedmaker.com/ |
+| Heltec | 18 | https://heltec.org/products/ |
+| Unexpected Maker | 19 | https://www.unexpectedmaker.com/ |
 | Elecrow | 13 | https://www.elecrow.com/ |
 
 模组记录按品牌：M5Stack 30、Seeed 17、Adafruit 17、SparkFun 16、DFRobot 7、Elecrow 3。
