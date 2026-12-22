@@ -1,5 +1,22 @@
 # CHANGELOG
 
+## 2026-12-23 · v1.3.0
+
+### 批次 84：2026-12-22 新品巡检的 21 款全部入库
+
+- 板卡 335 → **356**（开发板 324 → 345，裸模组仍 11）；产物 1059 → **1122**；首页 458 → 486 KB（gzip 38.7 → 41.0 KB）。
+- **新 SoC**：`SOCS` 加 `esp32-s31`（三语 enum 标签同步）；开发板上限 340 → **360**；`usb_ports` 上限 4 → **8**（Smart USB Hub 有 7 个 USB-C 口）。
+- Waveshare 7：ESP32-S31-Zero、ESP32-S31-Touch-LCD-4.3C、ESP32-S3-Touch-RLCD-4.2C、ESP32-C5-Touch-LCD-1.54 / 2.73、ESP32-C6-Touch-LCD-2.73、ESP32-P4-WIFI6-DB-POE-ETH。
+- M5Stack 4：M5StampC6、M5StampS3 Mini、AtomS3R AI Chatbot Kit、AtomS3R-CAM AI Chatbot Kit（5 个 V1B 改版不单列）。
+- DFRobot 2：FireBeetle 2 ESP32-C5 / C5-U 的 N16R8 版（套装不单列）。
+- Unexpected Maker 2：FeatherS31[D]、Smart 6 Port USB Hub。WeAct 1：ESP32-S31-A。
+- Espressif 3：ESP-Mosaico、ESP32-S31-Function-CoreBoard-1、ESP32-S31-Korvo-1。
+- Elecrow 2：CrowPanel Advance 7.0-HMI、9inch Home Assistant Smart Control Panel（ESP32-P4）。
+- 21 张 1000×750 WebP 入库；`board-images.json` / `board-thumbs.css` 同步 +21；每板来源 2 条（UM Hub 与 WeAct S31-A 各 1 条），333/356 有 ≥2 条。
+- 7 款没有公开价（4 个 Waveshare、WeAct、Espressif CoreBoard-1/Korvo-1）→ `price: null`、`data_status: partial`；口径写进 `docs/SOURCES.md` 第 4 节。
+- 文档：HANDOFF / COVERAGE / COVERAGE-GAPS / SOURCES / BATCH-PROGRESS / 验收记录 / README / DATA-QUALITY 同步；`docs/NEW-PRODUCT-CHECK-2026-12-22.md` 保留为巡检原报告。
+- 校验（`DEPLOY_LIBRARIES=0`）：`validate.py` 0 error / 0 warning、`build.py --check` 1122 文件逐字节一致、`check-docs.py` docs OK。
+
 ## 2026-12-05 · v1.2.0（本地，未推送）
 
 ### 批次 83：Heltec 4 款 + Unexpected Maker 7 款

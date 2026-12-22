@@ -3350,6 +3350,216 @@
       "notes": "Unexpected Maker 官方店产品图",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s31-zero",
+      "file": "assets/img/boards/waveshare-esp32-s31-zero.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S31-Zero/",
+      "image_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/e/s/esp32-s31-zero-n16rx-1_1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image (ESP32-S31-Zero)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s31-touch-lcd-4-3c",
+      "file": "assets/img/boards/waveshare-esp32-s31-touch-lcd-4-3c.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S31-Touch-LCD-4.3C/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-S31-Touch-LCD-4.3C/ESP32-S31-Touch-LCD-4.3C-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-rlcd-4-2c",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-rlcd-4-2c.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-RLCD-4.2C/",
+      "image_url": "https://www.waveshare.net/photo/LCD/ESP32-S3-RLCD-4.2B/ESP32-S3-Touch-RLCD-4.2C-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c5-touch-lcd-1-54",
+      "file": "assets/img/boards/waveshare-esp32-c5-touch-lcd-1-54.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C5-Touch-LCD-1.54/ESP32-C5-Touch-LCD-1.54-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c5-touch-lcd-2-73",
+      "file": "assets/img/boards/waveshare-esp32-c5-touch-lcd-2-73.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-2.73/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C5-LCD-2.73/ESP32-C5-Touch-LCD-2.73-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-lcd-2-73",
+      "file": "assets/img/boards/waveshare-esp32-c6-touch-lcd-2-73.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C6-Touch-LCD-2.73/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-C6-LCD-2.73/ESP32-C6-Touch-LCD-2.73-1.jpg",
+      "kind": "photo",
+      "notes": "Waveshare official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6-db-poe-eth",
+      "file": "assets/img/boards/waveshare-esp32-p4-wifi6-db-poe-eth.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-P4-WIFI6-DB-POE-ETH/",
+      "image_url": "https://docs.waveshare.net/assets/images/ESP32-P4-WIFI6-DB-POE-ETH-d8e22770f77b74a561a5874d727755aa.webp",
+      "kind": "photo",
+      "notes": "Waveshare docs page image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-m5stampc6",
+      "file": "assets/img/boards/m5stack-m5stampc6.webp",
+      "source_page": "https://shop.m5stack.com/products/m5stampc6-module",
+      "image_url": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S020_M5StampC6_Module_1.webp",
+      "kind": "photo",
+      "notes": "M5Stack official shop image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-m5stamps3-mini",
+      "file": "assets/img/boards/m5stack-m5stamps3-mini.webp",
+      "source_page": "https://shop.m5stack.com/products/m5stamps3-mini",
+      "image_url": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S018_M5StampS3_Mini_1.webp",
+      "kind": "photo",
+      "notes": "M5Stack official shop image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3r-ai-chatbot",
+      "file": "assets/img/boards/m5stack-atoms3r-ai-chatbot.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3R-AI_Chatbot",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1149/K147_04.webp",
+      "kind": "photo",
+      "notes": "M5Stack docs product image (K147)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-atoms3r-cam-ai-chatbot",
+      "file": "assets/img/boards/m5stack-atoms3r-cam-ai-chatbot.webp",
+      "source_page": "https://docs.m5stack.com/en/core/AtomS3R-CAM_AI_Chatbot",
+      "image_url": "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1148/K147-CAM_04.webp",
+      "kind": "photo",
+      "notes": "M5Stack docs product image (K147-CAM)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5-n16r8",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-c5-n16r8.webp",
+      "source_page": "https://www.dfrobot.com/product-3184.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1289/DFR1289_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product image (DFR1289)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5-u-n16r8",
+      "file": "assets/img/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8.webp",
+      "source_page": "https://www.dfrobot.com/product-3183.html",
+      "image_url": "https://dfimg.dfrobot.com/enshop/image/data/DFR1288/DFR1288_Main_01.jpg",
+      "kind": "photo",
+      "notes": "DFRobot official product image (DFR1288)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-feathers31-d",
+      "file": "assets/img/boards/um-feathers31-d.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop/feathers31d",
+      "image_url": "https://www.unexpectedmaker.com/images/products/FeatherS31D.webp",
+      "kind": "photo",
+      "notes": "Unexpected Maker official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "um-smart-6-port-usb-hub",
+      "file": "assets/img/boards/um-smart-6-port-usb-hub.webp",
+      "source_page": "https://www.unexpectedmaker.com/shop/smart-6-port-usb-hub",
+      "image_url": "https://www.unexpectedmaker.com/images/products/USB%206%20Port%20Smart%20Hub%20R3.webp",
+      "kind": "photo",
+      "notes": "Unexpected Maker official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "weact-esp32-s31-a",
+      "file": "assets/img/boards/weact-esp32-s31-a.webp",
+      "source_page": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A",
+      "image_url": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A/blob/main/Images/3D_ESP32S31-A_TOP_480.png",
+      "kind": "photo",
+      "notes": "WeAct official repo image (3D top view)",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp-mosaico",
+      "file": "assets/img/boards/espressif-esp-mosaico.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/%E9%A9%AC%E8%B5%9B%E5%85%8B%C2%B7%E7%BA%AF%E6%AD%A32%E4%BE%A7%C2%B7L_0.png",
+      "kind": "photo",
+      "notes": "Espressif official devkit image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s31-function-coreboard-1",
+      "file": "assets/img/boards/espressif-esp32-s31-function-coreboard-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/%20ESP32-S31-Function-Coreboard-1%20%20_L_2.png",
+      "kind": "photo",
+      "notes": "Espressif official devkit image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "espressif-esp32-s31-korvo-1",
+      "file": "assets/img/boards/espressif-esp32-s31-korvo-1.webp",
+      "source_page": "https://www.espressif.com/en/products/devkits",
+      "image_url": "https://www.espressif.com.cn/sites/default/files/dev-board/ESP32-S31-Korvo-1%20%20_L_1.png",
+      "kind": "photo",
+      "notes": "Espressif official devkit image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-crowpanel-advance-7-0",
+      "file": "assets/img/boards/elecrow-crowpanel-advance-7-0.webp",
+      "source_page": "https://www.elecrow.com/crowpanel-advance-7-0-hmi-esp32-ai-display-800x480-artificial-intelligent-ips-touch-screen-support-meshtastic-and-arduino-lvgl-micropython.html",
+      "image_url": "https://www.elecrow.com/media/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/e/s/esp32_advance_hmi_7inch_display.jpg",
+      "kind": "photo",
+      "notes": "Elecrow official product image",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "elecrow-9inch-home-assistant-control-panel",
+      "file": "assets/img/boards/elecrow-9inch-home-assistant-control-panel.webp",
+      "source_page": "https://www.elecrow.com/9inch-home-assistant-smart-control-panel-esp32-p4-1024x600-ips-capacitive-touchscreen-ready-to-use-display.html",
+      "image_url": "https://www.elecrow.com/media/catalog/product/cache/b6b9577937e6a96f50e53ddc42983628/9/i/9inch_home_assistant_control_panel.jpg",
+      "kind": "photo",
+      "notes": "Elecrow official product image",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

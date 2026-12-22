@@ -8,24 +8,24 @@
 
 ## 当前规模
 
-- 335 条板卡 = 324 款开发板 + 11 款裸模组
+- 356 条板卡 = 345 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 12 个品牌
 
 | 品牌 | 开发板记录 | 官方盘点入口 |
 |---|---:|---|
-| Espressif | 10 | https://www.espressif.com/en/products/devkits |
-| M5Stack | 30 | https://shop.m5stack.com/collections/all |
+| Espressif | 13 | https://www.espressif.com/en/products/devkits |
+| M5Stack | 34 | https://shop.m5stack.com/collections/all |
 | Seeed Studio | 9 | https://www.seeedstudio.com/Seeed-Studio-XIAO-c-2428.html |
 | LilyGO | 92 | https://lilygo.cc/collections/all |
-| DFRobot | 18 | https://www.dfrobot.com/ |
+| DFRobot | 20 | https://www.dfrobot.com/ |
 | Adafruit | 28 | https://www.adafruit.com/ |
-| Waveshare | 66 | https://www.waveshare.com/product/esp32.htm |
+| Waveshare | 73 | https://www.waveshare.com/product/esp32.htm |
 | SparkFun | 14 | https://www.sparkfun.com/ |
-| WeAct | 7 | https://github.com/WeActStudio |
+| WeAct | 8 | https://github.com/WeActStudio |
 | Heltec | 18 | https://heltec.org/products/ |
-| Unexpected Maker | 19 | https://www.unexpectedmaker.com/ |
-| Elecrow | 13 | https://www.elecrow.com/ |
+| Unexpected Maker | 21 | https://www.unexpectedmaker.com/ |
+| Elecrow | 15 | https://www.elecrow.com/ |
 
 模组记录按品牌：M5Stack 30、Seeed 17、Adafruit 17、SparkFun 16、DFRobot 7、Elecrow 3。
 

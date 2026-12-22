@@ -8065,6 +8065,510 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-tinypico-nano-v4/"/>
 </url>
 <url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-zero/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-zero/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-zero/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-zero/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-touch-lcd-4-3c/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-touch-lcd-4-3c/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s31-touch-lcd-4-3c/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s3-touch-rlcd-4-2c/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s3-touch-rlcd-4-2c/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-s3-touch-rlcd-4-2c/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-1-54/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-1-54/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-1-54/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-2-73/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-2-73/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c5-touch-lcd-2-73/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c6-touch-lcd-2-73/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c6-touch-lcd-2-73/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-c6-touch-lcd-2-73/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-p4-wifi6-db-poe-eth/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-p4-wifi6-db-poe-eth/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/waveshare-esp32-p4-wifi6-db-poe-eth/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stampc6/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stampc6/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stampc6/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stampc6/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stamps3-mini/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stamps3-mini/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-m5stamps3-mini/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-m5stamps3-mini/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-ai-chatbot/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-ai-chatbot/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-ai-chatbot/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-cam-ai-chatbot/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-cam-ai-chatbot/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/m5stack-atoms3r-cam-ai-chatbot/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-n16r8/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/dfrobot-firebeetle-2-esp32-c5-u-n16r8/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-feathers31-d/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/um-feathers31-d/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/um-feathers31-d/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-feathers31-d/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-smart-6-port-usb-hub/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/um-smart-6-port-usb-hub/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/um-smart-6-port-usb-hub/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/um-smart-6-port-usb-hub/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/weact-esp32-s31-a/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/weact-esp32-s31-a/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/weact-esp32-s31-a/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/weact-esp32-s31-a/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp-mosaico/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp-mosaico/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp-mosaico/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp-mosaico/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-function-coreboard-1/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-function-coreboard-1/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-function-coreboard-1/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-function-coreboard-1/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-korvo-1/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-korvo-1/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/espressif-esp32-s31-korvo-1/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/espressif-esp32-s31-korvo-1/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-crowpanel-advance-7-0/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-crowpanel-advance-7-0/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-crowpanel-advance-7-0/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-crowpanel-advance-7-0/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-9inch-home-assistant-control-panel/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/"/>
+</url>
+<url>
+<loc>https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-9inch-home-assistant-control-panel/</loc>
+<lastmod>2026-12-05</lastmod>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://airdiode.github.io/esp32-board-finder/zh-hant/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://airdiode.github.io/esp32-board-finder/en/boards/elecrow-9inch-home-assistant-control-panel/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://airdiode.github.io/esp32-board-finder/boards/elecrow-9inch-home-assistant-control-panel/"/>
+</url>
+<url>
 <loc>https://airdiode.github.io/esp32-board-finder/brands/espressif/</loc>
 <lastmod>2026-12-05</lastmod>
 <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://airdiode.github.io/esp32-board-finder/brands/espressif/"/>

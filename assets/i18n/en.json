@@ -703,7 +703,8 @@
     "shape_rect": "Rectangle",
     "shape_square": "Square",
     "shape_circle": "Round",
-    "esp32-c61": "ESP32-C61"
+    "esp32-c61": "ESP32-C61",
+    "esp32-s31": "ESP32-S31"
   },
   "source": {
     "official-product": "Official product page",

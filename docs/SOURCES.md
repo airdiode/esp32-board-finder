@@ -87,9 +87,10 @@
 | 74 | 2026-12-05 | 资料矩阵索引（不并入数据） | 0 | 0 | 0 error |
 | 75 | 2026-12-05 | 12 个库移入 libraries/（仅文件归位，数据不合并） | 0 | 0 | 0 error |
 | 83 | 2026-12-05 | heltec_library（RadioCore / WSL / HaLow）+ um_library 精选数据 | 11 | 0 | 0 error |
+| 84 | 2026-12-23 | 新品巡检（Waveshare、M5Stack、DFRobot、UM、WeAct、Espressif、Elecrow）+ SOCS 加 esp32-s31 | 21 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：324 款开发板 + 11 款裸模组 + 141 件扩展模组。
+合计：345 款开发板 + 11 款裸模组 + 141 件扩展模组。
 
 ## 3. 链接核对
 
@@ -124,6 +125,11 @@
 | Heltec 1.25 mm 电池座 | 官方文案写 `SH1.25-2` / `2 * 1.25`，归入 `jst-gh1.25`（1.25 mm 2-pin）；与同品牌旧记录用的 `jst-ph2.0` 不同，按本批官方文案取 1.25 |
 | EdgeS3[D] / OMGS3 的天线 | 两款都是「板载 + u.FL 可切换」，`antenna` 只能填一个值，取 `pcb`，u.FL 写在 `editorial.note` |
 | RadioCore RC32 / RCC6 的 LoRa | 产品页写的是「Compatible RF」「Integrated SX1262」且有 LoRa 版本 SKU；按「买 LoRa 版本即带」记 `lora=true`，并在 note 里写明要选 LoRa SKU、HaLow 版不行 |
+| ESP32-S31 的存储档位 | Waveshare ESP32-S31-Zero 有 N16R16 / N32R16 / N16R32 / N32R32 四档，按基础 N16R16 记 16/16 MB；其余 S31 板按官方标题的 16/16 记 |
+| M5Stack V1B 改版 | CoreS3 V1B、CoreS3 Lite V1B、ATOMS3R Dev Kit 0.85" V1B、AtomS3R AI Chatbot Kit V1B、AtomS3R-CAM AI Chatbot Kit V1B 是同一型号的硬件修订（Shopify created_at 12-11~12-21），不单列；新出的 M5StampC6 / M5StampS3 Mini 单列 |
+| DFRobot N16R8 套装 | DFR1289/DFR1288 是 N16R8 板本体（单列），DFR1291/DFR1290 是带 IO Expansion 的套装，按「套装不单列」只在 note 里写 |
+| ESP32-S31 三块官方板 | ESP-Mosaico 价格用 Adafruit $89.95（官方 devkit 页没有价）；Function-CoreBoard-1 / Korvo-1 官方只有参考价或没价，price 留 null（partial）；Korvo-1 的屏幕触控与接口、Elecrow 9 吋的显示接口官方没写明，对应字段留 null |
+| ESP32-S31-Zero / S31 板的天线 | Waveshare S31-Zero 有贴片天线版和 IPEX-4 版两种，「以版本为准」，`antenna` 记 `pcb` |
 | Waveshare / LilyGO / M5Stack 商店 | 脚本 GET 返回 403，人工在浏览器确认页面存在；不把 403 记为死链 |
 | 海外品牌价格 | Adafruit / SparkFun / Unexpected Maker 用官方美元价按约 7.2 折算人民币，渠道写「USD 折算」；不是官方人民币定价 |
 | `gravity` 连接器 | 提示词 A7 枚举漏了 DFRobot Gravity，但附录 B 要求覆盖；在数据与校验器中补 `gravity`，见 `DATA.md` §6 |

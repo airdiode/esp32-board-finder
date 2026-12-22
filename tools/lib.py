@@ -7,7 +7,7 @@ DATA = os.path.join(ROOT, "data")
 
 BRANDS = ["espressif", "m5stack", "seeed", "lilygo", "dfrobot", "adafruit",
           "waveshare", "sparkfun", "weact", "heltec", "unexpected-maker", "elecrow"]
-SOCS = ["esp32", "esp32-s2", "esp32-s3", "esp32-c3", "esp32-c5", "esp32-c6", "esp32-c61", "esp32-h2", "esp32-p4"]
+SOCS = ["esp32", "esp32-s2", "esp32-s3", "esp32-c3", "esp32-c5", "esp32-c6", "esp32-c61", "esp32-h2", "esp32-p4", "esp32-s31"]
 TYPES = ["devkit", "module", "kit", "enclosed"]
 STATUSES = ["active", "legacy", "discontinued"]
 USB_TYPES = ["usb-c", "micro-usb", "usb-a"]

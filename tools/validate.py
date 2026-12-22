@@ -39,7 +39,7 @@ COVER_FIELDS = ["soc", "cores", "clock_mhz", "flash_mb", "psram_mb", "wifi", "bl
                 "dimensions_mm", "antenna", "operating_temp_c", "mounting_holes", "ecosystem", "tags",
                 "price"]
 INT_RANGES = {"gpio": (0, 60), "flash_mb": (0, 64), "psram_mb": (0, 32), "clock_mhz": (40, 400),
-              "cores": (1, 4), "usb_ports": (0, 4), "adc_channels": (0, 40),
+              "cores": (1, 4), "usb_ports": (0, 8), "adc_channels": (0, 40),
               "touch_pads": (0, 40), "i2c": (0, 4), "spi": (0, 6), "uart": (0, 6), "buttons": (0, 12),
               "released_year": (2000, 2030)}
 
@@ -349,7 +349,7 @@ def main():
 
     dev = [b for b in boards if b.get("type") != "module"]
     bare = [b for b in boards if b.get("type") == "module"]
-    if not 60 <= len(dev) <= 340:
+    if not 60 <= len(dev) <= 360:
         r.err("boards", f"expected 60-340 dev boards, got {len(dev)}")
     if not 8 <= len(bare) <= 12:
         r.err("boards", f"expected 8-12 bare modules, got {len(bare)}")

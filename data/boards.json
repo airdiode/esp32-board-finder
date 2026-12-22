@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "dataset_updated": "2026-12-05",
-  "count": 335,
+  "dataset_updated": "2026-12-23",
+  "count": 356,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -49286,6 +49286,3179 @@
       "data_status": "complete",
       "poe": false,
       "cellular": false
+    },
+    {
+      "id": "waveshare-esp32-s31-zero",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S31-Zero",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-S31-Zero/",
+      "url_docs": "https://docs.waveshare.net/ESP32-S31-Zero/",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 15,
+      "adc_channels": 16,
+      "dac": true,
+      "touch_pads": null,
+      "i2c": 2,
+      "spi": 2,
+      "uart": 4,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard",
+        "headers-soldered"
+      ],
+      "tags": [
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想尝鲜 ESP32-S31 的 Wi‑Fi 6 / Zigbee / Thread，又要小体积。",
+          "bad": "需要屏幕、电池充电或大量 GPIO 的项目。",
+          "note": "贴片板；可选预焊排针，并有 16/32 MB 存储组合；没有电池座或充电电路。"
+        },
+        "zh-Hant": {
+          "good": "想嘗鮮 ESP32-S31 的 Wi‑Fi 6 / Zigbee / Thread，又要小體積。",
+          "bad": "需要螢幕、電池充電或大量 GPIO 的專案。",
+          "note": "貼片板；可選預焊排針，並有 16/32 MB 儲存組合；沒有電池座或充電電路。"
+        },
+        "en": {
+          "good": "Trying the new ESP32-S31 with Wi-Fi 6, Zigbee and Thread in a tiny board.",
+          "bad": "A screen, battery charging, or plenty of GPIO.",
+          "note": "Castellated board with optional pre-soldered headers and 16/32MB memory options; no battery connector or charger."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S31-Zero/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "adc_channels",
+            "antenna",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dac",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "i2s",
+            "price",
+            "psram_mb",
+            "soc",
+            "spi",
+            "tags",
+            "thread",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.com/esp32-s31-zero.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 92,
+        "max": 101,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "waveshare-esp32-s31-touch-lcd-4-3c",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S31-Touch-LCD-4.3C",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-S31-Touch-LCD-4.3C/",
+      "url_docs": "https://docs.waveshare.net/ESP32-S31-Touch-LCD-4.3C/",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH343P",
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 6,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 1,
+      "spi": null,
+      "uart": null,
+      "can": true,
+      "rs485": true,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 4.3,
+        "resolution": "800x480",
+        "touch": true,
+        "interface": "rgb",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8389",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要用 ESP32-S31 做 4.3 英寸触摸面板，带音频、CAN-FD 与 RS485。",
+          "bad": "只想要便宜小屏，或不需要 7–36 V 宽压输入。",
+          "note": "有带壳、带电池版本；电池座为 MX1.25 2PIN。"
+        },
+        "zh-Hant": {
+          "good": "要用 ESP32-S31 做 4.3 英寸觸控面板，帶音訊、CAN-FD 與 RS485。",
+          "bad": "只想要便宜小螢幕，或不需要 7–36 V 寬壓輸入。",
+          "note": "有帶殼、帶電池版本；電池座為 MX1.25 2PIN。"
+        },
+        "en": {
+          "good": "A 4.3-inch ESP32-S31 touch panel with audio, CAN-FD and RS485.",
+          "bad": "A cheaper small screen, or no need for wide DC input.",
+          "note": "Sold bare or cased, with or without a battery; the battery connector is MX1.25 2-pin."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S31-Touch-LCD-4.3C/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "audio_codec",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "can",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "i2s",
+            "imu",
+            "mic",
+            "price",
+            "psram_mb",
+            "rs485",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "thread",
+            "usb_bridge",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-S31-Touch-LCD-4.3C.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 390,
+        "max": 429,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-rlcd-4-2c",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-Touch-RLCD-4.2C",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-S3-Touch-RLCD-4.2C/",
+      "url_docs": "https://docs.waveshare.net/ESP32-S3-Touch-RLCD-4.2C/",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "lcd",
+        "size_in": 4.2,
+        "resolution": "400x300",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "none",
+      "rtc": true,
+      "environment_sensor": true,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要一块不靠背光、像纸一样的 4.2 英寸三色触摸屏，还要语音与 18650 供电。",
+          "bad": "要全彩高刷新显示，或想直接插 USB 开发。",
+          "note": "未标价；RLCD 只有黑白红三色，18650 电池座与双麦阵列板载。"
+        },
+        "zh-Hant": {
+          "good": "要一塊不靠背光、像紙一樣的 4.2 英寸三色觸控螢幕，還要語音與 18650 供電。",
+          "bad": "要全彩高刷新顯示，或想直接插 USB 開發。",
+          "note": "未標價；RLCD 只有黑白紅三色，18650 電池座與雙麥陣列板載。"
+        },
+        "en": {
+          "good": "A sunlight-readable 4.2-inch reflective three-colour touch screen with voice and 18650 power.",
+          "bad": "Full-colour fast video, or plug-in USB development.",
+          "note": "No official price was listed; the RLCD shows black, white and red only, with an 18650 holder and dual mics."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S3-Touch-RLCD-4.2C/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "audio_codec",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "environment_sensor",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-RLCD-4.2C.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": false,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "waveshare-esp32-c5-touch-lcd-1-54",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-C5-Touch-LCD-1.54",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/",
+      "url_docs": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/",
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 32,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 1.54,
+        "resolution": "240x240",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 1.54 英寸 240×240 触摸屏加语音交互的桌面小终端，用 C5 双频 Wi‑Fi 6。",
+          "bad": "需要大屏，或只想要最便宜的基础开发板。",
+          "note": "32 MB Flash + 8 MB PSRAM；板载麦克风、ES8311 编解码与 BMI270 六轴，TF 卡槽。"
+        },
+        "zh-Hant": {
+          "good": "要 1.54 英寸 240×240 觸控螢幕加語音互動的桌面小終端，用 C5 雙頻 Wi‑Fi 6。",
+          "bad": "需要大螢幕，或只想要最便宜的基礎開發板。",
+          "note": "32 MB Flash + 8 MB PSRAM；板載麥克風、ES8311 編解碼與 BMI270 六軸，TF 卡槽。"
+        },
+        "en": {
+          "good": "A small voice-first 1.54-inch touch terminal built on dual-band Wi-Fi 6 C5.",
+          "bad": "A larger screen, or a bare-bones cheapest devkit.",
+          "note": "32MB flash with 8MB PSRAM, mic, ES8311 codec and a BMI270 IMU, plus a TF slot."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-1.54/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "audio_codec",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "i2s",
+            "imu",
+            "mic",
+            "price",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-C5-Touch-LCD-1.54.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 149,
+        "max": 164,
+        "currency": "CNY",
+        "channel": "Waveshare 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "waveshare-esp32-c5-touch-lcd-2-73",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-C5-Touch-LCD-2.73",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-2.73/",
+      "url_docs": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-2.73/",
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 32,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "tft",
+        "size_in": 2.73,
+        "resolution": "320x320",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": true,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 2.73 英寸 320×320 方屏加温湿度与六轴的触控面板，C5 双频。",
+          "bad": "需要扬声器或音频，或追求更大尺寸显示。",
+          "note": "未标价；32 MB Flash + 8 MB PSRAM；带 SHTC3 温湿度与 microSD，没麦克风/音频。"
+        },
+        "zh-Hant": {
+          "good": "要 2.73 英寸 320×320 方屏加溫濕度與六軸的觸控面板，C5 雙頻。",
+          "bad": "需要喇叭或音訊，或追求更大尺寸顯示。",
+          "note": "未標價；32 MB Flash + 8 MB PSRAM；帶 SHTC3 溫濕度與 microSD，沒有麥克風/音訊。"
+        },
+        "en": {
+          "good": "A square 2.73-inch 320x320 touch panel with temperature, humidity and a six-axis IMU on C5.",
+          "bad": "Audio playback, or a larger display.",
+          "note": "No listed price; 32MB flash, 8MB PSRAM, SHTC3 sensor and microSD, but no mic or audio codec."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-C5-Touch-LCD-2.73/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "environment_sensor",
+            "flash_mb",
+            "imu",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-C5-Touch-LCD-2.73.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": false,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-lcd-2-73",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-C6-Touch-LCD-2.73",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-C6-Touch-LCD-2.73/",
+      "url_docs": "https://docs.waveshare.net/ESP32-C6-Touch-LCD-2.73/",
+      "soc": "esp32-c6",
+      "cores": 1,
+      "clock_mhz": 160,
+      "flash_mb": 16,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11ax"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "tft",
+        "size_in": 2.73,
+        "resolution": "320x320",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": true,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 C6 的低功耗 2.73 英寸方屏面板，带温湿度与六轴，不需要音频。",
+          "bad": "需要 PSRAM 缓存大图，或需要扬声器。",
+          "note": "未标价；16 MB Flash 无 PSRAM；布局与 C5 兄弟板相同，但只有 2.4 G Wi‑Fi 6。"
+        },
+        "zh-Hant": {
+          "good": "要 C6 的低功耗 2.73 英寸方屏面板，帶溫濕度與六軸，不需要音訊。",
+          "bad": "需要 PSRAM 快取大圖，或需要喇叭。",
+          "note": "未標價；16 MB Flash 無 PSRAM；佈局與 C5 兄弟板相同，但只有 2.4 G Wi‑Fi 6。"
+        },
+        "en": {
+          "good": "A low-power ESP32-C6 2.73-inch square touch panel with sensors and no audio.",
+          "bad": "PSRAM for big image buffers, or a speaker.",
+          "note": "No listed price; 16MB flash and no PSRAM; same layout as the C5 sibling but 2.4GHz only."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-C6-Touch-LCD-2.73/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "environment_sensor",
+            "flash_mb",
+            "imu",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-C6-Touch-LCD-2.73.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": false,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6-db-poe-eth",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-P4-WIFI6-DB-POE-ETH",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-P4-WIFI6-DB-POE-ETH/",
+      "url_docs": "https://docs.waveshare.net/ESP32-P4-WIFI6-DB-POE-ETH/",
+      "soc": "esp32-p4",
+      "cores": 2,
+      "clock_mhz": 400,
+      "flash_mb": 32,
+      "psram_mb": 32,
+      "wifi": [
+        "802.11ax"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": true,
+      "usb_ports": 2,
+      "usb_types": [
+        "usb-a",
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": "CH343P",
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 28,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "interface-rich",
+        "industrial"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 PoE 供电 + 千兆以太网 + MIPI-DSI/CSI 的 ESP32-P4 视觉或 HMI 原型。",
+          "bad": "只想简单联网的入门板，或不想另配摄像头和屏幕。",
+          "note": "未标价；Wi‑Fi 6 与蓝牙靠板载 C5 协处理器；基础款不含屏和摄像头，有套餐。"
+        },
+        "zh-Hant": {
+          "good": "要 PoE 供電 + 千兆乙太網路 + MIPI-DSI/CSI 的 ESP32-P4 視覺或 HMI 原型。",
+          "bad": "只想簡單聯網的入門板，或不想另配攝影機和螢幕。",
+          "note": "未標價；Wi‑Fi 6 與藍牙靠板載 C5 協處理器；基礎款不含螢幕和攝影機，有套餐。"
+        },
+        "en": {
+          "good": "PoE-powered ESP32-P4 vision or HMI prototypes that need gigabit Ethernet and MIPI-DSI/CSI.",
+          "bad": "A simple starter board, or one that includes a screen and camera.",
+          "note": "No listed price; Wi-Fi 6 comes from the on-board C5 co-processor, and the base kit has no display or camera."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-P4-WIFI6-DB-POE-ETH/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "audio_codec",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "ethernet",
+            "flash_mb",
+            "gpio",
+            "i2s",
+            "mic",
+            "poe",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_bridge",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-P4-WIFI6-DB-POE-ETH.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": true,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "m5stack-m5stampc6",
+      "brand_id": "m5stack",
+      "name": "M5Stack M5StampC6",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.m5stack.com/en/core/Stamp-C6",
+      "url_docs": "https://docs.m5stack.com/en/core/Stamp-C6",
+      "soc": "esp32-c6",
+      "cores": 1,
+      "clock_mhz": 160,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 18,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "compact",
+        "battery-ready",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 2.54 mm 焊盘加邮票孔的小型 C6 模组，还带 Type‑C 与电池充电。",
+          "bad": "需要 PSRAM、屏幕或很多 GPIO 的项目。",
+          "note": "ESP32‑C6FH8，8 MB Flash 无 PSRAM；18 个 GPIO（10 焊盘 + 8 FPC），IPEX‑1 天线。"
+        },
+        "zh-Hant": {
+          "good": "要 2.54 mm 焊盤加郵票孔的小型 C6 模組，還帶 Type‑C 與電池充電。",
+          "bad": "需要 PSRAM、螢幕或很多 GPIO 的專案。",
+          "note": "ESP32‑C6FH8，8 MB Flash 無 PSRAM；18 個 GPIO（10 焊盤 + 8 FPC），IPEX‑1 天線。"
+        },
+        "en": {
+          "good": "A small ESP32-C6 stamp module with USB-C, battery charging and 2.54mm pads.",
+          "bad": "PSRAM, a screen, or lots of GPIO.",
+          "note": "ESP32-C6FH8 with 8MB flash and no PSRAM; 18 GPIO (10 pads + 8 FPC) and an IPEX-1 antenna."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/Stamp-C6",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/m5stampc6-module",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 50,
+        "max": 55,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "m5stack-m5stamps3-mini",
+      "brand_id": "m5stack",
+      "name": "M5Stack M5StampS3 Mini",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.m5stack.com/en/core/Stamp-S3_Mini",
+      "url_docs": "https://docs.m5stack.com/en/core/Stamp-S3_Mini",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "solder-pads",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 27,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "battery-ready",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 S3‑PICO 的 8 MB Flash + 8 MB PSRAM 小模组，还能直接插面包板。",
+          "bad": "只需要普通 S3 邮票孔、不需要额外内存的项目。",
+          "note": "27 个 GPIO（19 焊盘 + 8 FPC）；内圈 2.54 mm 通孔，外圈 1.27 mm 邮票孔。"
+        },
+        "zh-Hant": {
+          "good": "要 S3‑PICO 的 8 MB Flash + 8 MB PSRAM 小模組，還能直接插麵包板。",
+          "bad": "只需要普通 S3 郵票孔、不需要額外記憶體的專案。",
+          "note": "27 個 GPIO（19 焊盤 + 8 FPC）；內圈 2.54 mm 通孔，外圈 1.27 mm 郵票孔。"
+        },
+        "en": {
+          "good": "An ESP32-S3-PICO module with 8MB flash and 8MB PSRAM that fits breadboards.",
+          "bad": "A plain S3 stamp without extra RAM.",
+          "note": "27 GPIO (19 pads + 8 FPC); 2.54mm through-hole inner row, 1.27mm castellated outer row."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/Stamp-S3_Mini",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/m5stamps3-mini",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 51,
+        "max": 57,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "m5stack-atoms3r-ai-chatbot",
+      "brand_id": "m5stack",
+      "name": "M5Stack AtomS3R AI Chatbot Kit",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.m5stack.com/en/core/AtomS3R-AI_Chatbot",
+      "url_docs": "https://docs.m5stack.com/en/core/AtomS3R-AI_Chatbot",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 0.85,
+        "resolution": "128x128",
+        "touch": false,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": {
+        "min": 0,
+        "max": 40
+      },
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要开箱即用的 AtomS3R 语音聊天套件，带小屏、麦克风与扬声器。",
+          "bad": "需要摄像头，或不想用套件外壳。",
+          "note": "K147；0.85 英寸 128×128 屏、ES8311、BMI270 与 BMM150 磁力计、红外发射。"
+        },
+        "zh-Hant": {
+          "good": "要開箱即用的 AtomS3R 語音聊天套件，帶小螢幕、麥克風與喇叭。",
+          "bad": "需要攝影機，或不想用套件外殼。",
+          "note": "K147；0.85 英寸 128×128 螢幕、ES8311、BMI270 與 BMM150 磁力計、紅外發射。"
+        },
+        "en": {
+          "good": "An out-of-the-box AtomS3R voice chat kit with a small screen and speaker.",
+          "bad": "Camera input, or building your own enclosure.",
+          "note": "K147; 0.85-inch 128x128 IPS, ES8311 codec, BMI270 IMU, BMM150 magnetometer and an IR emitter."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/AtomS3R-AI_Chatbot",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "audio_codec",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "i2s",
+            "imu",
+            "ir",
+            "mic",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/atoms3r-ai-chatbot-kit-8mb-psram-v1b",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 149,
+        "max": 164,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "m5stack-atoms3r-cam-ai-chatbot",
+      "brand_id": "m5stack",
+      "name": "M5Stack AtomS3R-CAM AI Chatbot Kit",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.m5stack.com/en/core/AtomS3R-CAM_AI_Chatbot",
+      "url_docs": "https://docs.m5stack.com/en/core/AtomS3R-CAM_AI_Chatbot",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 8,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": true,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 0.85,
+        "resolution": "128x128",
+        "touch": false,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "camera-ready",
+        "audio-ready",
+        "compact"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要带摄像头的语音聊天套件，做图像识别或视觉对话。",
+          "bad": "不需要摄像头，或想要更大屏幕的项目。",
+          "note": "K147‑CAM；GC0308 30 万像素、0.85 英寸 128×128 屏、ES8311、BMI270 与红外发射。"
+        },
+        "zh-Hant": {
+          "good": "要帶攝影機的語音聊天套件，做圖像辨識或視覺對話。",
+          "bad": "不需要攝影機，或想要更大螢幕的專案。",
+          "note": "K147‑CAM；GC0308 30 萬像素、0.85 英寸 128×128 螢幕、ES8311、BMI270 與紅外發射。"
+        },
+        "en": {
+          "good": "A voice chat kit with a camera for image recognition or visual conversation.",
+          "bad": "No camera needed, or wanting a larger screen.",
+          "note": "K147-CAM; GC0308 0.3MP camera, 0.85-inch 128x128 screen, ES8311 codec and BMI270 IMU."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/AtomS3R-CAM_AI_Chatbot",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "audio_codec",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "i2s",
+            "imu",
+            "ir",
+            "mic",
+            "price",
+            "psram_mb",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/atoms3r-cam-ai-chatbot-kit-8mb-psram-v1b",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 170,
+        "max": 187,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5-n16r8",
+      "brand_id": "dfrobot",
+      "name": "DFRobot FireBeetle 2 ESP32-C5 (N16R8)",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.dfrobot.com/product-3184.html",
+      "url_docs": "https://wiki.dfrobot.com/dfr1289/",
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": true,
+      "gpio": 18,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 2,
+      "spi": 1,
+      "uart": 3,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "battery-ready",
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 C5 的 16 MB Flash + 8 MB PSRAM 版 FireBeetle，还要电池与太阳能管理。",
+          "bad": "只需要更便宜的最小内存版本，或必须要外接天线。",
+          "note": "板载 PCB 天线；$11.90 也有带 IO 扩展板的套装（$13.90）；与 N4 版引脚相同。"
+        },
+        "zh-Hant": {
+          "good": "要 C5 的 16 MB Flash + 8 MB PSRAM 版 FireBeetle，還要電池與太陽能管理。",
+          "bad": "只需要更便宜的最小記憶體版本，或必須要外接天線。",
+          "note": "板載 PCB 天線；$11.90 也有帶 IO 擴充板的套裝（$13.90）；與 N4 版引腳相同。"
+        },
+        "en": {
+          "good": "A FireBeetle 2 ESP32-C5 with 16MB flash and 8MB PSRAM for bigger buffers and files.",
+          "bad": "The cheaper 4MB variant, or an external antenna.",
+          "note": "Onboard PCB antenna; a $13.90 kit adds an IO expansion board; same pinout as the N4."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-3184.html",
+          "type": "official-product",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "price",
+            "psram_mb",
+            "soc",
+            "solar",
+            "spi",
+            "tags",
+            "thread",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://wiki.dfrobot.com/dfr1289/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 84,
+        "max": 93,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "dfrobot-firebeetle-2-esp32-c5-u-n16r8",
+      "brand_id": "dfrobot",
+      "name": "DFRobot FireBeetle 2 ESP32-C5-U (N16R8)",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.dfrobot.com/product-3183.html",
+      "url_docs": "https://wiki.dfrobot.com/dfr1288/",
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": true,
+      "gpio": 18,
+      "adc_channels": 7,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": 2,
+      "spi": 1,
+      "uart": 3,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": true,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "ipex",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "battery-ready",
+        "compact",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要外接天线的 C5‑U，并且需要 16 MB Flash + 8 MB PSRAM。",
+          "bad": "只想用板载天线，或不需额外内存。",
+          "note": "外接天线版；$11.90，带 IO 扩展板的套装 $13.90。"
+        },
+        "zh-Hant": {
+          "good": "要外接天線的 C5‑U，並且需要 16 MB Flash + 8 MB PSRAM。",
+          "bad": "只想用板載天線，或不需要額外記憶體。",
+          "note": "外接天線版；$11.90，帶 IO 擴充板的套裝 $13.90。"
+        },
+        "en": {
+          "good": "The external-antenna C5-U with 16MB flash and 8MB PSRAM.",
+          "bad": "Onboard antenna, or the smaller 4MB version.",
+          "note": "External antenna version at $11.90; a $13.90 kit adds an IO expansion board."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.dfrobot.com/product-3183.html",
+          "type": "official-product",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "adc_channels",
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2c",
+            "i2s",
+            "ir",
+            "price",
+            "psram_mb",
+            "soc",
+            "solar",
+            "spi",
+            "tags",
+            "thread",
+            "uart",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://wiki.dfrobot.com/dfr1288/",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 84,
+        "max": 93,
+        "currency": "CNY",
+        "channel": "DFRobot 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "um-feathers31-d",
+      "brand_id": "unexpected-maker",
+      "name": "FeatherS31[D]",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop/feathers31d",
+      "url_docs": "https://www.unexpectedmaker.com/shop/feathers31d",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 21,
+      "adc_channels": null,
+      "dac": true,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": true,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "featherwing",
+        "stemma"
+      ],
+      "tags": [
+        "ecosystem-rich",
+        "battery-ready",
+        "native-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 Feather 外形的 ESP32‑S31，带双天线、电量计与 STEMMA QT。",
+          "bad": "需要便宜，或只想用成熟的 ESP32‑S3 生态。",
+          "note": "16 MB Flash / 16 MB PSRAM；21 GPIO、双 STEMMA QT、USB 2.0 HS；固件生态还新。"
+        },
+        "zh-Hant": {
+          "good": "要 Feather 外形的 ESP32‑S31，帶雙天線、電量計與 STEMMA QT。",
+          "bad": "需要便宜，或只想用成熟的 ESP32‑S3 生態。",
+          "note": "16 MB Flash / 16 MB PSRAM；21 GPIO、雙 STEMMA QT、USB 2.0 HS；韌體生態還新。"
+        },
+        "en": {
+          "good": "A Feather-format ESP32-S31 with dual antennas, a fuel gauge and STEMMA QT.",
+          "bad": "Lowest cost, or mature ESP32-S3 tooling.",
+          "note": "16MB flash and PSRAM, 21 GPIO, two STEMMA QT ports; software support is still new."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop/feathers31d",
+          "type": "official-product",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dac",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "i2s",
+            "light_sensor",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.unexpectedmaker.com/shop/category/esp32-s31",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 192,
+        "max": 211,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "um-smart-6-port-usb-hub",
+      "brand_id": "unexpected-maker",
+      "name": "Unexpected Maker Smart 6 Port USB Hub",
+      "name_zh": null,
+      "type": "enclosed",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.unexpectedmaker.com/shop/smart-6-port-usb-hub",
+      "url_docs": "https://www.unexpectedmaker.com/shop/smart-6-port-usb-hub",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 7,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": true,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "interface-rich",
+        "industrial"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要能远程断电、读电压电流的 6 口 USB 测试集线器，自带 ESP32‑S3。",
+          "bad": "只是普通 USB 扩容，不需要自动化或 Wi‑Fi。",
+          "note": "6 × USB‑C 下行（USB 2.0 HS）+ 1 个上行；16 MB Flash / 8 MB PSRAM；带 REST API 与 Web 界面。"
+        },
+        "zh-Hant": {
+          "good": "要能遠端斷電、讀電壓電流的 6 口 USB 測試集線器，自帶 ESP32‑S3。",
+          "bad": "只是普通 USB 擴充，不需要自動化或 Wi‑Fi。",
+          "note": "6 × USB‑C 下行（USB 2.0 HS）+ 1 個上行；16 MB Flash / 8 MB PSRAM；帶 REST API 與 Web 介面。"
+        },
+        "en": {
+          "good": "A scriptable six-port USB-C hub that can power-cycle ports and read current.",
+          "bad": "A plain USB hub without Wi-Fi or automation.",
+          "note": "Six USB-C downstream ports at USB 2.0 HS plus one upstream; 16MB flash, 8MB PSRAM, REST API and web UI."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.unexpectedmaker.com/shop/smart-6-port-usb-hub",
+          "type": "official-product",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "environment_sensor",
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 320,
+        "max": 351,
+        "currency": "CNY",
+        "channel": "Unexpected Maker 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "weact-esp32-s31-a",
+      "brand_id": "weact",
+      "name": "WeAct ESP32-S31-A",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A",
+      "url_docs": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 2,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 15,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": null,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "breadboard"
+      ],
+      "tags": [
+        "compact",
+        "native-usb",
+        "dual-usb"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 ESP32‑S31 核心板，带双 USB‑C（JTAG + OTG HS）和 microSD。",
+          "bad": "想要便宜、资料成熟的 S3/C6 板。",
+          "note": "ESP32‑S31‑WROOM‑3，双核 RISC‑V 320 MHz；仓库有原理图；**未标价**，Flash/PSRAM 以模组标称为准。"
+        },
+        "zh-Hant": {
+          "good": "要 ESP32‑S31 核心板，帶雙 USB‑C（JTAG + OTG HS）和 microSD。",
+          "bad": "想要便宜、資料成熟的 S3/C6 板。",
+          "note": "ESP32‑S31‑WROOM‑3，雙核 RISC‑V 320 MHz；倉庫有原理圖；**未標價**，Flash/PSRAM 以模組標稱為準。"
+        },
+        "en": {
+          "good": "An ESP32-S31 core board with two USB-C ports, USB HS OTG and a microSD slot.",
+          "bad": "A cheap board with mature S3 or C6 documentation.",
+          "note": "ESP32-S31-WROOM-3 at 320MHz with Wi-Fi 6, BLE 5.4 and 802.15.4; schematics are open source. No price listed."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/WeActStudio/WeActStudio.ESP32S31-A",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "flash_mb",
+            "gpio",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": false,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "espressif-esp-mosaico",
+      "brand_id": "espressif",
+      "name": "ESP-Mosaico",
+      "name_zh": null,
+      "type": "kit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.espressif.com/en/products/devkits",
+      "url_docs": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp-mosaico/index.html",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 2.16,
+        "resolution": "480x480",
+        "touch": true,
+        "interface": "qspi",
+        "shape": "square"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "6-axis",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": true,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要给 Coding Agent 折腾的模块化 ESP32‑S31 交互套件，带 2.16 英寸方触摸屏。",
+          "bad": "只想要一块普通开发板，或不想用套件形式。",
+          "note": "16 MB Flash / 16 MB PSRAM；480×480 方屏、六轴 IMU、双磁力计、麦克风、扬声器、振动马达。"
+        },
+        "zh-Hant": {
+          "good": "要給 Coding Agent 折騰的模組化 ESP32‑S31 互動套件，帶 2.16 英寸方觸控螢幕。",
+          "bad": "只想要一塊普通開發板，或不想用套件形式。",
+          "note": "16 MB Flash / 16 MB PSRAM；480×480 方屏、六軸 IMU、雙磁力計、麥克風、喇叭、振動馬達。"
+        },
+        "en": {
+          "good": "A modular ESP32-S31 interaction kit for coding agents, with a 2.16-inch square touchscreen.",
+          "bad": "A plain dev board, or a non-kit format.",
+          "note": "16MB flash and PSRAM; 480x480 display, six-axis IMU, dual magnetometers, mic, speaker and vibration motor."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp-mosaico/index.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "haptic",
+            "i2s",
+            "imu",
+            "mic",
+            "price",
+            "psram_mb",
+            "soc",
+            "speaker",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.adafruit.com/product/6576",
+          "type": "distributor",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 639,
+        "max": 703,
+        "currency": "CNY",
+        "channel": "Adafruit 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "espressif-esp32-s31-function-coreboard-1",
+      "brand_id": "espressif",
+      "name": "ESP32-S31-Function-CoreBoard-1",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.espressif.com/en/products/devkits",
+      "url_docs": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-function-coreboard-1/user_guide.html",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": true,
+      "usb_ports": 2,
+      "usb_types": [
+        "usb-a",
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "interface-rich",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 ESP32‑S31 核心板，带千兆网口、USB‑A Host 和麦克风/扬声器接口。",
+          "bad": "需要屏，或想要现成的摄像头。",
+          "note": "未标价；16 MB Flash / 16 MB PSRAM；USB‑C 转 UART 调试、1000BASE‑T RJ45、板载麦克风。"
+        },
+        "zh-Hant": {
+          "good": "要 ESP32‑S31 核心板，帶千兆網口、USB‑A Host 和麥克風/喇叭介面。",
+          "bad": "需要螢幕，或想要現成的攝影機。",
+          "note": "未標價；16 MB Flash / 16 MB PSRAM；USB‑C 轉 UART 除錯、1000BASE‑T RJ45、板載麥克風。"
+        },
+        "en": {
+          "good": "An ESP32-S31 core board with gigabit Ethernet, USB-A host and audio interfaces.",
+          "bad": "A screen, or a bundled camera.",
+          "note": "No listed price; 16MB flash and PSRAM, USB-C to UART debugging, 1000BASE-T RJ45 and an onboard microphone."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-function-coreboard-1/user_guide.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "ecosystem",
+            "ethernet",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "soc",
+            "speaker",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/devkits",
+          "type": "official-product",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": false,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "espressif-esp32-s31-korvo-1",
+      "brand_id": "espressif",
+      "name": "ESP32-S31-Korvo-1",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.espressif.com/en/products/devkits",
+      "url_docs": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-korvo-1/user_guide.html",
+      "soc": "esp32-s31",
+      "cores": 2,
+      "clock_mhz": 320,
+      "flash_mb": 16,
+      "psram_mb": 16,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.4",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": false,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": true,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 4.3,
+        "resolution": null,
+        "touch": null,
+        "interface": null,
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": false,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "camera-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要做远场语音、带屏和摄像头的 ESP32‑S31 多媒体原型。",
+          "bad": "只想要便宜的最小系统板。",
+          "note": "未标价（参考 $59）；16 MB Flash / 16 MB PSRAM；双麦阵列、LCD、摄像头、TF 卡槽；屏幕尺寸未在规格页确认。"
+        },
+        "zh-Hant": {
+          "good": "要做遠場語音、帶螢幕和攝影機的 ESP32‑S31 多媒體原型。",
+          "bad": "只想要便宜的最小系統板。",
+          "note": "未標價（參考 $59）；16 MB Flash / 16 MB PSRAM；雙麥陣列、LCD、攝影機、TF 卡槽；螢幕尺寸未在規格頁確認。"
+        },
+        "en": {
+          "good": "ESP32-S31 multimedia prototypes with dual-mic voice, a screen and a camera.",
+          "bad": "A cheap minimal system board.",
+          "note": "No listed price (sample $59); 16MB flash and PSRAM; dual-mic array, LCD, camera and TF slot; screen size unconfirmed."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp32-s31-korvo-1/user_guide.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "ble",
+            "buttons",
+            "camera",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "psram_mb",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "thread",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi",
+            "zigbee"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/devkits",
+          "type": "official-product",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "poe": false,
+      "cellular": false,
+      "price": null
+    },
+    {
+      "id": "elecrow-crowpanel-advance-7-0",
+      "brand_id": "elecrow",
+      "name": "CrowPanel Advance 7.0-HMI ESP32 AI Display",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.elecrow.com/crowpanel-advance-7-0-hmi-esp32-ai-display-800x480-artificial-intelligent-ips-touch-screen-support-meshtastic-and-arduino-lvgl-micropython.html",
+      "url_docs": "https://www.elecrow.com/wiki/ESP32_Display-7.0_inch(Advance_Series)wiki.html",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "jst-ph2.0",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 7.0,
+        "resolution": "800x480",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 7 英寸 800×480 智能屏做 HMI / Meshtastic 的 ESP32 AI 显示板。",
+          "bad": "需要更大尺寸，或更高分辨率的显示。",
+          "note": "CrowPanel Advance 7.0（DIS02170A），$36.90；支持 Arduino LVGL、MicroPython；带麦、喇叭、RTC。"
+        },
+        "zh-Hant": {
+          "good": "要 7 英寸 800×480 智慧屏做 HMI / Meshtastic 的 ESP32 AI 顯示板。",
+          "bad": "需要更大尺寸，或更高解析度的顯示。",
+          "note": "CrowPanel Advance 7.0（DIS02170A），$36.90；支援 Arduino LVGL、MicroPython；帶麥、喇叭、RTC。"
+        },
+        "en": {
+          "good": "A 7-inch 800x480 ESP32 AI HMI display for panel projects or Meshtastic.",
+          "bad": "A larger or higher-resolution display.",
+          "note": "CrowPanel Advance 7.0 (DIS02170A) at $36.90; Arduino LVGL and MicroPython supported."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.elecrow.com/wiki/ESP32_Display-7.0_inch(Advance_Series)wiki.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "battery_connector",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "price",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://www.elecrow.com/crowpanel-advance-7-0-hmi-esp32-ai-display-800x480-artificial-intelligent-ips-touch-screen-support-meshtastic-and-arduino-lvgl-micropython.html",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 262,
+        "max": 288,
+        "currency": "CNY",
+        "channel": "Elecrow 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
+    },
+    {
+      "id": "elecrow-9inch-home-assistant-control-panel",
+      "brand_id": "elecrow",
+      "name": "9inch Home Assistant Smart Control Panel (ESP32-P4)",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://www.elecrow.com/9inch-home-assistant-smart-control-panel-esp32-p4-1024x600-ips-capacitive-touchscreen-ready-to-use-display.html",
+      "url_docs": "https://www.elecrow.com/wiki/9inch_Smart_Home_Control_Panel_for_Home_Assistant.html",
+      "soc": "esp32-p4",
+      "cores": 2,
+      "clock_mhz": 400,
+      "flash_mb": 16,
+      "psram_mb": 32,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.3",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": false,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 9.0,
+        "resolution": "1024x600",
+        "touch": true,
+        "interface": null,
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": "none",
+      "rtc": true,
+      "environment_sensor": false,
+      "light_sensor": false,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": 222,
+        "w": 130,
+        "h": 16
+      },
+      "antenna": "pcb",
+      "operating_temp_c": {
+        "min": -20,
+        "max": 70
+      },
+      "mounting_holes": true,
+      "ecosystem": [
+        "headers-soldered"
+      ],
+      "tags": [
+        "display-builtin",
+        "audio-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要给 Home Assistant 装一块 9 英寸 ESP32‑P4 墙面触控面板。",
+          "bad": "想自己写 ESP32 固件，或想用小屏。",
+          "note": "1024×600 电容触控，预装 Home Assistant 固件，$126；SKU DHA03009C；外壳需另配。"
+        },
+        "zh-Hant": {
+          "good": "要給 Home Assistant 裝一塊 9 英寸 ESP32‑P4 牆面觸控面板。",
+          "bad": "想自己寫 ESP32 韌體，或想用小螢幕。",
+          "note": "1024×600 電容觸控，預裝 Home Assistant 韌體，$126；SKU DHA03009C；外殼需另配。"
+        },
+        "en": {
+          "good": "A 9-inch ESP32-P4 wall touch panel that ships with Home Assistant firmware.",
+          "bad": "Writing your own ESP32 firmware, or a smaller screen.",
+          "note": "1024x600 capacitive touch, Home Assistant firmware preinstalled, $126; SKU DHA03009C; enclosure not included."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://www.elecrow.com/wiki/9inch_Smart_Home_Control_Panel_for_Home_Assistant.html",
+          "type": "official-doc",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "antenna",
+            "battery_charger",
+            "ble",
+            "buttons",
+            "clock_mhz",
+            "cores",
+            "dimensions_mm",
+            "display",
+            "ecosystem",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "mounting_holes",
+            "operating_temp_c",
+            "price",
+            "psram_mb",
+            "rtc",
+            "sd_card",
+            "soc",
+            "speaker",
+            "tags",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "wifi"
+          ]
+        },
+        {
+          "url": "https://www.elecrow.com/9inch-home-assistant-smart-control-panel-esp32-p4-1024x600-ips-capacitive-touchscreen-ready-to-use-display.html",
+          "type": "official-store",
+          "checked_at": "2026-12-23",
+          "covers": [
+            "flash_mb",
+            "price",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "complete",
+      "poe": false,
+      "cellular": false,
+      "price": {
+        "min": 895,
+        "max": 984,
+        "currency": "CNY",
+        "channel": "Elecrow 官方店（USD 折算）",
+        "checked_at": "2026-12-23"
+      }
     }
   ]
 }

@@ -8,24 +8,24 @@
 
 ## 当前规模
 
-- 335 条板卡 = 324 款开发板 + 11 款裸模组
+- 356 条板卡 = 345 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 12 个品牌
 
 | 品牌 | 开发板 | 模组 | 已知未收/待核对（示例，不是全部） |
 |---|---:|---:|---|
-| Espressif | 10 | 0 | 部分 DevKit / 模组变体、旧版 DevKitM/C 变体；**本地没有 espressif 目录**，来源是 espressif.com 官方 devkit 页 |
-| M5Stack | 30 | 37 | AtomS3R Ext、AtomS3R AI Chatbot、Paper 系列其余、Core2 For AWS、部分 Unit/Module |
+| Espressif | 13 | 0 | 官方 DevKit 页仍有 32 个没在库里：ESP32-P4X ×3、ESP32-H4-DevKitC-1、ESP32-H21-DevKitM-1、ESP32-C61-DevKitC-1、ESP32-C5-DevKitC-1、ESP-SensairShuttle 等；**本地没有 espressif 目录**，来源是 espressif.com 官方 devkit 页 |
+| M5Stack | 34 | 37 | 批次 84 补 M5StampC6、M5StampS3 Mini 与两款 AtomS3R AI Chatbot 套件；余 AtomS3R Ext、Paper 系列其余、Core2 For AWS、部分 Unit/Module。5 个 V1B 改版属同型号硬件修订 |
 | Seeed | 9 | 17 | XIAO 系列已收全 6 款 ESP32；Grove 显示/传感模组待补 |
 | LilyGO | 92 | 0 | **ESP32 系列已全部收录**（115 款里非 ESP32 的 nRF/K210/SF32/STM32 型号不入库） |
-| DFRobot | 18 | 7 | Arduino Nano ESP32（品牌不在 12 个内）、DFR0654-F 带排针版、C5/C5-U 扩展套件；Romeo/Gravity 模组 |
+| DFRobot | 20 | 7 | 批次 84 补 C5 / C5-U 的 N16R8 版（带 IO Expansion 的套装不单列）；余 Arduino Nano ESP32（品牌不在 12 个内）、DFR0654-F 带排针版；Romeo/Gravity 模组 |
 | Adafruit | 28 | 25 | AIRLift 协处理器、PyPortal 等混合主控（不入库）；My Little Hacker（$0 停售） |
-| Waveshare | 66 | 34 | Zephyr 交叉核对后又补 5 款；仍有 ~25 款无参数表的型号（P4-ETH、7C-BOX 等）；**50+ 款裸屏/OLED/e-Paper 模组**可进 modules.json；9 款价格拿不到 |
+| Waveshare | 73 | 34 | 批次 84 补 7 款（S31 ×2、S3-Touch-RLCD-4.2C、C5 1.54 / 2.73、C6 2.73、P4-WIFI6-DB-POE-ETH）；仍有 ~25 款无参数表型号；2 个 docs 403 页面（3.5B1、13.3E67）待核；**50+ 款裸屏/OLED/e-Paper 模组**可进 modules.json |
 | SparkFun | 14 | 18 | MicroMod ESP32、DataLogger IoT、ESP32 Thing 扩展板、RTK 系列（GNSS 整机，另行评估） |
-| WeAct | 7 | 0 | Zephyr 目录里 WeAct 的 ESP32 板已全部收录；仓库里可能还有未进 Zephyr 的版本 |
+| WeAct | 8 | 0 | 批次 84 补 ESP32-S31-A（GitHub 仓库 2026-12-01 创建）；其余已收；仓库里可能还有未进 Zephyr 的版本 |
 | Heltec | 18 | 0 | RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板、HT-M01S 网关未收 |
-| Unexpected Maker | 19 | 0 | Series[D] 已全收；余 RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、RGB Laser & Galvo、Smart USB Hub 等屏/套件 |
-| Elecrow | 13 | 3 | CrowPanel Advance 2.4–7.0、P4 系列 5/7/9/10.1、ThinkNode LoRa 五款、机械键盘（下一组） |
+| Unexpected Maker | 21 | 0 | 批次 84 补 FeatherS31[D] 与 Smart 6 Port USB Hub；余 RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、RGB Laser & Galvo 等屏/套件 |
+| Elecrow | 15 | 3 | 批次 84 补 CrowPanel Advance 7.0 与 9 吋 Home Assistant 屏；余 Advance 2.4–5.0、P4 系列 5/7/9/10.1、ThinkNode LoRa 五款、机械键盘 |
 
 ## 来源目录对照（12 个目录 → 品牌）
 
@@ -61,10 +61,14 @@
 
 ## 下一轮优先级
 
-1. Heltec：Wireless Stick Lite V3 已于批次 83 入库；剩下的 ESP32 机型是 RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板与 HT-M01S 网关。这些多需要先确认「是不是独立板卡」再收。
-2. Unexpected Maker：Series[D] 与 TinyWATCH S3、BLING!、OMGS3、FeatherS3 Neo、TinyS2、TinyPICO Nano V4 已于批次 83 入库；余下多为显示屏/套件（RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、Smart USB Hub）。
-3. Waveshare：按尺寸系列补 1.54 / 1.85C / 2.1，不重复已有型号（1.46 / 1.85B / 3.49 已入库）。
-4. LilyGO：T-Watch 2019、T-Display S3 Long、T-Beam 1W、T-Camera S3 已入库；按 `lilygo_catalog` 继续核对变体。
-5. 其余品牌做一次“官网在售列表 vs 本地记录”的差集审计，补图片与来源后再入库。
+1. Espressif：官方 DevKit 还有 32 个没收录；其中 **ESP32-P4X**（3 款）、**ESP32-H4-DevKitC-1**、**ESP32-H21-DevKitM-1** 是 `SOCS` 里还没有的新家族，要先扩枚举；其余是旧 DevKit（ESP32-S3-EYE / USB-OTG / LCD-EV-Board / Korvo-1/2、ESP32-C3-Lyra / LCDkit 等）。
+2. Waveshare：1.85C / 2.1 还没见到文档；`ESP32-S3-Touch-LCD-3.5B1`、`ESP32-S3-ePaper-13.3E67` 两个 sitemap 里的 slug 页面 403，待核。
+3. M5Stack：`AtomS3R-Ext`、Paper 系列、Core2 For AWS 等仍未收；V1B 改版不单列。
+4. Heltec：RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板与 HT-M01S 网关。
+5. Unexpected Maker：RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、RGB Laser & Galvo。
+6. DFRobot：Arduino Nano ESP32（品牌不在 12 个内）、DFR0654-F 带排针版。
+7. **未确认的源**：Seeed XIAO（JS 渲染拿不到列表）、LilyGO 店端（Shopify 限流）、DFRobot 全量目录（POST API 没直连）——下一轮先用浏览器补。
+8. LilyGO：已收 92 款；wiki 列表新增的 T-Display-CM0 是 Linux/非 ESP32，不入库。
+9. Adafruit / SparkFun：本轮在线差集是 0 新（Adafruit 搜索新增 7 条里 1 条 ESP-Mosaico 已收）。
 
 > 不会为了数量把非 ESP32 产品、只有电商标题的产品或未核实的克隆板塞进数据。
