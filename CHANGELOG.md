@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 2026-12-23 · v1.3.1
+
+### fix: 屏幕形状归类（圆形被记成方形）
+
+- **7 款圆形屏 → `circle`**（原先 `square`）：`lilygo-t-watch-2021`、`lilygo-t-circle-s3`、`lilygo-t-circle`、`lilygo-t-display-s3-amoled-1-43`、`lilygo-t-encoder-pro`、`waveshare-esp32-s3-touch-amoled-1-43c`、`waveshare-esp32-s3-epaper-1-69-er2`。依据：LilyGO wiki 的「圆形」表述、Waveshare 商品页「1.43 英寸圆形触控 AMOLED」、ePaper 1.69 的 round 说明与产品图。
+- **7 款 1:1 屏 → `square`**（原先 `rect`，多为批次 84 默认值）：`unexpected-maker-squixl`、`adafruit-funhouse`、`waveshare-esp32-c5-touch-lcd-1-54`、`waveshare-esp32-c5-touch-lcd-2-73`、`waveshare-esp32-c6-touch-lcd-2-73`、`m5stack-atoms3r-ai-chatbot`、`m5stack-atoms3r-cam-ai-chatbot`。
+- 顺带修正 editorial 措辞：`lilygo-t-display-s3-amoled-1-43` 的「方形」→「圆形」、`lilygo-t-encoder-pro` 的「方屏」→「圆屏」、`lilygo-t-watch-s3-plus` 中文「小圆表盘」→「小方表盘」（英文原本就是 square）。
+- 计数变化：circle 13 → **20**、square 24 → **24**（+7 进 −7 出）、rect 141 → **134**、无屏 178 不变。build 仍 1122 文件。
+- 校验：`validate.py` 0 error、`build.py --check` 1122 文件一致、`check-docs.py` docs OK。
+
 ## 2026-12-23 · v1.3.0
 
 ### 批次 84：2026-12-22 新品巡检的 21 款全部入库

@@ -13756,7 +13756,7 @@
       "i2s": false,
       "display": {
         "type": "tft",
-        "shape": "square",
+        "shape": "circle",
         "size_in": 1.54,
         "resolution": "240x240",
         "touch": true,
@@ -15562,7 +15562,7 @@
       "i2s": true,
       "display": {
         "type": "tft",
-        "shape": "rect",
+        "shape": "square",
         "size_in": 4.0,
         "resolution": "480x480",
         "touch": true,
@@ -20726,7 +20726,7 @@
         "resolution": "240x240",
         "touch": false,
         "interface": "spi",
-        "shape": "rect"
+        "shape": "square"
       },
       "mic": false,
       "speaker": true,
@@ -33848,12 +33848,12 @@
       ],
       "editorial": {
         "zh-Hans": {
-          "good": "要小圆表盘 + GNSS + 音频反馈的智能手表原型。",
+          "good": "要小方表盘 + GNSS + 音频反馈的智能手表原型。",
           "bad": "需要大屏或视频的项目。",
           "note": "LoRa 模块（SX1262/SX1280）为选项未定值；940mAh 电池，Micro-USB 充电。"
         },
         "zh-Hant": {
-          "good": "要小圓錶盤 + GNSS + 音訊回饋的智慧手錶原型。",
+          "good": "要小方錶盤 + GNSS + 音訊回饋的智慧手錶原型。",
           "bad": "需要大螢幕或影音的專案。",
           "note": "LoRa 模組（SX1262/SX1280）為選項未定值；940mAh 電池，Micro-USB 充電。"
         },
@@ -34279,7 +34279,7 @@
         "resolution": "160x160",
         "touch": true,
         "interface": "spi",
-        "shape": "square"
+        "shape": "circle"
       },
       "mic": true,
       "speaker": true,
@@ -39695,7 +39695,7 @@
         "resolution": "466x466",
         "touch": true,
         "interface": "qspi",
-        "shape": "square"
+        "shape": "circle"
       },
       "mic": false,
       "speaker": false,
@@ -39726,17 +39726,17 @@
       ],
       "editorial": {
         "zh-Hans": {
-          "good": "要方形小 AMOLED + RTC + TF 的手持或桌面小终端。",
+          "good": "要圆形小 AMOLED + RTC + TF 的手持或桌面小终端。",
           "bad": "需要大屏或低价方案的项目。",
           "note": "缺官方报价；与 1.75 英寸版共用页面，尺寸未标注。"
         },
         "zh-Hant": {
-          "good": "要方形小 AMOLED + RTC + TF 的手持或桌面小終端。",
+          "good": "要圓形小 AMOLED + RTC + TF 的手持或桌面小終端。",
           "bad": "需要大螢幕或低價方案的專案。",
           "note": "缺官方報價；與 1.75 吋版共用頁面，尺寸未標註。"
         },
         "en": {
-          "good": "Small square-AMOLED handhelds with RTC and a TF card.",
+          "good": "Small round-AMOLED handhelds with RTC and a TF card.",
           "bad": "A larger screen or a cheaper build.",
           "note": "No official price; the page is shared with the 1.75in version and dimensions are unpublished."
         }
@@ -39850,7 +39850,7 @@
         "resolution": "390x390",
         "touch": true,
         "interface": "qspi",
-        "shape": "square"
+        "shape": "circle"
       },
       "mic": false,
       "speaker": false,
@@ -39883,17 +39883,17 @@
         "zh-Hans": {
           "good": "做带触摸圆屏和旋钮、要触觉与声音反馈的智能旋钮。",
           "bad": "只做简单按键控制、不需要屏幕的项目。",
-          "note": "2.04 英寸 390×390 方屏 + 编码器 + 蜂鸣器 + 振动；尺寸未标注。"
+          "note": "2.04 英寸 390×390 圆屏 + 编码器 + 蜂鸣器 + 振动；尺寸未标注。"
         },
         "zh-Hant": {
           "good": "做帶觸控圓螢幕和旋鈕、要觸覺與聲音回饋的智慧旋鈕。",
           "bad": "只做簡單按鍵控制、不需要螢幕的專案。",
-          "note": "2.04 吋 390×390 方屏 + 編碼器 + 蜂鳴器 + 振動；尺寸未標註。"
+          "note": "2.04 吋 390×390 圓屏 + 編碼器 + 蜂鳴器 + 振動；尺寸未標註。"
         },
         "en": {
           "good": "Smart knobs with a touch screen plus haptic and audio feedback.",
           "bad": "Simple button-only controls, or projects that need no display.",
-          "note": "A 2.04in 390x390 panel with an encoder, buzzer and vibration motor; dimensions are unpublished."
+          "note": "A 2.04in 390x390 round panel with an encoder, buzzer and vibration motor; dimensions are unpublished."
         }
       },
       "sources": [
@@ -40836,7 +40836,7 @@
         "resolution": "160x160",
         "touch": true,
         "interface": "spi",
-        "shape": "square"
+        "shape": "circle"
       },
       "mic": false,
       "speaker": false,
@@ -43307,7 +43307,7 @@
         "resolution": "400x400",
         "touch": false,
         "interface": "spi",
-        "shape": "square"
+        "shape": "circle"
       },
       "mic": true,
       "speaker": true,
@@ -45222,7 +45222,7 @@
         "resolution": "466x466",
         "touch": true,
         "interface": "qspi",
-        "shape": "square"
+        "shape": "circle"
       },
       "mic": false,
       "speaker": false,
@@ -49804,7 +49804,7 @@
         "resolution": "240x240",
         "touch": true,
         "interface": "spi",
-        "shape": "rect"
+        "shape": "square"
       },
       "mic": true,
       "speaker": true,
@@ -49960,7 +49960,7 @@
         "resolution": "320x320",
         "touch": true,
         "interface": "spi",
-        "shape": "rect"
+        "shape": "square"
       },
       "mic": false,
       "speaker": false,
@@ -50105,7 +50105,7 @@
         "resolution": "320x320",
         "touch": true,
         "interface": "spi",
-        "shape": "rect"
+        "shape": "square"
       },
       "mic": false,
       "speaker": false,
@@ -50699,7 +50699,7 @@
         "resolution": "128x128",
         "touch": false,
         "interface": "spi",
-        "shape": "rect"
+        "shape": "square"
       },
       "mic": true,
       "speaker": true,
@@ -50855,7 +50855,7 @@
         "resolution": "128x128",
         "touch": false,
         "interface": "spi",
-        "shape": "rect"
+        "shape": "square"
       },
       "mic": true,
       "speaker": true,
