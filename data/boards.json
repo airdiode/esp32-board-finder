@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
   "dataset_updated": "2026-12-26",
-  "count": 361,
+  "count": 362,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -52554,17 +52554,17 @@
         "zh-Hans": {
           "good": "想找一张能反复刷固件、带屏带电池的随身 AI 硬件。",
           "bad": "需要摄像头、触摸屏或更强算力的项目。",
-          "note": "ESP32-C3、8MB Flash，240×320 非触摸屏，500mAh，119 元；屏尺寸与 GPIO 数未公布。"
+          "note": "ESP32-C3、8MB Flash，240×320 非触摸屏，500mAh，119 元；无体感传感器，屏尺寸未公布；Motion P-20 另列。"
         },
         "zh-Hant": {
           "good": "想找一張能反覆刷固件、帶螢幕帶電池的隨身 AI 硬體。",
           "bad": "需要攝影機、觸控螢幕或更強算力的專案。",
-          "note": "ESP32-C3、8MB Flash，240×320 非觸控螢幕，500mAh，119 元；螢幕尺寸與 GPIO 數未公布。"
+          "note": "ESP32-C3、8MB Flash，240×320 非觸控螢幕，500mAh，119 元；無體感感測器，螢幕尺寸未公布；Motion P-20 另列。"
         },
         "en": {
           "good": "A pocket-sized open wearable you can reflash, with screen and battery.",
           "bad": "Cameras, touchscreens or heavier compute.",
-          "note": "ESP32-C3, 8MB flash, 240x320 non-touch display, 500mAh, CNY 119; screen size and GPIO count not published."
+          "note": "ESP32-C3, 8MB flash, 240x320 non-touch display, 500mAh, CNY 119; no motion sensor, screen size unpublished; Motion P-20 is listed separately."
         }
       },
       "sources": [
@@ -53242,6 +53242,191 @@
             "ble",
             "cores",
             "clock_mhz"
+          ]
+        }
+      ],
+      "data_status": "partial"
+    },
+    {
+      "id": "folotoy-ai-passport-motion",
+      "brand_id": "folotoy",
+      "name": "FoloToy AI Passport Motion (P-20)",
+      "name_zh": "AI Passport Motion",
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2026,
+      "url_official": "https://ai-passport.folotoy.cn/guides/p20/getting-started/",
+      "url_docs": "https://github.com/FoloToy/ai-passport",
+      "price": {
+        "min": 249,
+        "max": 249,
+        "currency": "CNY",
+        "channel": "FoloToy 官方",
+        "checked_at": "2026-12-26"
+      },
+      "soc": "esp32-c3",
+      "cores": 1,
+      "clock_mhz": 160,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": null,
+        "resolution": "240x320",
+        "touch": false,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": null,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": true,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": 60,
+        "w": 95,
+        "h": 8.5
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想给随身 AI 硬件加上倾斜、摇一摇体感玩法的人。",
+          "bad": "只想要电子名片，或不想为体感传感器多付钱。",
+          "note": "P-20 在 P-10 上加 QMI8658A 六轴传感器：重力迷宫、灵感摇签、羽球与赛车；定价 249 元，早鸟 139 元。屏尺寸与 GPIO 数未公布。"
+        },
+        "zh-Hant": {
+          "good": "想給隨身 AI 硬體加上傾斜、搖一搖體感玩法的人。",
+          "bad": "只想要電子名片，或不想為體感感測器多付錢。",
+          "note": "P-20 在 P-10 上加 QMI8658A 六軸感測器：重力迷宮、靈感搖籤、羽球與賽車；定價 249 元，早鳥 139 元。螢幕尺寸與 GPIO 數未公布。"
+        },
+        "en": {
+          "good": "A pocket AI badge that adds tilt and shake motion games.",
+          "bad": "You only want a digital badge, or won't pay for a motion sensor.",
+          "note": "The P-20 adds a QMI8658A 6-axis sensor to the P-10 for gravity maze, fortune sticks, badminton and racing; CNY 249 (early bird 139). Screen size and GPIO count still unpublished."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/FoloToy/ai-passport/blob/main/docs/reference/lewangdev/motion-input-games.zh_CN.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "imu"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/ai-passport/blob/main/docs/hardware-design/specifications.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "dimensions_mm",
+            "display",
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "wifi",
+            "ble",
+            "nfc",
+            "buttons",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "battery_charger",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "imu",
+            "tags",
+            "antenna"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/ai-passport/blob/main/docs/hardware-design/AI_HARDWARE_DEVELOPMENT_GUIDE.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "i2s",
+            "usb_native"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/ai-passport",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "display",
+            "buttons"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/socs/esp32-c3",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "cores",
+            "clock_mhz"
+          ]
+        },
+        {
+          "url": "https://ai-passport.folotoy.cn/guides/p20/getting-started/",
+          "type": "official-product",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "price",
+            "imu",
+            "buttons"
           ]
         }
       ],

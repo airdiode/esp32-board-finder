@@ -6,10 +6,10 @@
 
 ## 现在有什么
 
-- 13 个品牌、350 款开发板、11 款裸模组、141 件扩展模组（共 361 条板卡记录）。
+- 13 个品牌、351 款开发板、11 款裸模组、141 件扩展模组（共 362 条板卡记录）。
 - 六组功能筛选（35 个 chip，AND 组合）、扩展模组开关、facet 计数、搜索、8 种排序。
 - 独立 `/modules/` 扩展模组目录：90 件模组，按能力、连接器、品牌筛选，标注兼容板与官方来源。
-- 资料矩阵 `/matrix/`（三语）：索引 13 个厂商资料库，合计 3,620 条记录；离线库本体在 `libraries/`（1.4 GB，不进仓库）。说明见 `docs/MATRIX-AND-LIBRARIES.md`。
+- 资料矩阵 `/matrix/`（三语）：索引 13 个厂商资料库，合计 3,621 条记录；离线库本体在 `libraries/`（1.4 GB，不进仓库）。说明见 `docs/MATRIX-AND-LIBRARIES.md`。
 - 官方产品覆盖清单：`docs/COVERAGE.md`（按品牌记录盘点入口）；未收型号与下一轮优先级见 `docs/COVERAGE-GAPS.md`。
 - 交接与继续开发：`docs/HANDOFF.md`（当前状态、数据规则、下一批步骤）。
 - 每块板卡配本地 WebP 产品图（用户提供，来源记录在 `data/board-images.json`）；说明见 `docs/IMAGE-NOTES.md`。
@@ -129,7 +129,7 @@ grep -rho 'href="[^"]*libraries/[^"]*"' --include="*.html" . | grep -v '^./libra
 - 数据由人工整理，功能字段做了抽检，但没有逐页复核全部 356 条；`docs/SOURCES.md` 记录了批次、冲突与抽检方式。
 - 部分海外品牌价格为 USD 折算，不是官方人民币定价。
 - Waveshare / LilyGO / M5Stack 商店对脚本返回 403（Cloudflare），链接在浏览器中正常；`validate.py` 不把 403 当死链。
-- Lighthouse（移动端，gzip）：Performance 99 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈492 KB，gzip ≈41.5 KB。
+- Lighthouse（移动端，gzip）：Performance 99 / Accessibility 100 / Best Practices 96 / SEO 100；首页 ≈493 KB，gzip ≈41.6 KB。
 - 站点与 Espressif 及各厂商无隶属关系，品牌与商标归各自所有者。
 
 ## 许可

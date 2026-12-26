@@ -3610,6 +3610,16 @@
       "notes": "FoloToy 官网 MagicBox 产品图（M301 / ESP32-C5 版本共用）",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "folotoy-ai-passport-motion",
+      "file": "assets/img/boards/folotoy-ai-passport-motion.webp",
+      "source_page": "https://ai-passport.folotoy.cn/guides/p20/getting-started/",
+      "image_url": "https://cdn-passport.folotoy.cn/assets/guides/p20/p20-motion-front-live.webp",
+      "kind": "photo",
+      "notes": "FoloToy P-20 官方产品图（AI PASSPORT Motion Play 首页）",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

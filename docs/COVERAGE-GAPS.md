@@ -8,7 +8,7 @@
 
 ## 当前规模
 
-- 361 条板卡 = 350 款开发板 + 11 款裸模组
+- 362 条板卡 = 351 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 13 个品牌
 
@@ -26,7 +26,7 @@
 | Heltec | 18 | 0 | RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板、HT-M01S 网关未收 |
 | Unexpected Maker | 21 | 0 | 批次 84 补 FeatherS31[D] 与 Smart 6 Port USB Hub；余 RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、RGB Laser & Galvo 等屏/套件 |
 | Elecrow | 15 | 3 | 批次 84 补 CrowPanel Advance 7.0 与 9 吋 Home Assistant 屏；余 Advance 2.4–5.0、P4 系列 5/7/9/10.1、ThinkNode LoRa 五款、机械键盘 |
-| FoloToy | 5 | 0 | 2026-12-26 新品牌首入：AI Passport、小葵 2.0、旅伴博博（Bobo F-801）、MagicBox M09 / M301；毛绒玩具（Momo / Kumma / Fofo / Cactus）、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准/Mini/Ultra 套件未收（缺公开芯片规格或与 MagicBox 同源） |
+| FoloToy | 6 | 0 | 2026-12-26 新品牌首入：AI Passport（P-10）、AI Passport Motion（P-20，QMI8658A 六轴）、小葵 2.0、旅伴博博（Bobo F-801）、MagicBox M09 / M301；毛绒玩具（Momo / Kumma / Fofo / Cactus）、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准/Mini/Ultra 套件未收（缺公开芯片规格或与 MagicBox 同源） |
 
 ## 来源目录对照（12 个目录 → 品牌）
 

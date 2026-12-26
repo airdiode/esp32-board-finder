@@ -6,7 +6,7 @@
 
 ## 1. 这套东西是什么
 
-选板器本身（361 条板卡 / 141 件模组）只覆盖「我们要推荐的板子」；`libraries/` 是**另外 13 个厂商资料库的完整站点**：跨厂商的 Zephyr 索引、Waveshare / M5Stack / Elecrow 全目录、Heltec / LilyGO / SparkFun / Seeed / Adafruit / DFRobot / Unexpected Maker 的产品库。
+选板器本身（362 条板卡 / 141 件模组）只覆盖「我们要推荐的板子」；`libraries/` 是**另外 13 个厂商资料库的完整站点**：跨厂商的 Zephyr 索引、Waveshare / M5Stack / Elecrow 全目录、Heltec / LilyGO / SparkFun / Seeed / Adafruit / DFRobot / Unexpected Maker 的产品库。
 
 设计原则（用户明确要求，不要推翻）：
 
@@ -30,9 +30,9 @@
 | `heltec_product_library` | Heltec 产品资料库 | 85 | 234 MB | `index.html` |
 | `um_library` | Unexpected Maker 产品库 | 39 | 73 MB | `catalog/catalog.html` |
 | `seeed_xiao_catalog` | Seeed XIAO 目录 | 23 | 10 MB | `index.html` |
-| `folotoy_catalog` | FoloToy 产品资料库 | 9 | 1 MB | `index.html` |
+| `folotoy_catalog` | FoloToy 产品资料库 | 10 | 1 MB | `index.html` |
 
-合计 **3,620 条**记录、**≈1.4 GB**、12,576 个文件。元数据在 `data/matrix.json`（含 `count` / `size_mb` / `cover` / `brands` / `home`）。
+合计 **3,621 条**记录、**≈1.4 GB**、12,576 个文件。元数据在 `data/matrix.json`（含 `count` / `size_mb` / `cover` / `brands` / `home`）。
 
 ## 3. 文件在哪（两处副本）
 
@@ -133,14 +133,14 @@ DEPLOY_LIBRARIES=0 python3 tools/build.py
 第 13 个库 `libraries/folotoy_catalog/` 不是从 `~/Downloads/板子` 的旧快照裁剪来的，是
 2026-12-26 随 FoloToy 品牌入库一起新建的独立资料站：
 
-- 结构：`index.html`（三产品线 · 9 款产品卡片 + 参数速览）、`assets/style.css`、
-  `data/products.json`、`images/` 9 张官网产品图（676 KB，12 个文件）。
+- 结构：`index.html`（三产品线 · 10 款产品卡片 + 参数速览）、`assets/style.css`、
+  `data/products.json`、`images/` 10 张官网产品图（713 KB，13 个文件）。
 - 数据源：folotoy.com 官方产品页（`/zh/products/` 及 bobo / magicbox / fofo / panda / teddy）、
   docs.folotoy.com 文档、GitHub `FoloToy` 组织的公开 BSP 仓库、ai-passport.folotoy.cn。
-- 产品：AI Passport；AI 毛绒玩具 4 款（小葵 2.0、旅伴博博、熊猫萌萌、小熊乐乐 / Kumma）；
+- 产品：AI Passport 与 AI Passport Motion (P-20)；AI 毛绒玩具 4 款（小葵 2.0、旅伴博博、熊猫萌萌、小熊乐乐 / Kumma）；
   DIY 硬件 4 款（MagicBox、火火兔 G6 改造板、米兔 C1 改造板、八爪鱼电路板）。
 - 已经在 `tools/scan_matrix.py` 的 `ENTRIES` / `BRANDS` / `HOME` / `COUNT_JSON` 里登记；
-  `data/matrix.json` 里 `count: 9`、`unit: 款产品`、`brands: ["folotoy"]`、`home: folotoy.com/zh/products/`。
+  `data/matrix.json` 里 `count: 10`、`unit: 款产品`、`brands: ["folotoy"]`、`home: folotoy.com/zh/products/`。
 - 封面：`assets/img/matrix/folotoy_catalog.webp`（`scan_matrix.capture` 拍的 720×452 WebP）。
 
 其它 12 个库的原始快照与处理流水线不变（第 4 节）。FoloToy 库后续直接改 `index.html` 与

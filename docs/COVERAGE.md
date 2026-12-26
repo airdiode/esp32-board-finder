@@ -8,7 +8,7 @@
 
 ## 当前规模
 
-- 361 条板卡 = 350 款开发板 + 11 款裸模组
+- 362 条板卡 = 351 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 13 个品牌
 
@@ -32,11 +32,12 @@
 
 ## 补入：FoloToy（2026-12-26，第 13 个品牌）
 
-官方入口：https://folotoy.com/zh/products/ 。首入 5 款（详见 [FOLOTOY-2026-12-26.md](FOLOTOY-2026-12-26.md)）：
+官方入口：https://folotoy.com/zh/products/ 。首入 6 款（详见 [FOLOTOY-2026-12-26.md](FOLOTOY-2026-12-26.md)）：
 
 | 型号 | 主控 | 形态 | 来源 |
 |---|---|---|---|
 | AI Passport | ESP32-C3 · 8MB Flash，无 PSRAM | 可穿戴（240×320 屏、500mAh、¥119） | ai-passport 仓库 specifications + hardware guide |
+| AI Passport Motion (P-20) | ESP32-C3 · 8MB Flash，无 PSRAM | 可穿戴 + QMI8658A 六轴（¥249，早鸟 ¥139） | ai-passport 仓库 specs + motion 文档 + P-20 官方指南 |
 | 小葵 2.0 / Sunflower Buddy 2.0 | ESP32-S3 · 16MB Flash / 8MB PSRAM | 桌面 AI 陪伴（ES8311、4G、RTC、电机） | sunflower-buddy 仓库 specifications + BSP |
 | 旅伴博博 Bobo F-801 | ESP32-S3 · 16MB Flash / 8MB PSRAM | AI 毛绒玩具（NFC、4G、1500mAh） | bobo-buddy 仓库 BSP + 官方产品页 |
 | MagicBox M09 | ESP32-S3 · 16MB Flash | DIY 对话模块（HW2.1.0） | FoloToy/MagicBox manifest + m09 README |

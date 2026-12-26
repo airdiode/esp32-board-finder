@@ -207,9 +207,9 @@
     {
       "id": "folotoy_catalog",
       "name": "FoloToy 产品资料库",
-      "title": "FoloToy 产品资料库 · 9 款产品",
+      "title": "FoloToy 产品资料库 · 10 款产品",
       "entry": "libraries/folotoy_catalog/index.html",
-      "count": 9,
+      "count": 10,
       "unit": "款产品",
       "unit_key": "products",
       "scope": "FoloToy 全系产品：AI Passport、毛绒玩具、MagicBox 与改造板。",

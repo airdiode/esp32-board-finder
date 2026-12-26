@@ -360,3 +360,4 @@ html:not(.js) .card[data-id="folotoy-sunflower-buddy"] .card-media,.card[data-id
 html:not(.js) .card[data-id="folotoy-bobo"] .card-media,.card[data-id="folotoy-bobo"].in-view .card-media{background-image:url("img/boards/folotoy-bobo.webp")}
 html:not(.js) .card[data-id="folotoy-magicbox-m09"] .card-media,.card[data-id="folotoy-magicbox-m09"].in-view .card-media{background-image:url("img/boards/folotoy-magicbox-m09.webp")}
 html:not(.js) .card[data-id="folotoy-magicbox-m301"] .card-media,.card[data-id="folotoy-magicbox-m301"].in-view .card-media{background-image:url("img/boards/folotoy-magicbox-m301.webp")}
+html:not(.js) .card[data-id="folotoy-ai-passport-motion"] .card-media,.card[data-id="folotoy-ai-passport-motion"].in-view .card-media{background-image:url("img/boards/folotoy-ai-passport-motion.webp")}

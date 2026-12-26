@@ -8,16 +8,16 @@
 ## 1. 当前状态
 
 - 站点：纯静态 ESP32 选板器，三语（`/`、`/en/`、`/zh-hant/`）。
-- 板卡：**361 条** = 350 款开发板 + 11 款裸模组。
+- 板卡：**362 条** = 351 款开发板 + 11 款裸模组。
 - 扩展模组：**141 件**（其中 **123 件有产品图**）。
 - 品牌：13 个。
-- 构建产物：**1140 个**（361 板 × 三语 + `/matrix/`、`/modules/` 等页面）。
-- 首页：**492 KB / 41.5 KB gzip**。
+- 构建产物：**1143 个**（362 板 × 三语 + `/matrix/`、`/modules/` 等页面）。
+- 首页：**493 KB / 41.6 KB gzip**。
 - Lighthouse：**99 / 100 / 96 / 100**。
 - 数据校验：`validate.py` **0 error / 0 warning**。
-- 重复构建：`build.py --check` **1140 文件逐字节一致**。
+- 重复构建：`build.py --check` **1143 文件逐字节一致**。
 - 线上：GitHub Pages（`main` 根目录），**构建时必须 `DEPLOY_LIBRARIES=0`**，否则 960 个库链接指向本机路径。
-- 资料矩阵：`/matrix/` 三语索引 13 个厂商资料库（合计 3,620 条记录）。
+- 资料矩阵：`/matrix/` 三语索引 13 个厂商资料库（合计 3,621 条记录）。
 - 离线库：`libraries/` 13 个库、≈1.4 GB、12,576 个文件，**已 `.gitignore`，不上线**；原件在 `~/Downloads/板子`（4.9 GB，用户将移到移动硬盘）。
 
 ### 这不是“全量产品库”
@@ -28,7 +28,7 @@
 
 ```
 data/
-  boards.json          361 条板卡；含 sources、editorial、功能字段
+  boards.json          362 条板卡；含 sources、editorial、功能字段
   modules.json         141 件扩展模组（含可选 image 字段）
   module-images.json   123 条模组图记录
   module-thumbs.css    模组图样式（CSS 规则 124 条）
@@ -45,11 +45,11 @@ data/
   tools/layout-probe.html  开发用：同源 iframe 量各页在 360/390/768px 下的 scrollWidth 与越界元素（不参与构建）
   brands.json          13 品牌
   scenarios.json       8 个场景排序
-  board-images.json    361 条产品图记录
+  board-images.json    362 条产品图记录
   site.json            站点元信息
 assets/
   img/boards/*.webp    本地产品图（1000×750）
-  board-thumbs.css     卡片图 CSS，361 条规则
+  board-thumbs.css     卡片图 CSS，362 条规则
   filter.js            筛选/排序/卡片 feature 图标注入
   compare.js           对比候选池
   i18n/*.json          zh-Hans / zh-Hant / en
@@ -74,7 +74,7 @@ docs/
 
 - 只收 **ESP32 / ESP32-S3 / ESP32-C3/C5/C6/H2/P4** 等 ESP32 系列。
 - 非 ESP32（nRF52、RP2040、纯 Raspberry Pi HAT）**不入库**。
-- 每块板卡至少 **2 条 source**；当前 `validate.py` 要求 ≥80% 板卡至少有 2 条，实际已做到 338/361（Seeed 1、SparkFun 8、WeAct 2 仍是单一入口；LilyGO / M5Stack / Waveshare 均已补官方商店页作第二来源）。
+- 每块板卡至少 **2 条 source**；当前 `validate.py` 要求 ≥80% 板卡至少有 2 条，实际已做到 339/362（Seeed 1、SparkFun 8、WeAct 2 仍是单一入口；LilyGO / M5Stack / Waveshare 均已补官方商店页作第二来源）。
 - `sources[].covers` 必须覆盖所有非空关键字段；不能只写一个产品链接。
 - 价格是官方美元价折算的人民币参考区间，不是实时人民币售价。
 - `status` 可为 `active` / `legacy` / `discontinued`；EOL 型号要如实标注（例：ESP32-S3-DevKitM-1）。
@@ -99,7 +99,7 @@ docs/
 
 - `tools/import_module_images.py`：把模组产品图转成 1000×750 WebP 写入 `assets/img/modules/`，并回填 `modules.json` 的 `image`、`data/module-images.json` 与 `assets/module-thumbs.css`。无图的模组由构建输出 `.module-media.is-empty` 占位卡（斜纹 + 「暂无产品图」），后续补图只需再跑一次本脚本。`--trim` 是实验性的白边裁剪开关，默认关闭（对低对比度图会过裁）。
 - `tools/check-docs.py`：比对文档里的关键数字（板卡/模组/图片/CSS/产物数/首页体积/来源比例）与真实数据，不一致就退出码 1 —— 每批收尾跑一次，防止文档漂移。
-- `tools/validate.py`：开发板上限当前 **360**，当前 350；到 360 之前再调高，并保留“品牌至少 3 款”的规则。
+- `tools/validate.py`：开发板上限当前 **360**，当前 351；到 360 之前再调高，并保留“品牌至少 3 款”的规则。
 - 模组上限当前 **170**（当前 141），到 170 之前再调高。
 - 首页体积目前有空间；卡片 feature 图标由前端从 `#app-index` 注入，服务端不再输出图标按钮，不要改回全量 SSR 图标。
 

@@ -90,7 +90,7 @@
 | 84 | 2026-12-23 | 新品巡检（Waveshare、M5Stack、DFRobot、UM、WeAct、Espressif、Elecrow）+ SOCS 加 esp32-s31 | 21 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：350 款开发板 + 11 款裸模组 + 141 件扩展模组。
+合计：351 款开发板 + 11 款裸模组 + 141 件扩展模组。
 
 ## 3. 链接核对
 
@@ -330,11 +330,12 @@ Advance 2.4–7.0、ESP32-P4 5/7/9/10.1、ThinkNode G3/M5/M7、机械键盘等�
 
 ## 20. 批次 85：FoloToy 新品牌（2026-12-26）
 
-新品牌 `folotoy` 首入 5 款（`docs/FOLOTOY-2026-12-26.md` 有完整记录）：
+新品牌 `folotoy` 首入 6 款（`docs/FOLOTOY-2026-12-26.md` 有完整记录）：
 
 | id | 主控 | 来源 |
 |---|---|---|
 | `folotoy-ai-passport` | ESP32-C3 | ai-passport 仓库 `specifications.md` + `AI_HARDWARE_DEVELOPMENT_GUIDE.md` + README |
+| `folotoy-ai-passport-motion` | ESP32-C3 | ai-passport 仓库 `motion-input-games.zh_CN.md` + specs + P-20 官方指南（imu = 6-axis） |
 | `folotoy-sunflower-buddy` | ESP32-S3 | sunflower-buddy 仓库 `docs/hardware-design/specifications.md` + `docs/BSP.md` |
 | `folotoy-bobo` | ESP32-S3 | bobo-buddy 仓库 `docs/BSP.md` + folotoy.com/zh/products/bobo/ |
 | `folotoy-magicbox-m09` | ESP32-S3 | FoloToy/MagicBox 仓库 `boards/manifest.json` + `boards/m09-s3-hw210/README.md` |
@@ -342,8 +343,8 @@ Advance 2.4–7.0、ESP32-P4 5/7/9/10.1、ThinkNode G3/M5/M7、机械键盘等�
 
 - 上游：folotoy.com/zh/products/（总览）、docs.folotoy.com（八爪鱼 / G6 / Mitu 教程）、GitHub `FoloToy` 组织（ai-passport、MagicBox、sunflower-buddy、bobo-buddy 的 BSP 与硬件文档）、ai-passport.folotoy.cn。
 - 芯片公共字段（cores / clock_mhz / wifi / ble）用 Espressif 对应 SoC 官方页补：C3 1 核 160MHz、S3 2 核 240MHz、C5 1 核 240MHz；Wi-Fi/BLE 值照 SoC 页。
-- AI Passport 的 119 元来自 FoloToy 官方公众号 2026-09-30 起售价文章（`sources[].type=official-product`）；MagicBox $99 取官网产品页折算 700–720 元；其余 3 款没有可靠公开价 → `price: null`。
-- 缺且留 null 的：`psram_mb`（MagicBox M09 / M301 的 sdkconfig 开了 SPIRAM 但没写容量）、`dimensions_mm`、`gpio`、`operating_temp_c` 等 → 5 款都 `data_status: partial`，note 里写明缺什么。
+- AI Passport 的 119 元来自 FoloToy 官方公众号 2026-09-30 起售价文章（`sources[].type=official-product`）；P-20 的定价 249 元 / 早鸟 139 元来自官方定价（用户确认，已写入 editorial.note）；MagicBox $99 取官网产品页折算 700–720 元；其余 3 款没有可靠公开价 → `price: null`。
+- 缺且留 null 的：`psram_mb`（MagicBox M09 / M301 的 sdkconfig 开了 SPIRAM 但没写容量）、`dimensions_mm`、`gpio`、`operating_temp_c` 等 → 6 款都 `data_status: partial`，note 里写明缺什么。
 - 口径：AI Passport 标准款没有运动传感器（官方 spec 原文 "Standard includes neither sensor"）→ `imu: none`；M09 有 LIS3DH 三轴加速度计，但枚举只有 6/9 轴 → `imu: null` 并在 note 提；内置电池没有外接电池口 → `battery_connector: none`。
 - 没入库：毛绒玩具 Momo / Kumma / Fofo / Cactus、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准 / Mini / Ultra 套件（缺公开芯片规格，或与 MagicBox 同源）；已记在 COVERAGE-GAPS。
 

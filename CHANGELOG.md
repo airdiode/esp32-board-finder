@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-26 · v1.3.3
+
+### 补 AI Passport Motion (P-20)：六轴体感版
+
+- 新板卡 `folotoy-ai-passport-motion`（FoloToy AI Passport Motion，P-20）：ESP32-C3 · 8MB Flash · 无 PSRAM · 240×320 屏 · 3 键 · ES8311 · 500mAh · 60×95×8.5mm，与 P-10 同模；差别是 **QMI8658A 六轴传感器**（`imu: 6-axis`）。
+- 定价 249 元、早鸟 139 元写进 note 与 price（CNY 249）；新增来源：ai-passport 仓库 `motion-input-games.zh_CN.md`（Motion 版 / 标准版对比）+ P-20 官方指南。
+- 原 `folotoy-ai-passport` 的 editorial.note 改为「标准版无体感传感器，Motion P-20 另列」；P-10 的 good/bad 文案不变。
+- 资料库 `folotoy_catalog` 加 P-20 卡片：9 → **10 款产品**、新增 `images/ai-passport-motion.webp`（53 KB）、封面重拍；`data/matrix.json` 合计 3,620 → **3,621 条**。
+- 计数：板卡 361 → **362**（开发板 350 → **351**），产物 1140 → **1143**，首页 493 KB（gzip 41.6），图片 / CSS 362，≥2 来源 339/362。
+- `validate.py` 0 error、`build.py --check` 1143 文件一致、`check-docs.py` docs OK。
+
 ## 2026-12-26 · v1.3.2
 
 ### 新品牌 FoloToy：5 款板卡 + 第 13 个资料库
