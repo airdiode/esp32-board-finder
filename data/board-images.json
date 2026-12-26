@@ -3560,6 +3560,56 @@
       "notes": "Elecrow official product image",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "folotoy-ai-passport",
+      "file": "assets/img/boards/folotoy-ai-passport.webp",
+      "source_page": "https://folotoy.com/zh/products/",
+      "image_url": "https://folotoy.com/images/brand/passport.webp",
+      "kind": "render",
+      "notes": "FoloToy 官网产品图（透明外壳 AI Passport）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "folotoy-sunflower-buddy",
+      "file": "assets/img/boards/folotoy-sunflower-buddy.webp",
+      "source_page": "https://folotoy.com/zh/products/",
+      "image_url": "https://folotoy.com/images/brand/sunflower.webp",
+      "kind": "photo",
+      "notes": "FoloToy 官网产品图（小葵 2.0）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "folotoy-bobo",
+      "file": "assets/img/boards/folotoy-bobo.webp",
+      "source_page": "https://folotoy.com/zh/products/bobo/",
+      "image_url": "https://folotoy.com/images/bobo/product/bobo-full-set.webp",
+      "kind": "photo",
+      "notes": "FoloToy 官网产品图（旅伴博博 F-801 套装）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "folotoy-magicbox-m09",
+      "file": "assets/img/boards/folotoy-magicbox-m09.webp",
+      "source_page": "https://github.com/FoloToy/MagicBox/blob/main/docs/images/magicbox.png",
+      "image_url": "https://raw.githubusercontent.com/FoloToy/MagicBox/main/docs/images/magicbox.png",
+      "kind": "photo",
+      "notes": "FoloToy MagicBox GitHub 仓库产品图（M09 / ESP32-S3 硬件）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "folotoy-magicbox-m301",
+      "file": "assets/img/boards/folotoy-magicbox-m301.webp",
+      "source_page": "https://folotoy.com/zh/products/magicbox/",
+      "image_url": "https://folotoy.com/images/brand/magicbox.webp",
+      "kind": "render",
+      "notes": "FoloToy 官网 MagicBox 产品图（M301 / ESP32-C5 版本共用）",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

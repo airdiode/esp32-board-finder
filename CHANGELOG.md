@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-12-26 · v1.3.2
+
+### 新品牌 FoloToy：5 款板卡 + 第 13 个资料库
+
+- 新品牌 `folotoy`：`data/brands.json` 加品牌介绍（2023 · 上海）；`tools/lib.py` 的 `BRANDS` 加 `folotoy`（12 → 13 个）；`tools/validate.py` 的品牌数校验改为对齐 `lib.BRANDS`。
+- 5 款板卡：`folotoy-ai-passport`（ESP32-C3）、`folotoy-sunflower-buddy`（小葵 2.0，ESP32-S3）、`folotoy-bobo`（旅伴博博 F-801，ESP32-S3）、`folotoy-magicbox-m09`（ESP32-S3）、`folotoy-magicbox-m301`（ESP32-C5）。
+- 新资料库 `libraries/folotoy_catalog/`：9 款产品（AI Passport、4 款毛绒玩具、4 款 DIY 硬件）的独立资料页 + `data/products.json` + 9 张官网图 + 封面 `assets/img/matrix/folotoy_catalog.webp`；`data/matrix.json` 13 个库、合计 3,620 条记录。`tools/scan_matrix.py` 的 `ENTRIES` / `BRANDS` / `HOME` / `COUNT_JSON` 与 `tools/check-docs.py` 的 `LABEL` 同步登记。
+- 数据：板卡 356 → **361**（开发板 345 → **350**，裸模组仍 11）；产物 1122 → **1140**；首页 486 → **492 KB**（gzip 41.0 → 41.5 KB）；图片 / CSS 356 → **361**；≥2 来源 333 → **338/361**；缺价 35 → 38。
+- 5 张 1000×750 WebP 走 `import_images_manifest.py`；`board-images.json` 与 `board-thumbs.css` 只用 `html:not(.js) …,.card[data-id=…].in-view` 双选式规则。
+- 文档：HANDOFF / COVERAGE / COVERAGE-GAPS / SOURCES §20 / BATCH-PROGRESS 85 / 验收记录 / DATA / MATRIX-AND-LIBRARIES / DATA-QUALITY；新增 `docs/FOLOTOY-2026-12-26.md`。
+- 校验：`validate.py` 0 error、`build.py --check` 1140 文件逐字节一致、`check-docs.py` docs OK。
+
 ## 2026-12-23 · v1.3.1
 
 ### fix: 屏幕形状归类（圆形被记成方形）

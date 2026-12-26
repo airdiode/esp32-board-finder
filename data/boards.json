@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "dataset_updated": "2026-12-23",
-  "count": 356,
+  "dataset_updated": "2026-12-26",
+  "count": 361,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -52459,6 +52459,793 @@
         "channel": "Elecrow 官方店（USD 折算）",
         "checked_at": "2026-12-23"
       }
+    },
+    {
+      "id": "folotoy-ai-passport",
+      "brand_id": "folotoy",
+      "name": "FoloToy AI Passport",
+      "name_zh": "AI Passport",
+      "type": "enclosed",
+      "status": "active",
+      "released_year": 2026,
+      "url_official": "https://ai-passport.folotoy.cn/",
+      "url_docs": "https://github.com/FoloToy/ai-passport",
+      "price": {
+        "min": 119,
+        "max": 119,
+        "currency": "CNY",
+        "channel": "FoloToy 官方（2026-10 起售价）",
+        "checked_at": "2026-12-26"
+      },
+      "soc": "esp32-c3",
+      "cores": 1,
+      "clock_mhz": 160,
+      "flash_mb": 8,
+      "psram_mb": 0,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": false,
+      "zigbee": false,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": null,
+        "resolution": "240x320",
+        "touch": false,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "none",
+      "rtc": null,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": true,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": 3,
+      "dimensions_mm": {
+        "l": 60,
+        "w": 95,
+        "h": 8.5
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想找一张能反复刷固件、带屏带电池的随身 AI 硬件。",
+          "bad": "需要摄像头、触摸屏或更强算力的项目。",
+          "note": "ESP32-C3、8MB Flash，240×320 非触摸屏，500mAh，119 元；屏尺寸与 GPIO 数未公布。"
+        },
+        "zh-Hant": {
+          "good": "想找一張能反覆刷固件、帶螢幕帶電池的隨身 AI 硬體。",
+          "bad": "需要攝影機、觸控螢幕或更強算力的專案。",
+          "note": "ESP32-C3、8MB Flash，240×320 非觸控螢幕，500mAh，119 元；螢幕尺寸與 GPIO 數未公布。"
+        },
+        "en": {
+          "good": "A pocket-sized open wearable you can reflash, with screen and battery.",
+          "bad": "Cameras, touchscreens or heavier compute.",
+          "note": "ESP32-C3, 8MB flash, 240x320 non-touch display, 500mAh, CNY 119; screen size and GPIO count not published."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/FoloToy/ai-passport/blob/main/docs/hardware-design/specifications.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "dimensions_mm",
+            "display",
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "wifi",
+            "ble",
+            "nfc",
+            "buttons",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "battery_charger",
+            "usb_ports",
+            "usb_types",
+            "vin_range",
+            "imu",
+            "tags",
+            "antenna"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/ai-passport/blob/main/docs/hardware-design/AI_HARDWARE_DEVELOPMENT_GUIDE.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "i2s",
+            "usb_native"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/ai-passport",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "display",
+            "buttons"
+          ]
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyMjcwMzUxOA==&mid=2247486226&idx=1&sn=5f34f0697c427474eeca216536b98e30",
+          "type": "official-product",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "price"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/socs/esp32-c3",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "cores",
+            "clock_mhz"
+          ]
+        }
+      ],
+      "data_status": "partial"
+    },
+    {
+      "id": "folotoy-sunflower-buddy",
+      "brand_id": "folotoy",
+      "name": "Sunflower Buddy 2.0",
+      "name_zh": "小葵 2.0",
+      "type": "enclosed",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://folotoy.com/zh/products/",
+      "url_docs": "https://github.com/FoloToy/sunflower-buddy",
+      "price": null,
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "4.2",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": null,
+      "usb_types": [],
+      "usb_native": null,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": null,
+      "usb_pd": null,
+      "solar": null,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": null,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": null,
+      "rtc": true,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": null,
+      "poe": false,
+      "cellular": true,
+      "buttons": 4,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": null,
+      "ecosystem": [],
+      "tags": [
+        "audio-ready",
+        "battery-ready",
+        "interface-rich"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想给桌面添一盆能对话、会摇头的 AI 向日葵陪伴玩具。",
+          "bad": "需要屏幕，或想要低功耗长续航的项目。",
+          "note": "ESP32-S3、16MB Flash、8MB PSRAM、ES8311、4G；有电机、RTC、RGB；无屏，价格与尺寸未公布。"
+        },
+        "zh-Hant": {
+          "good": "想給桌面添一盆能對話、會搖頭的 AI 向日葵陪伴玩具。",
+          "bad": "需要螢幕，或想要低功耗長續航的專案。",
+          "note": "ESP32-S3、16MB Flash、8MB PSRAM、ES8311、4G；有馬達、RTC、RGB；無螢幕，價格與尺寸未公布。"
+        },
+        "en": {
+          "good": "A desk sunflower companion that talks, nods and moves.",
+          "bad": "You need a screen, or want very low-power week-long battery life.",
+          "note": "ESP32-S3, 16MB flash, 8MB PSRAM, ES8311, 4G LTE, motor, RTC and RGB; no screen; price and size not published."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/FoloToy/sunflower-buddy/blob/main/docs/hardware-design/specifications.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "wifi",
+            "ble",
+            "audio_codec",
+            "mic",
+            "speaker",
+            "buttons",
+            "rtc",
+            "cellular",
+            "battery_charger",
+            "i2s",
+            "tags",
+            "dimensions_mm",
+            "antenna"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/sunflower-buddy/blob/main/docs/BSP.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "i2s",
+            "rtc",
+            "cellular",
+            "buttons"
+          ]
+        },
+        {
+          "url": "https://folotoy.com/zh/products/",
+          "type": "official-product",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "wifi",
+            "cellular"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/socs/esp32-s3",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "cores",
+            "clock_mhz"
+          ]
+        }
+      ],
+      "data_status": "partial"
+    },
+    {
+      "id": "folotoy-bobo",
+      "brand_id": "folotoy",
+      "name": "Bobo F-801",
+      "name_zh": "旅伴博博",
+      "type": "enclosed",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://folotoy.com/zh/products/bobo/",
+      "url_docs": "https://github.com/FoloToy/bobo-buddy",
+      "price": null,
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": null,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": null,
+      "usb_pd": null,
+      "solar": null,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": null,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": null,
+      "rtc": null,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": true,
+      "ir": false,
+      "haptic": true,
+      "poe": false,
+      "cellular": true,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": null,
+      "ecosystem": [],
+      "tags": [
+        "audio-ready",
+        "battery-ready",
+        "interface-rich"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想给孩子一款能聊博物馆展品、摸头有反馈的随身 AI 玩偶。",
+          "bad": "需要屏幕，或想要开放 GPIO 扩展的项目。",
+          "note": "ESP32-S3、16MB Flash、8MB PSRAM、ES8311、NFC、4G、1500mAh；尺寸与价格未公布。"
+        },
+        "zh-Hant": {
+          "good": "想給孩子一款能聊博物館展品、摸頭有回饋的隨身 AI 玩偶。",
+          "bad": "需要螢幕，或想要開放 GPIO 擴充的專案。",
+          "note": "ESP32-S3、16MB Flash、8MB PSRAM、ES8311、NFC、4G、1500mAh；尺寸與價格未公布。"
+        },
+        "en": {
+          "good": "A travel plush for kids that talks about museum exhibits and reacts to touch.",
+          "bad": "A screen, or open GPIO expansion.",
+          "note": "ESP32-S3, 16MB flash, 8MB PSRAM, ES8311, NFC, 4G LTE, 1500mAh; size and price not published."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/FoloToy/bobo-buddy/blob/main/docs/BSP.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "audio_codec",
+            "mic",
+            "speaker",
+            "i2s",
+            "nfc",
+            "haptic",
+            "cellular",
+            "buttons",
+            "battery_charger",
+            "tags",
+            "dimensions_mm",
+            "antenna"
+          ]
+        },
+        {
+          "url": "https://folotoy.com/zh/products/bobo/",
+          "type": "official-product",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "wifi",
+            "cellular",
+            "usb_ports",
+            "usb_types"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/socs/esp32-s3",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "cores",
+            "clock_mhz",
+            "ble"
+          ]
+        }
+      ],
+      "data_status": "partial"
+    },
+    {
+      "id": "folotoy-magicbox-m09",
+      "brand_id": "folotoy",
+      "name": "MagicBox M09",
+      "name_zh": null,
+      "type": "kit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://folotoy.com/zh/products/magicbox/",
+      "url_docs": "https://github.com/FoloToy/MagicBox",
+      "price": {
+        "min": 700,
+        "max": 720,
+        "currency": "CNY",
+        "channel": "FoloToy 官网（USD 折算）",
+        "checked_at": "2026-12-26"
+      },
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": null,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": null,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": null,
+      "vin_range": null,
+      "usb_pd": null,
+      "solar": null,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": null,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": null,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": null,
+      "poe": false,
+      "cellular": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": null,
+      "ecosystem": [],
+      "tags": [
+        "audio-ready",
+        "battery-ready",
+        "interface-rich"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想把 AI 语音对话塞进毛绒玩具或旧玩具里的 DIY 玩家。",
+          "bad": "需要屏幕、摄像头或独立大算力的项目。",
+          "note": "ESP32-S3（M09，HW2.1.0），16MB Flash，PSRAM 容量未标注；I2S 麦克风、喇叭、旋钮；$99 含 1 个月会员。"
+        },
+        "zh-Hant": {
+          "good": "想把 AI 語音對話塞進絨毛玩具或舊玩具裡的 DIY 玩家。",
+          "bad": "需要螢幕、攝影機或獨立大算力的專案。",
+          "note": "ESP32-S3（M09，HW2.1.0），16MB Flash，PSRAM 容量未標註；I2S 麥克風、喇叭、旋鈕；$99 含 1 個月會員。"
+        },
+        "en": {
+          "good": "Makers who want to add AI voice chat to a plush or an old toy.",
+          "bad": "A screen, camera or standalone heavy compute.",
+          "note": "ESP32-S3 (M09, HW2.1.0), 16MB flash, PSRAM size undocumented; I2S mic, speaker, knob; $99 with one month membership."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/FoloToy/MagicBox/blob/main/boards/manifest.json",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "speaker",
+            "buttons",
+            "tags",
+            "dimensions_mm",
+            "antenna"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/MagicBox/blob/main/boards/m09-s3-hw210/README.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "i2s",
+            "mic",
+            "speaker",
+            "buttons"
+          ]
+        },
+        {
+          "url": "https://folotoy.com/zh/products/magicbox/",
+          "type": "official-product",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "price",
+            "usb_ports",
+            "usb_types"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/socs/esp32-s3",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "cores",
+            "clock_mhz",
+            "wifi",
+            "ble"
+          ]
+        }
+      ],
+      "data_status": "partial"
+    },
+    {
+      "id": "folotoy-magicbox-m301",
+      "brand_id": "folotoy",
+      "name": "MagicBox M301",
+      "name_zh": null,
+      "type": "kit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://folotoy.com/zh/products/magicbox/",
+      "url_docs": "https://github.com/FoloToy/MagicBox",
+      "price": null,
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": null,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": null,
+      "usb_types": [],
+      "usb_native": null,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": true,
+      "vin_range": null,
+      "usb_pd": null,
+      "solar": null,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": null,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": null,
+      "rtc": true,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": null,
+      "poe": false,
+      "cellular": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": null,
+      "ecosystem": [],
+      "tags": [
+        "audio-ready",
+        "battery-ready",
+        "interface-rich"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "想用 ESP32-C5 做 AI 语音玩具模块、要 RTC 与电源管理的玩家。",
+          "bad": "需要屏幕或双核性能的项目。",
+          "note": "ESP32-C5（M301），16MB Flash，ES8311、BM8563 RTC、AXP2101；PSRAM 容量与价格未标注。"
+        },
+        "zh-Hant": {
+          "good": "想用 ESP32-C5 做 AI 語音玩具模組、要 RTC 與電源管理的玩家。",
+          "bad": "需要螢幕或雙核性能的專案。",
+          "note": "ESP32-C5（M301），16MB Flash，ES8311、BM8563 RTC、AXP2101；PSRAM 容量與價格未標註。"
+        },
+        "en": {
+          "good": "ESP32-C5 voice-toy builders who want an RTC and power management.",
+          "bad": "A display, or dual-core performance.",
+          "note": "ESP32-C5 (M301), 16MB flash, ES8311, BM8563 RTC, AXP2101; PSRAM size and price not listed."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://github.com/FoloToy/MagicBox/blob/main/boards/manifest.json",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "i2s",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "rtc",
+            "battery_charger",
+            "buttons",
+            "tags",
+            "dimensions_mm",
+            "antenna"
+          ]
+        },
+        {
+          "url": "https://github.com/FoloToy/MagicBox/blob/main/boards/m301-c5-rtc-v1-5g/HARDWARE.md",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "soc",
+            "i2s",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "rtc",
+            "battery_charger",
+            "buttons"
+          ]
+        },
+        {
+          "url": "https://www.espressif.com/en/products/socs/esp32-c5",
+          "type": "official-doc",
+          "checked_at": "2026-12-26",
+          "covers": [
+            "wifi",
+            "ble",
+            "cores",
+            "clock_mhz"
+          ]
+        }
+      ],
+      "data_status": "partial"
     }
   ]
 }

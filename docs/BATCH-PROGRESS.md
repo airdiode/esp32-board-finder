@@ -83,6 +83,7 @@
 | 82 | 2026-12-05 | **收口：推送 + 部署 + 文档** | `DEPLOY_LIBRARIES=0` 把库链接改指官网；新增 `docs/MATRIX-AND-LIBRARIES.md`；仓库 public + Pages 上线；HANDOFF/README/CHANGELOG 定稿 | ✅ 线上 13 页全 200 |
 | 83 | 2026-12-05 | heltec_library（RadioCore / WSL / HaLow）+ um_library 精选数据 | 11 款开发板：Wireless Stick Lite V3、RadioCore RC32 / RCC6、HT-HC33 V2；EdgeS3[D]、OMGS3、FeatherS3 Neo、TinyWATCH S3、BLING!、TinyS2、TinyPICO Nano V4。板卡 324 → **335**，产物 1026 → **1059** | ✅ 0 error
 | 84 | 2026-12-23 | 新品巡检（2026-12-22 报告）→ 21 款：Waveshare 7（S31-Zero / S31-4.3C / S3-RLCD-4.2C / C5-1.54 / C5-2.73 / C6-2.73 / P4-POE）、M5Stack 4（M5StampC6 / M5StampS3 Mini / 两款 AtomS3R Chatbot）、DFRobot 2（C5 N16R8 / C5-U N16R8）、UM 2（FeatherS31[D] / Smart 6 Port USB Hub）、WeAct 1（ESP32-S31-A）、Espressif 3（ESP-Mosaico / S31-CoreBoard-1 / S31-Korvo-1）、Elecrow 2（CrowPanel Advance 7.0 / 9inch HA Panel）；`SOCS` 加 `esp32-s31`，开发板上限 340→360、usb_ports 上限 4→8 | ✅ 0 error；板卡 335→**356**，产物 1059→**1122** |
+| 85 | 2026-12-26 | 新品牌 **FoloToy** + 第 13 个资料库 | 5 款：AI Passport（ESP32-C3）、小葵 2.0 / Sunflower Buddy 2.0（S3）、旅伴博博 Bobo F-801（S3）、MagicBox M09（S3）、MagicBox M301（C5）；板卡 356 → **361**（开发板 345 → 350），产物 1122 → **1140**；新库 `folotoy_catalog` 9 款产品 | ✅ 0 error |
 
 ### 批次 31 剩余清单（Adafruit）
 

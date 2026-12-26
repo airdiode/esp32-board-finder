@@ -191,8 +191,8 @@ def main():
     modules = modules_data.get("modules", [])
     brand_ids = [b["id"] for b in brands]
 
-    if len(brand_ids) != 12 or set(brand_ids) != set(lib.BRANDS):
-        r.err("brands", "must contain exactly the 12 brand ids from Appendix B")
+    if len(brand_ids) != len(lib.BRANDS) or set(brand_ids) != set(lib.BRANDS):
+        r.err("brands", f"must contain exactly the {len(lib.BRANDS)} brand ids from Appendix B")
     for b in brands:
         for k in ("id", "name", "name_zh", "name_hant", "founded", "hq", "url", "color", "intro"):
             if k not in b:

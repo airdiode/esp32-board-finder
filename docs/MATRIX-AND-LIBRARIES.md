@@ -1,12 +1,12 @@
-# 资料矩阵与 12 个离线资料库
+# 资料矩阵与 13 个离线资料库
 
-> 记录 `/matrix/` 索引页、`libraries/` 里 12 个厂商资料站的处理过程与当前状态。
-> 最后核对：2026-12-05（收口当天）。
+> 记录 `/matrix/` 索引页、`libraries/` 里 13 个厂商资料站的处理过程与当前状态。
+> 最后核对：2026-12-26（新增 FoloToy 资料库）。
 > 相关代码：`tools/scan_matrix.py`、`prune_libraries.py`、`audit_libraries.py`、`flatten_libraries.py`、`inject_matrix_backlink.py`。
 
 ## 1. 这套东西是什么
 
-选板器本身（324 条板卡 / 141 件模组）只覆盖「我们要推荐的板子」；`libraries/` 是**另外 12 个厂商资料库的完整站点**：跨厂商的 Zephyr 索引、Waveshare / M5Stack / Elecrow 全目录、Heltec / LilyGO / SparkFun / Seeed / Adafruit / DFRobot / Unexpected Maker 的产品库。
+选板器本身（361 条板卡 / 141 件模组）只覆盖「我们要推荐的板子」；`libraries/` 是**另外 13 个厂商资料库的完整站点**：跨厂商的 Zephyr 索引、Waveshare / M5Stack / Elecrow 全目录、Heltec / LilyGO / SparkFun / Seeed / Adafruit / DFRobot / Unexpected Maker 的产品库。
 
 设计原则（用户明确要求，不要推翻）：
 
@@ -14,7 +14,7 @@
 - **我们只做索引**：`/matrix/` 是一张索引页，指向各库；库内只保留「看图 + 检索 + 跳官网」，不承载资料的深水区。
 - **要看资料去官网**：PDF、数据手册、原理图、Wiki 正文都已移除，链接指向厂商站点。
 
-## 2. 12 个库一览
+## 2. 13 个库一览
 
 | 库目录 | 名称 | 条目 | 体积 | 入口 |
 |---|---|---:|---:|---|
@@ -30,14 +30,15 @@
 | `heltec_product_library` | Heltec 产品资料库 | 85 | 234 MB | `index.html` |
 | `um_library` | Unexpected Maker 产品库 | 39 | 73 MB | `catalog/catalog.html` |
 | `seeed_xiao_catalog` | Seeed XIAO 目录 | 23 | 10 MB | `index.html` |
+| `folotoy_catalog` | FoloToy 产品资料库 | 9 | 1 MB | `index.html` |
 
-合计 **3,611 条**记录、**≈1.4 GB**、12,609 个文件。元数据在 `data/matrix.json`（含 `count` / `size_mb` / `cover` / `brands` / `home`）。
+合计 **3,620 条**记录、**≈1.4 GB**、12,576 个文件。元数据在 `data/matrix.json`（含 `count` / `size_mb` / `cover` / `brands` / `home`）。
 
 ## 3. 文件在哪（两处副本）
 
 | 位置 | 内容 | 状态 |
 |---|---|---|
-| `libraries/`（仓库内） | 12 个库的**网页化**版本，1.4 GB | **被 `.gitignore` 排除，不上线** |
+| `libraries/`（仓库内） | 13 个库的**网页化**版本，1.4 GB | **被 `.gitignore` 排除，不上线** |
 | `~/Downloads/板子/`（仓库外） | 原始资料 4.9 GB / 31,461 个文件，含已删掉的 PDF、`_raw`、脚本 | 用户会拷到移动硬盘备用 |
 
 两者关系：`libraries/` 是从 `~/Downloads/板子` **克隆**（`cp -cR`，APFS 写时复制）后裁剪出来的；原件当时因沙箱限制无法删除，所以还在。原件被移走后，`libraries/` 是唯一的「网页版」，原件是唯一的「资料版」。
@@ -47,7 +48,7 @@
 ## 4. 处理流水线（按顺序）
 
 ```bash
-# 1) 从 12 个库扫描元数据 + 拍封面（读 libraries/，写 data/matrix.json）
+# 1) 从 13 个库扫描元数据 + 拍封面（读 libraries/，写 data/matrix.json）
 python3 tools/scan_matrix.py --covers
 
 # 2) 删掉非网页文件，并把「产品文档」区块、卡片徽标、页头统计一起拿掉
@@ -90,7 +91,7 @@ DEPLOY_LIBRARIES=0 python3 tools/build.py --check
 
 `DEPLOY_LIBRARIES=0` 时：
 
-- `/matrix/` 12 张卡片的链接改为 `data/matrix.json` 的 `home` 字段（各厂商官网）。
+- `/matrix/` 13 张卡片的链接改为 `data/matrix.json` 的 `home` 字段（各厂商官网）。
 - 板卡页、品牌页的「厂家资料库」按钮改为品牌官网（`data/brands.json` 的 `url`）。
 
 本地想看离线库（例如继续裁剪/补图）：
@@ -124,5 +125,23 @@ DEPLOY_LIBRARIES=0 python3 tools/build.py
 - **没有托管离线库**：1.4 GB 只在本地。若之后想让人在线访问，建议放 Cloudflare Pages / 对象存储，构建时把 `matrix.json` 的 `entry` 换成绝对基址，代码无需改。
 - **zephyr_catalog 未收缩**：仍带 1,449 个板卡详情页（14 MB）。若要它也「只留列表」，需要先给 1,215 块板建立官方页映射（跨 100+ 厂商，工作量不小）。
 - **Heltec 两个库内容高度重叠**（`heltec_library` 85 款 / `heltec_product_library` 85 款，一个偏 Wiki、一个偏产品图）。矩阵页同时列了两个，是否合并由用户决定。
-- **封面截图**在 `assets/img/matrix/`（12 张 720×452 WebP，280 KB），重拍要跑 `scan_matrix.py --covers`。
+- **封面截图**在 `assets/img/matrix/`（13 张 720×452 WebP，约 300 KB），重拍要跑 `scan_matrix.py --covers`。
 - **库内文案**已被改动过（去掉了「文档/离线归档/可直接下载」等描述）。若原件恢复，这些改动会一起被覆盖，需要重跑流水线。
+
+## 8. FoloToy 资料库（2026-12-26 新建）
+
+第 13 个库 `libraries/folotoy_catalog/` 不是从 `~/Downloads/板子` 的旧快照裁剪来的，是
+2026-12-26 随 FoloToy 品牌入库一起新建的独立资料站：
+
+- 结构：`index.html`（三产品线 · 9 款产品卡片 + 参数速览）、`assets/style.css`、
+  `data/products.json`、`images/` 9 张官网产品图（676 KB，12 个文件）。
+- 数据源：folotoy.com 官方产品页（`/zh/products/` 及 bobo / magicbox / fofo / panda / teddy）、
+  docs.folotoy.com 文档、GitHub `FoloToy` 组织的公开 BSP 仓库、ai-passport.folotoy.cn。
+- 产品：AI Passport；AI 毛绒玩具 4 款（小葵 2.0、旅伴博博、熊猫萌萌、小熊乐乐 / Kumma）；
+  DIY 硬件 4 款（MagicBox、火火兔 G6 改造板、米兔 C1 改造板、八爪鱼电路板）。
+- 已经在 `tools/scan_matrix.py` 的 `ENTRIES` / `BRANDS` / `HOME` / `COUNT_JSON` 里登记；
+  `data/matrix.json` 里 `count: 9`、`unit: 款产品`、`brands: ["folotoy"]`、`home: folotoy.com/zh/products/`。
+- 封面：`assets/img/matrix/folotoy_catalog.webp`（`scan_matrix.capture` 拍的 720×452 WebP）。
+
+其它 12 个库的原始快照与处理流水线不变（第 4 节）。FoloToy 库后续直接改 `index.html` 与
+`data/products.json` 即可，不用再跑 prune/flatten 流水线。

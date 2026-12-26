@@ -355,3 +355,8 @@ html:not(.js) .card[data-id="espressif-esp32-s31-function-coreboard-1"] .card-me
 html:not(.js) .card[data-id="espressif-esp32-s31-korvo-1"] .card-media,.card[data-id="espressif-esp32-s31-korvo-1"].in-view .card-media{background-image:url("img/boards/espressif-esp32-s31-korvo-1.webp")}
 html:not(.js) .card[data-id="elecrow-crowpanel-advance-7-0"] .card-media,.card[data-id="elecrow-crowpanel-advance-7-0"].in-view .card-media{background-image:url("img/boards/elecrow-crowpanel-advance-7-0.webp")}
 html:not(.js) .card[data-id="elecrow-9inch-home-assistant-control-panel"] .card-media,.card[data-id="elecrow-9inch-home-assistant-control-panel"].in-view .card-media{background-image:url("img/boards/elecrow-9inch-home-assistant-control-panel.webp")}
+html:not(.js) .card[data-id="folotoy-ai-passport"] .card-media,.card[data-id="folotoy-ai-passport"].in-view .card-media{background-image:url("img/boards/folotoy-ai-passport.webp")}
+html:not(.js) .card[data-id="folotoy-sunflower-buddy"] .card-media,.card[data-id="folotoy-sunflower-buddy"].in-view .card-media{background-image:url("img/boards/folotoy-sunflower-buddy.webp")}
+html:not(.js) .card[data-id="folotoy-bobo"] .card-media,.card[data-id="folotoy-bobo"].in-view .card-media{background-image:url("img/boards/folotoy-bobo.webp")}
+html:not(.js) .card[data-id="folotoy-magicbox-m09"] .card-media,.card[data-id="folotoy-magicbox-m09"].in-view .card-media{background-image:url("img/boards/folotoy-magicbox-m09.webp")}
+html:not(.js) .card[data-id="folotoy-magicbox-m301"] .card-media,.card[data-id="folotoy-magicbox-m301"].in-view .card-media{background-image:url("img/boards/folotoy-magicbox-m301.webp")}

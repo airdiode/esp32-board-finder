@@ -28,7 +28,7 @@
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
 | `id` | str | ✓ | 全局唯一，kebab-case，只含 `[a-z0-9-]`；用于 URL，不随改名变化 |
-| `brand_id` | enum | ✓ | 12 个品牌之一，见 §5 |
+| `brand_id` | enum | ✓ | 13 个品牌之一，见 §5 |
 | `name` | str | ✓ | 厂商型号原文 |
 | `name_zh` | str/null | ✓ | 中文名；没有就 `null` |
 | `type` | enum | ✓ | `devkit` / `module` / `kit` / `enclosed` |
@@ -131,7 +131,7 @@
 | 字段 | 类型 | 必填 | 说明 |
 |---|---|---|---|
 | `id` | str | ✓ | kebab-case 唯一 |
-| `brand_id` | enum | ✓ | 12 个品牌之一 |
+| `brand_id` | enum | ✓ | 13 个品牌之一 |
 | `name` | str | ✓ | 官方名称 |
 | `provides` | array | ✓ | 功能键，至少 1 项 |
 | `connector` | enum | ✓ | `m5bus` / `grove` / `qwiic` / `stemma` / `xiao` / `featherwing` / `crowtail` / `gravity` / `headers-soldered` |
@@ -169,7 +169,7 @@
 
 ## 5. 品牌与场景
 
-12 个 `brand_id`：`espressif`、`m5stack`、`seeed`、`lilygo`、`dfrobot`、`adafruit`、`waveshare`、`sparkfun`、`weact`、`heltec`、`unexpected-maker`、`elecrow`。
+13 个 `brand_id`：`espressif`、`m5stack`、`seeed`、`lilygo`、`dfrobot`、`adafruit`、`waveshare`、`sparkfun`、`weact`、`heltec`、`unexpected-maker`、`elecrow`、`folotoy`。
 
 `scenarios.json` 的 `prefer` 是加权 token，不是硬条件。支持：
 `tag:<tag>`、`feature:<key>`、`max-price:<n>`、`min-gpio:<n>`、`min-adc:<n>`、`min-psram:<n>`、`soc:<soc>`、`not:<feature>`、`antenna:<value>`。

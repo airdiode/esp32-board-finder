@@ -8,9 +8,9 @@
 
 ## 当前规模
 
-- 356 条板卡 = 345 款开发板 + 11 款裸模组
+- 361 条板卡 = 350 款开发板 + 11 款裸模组
 - 141 件扩展模组
-- 12 个品牌
+- 13 个品牌
 
 | 品牌 | 开发板记录 | 官方盘点入口 |
 |---|---:|---|
@@ -26,8 +26,23 @@
 | Heltec | 18 | https://heltec.org/products/ |
 | Unexpected Maker | 21 | https://www.unexpectedmaker.com/ |
 | Elecrow | 15 | https://www.elecrow.com/ |
+| FoloToy | 5 | https://folotoy.com/zh/products/ |
 
 模组记录按品牌：M5Stack 30、Seeed 17、Adafruit 17、SparkFun 16、DFRobot 7、Elecrow 3。
+
+## 补入：FoloToy（2026-12-26，第 13 个品牌）
+
+官方入口：https://folotoy.com/zh/products/ 。首入 5 款（详见 [FOLOTOY-2026-12-26.md](FOLOTOY-2026-12-26.md)）：
+
+| 型号 | 主控 | 形态 | 来源 |
+|---|---|---|---|
+| AI Passport | ESP32-C3 · 8MB Flash，无 PSRAM | 可穿戴（240×320 屏、500mAh、¥119） | ai-passport 仓库 specifications + hardware guide |
+| 小葵 2.0 / Sunflower Buddy 2.0 | ESP32-S3 · 16MB Flash / 8MB PSRAM | 桌面 AI 陪伴（ES8311、4G、RTC、电机） | sunflower-buddy 仓库 specifications + BSP |
+| 旅伴博博 Bobo F-801 | ESP32-S3 · 16MB Flash / 8MB PSRAM | AI 毛绒玩具（NFC、4G、1500mAh） | bobo-buddy 仓库 BSP + 官方产品页 |
+| MagicBox M09 | ESP32-S3 · 16MB Flash | DIY 对话模块（HW2.1.0） | FoloToy/MagicBox manifest + m09 README |
+| MagicBox M301 | ESP32-C5 · 16MB Flash | DIY 对话模块（HW2.1.0 C5 版） | MagicBox manifest + m301 HARDWARE |
+
+未收：毛绒玩具 Momo / Kumma / Fofo / Cactus、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准 / Mini / Ultra 套件（缺公开芯片规格）。
 
 ## 补入：Seeed XIAO Display Gadgets
 

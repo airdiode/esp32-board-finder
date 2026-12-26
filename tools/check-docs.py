@@ -57,7 +57,7 @@ mod_by = collections.Counter(m['brand_id'] for m in modules)
 LABEL = {'espressif': 'Espressif', 'm5stack': 'M5Stack', 'seeed': 'Seeed', 'lilygo': 'LilyGO',
          'dfrobot': 'DFRobot', 'adafruit': 'Adafruit', 'waveshare': 'Waveshare',
          'sparkfun': 'SparkFun', 'weact': 'WeAct', 'heltec': 'Heltec',
-         'unexpected-maker': 'Unexpected Maker', 'elecrow': 'Elecrow'}
+         'unexpected-maker': 'Unexpected Maker', 'elecrow': 'Elecrow', 'folotoy': 'FoloToy'}
 brand_bad = []
 gap_text = open('docs/COVERAGE-GAPS.md', encoding='utf-8').read()
 for bid, label in LABEL.items():

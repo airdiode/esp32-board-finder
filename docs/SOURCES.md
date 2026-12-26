@@ -90,7 +90,7 @@
 | 84 | 2026-12-23 | 新品巡检（Waveshare、M5Stack、DFRobot、UM、WeAct、Espressif、Elecrow）+ SOCS 加 esp32-s31 | 21 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：345 款开发板 + 11 款裸模组 + 141 件扩展模组。
+合计：350 款开发板 + 11 款裸模组 + 141 件扩展模组。
 
 ## 3. 链接核对
 
@@ -327,4 +327,23 @@ Advance 2.4–7.0、ESP32-P4 5/7/9/10.1、ThinkNode G3/M5/M7、机械键盘等�
 - CoreMatrix 用的是 **ESP32-C61**，原 `SOCS` 枚举没有这颗，前面几轮一直跳过了它。这轮把 `esp32-c61` 加进枚举与三语标签，前端芯片筛选自动出现新选项，没有为了绕过校验把它写成 esp32-c6。
 - 其余三款：AtomS3R-M12（OV3660 + M12 镜头座）、Atom Voice（PICO-D4 + PDM 麦 + 0.8W）、StickC-Plus SE（PICO-D4 + 1.14" 屏 + 120mAh）。
 - 尺寸/厚度 M5Stack 没写的一律留空；"16×16 点阵"没有冒充成 `display`（它不是可寻址像素屏，而是 TM1680 驱动的白光矩阵）。
+
+## 20. 批次 85：FoloToy 新品牌（2026-12-26）
+
+新品牌 `folotoy` 首入 5 款（`docs/FOLOTOY-2026-12-26.md` 有完整记录）：
+
+| id | 主控 | 来源 |
+|---|---|---|
+| `folotoy-ai-passport` | ESP32-C3 | ai-passport 仓库 `specifications.md` + `AI_HARDWARE_DEVELOPMENT_GUIDE.md` + README |
+| `folotoy-sunflower-buddy` | ESP32-S3 | sunflower-buddy 仓库 `docs/hardware-design/specifications.md` + `docs/BSP.md` |
+| `folotoy-bobo` | ESP32-S3 | bobo-buddy 仓库 `docs/BSP.md` + folotoy.com/zh/products/bobo/ |
+| `folotoy-magicbox-m09` | ESP32-S3 | FoloToy/MagicBox 仓库 `boards/manifest.json` + `boards/m09-s3-hw210/README.md` |
+| `folotoy-magicbox-m301` | ESP32-C5 | MagicBox `boards/m301-c5-rtc-v1-5g/HARDWARE.md` + Espressif ESP32-C5 SoC 页 |
+
+- 上游：folotoy.com/zh/products/（总览）、docs.folotoy.com（八爪鱼 / G6 / Mitu 教程）、GitHub `FoloToy` 组织（ai-passport、MagicBox、sunflower-buddy、bobo-buddy 的 BSP 与硬件文档）、ai-passport.folotoy.cn。
+- 芯片公共字段（cores / clock_mhz / wifi / ble）用 Espressif 对应 SoC 官方页补：C3 1 核 160MHz、S3 2 核 240MHz、C5 1 核 240MHz；Wi-Fi/BLE 值照 SoC 页。
+- AI Passport 的 119 元来自 FoloToy 官方公众号 2026-09-30 起售价文章（`sources[].type=official-product`）；MagicBox $99 取官网产品页折算 700–720 元；其余 3 款没有可靠公开价 → `price: null`。
+- 缺且留 null 的：`psram_mb`（MagicBox M09 / M301 的 sdkconfig 开了 SPIRAM 但没写容量）、`dimensions_mm`、`gpio`、`operating_temp_c` 等 → 5 款都 `data_status: partial`，note 里写明缺什么。
+- 口径：AI Passport 标准款没有运动传感器（官方 spec 原文 "Standard includes neither sensor"）→ `imu: none`；M09 有 LIS3DH 三轴加速度计，但枚举只有 6/9 轴 → `imu: null` 并在 note 提；内置电池没有外接电池口 → `battery_connector: none`。
+- 没入库：毛绒玩具 Momo / Kumma / Fofo / Cactus、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准 / Mini / Ultra 套件（缺公开芯片规格，或与 MagicBox 同源）；已记在 COVERAGE-GAPS。
 

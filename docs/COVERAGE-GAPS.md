@@ -8,9 +8,9 @@
 
 ## 当前规模
 
-- 356 条板卡 = 345 款开发板 + 11 款裸模组
+- 361 条板卡 = 350 款开发板 + 11 款裸模组
 - 141 件扩展模组
-- 12 个品牌
+- 13 个品牌
 
 | 品牌 | 开发板 | 模组 | 已知未收/待核对（示例，不是全部） |
 |---|---:|---:|---|
@@ -26,6 +26,7 @@
 | Heltec | 18 | 0 | RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板、HT-M01S 网关未收 |
 | Unexpected Maker | 21 | 0 | 批次 84 补 FeatherS31[D] 与 Smart 6 Port USB Hub；余 RGB Touch Mini、Light Crystals Kit、Omni Controller、W.O.P.R.、RGB Laser & Galvo 等屏/套件 |
 | Elecrow | 15 | 3 | 批次 84 补 CrowPanel Advance 7.0 与 9 吋 Home Assistant 屏；余 Advance 2.4–5.0、P4 系列 5/7/9/10.1、ThinkNode LoRa 五款、机械键盘 |
+| FoloToy | 5 | 0 | 2026-12-26 新品牌首入：AI Passport、小葵 2.0、旅伴博博（Bobo F-801）、MagicBox M09 / M301；毛绒玩具（Momo / Kumma / Fofo / Cactus）、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准/Mini/Ultra 套件未收（缺公开芯片规格或与 MagicBox 同源） |
 
 ## 来源目录对照（12 个目录 → 品牌）
 
@@ -41,7 +42,7 @@
 | `sparkfun_esp32_library` | SparkFun | 14 板 + 18 模组 |
 | `um_library` | Unexpected Maker | 12 板 |
 | `waveshare_catalog` | Waveshare | 66 板 + 34 模组 |
-| `zephyr_catalog` | 交叉核对源（1215 条板级定义） | 反查缺口，补 5 款 Waveshare；其余 ESP32 板属 Olimex / Wemos / Kincony / Makerfabs 等**不在 12 个品牌内**，按范围规则不收 |
+| `zephyr_catalog` | 交叉核对源（1215 条板级定义） | 反查缺口，补 5 款 Waveshare；其余 ESP32 板属 Olimex / Wemos / Kincony / Makerfabs 等**不在 13 个品牌内**，按范围规则不收 |
 | `vendor` | —— | 是 pdfplumber / Pillow 等 Python 依赖，**不是品牌资料**，跳过 |
 | `bookmark_cleanup` | —— | 浏览器书签（`bookmarks.tsv`），**不是品牌资料**，跳过 |
 

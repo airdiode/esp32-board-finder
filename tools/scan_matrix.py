@@ -58,7 +58,8 @@ BRANDS = {
     ],
     "adafruit_esp32_library": [
         "adafruit"
-    ]
+    ],
+    "folotoy_catalog": ["folotoy"]
 }
 
 # vendor site to fall back on when libraries/ is not deployed
@@ -75,6 +76,7 @@ HOME = {
     "sparkfun_esp32_library": "https://www.sparkfun.com/categories/305",
     "um_library": "https://www.unexpectedmaker.com/",
     "adafruit_esp32_library": "https://www.adafruit.com/category/845",
+    "folotoy_catalog": "https://folotoy.com/zh/products/",
 }
 
 # dir -> (display name, entry page inside the dir, one-line scope, unit, catalog json, key path)
@@ -88,6 +90,7 @@ COUNT_JSON = {
     "sparkfun_esp32_library": ("catalog/catalog.json", "items"),
     "um_library": ("products_data.json", None),
     "adafruit_esp32_library": ("data/list.json", None),
+    "folotoy_catalog": ("data/products.json", "products"),
 }
 
 # which picker brand ids each library covers (empty = cross-vendor index)
@@ -125,7 +128,8 @@ BRANDS = {
     ],
     "adafruit_esp32_library": [
         "adafruit"
-    ]
+    ],
+    "folotoy_catalog": ["folotoy"]
 }
 
 # dir -> (display name, entry page inside the dir, one-line scope, unit)
@@ -154,6 +158,8 @@ ENTRIES = [
      "Unexpected Maker 全系（ESP32 为主）。", "款产品"),
     ("adafruit_esp32_library", "Adafruit ESP32 产品目录", "build/catalog.html",
      "Adafruit ESP32 相关板卡与 STEMMA QT 模组。", "款产品"),
+    ("folotoy_catalog", "FoloToy 产品资料库", "index.html",
+     "FoloToy 全系产品：AI Passport、毛绒玩具、MagicBox 与改造板。", "款产品"),
 ]
 
 

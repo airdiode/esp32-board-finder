@@ -7,7 +7,11 @@
       "name_zh": "乐鑫",
       "name_hant": "樂鑫",
       "founded": 2008,
-      "hq": {"zh-Hans": "中国上海", "zh-Hant": "中國上海", "en": "Shanghai, China"},
+      "hq": {
+        "zh-Hans": "中国上海",
+        "zh-Hant": "中國上海",
+        "en": "Shanghai, China"
+      },
       "url": "https://www.espressif.com/",
       "color": "#E64A3B",
       "intro": {
@@ -22,7 +26,11 @@
       "name_zh": "明栈 M5Stack",
       "name_hant": "明棧 M5Stack",
       "founded": 2017,
-      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "hq": {
+        "zh-Hans": "中国深圳",
+        "zh-Hant": "中國深圳",
+        "en": "Shenzhen, China"
+      },
       "url": "https://m5stack.com/",
       "color": "#1B4D8F",
       "intro": {
@@ -37,7 +45,11 @@
       "name_zh": "矽递 Seeed",
       "name_hant": "矽遞 Seeed",
       "founded": 2008,
-      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "hq": {
+        "zh-Hans": "中国深圳",
+        "zh-Hant": "中國深圳",
+        "en": "Shenzhen, China"
+      },
       "url": "https://www.seeedstudio.com/",
       "color": "#0B7A5A",
       "intro": {
@@ -52,7 +64,11 @@
       "name_zh": "LilyGO",
       "name_hant": "LilyGO",
       "founded": 2017,
-      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "hq": {
+        "zh-Hans": "中国深圳",
+        "zh-Hant": "中國深圳",
+        "en": "Shenzhen, China"
+      },
       "url": "https://lilygo.cc/",
       "color": "#7A3A8F",
       "intro": {
@@ -67,7 +83,11 @@
       "name_zh": "达尔闻 DFRobot",
       "name_hant": "達爾聞 DFRobot",
       "founded": 2010,
-      "hq": {"zh-Hans": "中国上海", "zh-Hant": "中國上海", "en": "Shanghai, China"},
+      "hq": {
+        "zh-Hans": "中国上海",
+        "zh-Hant": "中國上海",
+        "en": "Shanghai, China"
+      },
       "url": "https://www.dfrobot.com/",
       "color": "#C25A1F",
       "intro": {
@@ -82,7 +102,11 @@
       "name_zh": "Adafruit",
       "name_hant": "Adafruit",
       "founded": 2005,
-      "hq": {"zh-Hans": "美国纽约", "zh-Hant": "美國紐約", "en": "New York, USA"},
+      "hq": {
+        "zh-Hans": "美国纽约",
+        "zh-Hant": "美國紐約",
+        "en": "New York, USA"
+      },
       "url": "https://www.adafruit.com/",
       "color": "#8A1C1C",
       "intro": {
@@ -97,7 +121,11 @@
       "name_zh": "微雪 Waveshare",
       "name_hant": "微雪 Waveshare",
       "founded": 2006,
-      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "hq": {
+        "zh-Hans": "中国深圳",
+        "zh-Hant": "中國深圳",
+        "en": "Shenzhen, China"
+      },
       "url": "https://www.waveshare.com/",
       "color": "#1F5FA8",
       "intro": {
@@ -112,7 +140,11 @@
       "name_zh": "SparkFun",
       "name_hant": "SparkFun",
       "founded": 2003,
-      "hq": {"zh-Hans": "美国科罗拉多州博尔德", "zh-Hant": "美國科羅拉多州博爾德", "en": "Boulder, Colorado, USA"},
+      "hq": {
+        "zh-Hans": "美国科罗拉多州博尔德",
+        "zh-Hant": "美國科羅拉多州博爾德",
+        "en": "Boulder, Colorado, USA"
+      },
       "url": "https://www.sparkfun.com/",
       "color": "#B02020",
       "intro": {
@@ -127,7 +159,11 @@
       "name_zh": "微行 WeAct",
       "name_hant": "微行 WeAct",
       "founded": 2019,
-      "hq": {"zh-Hans": "中国广东", "zh-Hant": "中國廣東", "en": "Guangdong, China"},
+      "hq": {
+        "zh-Hans": "中国广东",
+        "zh-Hant": "中國廣東",
+        "en": "Guangdong, China"
+      },
       "url": "https://www.weactstudio.com/",
       "color": "#3B5B8C",
       "intro": {
@@ -142,7 +178,11 @@
       "name_zh": "海特 Heltec",
       "name_hant": "海特 Heltec",
       "founded": 2014,
-      "hq": {"zh-Hans": "中国成都", "zh-Hant": "中國成都", "en": "Chengdu, China"},
+      "hq": {
+        "zh-Hans": "中国成都",
+        "zh-Hant": "中國成都",
+        "en": "Chengdu, China"
+      },
       "url": "https://heltec.org/",
       "color": "#0E6E6E",
       "intro": {
@@ -157,7 +197,11 @@
       "name_zh": "Unexpected Maker",
       "name_hant": "Unexpected Maker",
       "founded": 2019,
-      "hq": {"zh-Hans": "澳大利亚", "zh-Hant": "澳洲", "en": "Australia"},
+      "hq": {
+        "zh-Hans": "澳大利亚",
+        "zh-Hant": "澳洲",
+        "en": "Australia"
+      },
       "url": "https://unexpectedmaker.com/",
       "color": "#5A5A1F",
       "intro": {
@@ -172,13 +216,36 @@
       "name_zh": "Elecrow",
       "name_hant": "Elecrow",
       "founded": 2014,
-      "hq": {"zh-Hans": "中国深圳", "zh-Hant": "中國深圳", "en": "Shenzhen, China"},
+      "hq": {
+        "zh-Hans": "中国深圳",
+        "zh-Hant": "中國深圳",
+        "en": "Shenzhen, China"
+      },
       "url": "https://www.elecrow.com/",
       "color": "#A85A00",
       "intro": {
         "zh-Hans": "2014 年成立于深圳，CrowPanel 系列把 ESP32-S3 与 2.8–7 英寸触摸屏、外壳、电池做成整机，Crowtail 是它的四针扩展接口。适合做面板式交互原型，屏幕尺寸选择多。",
         "zh-Hant": "2014 年成立於深圳，CrowPanel 系列把 ESP32-S3 與 2.8–7 吋觸控螢幕、外殼、電池做成整機，Crowtail 是它的四針擴充介面。適合做面板式互動原型，螢幕尺寸選擇多。",
         "en": "Founded in Shenzhen in 2014. CrowPanel turns an ESP32-S3 into a finished unit with a 2.8–7 inch touchscreen, enclosure and battery; Crowtail is its four-pin expansion interface. It suits panel-style interaction prototypes, with several screen sizes."
+      }
+    },
+    {
+      "id": "folotoy",
+      "name": "FoloToy",
+      "name_zh": "FoloToy",
+      "name_hant": "FoloToy",
+      "founded": 2023,
+      "hq": {
+        "zh-Hans": "中国上海",
+        "zh-Hant": "中國上海",
+        "en": "Shanghai, China"
+      },
+      "url": "https://folotoy.com/",
+      "color": "#E0612C",
+      "intro": {
+        "zh-Hans": "2023 年起家于上海，把 ESP32 语音对话能力做进毛绒玩具与桌面伙伴：MagicBox 是能塞进旧玩具的对话模块，AI Passport 是可刷固件的可穿戴硬件。",
+        "zh-Hant": "2023 年起家於上海，把 ESP32 語音對話能力做進絨毛玩具與桌面夥伴：MagicBox 是能塞進舊玩具的對話模組，AI Passport 是可刷固件的可穿戴硬體。",
+        "en": "Shanghai-based since 2023, putting ESP32 voice dialogue into plush toys and desktop companions: MagicBox is the conversation module you can put inside an old toy, and AI Passport is a reflashable wearable hardware."
       }
     }
   ]
