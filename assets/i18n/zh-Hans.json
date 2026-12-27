@@ -658,6 +658,7 @@
     "tft": "TFT",
     "eink": "墨水屏",
     "lcd": "LCD",
+    "dtype_none": "无屏幕",
     "spi": "SPI",
     "i2c": "I2C",
     "rgb": "RGB",

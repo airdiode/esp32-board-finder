@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-27 · v1.3.4
+
+### feat: 屏幕类型筛选增加「无屏幕」
+
+- `assets/filter.js`：`DTYPES` 加 `none`，新增 `dtypeLabel()`；已选条件条与「去掉后能恢复最多结果」的建议都显示「无屏幕」。
+- `tools/build.py`：「更多条件 → 屏幕类型」现在有 5 个复选项（OLED / TFT / 电子墨水屏 / LCD / 无屏幕）；索引里每板的 `dt` 对无屏板从 `null` 改成 `"none"`，这样筛选能命中。
+- i18n 新键 `enum.dtype_none`：无屏幕 / 無螢幕 / No screen。
+- URL：`?dtype=none` → 171 张（默认不含 11 个裸模组；勾「包含需另购的扩展模组」后 182）；`?dtype=oled,none` → 209（同一条件内 OR）。
+- 首页 493 → 494 KB（gzip 41.6 不变）；产物 1143 不变。
+- 校验：`validate.py` 0 error、`build.py --check` 1143 文件一致、`check-docs.py` docs OK。
+
 ## 2026-12-26 · v1.3.3
 
 ### 补 AI Passport Motion (P-20)：六轴体感版

@@ -89,6 +89,13 @@ def enum_label(lang, value):
     return t(lang, f"enum.{value}") if value not in (None, "") else t(lang, "common.no_data")
 
 
+def dtype_label(lang, value):
+    """Label for the screen-type filter. 'none' means a board with no screen."""
+    if value == "none":
+        return t(lang, "enum.dtype_none")
+    return enum_label(lang, value)
+
+
 def type_label(lang, value):
     return t(lang, f"type.{value}") if value else t(lang, "common.no_data")
 
@@ -362,8 +369,8 @@ def more_panel(lang):
         for s in lib.DISPLAY_SHAPES
     )
     dtype_checks = "".join(
-        f'<label class="check"><input type="checkbox" data-dtype value="{s}"><span>{esc(t(lang, "enum." + s))}</span></label>'
-        for s in lib.DISPLAY_TYPES if s != "none"
+        f'<label class="check"><input type="checkbox" data-dtype value="{s}"><span>{esc(dtype_label(lang, s))}</span></label>'
+        for s in [x for x in lib.DISPLAY_TYPES if x != "none"] + ["none"]
     )
     scenario_opts = f'<option value="">{esc(t(lang, "more.any_scenario"))}</option>' + "".join(
         f'<option value="{esc(s["id"])}">{esc(t(lang, s["title_i18n"]))}</option>'
@@ -582,7 +589,7 @@ def build_index(lang):
             "p": lib.price_of(b), "f": b.get("flash_mb"), "r": b.get("psram_mb"),
             "g": b.get("gpio"), "z": lib.longest_edge(b), "y": b.get("released_year"),
             "on": on, "m": modkeys, "sh": (b.get("display") or {}).get("shape"),
-            "dt": (b.get("display") or {}).get("type") if (b.get("display") or {}).get("type") not in (None, "none") else None,
+            "dt": (b.get("display") or {}).get("type") or None,
             "temp": [tval["min"], tval["max"]] if tval and tval.get("min") is not None else None,
             "d": 1 if b.get("url_docs") else 0,
             "q": normalize(search),

@@ -658,6 +658,7 @@
     "tft": "TFT",
     "eink": "E-ink",
     "lcd": "LCD",
+    "dtype_none": "No screen",
     "spi": "SPI",
     "i2c": "I2C",
     "rgb": "RGB",

@@ -4,8 +4,9 @@ import { stateWithModules } from './modules.js';
 
 const SORTS = ['recommended', 'price_asc', 'price_desc', 'features', 'gpio', 'flash', 'year', 'brand'];
 const SHAPES = ['rect', 'square', 'circle'];
-const DTYPES = ['oled', 'tft', 'eink', 'lcd'];
+const DTYPES = ['oled', 'tft', 'eink', 'lcd', 'none'];
 const normalize = (s) => String(s || '').toLowerCase().replace(/[\s\-_/]+/g, '');
+const dtypeLabel = (s) => (s === 'none' ? t('enum.dtype_none') : t('enum.' + s));
 
 export async function init() {
   await loadI18n();
@@ -263,7 +264,7 @@ export async function init() {
     for (const b of state.brand) items.push(['brand', b, brandLabel(b)]);
     for (const s of state.soc) items.push(['soc', s, t('enum.' + s)]);
     for (const s of state.shape) items.push(['shape', s, t('enum.shape_' + s)]);
-    for (const s of state.dtype) items.push(['dtype', s, t('enum.' + s)]);
+    for (const s of state.dtype) items.push(['dtype', s, dtypeLabel(s)]);
     if (state.price != null) items.push(['price', String(state.price), '≤ ¥' + state.price]);
     if (state.size != null) items.push(['size', String(state.size), '≤ ' + state.size + ' mm']);
     if (state.temp) items.push(['temp', 'industrial', t('more.temp_industrial')]);
@@ -310,7 +311,7 @@ export async function init() {
     for (const b of state.brand) candidates.push(['brand', b, brandLabel(b)]);
     for (const s of state.soc) candidates.push(['soc', s, t('enum.' + s)]);
     for (const s of state.shape) candidates.push(['shape', s, t('enum.shape_' + s)]);
-    for (const s of state.dtype) candidates.push(['dtype', s, t('enum.' + s)]);
+    for (const s of state.dtype) candidates.push(['dtype', s, dtypeLabel(s)]);
     if (state.price != null) candidates.push(['price', String(state.price), '≤ ¥' + state.price]);
     if (state.size != null) candidates.push(['size', String(state.size), '≤ ' + state.size + ' mm']);
     if (state.temp) candidates.push(['temp', 'industrial', t('more.temp_industrial')]);
