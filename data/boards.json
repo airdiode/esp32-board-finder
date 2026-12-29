@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2.0",
-  "dataset_updated": "2026-12-26",
-  "count": 362,
+  "dataset_updated": "2026-12-29",
+  "count": 367,
   "boards": [
     {
       "id": "espressif-esp32-c3-devkitm-1",
@@ -53431,6 +53431,737 @@
         }
       ],
       "data_status": "partial"
+    },
+    {
+      "id": "waveshare-esp32-c5-touch-amoled-1-8",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-C5-Touch-AMOLED-1.8",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-C5-Touch-AMOLED-1.8/",
+      "url_docs": "https://docs.waveshare.net/ESP32-C5-Touch-AMOLED-1.8/",
+      "soc": "esp32-c5",
+      "cores": 1,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n/ax",
+        "5GHz"
+      ],
+      "ble": "5.0",
+      "thread": true,
+      "zigbee": true,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "oled",
+        "size_in": 1.8,
+        "resolution": "368x448",
+        "touch": true,
+        "interface": "qspi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": 45.2,
+        "w": 37.6,
+        "h": 15.0
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 1.8 英寸 368×448 AMOLED 触屏、C5 双频 Wi-Fi 6 的小板。",
+          "bad": "需要外放喇叭或更大屏幕的项目。",
+          "note": "未标价；16MB Flash + 8MB PSRAM；ES8311 音频、六轴、RTC、TF、MX1.25 电池；带外壳 37.6×45.2×15mm。"
+        },
+        "zh-Hant": {
+          "good": "要 1.8 英寸 368×448 AMOLED 觸控螢幕、C5 雙頻 Wi-Fi 6 的小板。",
+          "bad": "需要外放喇叭或更大螢幕的專案。",
+          "note": "未標價；16MB Flash + 8MB PSRAM；ES8311 音訊、六軸、RTC、TF、MX1.25 電池；帶外殼 37.6×45.2×15mm。"
+        },
+        "en": {
+          "good": "A small C5 board with a 1.8-inch 368x448 AMOLED touchscreen and dual-band Wi-Fi 6.",
+          "bad": "You need a speaker, or a larger screen.",
+          "note": "No listed price; 16MB flash, 8MB PSRAM, ES8311 audio, 6-axis IMU, RTC, TF card, MX1.25 battery; 37.6x45.2x15mm with case."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-C5-Touch-AMOLED-1.8/",
+          "type": "official-doc",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "display",
+            "flash_mb",
+            "psram_mb",
+            "soc",
+            "wifi",
+            "ble",
+            "thread",
+            "zigbee",
+            "usb_native",
+            "usb_ports",
+            "usb_types",
+            "battery_connector",
+            "battery_charger",
+            "vin_range",
+            "sd_card",
+            "i2s",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "imu",
+            "rtc",
+            "buttons",
+            "dimensions_mm",
+            "antenna",
+            "cores",
+            "clock_mhz",
+            "tags"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-C5-Touch-AMOLED-1.8.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "price": null
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-5",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-P4-WIFI6-Touch-LCD-3.5",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-P4-WIFI6-Touch-LCD-3.5/",
+      "url_docs": "https://docs.waveshare.net/ESP32-P4-WIFI6-Touch-LCD-3.5/",
+      "soc": "esp32-p4",
+      "cores": 2,
+      "clock_mhz": 400,
+      "flash_mb": 16,
+      "psram_mb": 32,
+      "wifi": [
+        "802.11b/g/n/ax"
+      ],
+      "ble": "5.0",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 2,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": true,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 3.5,
+        "resolution": "320x480",
+        "touch": true,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311",
+      "imu": null,
+      "rtc": null,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "camera-ready",
+        "battery-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 3.5 英寸 320×480 触屏 + OV5647 摄像头的 ESP32-P4 视觉开发板。",
+          "bad": "想用低价小屏方案，或只想跑 Arduino 的玩家。",
+          "note": "未标价；16MB Flash + 32MB PSRAM，ESP32-C6 协处理器给 Wi-Fi 6；ES8311、AXP2101、MX1.25、TF。"
+        },
+        "zh-Hant": {
+          "good": "要 3.5 英寸 320×480 觸控螢幕 + OV5647 攝影機的 ESP32-P4 視覺開發板。",
+          "bad": "想用低價小螢幕方案，或只想跑 Arduino 的玩家。",
+          "note": "未標價；16MB Flash + 32MB PSRAM，ESP32-C6 協處理器提供 Wi-Fi 6；ES8311、AXP2101、MX1.25、TF。"
+        },
+        "en": {
+          "good": "An ESP32-P4 vision board with a 3.5-inch 320x480 touchscreen and an OV5647 camera.",
+          "bad": "A cheap small-screen build, or an Arduino-first workflow.",
+          "note": "No listed price; P4 dual-core, 16MB flash, 32MB PSRAM, ESP32-C6 Wi-Fi 6 co-processor, ES8311, AXP2101, MX1.25, TF."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-P4-WIFI6-Touch-LCD-3.5/",
+          "type": "official-doc",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "display",
+            "flash_mb",
+            "psram_mb",
+            "soc",
+            "wifi",
+            "ble",
+            "usb_ports",
+            "usb_types",
+            "usb_native",
+            "battery_connector",
+            "battery_charger",
+            "vin_range",
+            "sd_card",
+            "camera",
+            "i2s",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "buttons",
+            "antenna",
+            "cores",
+            "clock_mhz",
+            "dimensions_mm",
+            "tags"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-P4-WIFI6-Touch-LCD-3.5.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "price": null
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-2-8",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-LCD-2.8",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-S3-LCD-2.8/",
+      "url_docs": "https://docs.waveshare.net/ESP32-S3-LCD-2.8/",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "tft",
+        "size_in": 2.8,
+        "resolution": "240x320",
+        "touch": false,
+        "interface": "spi",
+        "shape": "rect"
+      },
+      "mic": false,
+      "speaker": true,
+      "audio_codec": "PCM5101",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": 1,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 2.8 英寸 240×320 屏、带喇叭、六轴和 RTC 的 ESP32-S3 面板。",
+          "bad": "必须触摸屏，或想用更大尺寸显示的。",
+          "note": "未标价；16MB Flash + 8MB PSRAM；QMI8658 六轴、PCF85063 RTC、SD 卡座、MX1.25 电池；有带/不带触控版本。"
+        },
+        "zh-Hant": {
+          "good": "要 2.8 英寸 240×320 螢幕、帶喇叭、六軸和 RTC 的 ESP32-S3 面板。",
+          "bad": "必須觸控螢幕，或想用更大尺寸顯示的。",
+          "note": "未標價；16MB Flash + 8MB PSRAM；QMI8658 六軸、PCF85063 RTC、SD 卡座、MX1.25 電池；有帶/不帶觸控版本。"
+        },
+        "en": {
+          "good": "An ESP32-S3 panel with a 2.8-inch 240x320 screen, speaker, 6-axis IMU and an RTC.",
+          "bad": "You need touch, or a bigger display.",
+          "note": "No listed price; 16MB flash, 8MB PSRAM, QMI8658 IMU, PCF85063 RTC, SD slot, MX1.25 battery; touch and non-touch versions."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S3-LCD-2.8/",
+          "type": "official-doc",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "display",
+            "flash_mb",
+            "psram_mb",
+            "soc",
+            "wifi",
+            "ble",
+            "usb_ports",
+            "usb_types",
+            "usb_native",
+            "battery_connector",
+            "battery_charger",
+            "vin_range",
+            "sd_card",
+            "i2s",
+            "speaker",
+            "audio_codec",
+            "imu",
+            "rtc",
+            "buttons",
+            "antenna",
+            "cores",
+            "clock_mhz",
+            "dimensions_mm",
+            "tags"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-S3-LCD-2.8.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "price": null
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-2-16",
+      "brand_id": "waveshare",
+      "name": "Waveshare ESP32-S3-Touch-AMOLED-2.16",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": null,
+      "url_official": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-2.16/",
+      "url_docs": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-2.16/",
+      "soc": "esp32-s3",
+      "cores": 2,
+      "clock_mhz": 240,
+      "flash_mb": 16,
+      "psram_mb": 8,
+      "wifi": [
+        "802.11b/g/n"
+      ],
+      "ble": "5.0",
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "mx1.25",
+      "battery_charger": true,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": null,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": true,
+      "camera": false,
+      "i2s": true,
+      "display": {
+        "type": "oled",
+        "size_in": 2.16,
+        "resolution": "480x480",
+        "touch": true,
+        "interface": "qspi",
+        "shape": "square"
+      },
+      "mic": true,
+      "speaker": true,
+      "audio_codec": "ES8311 + ES7210",
+      "imu": "6-axis",
+      "rtc": true,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": 2,
+      "dimensions_mm": {
+        "l": null,
+        "w": null,
+        "h": null
+      },
+      "antenna": "pcb",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "display-builtin",
+        "battery-ready",
+        "audio-ready"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 2.16 英寸 480×480 AMOLED 方屏、双麦与回声消除的桌面 AI 终端。",
+          "bad": "需要摄像头或更大屏幕的项目。",
+          "note": "未标价；16MB Flash + 8MB PSRAM；QMI8658、PCF85063 RTC、ES8311+ES7210 双麦、TF、MX1.25 电池。"
+        },
+        "zh-Hant": {
+          "good": "要 2.16 英寸 480×480 AMOLED 方屏、雙麥與回聲消除的桌面 AI 終端。",
+          "bad": "需要攝影機或更大螢幕的專案。",
+          "note": "未標價；16MB Flash + 8MB PSRAM；QMI8658、PCF85063 RTC、ES8311+ES7210 雙麥、TF、MX1.25 電池。"
+        },
+        "en": {
+          "good": "A desktop AI terminal with a 2.16-inch 480x480 square AMOLED, dual mics and echo cancellation.",
+          "bad": "A camera, or a larger display.",
+          "note": "No listed price; 16MB flash, 8MB PSRAM, QMI8658 IMU, PCF85063 RTC, ES8311 + ES7210 dual mic, TF card, MX1.25 battery."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-2.16/",
+          "type": "official-doc",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "display",
+            "flash_mb",
+            "psram_mb",
+            "soc",
+            "wifi",
+            "ble",
+            "usb_ports",
+            "usb_types",
+            "usb_native",
+            "battery_connector",
+            "battery_charger",
+            "vin_range",
+            "sd_card",
+            "i2s",
+            "mic",
+            "speaker",
+            "audio_codec",
+            "imu",
+            "rtc",
+            "buttons",
+            "antenna",
+            "cores",
+            "clock_mhz",
+            "dimensions_mm",
+            "tags"
+          ]
+        },
+        {
+          "url": "https://www.waveshare.net/shop/ESP32-S3-Touch-AMOLED-2.16.htm",
+          "type": "official-store",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "flash_mb",
+            "psram_mb",
+            "soc"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "price": null
+    },
+    {
+      "id": "m5stack-m5stamp-esp32p4x-module",
+      "brand_id": "m5stack",
+      "name": "M5Stamp ESP32P4X Module",
+      "name_zh": null,
+      "type": "devkit",
+      "status": "active",
+      "released_year": 2026,
+      "url_official": "https://shop.m5stack.com/products/m5stamp-esp32p4x-module",
+      "url_docs": "https://docs.m5stack.com/en/core/Stamp-P4X",
+      "soc": "esp32-p4",
+      "cores": 2,
+      "clock_mhz": 400,
+      "flash_mb": 16,
+      "psram_mb": 32,
+      "wifi": [],
+      "ble": null,
+      "thread": null,
+      "zigbee": null,
+      "lora": false,
+      "lora_band": null,
+      "ethernet": false,
+      "usb_ports": 1,
+      "usb_types": [
+        "usb-c"
+      ],
+      "usb_native": true,
+      "usb_bridge": null,
+      "battery_connector": "none",
+      "battery_charger": null,
+      "vin_range": "5V",
+      "usb_pd": false,
+      "solar": false,
+      "gpio": 44,
+      "adc_channels": null,
+      "dac": false,
+      "touch_pads": null,
+      "i2c": null,
+      "spi": null,
+      "uart": null,
+      "can": false,
+      "rs485": false,
+      "sd_card": false,
+      "camera": true,
+      "i2s": false,
+      "display": {
+        "type": "none",
+        "size_in": null,
+        "resolution": null,
+        "touch": false,
+        "interface": null,
+        "shape": null
+      },
+      "mic": false,
+      "speaker": false,
+      "audio_codec": null,
+      "imu": null,
+      "rtc": null,
+      "environment_sensor": null,
+      "light_sensor": null,
+      "gps": false,
+      "nfc": false,
+      "ir": false,
+      "haptic": false,
+      "poe": false,
+      "cellular": false,
+      "buttons": null,
+      "dimensions_mm": {
+        "l": 29.8,
+        "w": 22.0,
+        "h": 4.1
+      },
+      "antenna": "none",
+      "operating_temp_c": null,
+      "mounting_holes": false,
+      "ecosystem": [],
+      "tags": [
+        "compact",
+        "camera-ready",
+        "interface-rich"
+      ],
+      "editorial": {
+        "zh-Hans": {
+          "good": "要 400MHz 双核 P4X、带 MIPI DSI/CSI 和以太网接口的邮票孔核心板。",
+          "bad": "需要板载 Wi-Fi，或想开箱即用的入门玩家。",
+          "note": "USD 12.95；16MB Flash、32MB PSRAM、44 GPIO；板载无 Wi-Fi（需另配 Stamp-AddOn C6），ADC 等参数未标。"
+        },
+        "zh-Hant": {
+          "good": "要 400MHz 雙核 P4X、帶 MIPI DSI/CSI 和乙太網路介面的郵票孔核心板。",
+          "bad": "需要板載 Wi-Fi，或想開箱即用的入門玩家。",
+          "note": "USD 12.95；16MB Flash、32MB PSRAM、44 GPIO；板載無 Wi-Fi（需另配 Stamp-AddOn C6），ADC 等參數未標。"
+        },
+        "en": {
+          "good": "A 400MHz dual-core P4X stamp core module with MIPI DSI/CSI and RMII Ethernet.",
+          "bad": "You need built-in Wi-Fi, or a plug-and-play starter board.",
+          "note": "USD 12.95; 16MB flash, 32MB PSRAM, 44 GPIO; no on-board Wi-Fi (needs the Stamp-AddOn C6), ADC and other specs not listed."
+        }
+      },
+      "sources": [
+        {
+          "url": "https://docs.m5stack.com/en/core/Stamp-P4X",
+          "type": "official-doc",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "soc",
+            "flash_mb",
+            "psram_mb",
+            "clock_mhz",
+            "cores",
+            "gpio",
+            "camera",
+            "dimensions_mm",
+            "usb_ports",
+            "usb_types",
+            "usb_native",
+            "vin_range",
+            "wifi",
+            "ble",
+            "tags"
+          ]
+        },
+        {
+          "url": "https://shop.m5stack.com/products/m5stamp-esp32p4x-module",
+          "type": "official-store",
+          "checked_at": "2026-12-29",
+          "covers": [
+            "price",
+            "soc",
+            "flash_mb",
+            "psram_mb"
+          ]
+        }
+      ],
+      "data_status": "partial",
+      "price": {
+        "min": 92,
+        "max": 95,
+        "currency": "CNY",
+        "channel": "M5Stack 官方店（USD 折算）",
+        "checked_at": "2026-12-29"
+      }
     }
   ]
 }

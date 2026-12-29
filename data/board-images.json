@@ -3620,6 +3620,56 @@
       "notes": "FoloToy P-20 官方产品图（AI PASSPORT Motion Play 首页）",
       "width": 1000,
       "height": 750
+    },
+    {
+      "id": "waveshare-esp32-c5-touch-amoled-1-8",
+      "file": "assets/img/boards/waveshare-esp32-c5-touch-amoled-1-8.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-C5-Touch-AMOLED-1.8/",
+      "image_url": "https://docs.waveshare.net/assets/images/ESP32-C5-Touch-Amoled-1.8-produce-01-a3750f99fb5ba739010f6cfe9946dd57.webp",
+      "kind": "photo",
+      "notes": "Waveshare 官方文档产品图（ESP32-C5-Touch-AMOLED-1.8）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-3-5",
+      "file": "assets/img/boards/waveshare-esp32-p4-wifi6-touch-lcd-3-5.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-P4-WIFI6-Touch-LCD-3.5/",
+      "image_url": "https://www.waveshare.net/photo/development-board/ESP32-P4-WIFI6-Touch-LCD-3.5/ESP32-P4-WIFI6-Touch-LCD-3.5-3.jpg",
+      "kind": "photo",
+      "notes": "Waveshare 官网产品图（ESP32-P4-WIFI6-Touch-LCD-3.5）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-lcd-2-8",
+      "file": "assets/img/boards/waveshare-esp32-s3-lcd-2-8.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-LCD-2.8/",
+      "image_url": "https://docs.waveshare.net/assets/images/ESP32-S3-LCD-2.8-product-1-e6cd93aba08b75d79c66e36104a53570.webp",
+      "kind": "photo",
+      "notes": "Waveshare 官方文档产品图（ESP32-S3-LCD-2.8）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "waveshare-esp32-s3-touch-amoled-2-16",
+      "file": "assets/img/boards/waveshare-esp32-s3-touch-amoled-2-16.webp",
+      "source_page": "https://docs.waveshare.net/ESP32-S3-Touch-AMOLED-2.16/",
+      "image_url": "https://docs.waveshare.net/assets/images/ESP32-S3-Touch-AMOLED-2.16-showcase-174b30e4b87190a8ea342215849d233f.webp",
+      "kind": "photo",
+      "notes": "Waveshare 官方文档产品图（ESP32-S3-Touch-AMOLED-2.16）",
+      "width": 1000,
+      "height": 750
+    },
+    {
+      "id": "m5stack-m5stamp-esp32p4x-module",
+      "file": "assets/img/boards/m5stack-m5stamp-esp32p4x-module.webp",
+      "source_page": "https://shop.m5stack.com/products/m5stamp-esp32p4x-module",
+      "image_url": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S013-X_M5Stamp_ESP32P4X_Module_1.webp?v=1798167313",
+      "kind": "photo",
+      "notes": "M5Stack 官方店产品图（M5Stamp ESP32P4X Module）",
+      "width": 1000,
+      "height": 750
     }
   ]
 }

@@ -8,19 +8,19 @@
 
 ## 当前规模
 
-- 362 条板卡 = 351 款开发板 + 11 款裸模组
+- 367 条板卡 = 356 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 13 个品牌
 
 | 品牌 | 开发板记录 | 官方盘点入口 |
 |---|---:|---|
 | Espressif | 13 | https://www.espressif.com/en/products/devkits |
-| M5Stack | 34 | https://shop.m5stack.com/collections/all |
+| M5Stack | 35 | https://shop.m5stack.com/collections/all |
 | Seeed Studio | 9 | https://www.seeedstudio.com/Seeed-Studio-XIAO-c-2428.html |
 | LilyGO | 92 | https://lilygo.cc/collections/all |
 | DFRobot | 20 | https://www.dfrobot.com/ |
 | Adafruit | 28 | https://www.adafruit.com/ |
-| Waveshare | 73 | https://www.waveshare.com/product/esp32.htm |
+| Waveshare | 77 | https://www.waveshare.com/product/esp32.htm |
 | SparkFun | 14 | https://www.sparkfun.com/ |
 | WeAct | 8 | https://github.com/WeActStudio |
 | Heltec | 18 | https://heltec.org/products/ |

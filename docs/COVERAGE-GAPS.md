@@ -8,19 +8,19 @@
 
 ## 当前规模
 
-- 362 条板卡 = 351 款开发板 + 11 款裸模组
+- 367 条板卡 = 356 款开发板 + 11 款裸模组
 - 141 件扩展模组
 - 13 个品牌
 
 | 品牌 | 开发板 | 模组 | 已知未收/待核对（示例，不是全部） |
 |---|---:|---:|---|
 | Espressif | 13 | 0 | 官方 DevKit 页仍有 32 个没在库里：ESP32-P4X ×3、ESP32-H4-DevKitC-1、ESP32-H21-DevKitM-1、ESP32-C61-DevKitC-1、ESP32-C5-DevKitC-1、ESP-SensairShuttle 等；**本地没有 espressif 目录**，来源是 espressif.com 官方 devkit 页 |
-| M5Stack | 34 | 37 | 批次 84 补 M5StampC6、M5StampS3 Mini 与两款 AtomS3R AI Chatbot 套件；余 AtomS3R Ext、Paper 系列其余、Core2 For AWS、部分 Unit/Module。5 个 V1B 改版属同型号硬件修订 |
+| M5Stack | 35 | 37 | 批次 84 补 M5StampC6、M5StampS3 Mini 与两款 AtomS3R AI Chatbot 套件；批次 87 补 M5Stamp ESP32P4X Module（ESP32-P4NRW32X，400MHz 双核）。余 AtomS3R Ext、Paper 系列其余、Core2 For AWS、部分 Unit/Module。5 个 V1B 改版属同型号硬件修订 |
 | Seeed | 9 | 17 | XIAO 系列已收全 6 款 ESP32；Grove 显示/传感模组待补 |
 | LilyGO | 92 | 0 | **ESP32 系列已全部收录**（115 款里非 ESP32 的 nRF/K210/SF32/STM32 型号不入库） |
 | DFRobot | 20 | 7 | 批次 84 补 C5 / C5-U 的 N16R8 版（带 IO Expansion 的套装不单列）；余 Arduino Nano ESP32（品牌不在 12 个内）、DFR0654-F 带排针版；Romeo/Gravity 模组 |
 | Adafruit | 28 | 25 | AIRLift 协处理器、PyPortal 等混合主控（不入库）；My Little Hacker（$0 停售） |
-| Waveshare | 73 | 34 | 批次 84 补 7 款（S31 ×2、S3-Touch-RLCD-4.2C、C5 1.54 / 2.73、C6 2.73、P4-WIFI6-DB-POE-ETH）；仍有 ~25 款无参数表型号；2 个 docs 403 页面（3.5B1、13.3E67）待核；**50+ 款裸屏/OLED/e-Paper 模组**可进 modules.json |
+| Waveshare | 77 | 34 | 批次 84 补 7 款（S31 ×2、S3-Touch-RLCD-4.2C、C5 1.54 / 2.73、C6 2.73、P4-WIFI6-DB-POE-ETH）；批次 87 补 4 款（C5-Touch-AMOLED-1.8、P4-WIFI6-Touch-LCD-3.5、S3-LCD-2.8、S3-Touch-AMOLED-2.16）；仍有 ~25 款无参数表型号；2 个 docs 403 页面（3.5B1、13.3E67）待核；**50+ 款裸屏/OLED/e-Paper 模组**可进 modules.json |
 | SparkFun | 14 | 18 | MicroMod ESP32、DataLogger IoT、ESP32 Thing 扩展板、RTK 系列（GNSS 整机，另行评估） |
 | WeAct | 8 | 0 | 批次 84 补 ESP32-S31-A（GitHub 仓库 2026-12-01 创建）；其余已收；仓库里可能还有未进 Zephyr 的版本 |
 | Heltec | 18 | 0 | RadioCore 载板/套件（RD01、RD-GA01/GB01、RDC1、RS-CP01）、Wireless Aggregator、HRI-4851L、ESP32-C3 开发板、HT-M01S 网关未收 |

@@ -361,3 +361,8 @@ html:not(.js) .card[data-id="folotoy-bobo"] .card-media,.card[data-id="folotoy-b
 html:not(.js) .card[data-id="folotoy-magicbox-m09"] .card-media,.card[data-id="folotoy-magicbox-m09"].in-view .card-media{background-image:url("img/boards/folotoy-magicbox-m09.webp")}
 html:not(.js) .card[data-id="folotoy-magicbox-m301"] .card-media,.card[data-id="folotoy-magicbox-m301"].in-view .card-media{background-image:url("img/boards/folotoy-magicbox-m301.webp")}
 html:not(.js) .card[data-id="folotoy-ai-passport-motion"] .card-media,.card[data-id="folotoy-ai-passport-motion"].in-view .card-media{background-image:url("img/boards/folotoy-ai-passport-motion.webp")}
+html:not(.js) .card[data-id="waveshare-esp32-c5-touch-amoled-1-8"] .card-media,.card[data-id="waveshare-esp32-c5-touch-amoled-1-8"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-c5-touch-amoled-1-8.webp")}
+html:not(.js) .card[data-id="waveshare-esp32-p4-wifi6-touch-lcd-3-5"] .card-media,.card[data-id="waveshare-esp32-p4-wifi6-touch-lcd-3-5"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-p4-wifi6-touch-lcd-3-5.webp")}
+html:not(.js) .card[data-id="waveshare-esp32-s3-lcd-2-8"] .card-media,.card[data-id="waveshare-esp32-s3-lcd-2-8"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-s3-lcd-2-8.webp")}
+html:not(.js) .card[data-id="waveshare-esp32-s3-touch-amoled-2-16"] .card-media,.card[data-id="waveshare-esp32-s3-touch-amoled-2-16"].in-view .card-media{background-image:url("img/boards/waveshare-esp32-s3-touch-amoled-2-16.webp")}
+html:not(.js) .card[data-id="m5stack-m5stamp-esp32p4x-module"] .card-media,.card[data-id="m5stack-m5stamp-esp32p4x-module"].in-view .card-media{background-image:url("img/boards/m5stack-m5stamp-esp32p4x-module.webp")}

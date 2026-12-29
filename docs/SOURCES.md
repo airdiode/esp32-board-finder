@@ -90,7 +90,7 @@
 | 84 | 2026-12-23 | 新品巡检（Waveshare、M5Stack、DFRobot、UM、WeAct、Espressif、Elecrow）+ SOCS 加 esp32-s31 | 21 | 0 | 0 error |
 | 6 | 2026-12-04 | 扩展模组（6 个生态） | 0 | 57 件 | 0 error |
 
-合计：351 款开发板 + 11 款裸模组 + 141 件扩展模组。
+合计：356 款开发板 + 11 款裸模组 + 141 件扩展模组。
 
 ## 3. 链接核对
 
@@ -347,4 +347,11 @@ Advance 2.4–7.0、ESP32-P4 5/7/9/10.1、ThinkNode G3/M5/M7、机械键盘等�
 - 缺且留 null 的：`psram_mb`（MagicBox M09 / M301 的 sdkconfig 开了 SPIRAM 但没写容量）、`dimensions_mm`、`gpio`、`operating_temp_c` 等 → 6 款都 `data_status: partial`，note 里写明缺什么。
 - 口径：AI Passport 标准款没有运动传感器（官方 spec 原文 "Standard includes neither sensor"）→ `imu: none`；M09 有 LIS3DH 三轴加速度计，但枚举只有 6/9 轴 → `imu: null` 并在 note 提；内置电池没有外接电池口 → `battery_connector: none`。
 - 没入库：毛绒玩具 Momo / Kumma / Fofo / Cactus、Alilo G6/F6 与 Mitu C1 改造板、八爪鱼标准 / Mini / Ultra 套件（缺公开芯片规格，或与 MagicBox 同源）；已记在 COVERAGE-GAPS。
+
+## 21. 批次 87：每周巡检新品（2026-12-29）
+
+- **Waveshare**：`docs.waveshare.net/sitemap.xml` lastmod ≥ 2026-12-26 的 40 个 slug 里，4 个是 catalog 里没有的 ESP32 产品页（12-28/29）：`ESP32-C5-Touch-AMOLED-1.8`、`ESP32-P4-WIFI6-Touch-LCD-3.5`、`ESP32-S3-LCD-2.8`、`ESP32-S3-Touch-AMOLED-2.16`。字段来自 docs 页面（产品特性 / 产品参数）；商店页（waveshare.net/shop/*.htm）的价格是 JS 加载的，未抓到 → price null。
+- **M5Stack**：`shop.m5stack.com/products.json` 里 created_at 2026-12-25 的 `M5Stamp ESP32P4X Module`（S013-X，USD 12.95）。SoC = ESP32-P4NRW32X，沿用现约定记 `esp32-p4`；`wifi: []`（需 Stamp-AddOn C6），docs 页 https://docs.m5stack.com/en/core/Stamp-P4X。
+- 同批的 `M5Stack Audio Module (ES8388) V1.1` 是模组改版，不单列。
+- 未确认：Seeed XIAO（JS），Heltec（slug 84 vs 83 但无日期）、Adafruit（pid 217 vs 216）、Elecrow wiki（542 vs 541）各 +1，均无日期证据。
 

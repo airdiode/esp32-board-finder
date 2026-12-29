@@ -85,6 +85,7 @@
 | 84 | 2026-12-23 | 新品巡检（2026-12-22 报告）→ 21 款：Waveshare 7（S31-Zero / S31-4.3C / S3-RLCD-4.2C / C5-1.54 / C5-2.73 / C6-2.73 / P4-POE）、M5Stack 4（M5StampC6 / M5StampS3 Mini / 两款 AtomS3R Chatbot）、DFRobot 2（C5 N16R8 / C5-U N16R8）、UM 2（FeatherS31[D] / Smart 6 Port USB Hub）、WeAct 1（ESP32-S31-A）、Espressif 3（ESP-Mosaico / S31-CoreBoard-1 / S31-Korvo-1）、Elecrow 2（CrowPanel Advance 7.0 / 9inch HA Panel）；`SOCS` 加 `esp32-s31`，开发板上限 340→360、usb_ports 上限 4→8 | ✅ 0 error；板卡 335→**356**，产物 1059→**1122** |
 | 85 | 2026-12-26 | 新品牌 **FoloToy** + 第 13 个资料库 | 5 款：AI Passport（ESP32-C3）、小葵 2.0 / Sunflower Buddy 2.0（S3）、旅伴博博 Bobo F-801（S3）、MagicBox M09（S3）、MagicBox M301（C5）；板卡 356 → **361**（开发板 345 → 350），产物 1122 → **1140**；新库 `folotoy_catalog` 9 款产品 | ✅ 0 error |
 | 86 | 2026-12-26 | **AI Passport Motion (P-20)** 补入 | QMI8658A 六轴 → `imu: 6-axis`；定价 249 元 / 早鸟 139 元；板卡 361 → **362**（开发板 350 → 351），产物 1140 → **1143**；folotoy_catalog 9 → 10 款 | ✅ 0 error |
+| 87 | 2026-12-29 | 每周巡检：Waveshare 4 + M5Stack 1 | Waveshare ESP32-C5-Touch-AMOLED-1.8 / ESP32-P4-WIFI6-Touch-LCD-3.5 / ESP32-S3-LCD-2.8 / ESP32-S3-Touch-AMOLED-2.16；M5Stamp ESP32P4X Module；板卡 362 → **367**（开发板 351 → 356），产物 1143 → **1158** | ✅ 0 error |
 
 ### 批次 31 剩余清单（Adafruit）
 

@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-29 · v1.3.5
+
+### 批次 87：每周巡检发现 5 款新品
+
+- Waveshare 4 款：`waveshare-esp32-c5-touch-amoled-1-8`、`waveshare-esp32-p4-wifi6-touch-lcd-3-5`、`waveshare-esp32-s3-lcd-2-8`、`waveshare-esp32-s3-touch-amoled-2-16`（docs sitemap lastmod 12-28/29）。
+- M5Stack 1 款：`m5stack-m5stamp-esp32p4x-module`（ESP32-P4NRW32X，400MHz 双核，16MB/32MB，USD 12.95，created_at 12-25）。
+- 计数：板卡 362 → **367**（开发板 351 → **356**）；产物 1143 → **1158**；首页 494 → **500 KB**（gzip 41.6 → 42.1）；图片 / CSS 367；≥2 来源 344/367；缺价 38 → 42。
+- 4 款 Waveshare 价格未抓到 → `price: null`、`data_status: partial`；M5Stamp 用 `soc: esp32-p4`（现约定）并在 note 写 P4X。
+- 文档：`docs/NEW-PRODUCT-CHECK-2026-12-29.md`、SOURCES §21、HANDOFF / COVERAGE / GAPS / README / 验收记录 / DATA-QUALITY。
+- 校验：`validate.py` 0 error、`build.py --check` 1158 文件一致、`check-docs.py` docs OK。
+
 ## 2026-12-27 · v1.3.4
 
 ### feat: 屏幕类型筛选增加「无屏幕」
