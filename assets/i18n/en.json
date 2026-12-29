@@ -237,6 +237,7 @@
     "any_price": "Any",
     "any_size": "Any",
     "only_active": "On sale only",
+    "only_new": "New arrivals only",
     "include_modules": "Include bare modules",
     "temp_industrial": "Covers −20 °C or 70 °C",
     "temp_any": "Any",
@@ -603,6 +604,7 @@
     "imu": "With an IMU"
   },
   "common": {
+    "new": "New",
     "loading": "Loading…",
     "error": "Failed to load",
     "error_data": "Could not load the data. If you opened the page over file://, preview it with python3 tools/serve.py instead.",

@@ -237,6 +237,7 @@
     "any_price": "不限",
     "any_size": "不限",
     "only_active": "僅看販售中",
+    "only_new": "只看新品",
     "include_modules": "包含裸模組",
     "temp_industrial": "覆蓋 −20 °C 或 70 °C",
     "temp_any": "不限",
@@ -603,6 +604,7 @@
     "imu": "帶 IMU"
   },
   "common": {
+    "new": "新品",
     "loading": "載入中…",
     "error": "載入失敗",
     "error_data": "資料載入失敗。如果你是直接用 file:// 開啟頁面，請改用 python3 tools/serve.py 預覽。",

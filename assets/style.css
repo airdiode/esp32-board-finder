@@ -494,6 +494,8 @@ table { border-collapse: collapse; width: 100%; }
 .card-title { font-family: var(--font-display); font-weight: 500; font-size: 1.34rem; line-height: 1.12; margin: 0.4rem 0 0.45rem; letter-spacing: -0.01em; }
 .card-title a { text-decoration: none; }
 .card-title a:hover { color: var(--accent); }
+.card-top > .pill.new { margin-left: auto; }
+.pill.new { color: var(--accent); border-color: var(--accent); font-weight: 600; }
 .pill {
   display: inline-flex; align-items: center;
   border: 1px solid var(--line-strong);

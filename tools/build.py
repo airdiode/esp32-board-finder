@@ -318,11 +318,12 @@ def card_html(b, lang, modules=MODULES, root="./"):
         psram_s = f"{psram} MB"
     mem = f"{flash} MB" if flash is not None else "—"
     soc = enum_label(lang, b.get("soc"))
+    new_pill = f'<span class="pill new">{esc(t(lang, "common.new"))}</span>' if b.get("new") else ""
     return f'''<article class="card" data-id="{b['id']}">
   <div class="card-media"></div>
   <div class="card-top">
     <a class="card-brand" href="{root}{lib.brand_url(b['brand_id'], lang)}">{esc(brand_name)}</a>
-    <span class="pill status-{b.get('status')}">{esc(status_label(lang, b.get('status')))}</span>
+    {new_pill}<span class="pill status-{b.get('status')}">{esc(status_label(lang, b.get('status')))}</span>
   </div>
   <h3 class="card-title"><a href="{href}">{esc(title)}</a></h3>
   <div class="ficons" data-card-features role="group" aria-label="{esc(t(lang, 'board.features'))}"></div>
@@ -391,6 +392,7 @@ def more_panel(lang):
   </fieldset>
   <fieldset><legend>{esc(t(lang, 'more.status'))}</legend>
     <label class="check"><input type="checkbox" data-active-only><span>{esc(t(lang, 'more.only_active'))}</span></label>
+    <label class="check"><input type="checkbox" data-new-only><span>{esc(t(lang, 'more.only_new'))}</span></label>
     <label class="check"><input type="checkbox" data-include-modules><span>{esc(t(lang, 'more.include_modules'))}</span></label>
   </fieldset>
   <fieldset><legend>{esc(t(lang, 'home.strict'))}</legend>
@@ -590,6 +592,7 @@ def build_index(lang):
             "g": b.get("gpio"), "z": lib.longest_edge(b), "y": b.get("released_year"),
             "on": on, "m": modkeys, "sh": (b.get("display") or {}).get("shape"),
             "dt": (b.get("display") or {}).get("type") or None,
+            "nw": 1 if b.get("new") else 0,
             "temp": [tval["min"], tval["max"]] if tval and tval.get("min") is not None else None,
             "d": 1 if b.get("url_docs") else 0,
             "q": normalize(search),
@@ -906,6 +909,7 @@ def page_board(b, lang):
         "type_label": type_label(lang, b.get("type")), "soc_label": enum_label(lang, b.get("soc")),
         "name": esc(b["name"]), "editorial_good": esc(ed.get("good", "")),
         "status": b.get("status"), "status_label": esc(status_label(lang, b.get("status"))),
+        "new_badge": f'<span class="pill new">{esc(t(lang, "common.new"))}</span>' if b.get("new") else "",
         "price_text": esc(price_text(b, lang, t(lang, "common.no_price"))),
         "dataset_updated": esc(SITE["dataset_updated"]),
         "id": b["id"], "url_official": esc(b["url_official"]),

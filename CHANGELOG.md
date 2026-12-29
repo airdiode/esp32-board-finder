@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## 2026-12-29 · v1.3.6
+
+### feat: 新品标志 + 只看新品筛选
+
+- `data/boards.json` 每个板卡新增 `new` bool；批次 87 新入库的 5 款为 `true`（其余 false）。`tools/validate.py` 的 `BOARD_KEYS` 加入 `new` 并做 bool 校验。
+- 首页卡片、详情页的「新品」徽标（`.pill.new`，三语：新品 / 新品 / New）。
+- 「更多条件 → 状态」新增「只看新品」复选框，`?new=1` URL 同步；已选条件条可移除，`bestRemoval` 也会算它。
+- 首页 500 → **503 KB**（gzip 42.1 → 42.2 KB）；index 的 board 增 `nw` 字段供筛选；build 仍 1158 文件。
+- `docs/DATA.md` 补 `new` 字段说明、README 筛选清单、验收记录 30c。
+- 校验：`validate.py` 0 error、`build.py --check` 1158 文件一致、`check-docs.py` docs OK。
+
 ## 2026-12-29 · v1.3.5
 
 ### 批次 87：每周巡检发现 5 款新品

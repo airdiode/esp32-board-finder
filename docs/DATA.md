@@ -121,6 +121,7 @@
 | `editorial` | object | ✓ | `zh-Hans` / `zh-Hant` / `en`，每语 `good` / `bad` / `note` |
 | `sources` | array | ✓ | `[{url,type,checked_at,covers}]` |
 | `data_status` | enum | ✓ | `complete` / `partial`；`complete` 表示必填键齐全且非 null 值有来源，不代表所有选填字段都有值；`partial` 须在 note 说明缺什么 |
+| `new` | bool | ✓ | 新品标志：最近一轮巡检新入库为 `true`（当前批次 87 的 5 款），其余 `false`；未在 UI 的「只看新品」筛选（`?new=1`）和「新品」徽标里使用 |
 
 `tags` 词表：`beginner-friendly`、`docs-complete`、`interface-rich`、`best-value`、`compact`、`industrial`、`display-builtin`、`battery-ready`、`lora-builtin`、`native-usb`、`dual-usb`、`ecosystem-rich`、`audio-ready`、`camera-ready`。
 

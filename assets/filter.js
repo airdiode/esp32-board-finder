@@ -43,7 +43,7 @@ export async function init() {
 
   const state = {
     f: new Set(), mods: false, brand: new Set(), soc: new Set(), shape: new Set(), dtype: new Set(),
-    price: null, size: null, temp: false, active: false, modules: false,
+    price: null, size: null, temp: false, active: false, fresh: false, modules: false,
     strict: false, q: '', sort: 'recommended', scenario: '',
   };
 
@@ -68,6 +68,7 @@ export async function init() {
   if (params.get('size')) state.size = Number(params.get('size')) || null;
   state.temp = params.get('temp') === 'industrial';
   state.active = params.get('active') === '1';
+  state.fresh = params.get('new') === '1';
   state.modules = params.get('type') === 'module';
   state.strict = params.get('strict') === '1';
   state.q = params.get('q') || '';
@@ -104,6 +105,7 @@ export async function init() {
     if (state.size != null && (b.z == null || b.z > state.size)) return false;
     if (state.temp && !(b.temp && (b.temp[0] <= -20 || b.temp[1] >= 70))) return false;
     if (state.active && b.st !== 'active') return false;
+    if (state.fresh && !b.nw) return false;
     if (!state.modules && b.t === 'module') return false;
     if (state.q && !b.q.includes(normalize(state.q))) return false;
     return true;
@@ -269,6 +271,7 @@ export async function init() {
     if (state.size != null) items.push(['size', String(state.size), '≤ ' + state.size + ' mm']);
     if (state.temp) items.push(['temp', 'industrial', t('more.temp_industrial')]);
     if (state.active) items.push(['active', '1', t('more.only_active')]);
+    if (state.fresh) items.push(['fresh', '1', t('more.only_new')]);
     if (state.modules) items.push(['modules', '1', t('more.include_modules')]);
     if (state.mods) items.push(['mods', '1', t('home.mods')]);
     if (state.strict) items.push(['strict', '1', t('home.strict')]);
@@ -316,6 +319,7 @@ export async function init() {
     if (state.size != null) candidates.push(['size', String(state.size), '≤ ' + state.size + ' mm']);
     if (state.temp) candidates.push(['temp', 'industrial', t('more.temp_industrial')]);
     if (state.active) candidates.push(['active', '1', t('more.only_active')]);
+    if (state.fresh) candidates.push(['fresh', '1', t('more.only_new')]);
     if (state.modules) candidates.push(['modules', '1', t('more.include_modules')]);
     if (state.strict) candidates.push(['strict', '1', t('home.strict')]);
     if (state.q) candidates.push(['q', state.q, '“' + state.q + '”']);
@@ -342,6 +346,7 @@ export async function init() {
     if (st.size != null && (b.z == null || b.z > st.size)) return 'no';
     if (st.temp && !(b.temp && (b.temp[0] <= -20 || b.temp[1] >= 70))) return 'no';
     if (st.active && b.st !== 'active') return 'no';
+    if (st.fresh && !b.nw) return 'no';
     if (!st.modules && b.t === 'module') return 'no';
     if (st.q && !b.q.includes(normalize(st.q))) return 'no';
     let unknown = false;
@@ -365,6 +370,7 @@ export async function init() {
     else if (kind === 'size') st.size = null;
     else if (kind === 'temp') st.temp = false;
     else if (kind === 'active') st.active = false;
+    else if (kind === 'fresh') st.fresh = false;
     else if (kind === 'modules') st.modules = false;
     else if (kind === 'mods') st.mods = false;
     else if (kind === 'strict') st.strict = false;
@@ -422,6 +428,7 @@ export async function init() {
     if (state.size != null) p.set('size', String(state.size));
     if (state.temp) p.set('temp', 'industrial');
     if (state.active) p.set('active', '1');
+    if (state.fresh) p.set('new', '1');
     if (state.modules) p.set('type', 'module');
     if (state.strict) p.set('strict', '1');
     if (state.q) p.set('q', state.q);
@@ -441,6 +448,7 @@ export async function init() {
     $$('[data-size]').forEach((s) => { s.value = state.size != null ? String(state.size) : ''; });
     $$('[data-temp]').forEach((c) => { c.checked = state.temp; });
     $$('[data-active-only]').forEach((c) => { c.checked = state.active; });
+    $$('[data-new-only]').forEach((c) => { c.checked = state.fresh; });
     $$('[data-include-modules]').forEach((c) => { c.checked = state.modules; });
     $$('[data-strict]').forEach((c) => { c.checked = state.strict; });
     el.search.value = state.q;
@@ -488,11 +496,12 @@ export async function init() {
   $$('[data-size]').forEach((s) => s.addEventListener('change', () => { state.size = s.value ? Number(s.value) : null; render(); }));
   $$('[data-temp]').forEach((c) => c.addEventListener('change', () => { state.temp = c.checked; render(); }));
   $$('[data-active-only]').forEach((c) => c.addEventListener('change', () => { state.active = c.checked; render(); }));
+  $$('[data-new-only]').forEach((c) => c.addEventListener('change', () => { state.fresh = c.checked; render(); }));
   $$('[data-include-modules]').forEach((c) => c.addEventListener('change', () => { state.modules = c.checked; render(); }));
   $$('[data-strict]').forEach((c) => c.addEventListener('change', () => { state.strict = c.checked; render(); }));
   $('[data-reset]').addEventListener('click', () => {
     state.f.clear(); state.brand.clear(); state.soc.clear(); state.shape.clear(); state.dtype.clear(); state.scenario = '';
-    Object.assign(state, { mods: false, price: null, size: null, temp: false, active: false, modules: false, strict: false, q: '', sort: 'recommended' });
+    Object.assign(state, { mods: false, price: null, size: null, temp: false, active: false, fresh: false, modules: false, strict: false, q: '', sort: 'recommended' });
     syncControls(); render();
   });
   $('[data-share]').addEventListener('click', async () => {
